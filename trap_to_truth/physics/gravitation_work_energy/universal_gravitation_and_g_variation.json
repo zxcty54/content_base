@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_gravitation_work_energy_universal_gravitation_and_g_variation",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 3,
+  "chapter_slug": "gravitation_work_energy",
+  "chapter_title_en": "Gravitation, Work, Energy & Power",
+  "chapter_title_hi": "गुरुत्वाकर्षण, कार्य, ऊर्जा एवं शक्ति",
+  "subtopic_no": 1,
+  "slug": "universal_gravitation_and_g_variation",
+  "title_en": "Gravitation, Mass vs Weight & Variation of 'g'",
+  "title_hi": "गुरुत्वाकर्षण, द्रव्यमान बनाम भार एवं 'g' का परिवर्तन",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.mechanics.gravitation",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_g1_01",
+      "qe": "In a vacuum (no air resistance), if an iron ball and a bird feather are dropped simultaneously from the same height:",
+      "qh": "निर्वात (वायु रहित स्थान) में यदि लोहे की गेंद और पक्षी का पंख एक साथ गिराए जाएँ, तो:",
+      "oe": [
+        "The iron ball reaches the ground much faster",
+        "Both reach the ground at the exact same time",
+        "The feather floats upward",
+        "The iron ball experiences zero gravity"
+      ],
+      "oh": [
+        "लोहे की गेंद बहुत पहले पहुँचेगी",
+        "दोनों एक ही समय पर जमीन पर पहुँचेंगे",
+        "पंख ऊपर तैरेगा",
+        "लोहे की गेंद पर गुरुत्व शून्य होगा"
+      ],
+      "a": 1,
+      "e": "Acceleration due to gravity 'g' girne wali vastu ke mass par depend nahi karta; hawa na hone par dono saath girte hain.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_02",
+      "qe": "Where on (or inside) Earth is the value of acceleration due to gravity 'g' the MAXIMUM?",
+      "qh": "पृथ्वी पर (या अंदर) गुरुत्वीय त्वरण 'g' का मान अधिकतम कहाँ होता है?",
+      "oe": [
+        "At the Poles",
+        "At the Centre of Earth",
+        "On top of Mount Everest",
+        "At the Equator"
+      ],
+      "oh": [
+        "ध्रुवों (Poles) पर",
+        "पृथ्वी के केंद्र पर",
+        "माउंट एवरेस्ट के शिखर पर",
+        "भूमध्य रेखा पर"
+      ],
+      "a": 0,
+      "e": "Poles par Earth flat (radius kam) aur rotation effect zero hota hai, isliye 'g' maximum hota hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Earth ke CENTRE par aur orbiting satellite ke andar 'g' ZERO ho jaata hai — isliye Weight zero hota hai par MASS kabhi zero nahi hota!",
+    "why_students_fail": "Students 'G' (Universal constant) aur 'g' (gravity acceleration) ko ek samajhte hain, aur Poles vs Equator ya Lift mein weight changes mein ulajhte hain.",
+    "core_points": [
+      {
+        "heading": "Big G vs Small g",
+        "body": "G (Universal Gravitational Constant, Henry Cavendish ne value di) har jagah CONSTANT rehta hai! Small 'g' (Earth's gravity) jagah ke hisaab se badalta hai, par girne wali cheez ke MASS par depend nahi karta (vacuum mein feather aur sikka saath girte hain!)."
+      },
+      {
+        "heading": "Variation of 'g' on Earth",
+        "body": "Poles par 'g' MAXIMUM hota hai (radius kam); Equator par 'g' MINIMUM hota hai (bulge + rotation). Upar (altitude) ya neeche (depth) jaane par 'g' GHATTA hai; Earth ke Centre par g = 0!"
+      },
+      {
+        "heading": "Earth Rotation Effect on 'g'",
+        "body": "Agar Earth apni axis par ghoomna band kar de, to Poles ko chhodkar baaki har jagah (especially Equator par) apparent weight BADH jaayega!"
+      },
+      {
+        "heading": "Lift (Elevator) Cases",
+        "body": "Lift upar accelerate ho → Weight BADHA hua lagta hai. Neeche accelerate ho → Weight GHATA hua lagta hai. Cable toot jaaye (Free fall) → Weight ZERO (Weightlessness)!"
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Location / Case",
+        "Value of g / Weight",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Poles vs Equator",
+          "Max at Poles, Min at Equator",
+          "Radius & Rotation dono ka asar"
+        ],
+        [
+          "Altitude / Depth / Centre",
+          "Decreases; Zero at Centre",
+          "Neeche jaane par badhta NAHI, ghatta hai!"
+        ],
+        [
+          "Moon Surface",
+          "Weight becomes 1/6th",
+          "Mass bilkul SAME rehta hai!"
+        ],
+        [
+          "Vacuum Free Fall",
+          "Feather & Coin fall together",
+          "'g' object ke mass par depend nahi karta"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Mass (kg) poore universe mein CONSTANT rehta hai; sirf Weight (N) badalta hai.",
+      "Universal constant 'G' ka value Cavendish ne torsional balance se measure kiya tha."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_g1_03",
+      "qe": "What happens to the weight of a body at the exact centre of the Earth?",
+      "qh": "पृथ्वी के ठीक केंद्र पर किसी वस्तु का भार (Weight) कितना हो जाता है?",
+      "oe": [
+        "Double its surface weight",
+        "Same as at the Equator",
+        "Infinite",
+        "Zero"
+      ],
+      "oh": [
+        "सतह से दोगुना",
+        "भूमध्य रेखा के बराबर",
+        "अनंत",
+        "शून्य (Zero)"
+      ],
+      "a": 3,
+      "e": "Earth ke centre par g = 0 hone se Weight (mg) zero ho jaata hai, par Mass wahi rehta hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_04",
+      "qe": "Which scientist experimentally determined the value of the Universal Gravitational Constant 'G'?",
+      "qh": "सार्वत्रिक गुरुत्वाकर्षण स्थिरांक 'G' का मान प्रयोग द्वारा सर्वप्रथम किसने ज्ञात किया था?",
+      "oe": [
+        "Galileo",
+        "Isaac Newton",
+        "Johannes Kepler",
+        "Henry Cavendish"
+      ],
+      "oh": [
+        "गैलीलियो",
+        "आइजैक न्यूटन",
+        "केपलर",
+        "हेनरी कैवेंडिश (Henry Cavendish)"
+      ],
+      "a": 3,
+      "e": "Newton ne Gravitational Law diya tha, jabki 'G' ka value Henry Cavendish ne measure kiya.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_05",
+      "qe": "When a lift accelerates UPWARD, a person standing inside feels their apparent weight to be:",
+      "qh": "जब कोई लिफ्ट ऊपर की ओर त्वरित होती है, तो अंदर खड़े व्यक्ति को अपना आभासी भार कैसा महसूस होता है?",
+      "oe": [
+        "Decreased (lighter)",
+        "Increased (heavier)",
+        "Unchanged",
+        "Zero"
+      ],
+      "oh": [
+        "घटा हुआ (हल्का)",
+        "बढ़ा हुआ (अधिक भारी)",
+        "अपरिवर्तित",
+        "शून्य"
+      ],
+      "a": 1,
+      "e": "Upar accelerate karne par floor zyada normal reaction lagata hai, isliye bhari mehsoos hota hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_06",
+      "qe": "If the distance between two masses is doubled, what happens to the gravitational attraction between them?",
+      "qh": "यदि दो द्रव्यमानों के बीच की दूरी दोगुनी कर दी जाए, तो उनके बीच गुरुत्वाकर्षण बल क्या होगा?",
+      "oe": [
+        "Becomes double",
+        "Becomes four times",
+        "Becomes half",
+        "Becomes one-fourth"
+      ],
+      "oh": [
+        "दोगुना हो जाएगा",
+        "चार गुना हो जाएगा",
+        "आधा हो जाएगा",
+        "एक-चौथाई (1/4) हो जाएगा"
+      ],
+      "a": 3,
+      "e": "Newton ke Inverse Square Law (F ∝ 1/r²) ke kaaran distance double hone par force 1/4 ho jaata hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_07",
+      "qe": "If the Earth suddenly stopped rotating on its axis, what would happen to the apparent weight of bodies at the Equator?",
+      "qh": "यदि पृथ्वी अपनी धुरी पर घूमना अचानक बंद कर दे, तो भूमध्य रेखा पर वस्तुओं के भार पर क्या प्रभाव पड़ेगा?",
+      "oe": [
+        "It would become zero",
+        "It would increase",
+        "It would remain unchanged",
+        "It would decrease"
+      ],
+      "oh": [
+        "शून्य हो जाएगा",
+        "बढ़ जाएगा",
+        "अपरिवर्तित रहेगा",
+        "घट जाएगा"
+      ],
+      "a": 1,
+      "e": "Rotation ka outward centrifugal effect khatam hone se Equator par apparent weight badh jaayega (Poles par koi farq nahi).",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_08",
+      "qe": "As we go deep down inside a coal mine below the Earth's surface, the value of 'g':",
+      "qh": "पृथ्वी की सतह से गहरी कोयला खदान में नीचे जाने पर 'g' का मान:",
+      "oe": [
+        "Remains constant",
+        "Increases continuously",
+        "Decreases continuously",
+        "First increases then doubles"
+      ],
+      "oh": [
+        "स्थिर रहता है",
+        "लगातार बढ़ता है",
+        "लगातार घटता है",
+        "पहले बढ़ता है फिर दोगुना होता है"
+      ],
+      "a": 2,
+      "e": "Surface se upar jaane par bhi aur neeche depth mein jaane par bhi 'g' ghatta hai (Surface par max).",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_09",
+      "qe": "What happens if the cable of an elevator snaps and it falls freely under gravity?",
+      "qh": "यदि लिफ्ट की रस्सी टूट जाए और वह गुरुत्व के अधीन मुक्त रूप से गिरे, तो अंदर व्यक्ति को कैसा लगेगा?",
+      "oe": [
+        "Infinite weight",
+        "Double weight",
+        "Half weight",
+        "Complete weightlessness (zero apparent weight)"
+      ],
+      "oh": [
+        "अनंत भार",
+        "दोगुना भार",
+        "आधा भार",
+        "पूर्ण भारहीनता (शून्य आभासी भार)"
+      ],
+      "a": 3,
+      "e": "Free fall mein floor aur aadmi ek hi acceleration 'g' se girte hain, isliye reaction force zero ho jaata hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g1_10",
+      "qe": "Which quantity remains completely unchanged when an object is taken from Earth to the Moon?",
+      "qh": "किसी वस्तु को पृथ्वी से चंद्रमा पर ले जाने पर कौन-सी राशि बिल्कुल अपरिवर्तित रहती है?",
+      "oe": [
+        "Mass",
+        "Acceleration due to gravity",
+        "Gravitational potential energy",
+        "Weight"
+      ],
+      "oh": [
+        "द्रव्यमान (Mass)",
+        "गुरुत्वीय त्वरण",
+        "गुरुत्वीय स्थितिज ऊर्जा",
+        "भार"
+      ],
+      "a": 0,
+      "e": "Moon par weight 1/6 ho jaata hai par matter ki quantity yani Mass constant rehta hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    }
+  ]
+}

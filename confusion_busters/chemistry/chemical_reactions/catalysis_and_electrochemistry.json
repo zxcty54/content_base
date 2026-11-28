@@ -1,0 +1,258 @@
+{
+  "id": "cb_chemistry_chemical_reactions_catalysis_and_electrochemistry",
+  "widget_type": "confusion_buster",
+  "subject": "chemistry",
+  "chapter_no": 4,
+  "chapter_slug": "chemical_reactions",
+  "chapter_title_en": "Chemical Reactions, Redox & Catalysis",
+  "chapter_title_hi": "रासायनिक अभिक्रियाएँ, ऑक्सीकरण-अपचयन एवं उत्प्रेरण",
+  "subtopic_no": 3,
+  "slug": "catalysis_and_electrochemistry",
+  "title_en": "Anode vs Cathode (Cells vs Electrolysis) & Catalysts vs Enzymes",
+  "title_hi": "एनोड बनाम कैथोड (बैटरी बनाम विद्युत अपघटन) तथा उत्प्रेरक बनाम एंजाइम",
+  "pair_a_en": "Anode / Catalyst",
+  "pair_a_hi": "एनोड / रासायनिक उत्प्रेरक",
+  "pair_b_en": "Cathode / Bio-catalyst (Enzyme)",
+  "pair_b_hi": "कैथोड / जैव-उत्प्रेरक (एंजाइम)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "chemistry.chemical_kinetics.catalysis",
+  "quick_anchor": "UNIVERSAL RULE: Anode par hamesha OXIDATION hota hai aur Cathode par REDUCTION ('AN OX & RED CAT')! Par sign ulta hota hai: Electrolysis mein Anode (+), Battery/Galvanic cell mein Anode (−)!",
+  "comparison_rows": [
+    {
+      "criteria": "Universal Reaction",
+      "a": "ANODE: Always OXIDATION (AN OX)",
+      "b": "CATHODE: Always REDUCTION (RED CAT)"
+    },
+    {
+      "criteria": "Sign in Electrolytic Cell",
+      "a": "Anode: POSITIVE (+)",
+      "b": "Cathode: NEGATIVE (−)"
+    },
+    {
+      "criteria": "Sign in Galvanic/Battery Cell",
+      "a": "Anode: NEGATIVE (−)",
+      "b": "Cathode: POSITIVE (+)"
+    },
+    {
+      "criteria": "Catalyst vs Enzyme",
+      "a": "Inorganic Catalyst (Fe, Pt, V₂O₅): Wide temp/pH",
+      "b": "Enzyme (Bio-catalyst): Protein, specific temp (37°C)/pH"
+    },
+    {
+      "criteria": "Promoter vs Inhibitor",
+      "a": "Promoter (Molybdenum in Haber): Boosts catalyst",
+      "b": "Inhibitor / Poison: Slows down or kills catalyst"
+    }
+  ],
+  "exception_alerts": [
+    "Catalyst reaction ke end mein MASS aur CHEMICAL COMPOSITION mein bilkul UNCHANGED bachta hai — aur equilibrium position bhi nahi badalta!",
+    "Haber Process (NH₃): Fe catalyst + Mo promoter; Contact Process (H₂SO₄): V₂O₅; Vegetable ghee Hydrogenation: Nickel (Ni)!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_chem_r3_01",
+      "qe": "What happens at the ANODE versus the CATHODE in EVERY electrochemical cell (whether Electrolytic or Galvanic battery)?",
+      "qh": "प्रत्येक विद्युत-रासायनिक सेल (चाहे विद्युत अपघटनी हो या बैटरी) में एनोड और कैथोड पर क्रमशः कौन-सी अभिक्रिया हमेशा होती है?",
+      "oe": [
+        "Reduction at Anode; Oxidation at Cathode",
+        "Oxidation ALWAYS at Anode; Reduction ALWAYS at Cathode",
+        "Both have Oxidation",
+        "Depends on wire material"
+      ],
+      "oh": [
+        "एनोड पर अपचयन",
+        "एनोड पर सदैव ऑक्सीकरण; कैथोड पर सदैव अपचयन (AN OX & RED CAT)",
+        "दोनों पर ऑक्सीकरण",
+        "तार पर निर्भर"
+      ],
+      "a": 1,
+      "e": "Sign (+ ya −) badal sakta hai, par reaction kabhi nahi badalti: ANode = OXidation, CAThode = REDuction!",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "cb_chem_r3_02",
+      "qe": "Why does an Electrolytic cell have a POSITIVE (+) Anode, whereas a discharging Dry Cell / Car Battery has a NEGATIVE (−) Anode?",
+      "qh": "विद्युत-अपघटनी सेल में एनोड धनावेशित (+) क्यों होता है, जबकि डिस्चार्ज हो रही बैटरी में एनोड ऋणावेशित (−) होता है?",
+      "oe": [
+        "Car battery has liquid gold",
+        "Dry cell has no anode",
+        "Battery uses protons",
+        "In Electrolysis, external battery pulls electrons from Anode (+); in a Galvanic battery, spontaneous oxidation dumps electrons onto Anode (−)"
+      ],
+      "oh": [
+        "कार बैटरी में सोना",
+        "शुष्क सेल में एनोड नहीं",
+        "बैटरी प्रोटॉन उपयोग करती है",
+        "विद्युत अपघटन में बाहरी स्रोत एनोड को (+) रखता है; बैटरी में स्वतः ऑक्सीकरण से मुक्त इलेक्ट्रॉन एनोड को (−) बना देते हैं"
+      ],
+      "a": 3,
+      "e": "Dono cases mein oxidation Anode par hi ho raha hai — bas electron flow ka source alag hai!",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "cb_chem_r3_03",
+      "qe": "Which catalyst + promoter pair is used industrially in the Haber Process to manufacture Ammonia (NH₃) from N₂ and H₂?",
+      "qh": "हैबर विधि (Haber Process) से अमोनिया (NH₃) के औद्योगिक निर्माण में किस उत्प्रेरक और वर्धक (Promoter) का उपयोग होता है?",
+      "oe": [
+        "Vanadium pentoxide + Zinc",
+        "Nickel + Copper",
+        "Finely divided Iron (catalyst) + Molybdenum (promoter)",
+        "Platinum + Mercury"
+      ],
+      "oh": [
+        "V₂O₅ + जस्ता",
+        "निकेल + ताँबा",
+        "बारीक लोहा (उत्प्रेरक) + मोलिब्डेनम (वर्धक)",
+        "प्लैटिनम + पारा"
+      ],
+      "a": 2,
+      "e": "Haber (NH₃) = Fe + Mo; Contact (H₂SO₄) = V₂O₅; Ostwald (HNO₃) = Pt!",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "cb_chem_r3_04",
+      "qe": "How do Biological Enzymes (like Amylase or Pepsin) differ from Inorganic Industrial Catalysts (like Iron or Nickel)?",
+      "qh": "जैविक एंजाइम (जैसे एमाइलेज या पेप्सिन) अकार्बनिक औद्योगिक उत्प्रेरकों (जैसे लोहा या निकेल) से किस प्रकार भिन्न होते हैं?",
+      "oe": [
+        "Enzymes are metals; catalysts are proteins",
+        "Enzymes are consumed permanently",
+        "Enzymes are protein bio-catalysts that are ultra-specific and denature at high heat; inorganic catalysts work at harsh high temps",
+        "Enzymes work only at 500°C"
+      ],
+      "oh": [
+        "एंजाइम धातु हैं",
+        "एंजाइम खर्च हो जाते हैं",
+        "एंजाइम प्रोटीन जैव-उत्प्रेरक हैं जो अत्यधिक विशिष्ट होते हैं और तेज ताप पर नष्ट हो जाते हैं; अकार्बनिक उत्प्रेरक उच्च ताप सहते हैं",
+        "एंजाइम 500°C पर चलते हैं"
+      ],
+      "a": 2,
+      "e": "40–50°C se upar jaane par enzymes apna 3D protein shape kho kar kaam band kar dete hain.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "cb_chem_r3_05",
+      "qe": "During Electrolysis of water (acidified with a few drops of H₂SO₄), which gases evolve at the Cathode (−) and Anode (+) and in what volume ratio?",
+      "qh": "तनु अम्लीय जल के विद्युत अपघटन में कैथोड (−) और एनोड (+) पर क्रमशः कौन-सी गैसें किस आयतन अनुपात में निकलती हैं?",
+      "oe": [
+        "Nitrogen and Oxygen",
+        "Equal volumes of both",
+        "O₂ at Cathode, H₂ at Anode (1:2)",
+        "Hydrogen at Cathode and Oxygen at Anode in 2 : 1 volume ratio"
+      ],
+      "oh": [
+        "नाइट्रोजन और ऑक्सीजन",
+        "बराबर आयतन",
+        "कैथोड पर O₂",
+        "कैथोड पर हाइड्रोजन और एनोड पर ऑक्सीजन (2 : 1 आयतन अनुपात)"
+      ],
+      "a": 3,
+      "e": "H⁺ (+) ion Cathode (−) par jaakar H₂ banata hai (2 parts); OH⁻ (−) Anode (+) par O₂ (1 part)!",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "cb_chem_r3_06",
+      "qe": "Which electrolyte and electrodes are used inside a common Rechargeable Lead-Acid Car/Inverter Battery?",
+      "qh": "सामान्य रिचार्जेबल लेड-एसिड कार/इन्वर्टर बैटरी के अंदर कौन-सा विद्युत-अपघट्य (Electrolyte) और इलेक्ट्रोड होते हैं?",
+      "oe": [
+        "Sodium chloride and Iron",
+        "KOH and Zinc",
+        "Dilute Sulphuric Acid (H₂SO₄ ~38%) with Lead (Pb) and Lead Dioxide (PbO₂) plates",
+        "HCl and Copper"
+      ],
+      "oh": [
+        "NaCl और लोहा",
+        "KOH और जस्ता",
+        "तनु सल्फ्यूरिक अम्ल (H₂SO₄) तथा लेड (Pb) और लेड डाइऑक्साइड (PbO₂) की प्लेटें",
+        "HCl और ताँबा"
+      ],
+      "a": 2,
+      "e": "Inverter battery mein distilled water dalte hain kyunki electrolysis/evaporation se water kam hota hai, acid nahi!",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "cb_chem_r3_07",
+      "qe": "How does a Catalyst actually speed up a chemical reaction without getting consumed?",
+      "qh": "कोई उत्प्रेरक (Catalyst) स्वयं खर्च हुए बिना रासायनिक अभिक्रिया की गति को वास्तव में कैसे बढ़ा देता है?",
+      "oe": [
+        "By adding reactants",
+        "By providing an alternate reaction pathway with a LOWER Activation Energy barrier",
+        "By increasing equilibrium yield",
+        "By boiling the solvent"
+      ],
+      "oh": [
+        "अभिकारक जोड़कर",
+        "कम सक्रियण ऊर्जा (Lower Activation Energy) वाला वैकल्पिक मार्ग प्रदान करके",
+        "साम्यावस्था बदलकर",
+        "विलायक उबालकर"
+      ],
+      "a": 1,
+      "e": "Chhoti pahadi (lower activation energy) chadhne se reactants tezi se products mein badal jaate hain.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "cb_chem_r3_08",
+      "qe": "Which components serve as the Anode, Cathode, and Electrolyte paste in a standard Leclanché Dry Cell (torch/remote battery)?",
+      "qh": "टॉर्च या रिमोट वाले सामान्य शुष्क सेल (Dry Cell) में एनोड, कैथोड और विद्युत-अपघट्य क्या होते हैं?",
+      "oe": [
+        "Copper anode, Iron cathode",
+        "Lead anode, H₂SO₄",
+        "Zinc container (Anode), Carbon/Graphite rod surrounded by MnO₂ (Cathode), and NH₄Cl + ZnCl₂ paste",
+        "Lithium only"
+      ],
+      "oh": [
+        "ताँबा एनोड",
+        "लेड एनोड",
+        "जस्ते का पात्र (एनोड), MnO₂ से घिरी कार्बन छड़ (कैथोड) और NH₄Cl + ZnCl₂ का पेस्ट",
+        "केवल लिथियम"
+      ],
+      "a": 2,
+      "e": "Dry cell ek Primary (non-rechargeable) cell hai — zinc container andar se oxidize hokar patla ho jaata hai.",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "cb_chem_r3_09",
+      "qe": "In Electroplating (e.g., coating Silver onto a brass spoon), which terminal is the spoon connected to?",
+      "qh": "विद्युत लेपन (Electroplating — जैसे चम्मच पर चाँदी चढ़ाना) में चम्मच को बैटरी के किस टर्मिनल से जोड़ा जाता है?",
+      "oe": [
+        "Not connected to battery",
+        "Positive terminal (Anode)",
+        "Negative terminal (Cathode), while a pure Silver rod is the Anode",
+        "Either terminal randomly"
+      ],
+      "oh": [
+        "बैटरी से नहीं जोड़ते",
+        "धनात्मक टर्मिनल (एनोड)",
+        "ऋणात्मक टर्मिनल (कैथोड) से, जबकि शुद्ध चाँदी की छड़ एनोड होती है",
+        "कोई भी टर्मिनल"
+      ],
+      "a": 2,
+      "e": "Positive Ag⁺ ions solution se move karke Negative Cathode (spoon) par deposit ho jaate hain!",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "cb_chem_r3_10",
+      "qe": "Which precious metal catalyst is fitted inside automobile Catalytic Converters to convert toxic CO and NOₓ into harmless CO₂ and N₂?",
+      "qh": "वाहनों के साइलेंसर में लगे 'कैटेलिटिक कन्वर्टर' में जहरीली CO व NOₓ को सुरक्षित CO₂ व N₂ में बदलने के लिए कौन-सी कीमती धातु उत्प्रेरक होती है?",
+      "oe": [
+        "Lead",
+        "Platinum, Palladium, and Rhodium",
+        "Sodium",
+        "Mercury"
+      ],
+      "oh": [
+        "सीसा",
+        "प्लैटिनम, पैलेडियम और रोडियम (Pt, Pd, Rh)",
+        "सोडियम",
+        "पारा"
+      ],
+      "a": 1,
+      "e": "Isliye leaded petrol catalytic converter ke Pt/Pd catalyst ko poison (bekar) kar deta tha!",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "id": "ttt_biology_cell_biology_plant_vs_animal_cell_and_membrane_transport",
+  "widget_type": "trap_to_truth",
+  "subject": "biology",
+  "chapter_no": 1,
+  "chapter_slug": "cell_biology",
+  "chapter_title_en": "Cell Biology & Cell Division",
+  "chapter_title_hi": "कोशिका विज्ञान एवं कोशिका विभाजन",
+  "subtopic_no": 3,
+  "slug": "plant_vs_animal_cell_and_membrane_transport",
+  "title_en": "Plant vs Animal Cells & Osmosis, Diffusion, Plasmolysis",
+  "title_hi": "पादप बनाम जंतु कोशिका तथा परासरण (Osmosis), विसरण एवं जीवद्रव्यकुंचन",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "bio.cell_biology.membrane_transport",
+  "trap_questions": [
+    {
+      "p_id": "ttt_bio_c3_01",
+      "qe": "Which organelle is present in ANIMAL cells to organize spindle fibres during cell division, but is generally ABSENT in higher Plant cells?",
+      "qh": "जंतु कोशिकाओं में कोशिका विभाजन के समय तर्कु तंतु (Spindle fibres) बनाने वाला कौन-सा कोशिकांग उच्च पादप कोशिकाओं में अनुपस्थित होता है?",
+      "oe": [
+        "Golgi apparatus",
+        "Ribosome",
+        "Centrosome (with Centrioles)",
+        "Mitochondria"
+      ],
+      "oh": [
+        "गॉल्जीकाय",
+        "राइबोसोम",
+        "तारककाय (Centrosome / Centrioles)",
+        "माइटोकॉन्ड्रिया"
+      ],
+      "a": 2,
+      "e": "Plants have Cell Wall + Plastids + Huge Vacuole; Animals have Centrosome + small vacuoles + Lysosomes.",
+      "topic_tag": "bio.cell_biology.cell_structure"
+    },
+    {
+      "p_id": "ttt_bio_c3_02",
+      "qe": "What happens when a Plant cell (or dried raisin) and an Animal Red Blood Cell are both placed in pure distilled water (Hypotonic)?",
+      "qh": "शुद्ध आसुत जल (अल्पपरासारी विलयन) में रखने पर पादप कोशिका और जंतु लाल रक्त कणिका (RBC) के साथ क्या होता है?",
+      "oe": [
+        "Both shrink immediately",
+        "Water enters both by osmosis; the animal RBC swells and bursts, whereas the Plant cell becomes turgid without bursting due to its rigid Cell Wall",
+        "Plant cell bursts; RBC survives",
+        "Water leaves both"
+      ],
+      "oh": [
+        "दोनों सिकुड़ जाती हैं",
+        "दोनों में पानी प्रवेश करता है; जंतु RBC फूलकर फट जाती है, जबकि पादप कोशिका अपनी कठोर कोशिका भित्ति के कारण नहीं फटती",
+        "पादप फटती है",
+        "पानी बाहर जाता है"
+      ],
+      "a": 1,
+      "e": "Rigid Cellulose Cell Wall equal-opposite wall pressure lagakar plant cell ko phatne se bacha leti hai!",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Plant Cell mein Cell Wall + Plastids + Huge Central Vacuole hota hai par CENTROSOME (Centrioles) NAHI hota! Aur Kishmish (raisins) paani mein OSMOSIS se phoolti hain!",
+    "why_students_fail": "Students Diffusion vs Osmosis (semi-permeable membrane!), Hypotonic vs Hypertonic solution (Plasmolysis!), aur Cell Wall materials (Plant = Cellulose, Fungi = Chitin) mix kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Plant Cell vs Animal Cell (4 Exact Differences)",
+        "body": "1) Cell Wall: Present in Plants (Cellulose), ABSENT in Animals. 2) Plastids: Present in Plants, ABSENT in Animals. 3) Vacuole: One HUGE central vacuole (~50–90% volume) in mature Plants; small temporary vacuoles in Animals. 4) Centrosome (Centrioles): Present in Animals (spindle fibres during division!), ABSENT in higher Plants!"
+      },
+      {
+        "heading": "Cell Wall Materials Across Kingdoms (Exam Favourite)",
+        "body": "Plants/Algae = Cellulose! Fungi (Mushroom/Yeast) = CHITIN! Bacteria = Peptidoglycan (Murein)!"
+      },
+      {
+        "heading": "Diffusion vs Osmosis & Tonicity",
+        "body": "Diffusion: Movement of ANY substance (gas/liquid/solid) from HIGH to LOW concentration (no membrane needed — perfume smell!). Osmosis: Movement of WATER (solvent) ONLY across a SEMI-PERMEABLE MEMBRANE from High water conc. (Dilute/Hypotonic) to Low water conc. (Concentrated/Hypertonic)!"
+      },
+      {
+        "heading": "Hypotonic vs Hypertonic Effects",
+        "body": "Hypotonic (Pure water): Cell SWELLS (Endosmosis) — Raisin phoolti hai; Animal RBC burst ho sakti hai par Plant cell wall ke kaaran burst NAHI hoti! Hypertonic (Strong salt/sugar): Cell SHRINKS (Exosmosis → PLASMOLYSIS in plants — achar mein namak dalne se bacteria mar jaate hain!)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Kingdom / Process",
+        "Material / Direction",
+        "Key Outcome"
+      ],
+      "rows": [
+        [
+          "Cell Wall Material",
+          "Plant = Cellulose; Fungi = Chitin; Bacteria = Peptidoglycan",
+          "Animal & Mycoplasma = NO Cell Wall!"
+        ],
+        [
+          "Centrosome (Centrioles)",
+          "Present ONLY in Animal cells",
+          "Absent in flowering Plant cells"
+        ],
+        [
+          "Hypotonic Solution",
+          "Water enters cell (Endosmosis)",
+          "Raisin swells; Plant cell becomes turgid"
+        ],
+        [
+          "Hypertonic Solution",
+          "Water exits cell (Exosmosis)",
+          "Cell shrinks → Plasmolysis (Pickle preservation!)"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Plasma Membrane (Cell Membrane) Living aur SELECTIVELY PERMEABLE hoti hai (Lipids + Proteins — Fluid Mosaic Model by Singer & Nicolson), jabki Plant Cell Wall Non-living aur FREELY PERMEABLE hoti hai!",
+      "Active Transport (jaise mineral uptake by roots) mein ATP energy kharch hoti hai kyunki movement LOW se HIGH concentration (against gradient) hota hai!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_bio_c3_03",
+      "qe": "What are the Cell Walls of Plants, Fungi, and Bacteria respectively made of?",
+      "qh": "पौधों, कवकों (Fungi) और जीवाणुओं (Bacteria) की कोशिका भित्ति क्रमशः किन पदार्थों की बनी होती है?",
+      "oe": [
+        "Cellulose in all three",
+        "Lipids, Proteins, Starch",
+        "Chitin, Cellulose, Peptidoglycan",
+        "Cellulose (Plants), Chitin (Fungi), and Peptidoglycan (Bacteria)"
+      ],
+      "oh": [
+        "तीनों में सेल्यूलोज",
+        "लिपिड, प्रोटीन",
+        "काइटिन, सेल्यूलोज, पेप्टिडोग्लाइकन",
+        "सेल्यूलोज (पौधे), काइटिन (कवक) और पेप्टिडोग्लाइकन (जीवाणु)"
+      ],
+      "a": 3,
+      "e": "Ye trio SSC/BPSC ka guaranteed match-the-following sawal hai!",
+      "topic_tag": "bio.cell_biology.cell_structure"
+    },
+    {
+      "p_id": "ttt_bio_c3_04",
+      "qe": "Why do dried raisins swell when soaked in plain water, and why do bacteria spoil pickles LESS when heavy salt/sugar is added?",
+      "qh": "सादे पानी में किशमिश क्यों फूलती है और अचार में अधिक नमक/चीनी डालने से जीवाणु क्यों नष्ट हो जाते हैं?",
+      "oe": [
+        "Sublimation",
+        "Endosmosis swells raisins in hypotonic water; Exosmosis (plasmolysis) dehydrates bacteria in hypertonic salt/sugar",
+        "Photosynthesis",
+        "Active transport"
+      ],
+      "oh": [
+        "ऊर्ध्वपातन",
+        "अल्पपरासारी जल में अंतःपरासरण से किशमिश फूलती है; अतिपरासारी नमक/चीनी में बाह्यपरासरण से जीवाणुओं का जल निकलकर वे मर जाते हैं",
+        "प्रकाश संश्लेषण",
+        "सक्रिय परिवहन"
+      ],
+      "a": 1,
+      "e": "High salt/sugar hypertonic medium microbes ka saara water khinch kar unhe plasmolyze kar deta hai.",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    },
+    {
+      "p_id": "ttt_bio_c3_05",
+      "qe": "According to the widely accepted Fluid Mosaic Model (Singer & Nicolson), the living Plasma Membrane is mainly composed of:",
+      "qh": "सिंगर और निकोलसन के 'तरल मोजेक मॉडल' के अनुसार जीवित कोशिका झिल्ली मुख्यतः किससे बनी होती है?",
+      "oe": [
+        "Chitin fibres",
+        "Only Starch",
+        "Pure Cellulose",
+        "A Phospholipid bilayer with embedded Proteins"
+      ],
+      "oh": [
+        "काइटिन तंतु",
+        "केवल स्टार्च",
+        "शुद्ध सेल्यूलोज",
+        "फॉस्फोलिपिड द्वि-परत और उसमें धंसे प्रोटीन"
+      ],
+      "a": 3,
+      "e": "Lipid + Protein selectively permeable plasma membrane (unlike non-living rigid cell wall).",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    },
+    {
+      "p_id": "ttt_bio_c3_06",
+      "qe": "How does 'Active Transport' across a cell membrane differ from Diffusion and Osmosis?",
+      "qh": "कोशिका झिल्ली के आर-पार 'सक्रिय परिवहन' (Active Transport) विसरण और परासरण से कैसे भिन्न है?",
+      "oe": [
+        "Needs no membrane",
+        "Active transport pumps molecules AGAINST the concentration gradient (Low → High) and requires ATP energy",
+        "Occurs only in dead cells",
+        "Moves only gases"
+      ],
+      "oh": [
+        "झिल्ली नहीं चाहिए",
+        "सक्रिय परिवहन कम से अधिक सांद्रता (विपरीत ढाल) की ओर होता है और इसमें ATP ऊर्जा खर्च होती है",
+        "केवल मृत में",
+        "केवल गैसें"
+      ],
+      "a": 1,
+      "e": "Diffusion aur Osmosis passive processes hain (0 ATP); Active transport mein ATP kharch hota hai.",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    },
+    {
+      "p_id": "ttt_bio_c3_07",
+      "qe": "What is the name of the membrane surrounding the large central Vacuole in a plant cell (which stores cell sap for turgidity)?",
+      "qh": "पादप कोशिका की बड़ी केंद्रीय रसधानी (Vacuole) के चारों ओर की झिल्ली को क्या कहा जाता है?",
+      "oe": [
+        "Cristae",
+        "Thylakoid",
+        "Tonoplast",
+        "Plasma membrane"
+      ],
+      "oh": [
+        "क्रिस्टी",
+        "थायलाकोइड",
+        "टोनोप्लास्ट (Tonoplast)",
+        "कोशिका झिल्ली"
+      ],
+      "a": 2,
+      "e": "Tonoplast vacuole ke cell sap ko cytoplasm se alag rakhti hai.",
+      "topic_tag": "bio.cell_biology.cell_structure"
+    },
+    {
+      "p_id": "ttt_bio_c3_08",
+      "qe": "Which phenomenon causes fresh cucumber slices sprinkled with salt to release water drops within minutes?",
+      "qh": "कटे हुए खीरे पर नमक छिड़कने पर कुछ ही मिनटों में पानी बाहर निकल आना किस प्रक्रिया का उदाहरण है?",
+      "oe": [
+        "Endosmosis",
+        "Active transport",
+        "Exosmosis",
+        "Transpiration pull"
+      ],
+      "oh": [
+        "अंतःपरासरण",
+        "सक्रिय परिवहन",
+        "बाह्यपरासरण (Exosmosis)",
+        "वाष्पोत्सर्जन"
+      ],
+      "a": 2,
+      "e": "Bahar namak ki concentration zyada hone se cucumber cells se paani bahar nikal aata hai.",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    },
+    {
+      "p_id": "ttt_bio_c3_09",
+      "qe": "How do O₂ and CO₂ gases move across the alveolar lung membrane and across the Amoeba cell membrane?",
+      "qh": "फेफड़ों की कूपिकाओं और अमीबा की कोशिका झिल्ली के आर-पार O₂ तथा CO₂ का विनिमय किस प्रक्रिया से होता है?",
+      "oe": [
+        "Phagocytosis",
+        "Plasmolysis",
+        "Active ATP pumps",
+        "Simple Diffusion (High to Low concentration)"
+      ],
+      "oh": [
+        "भक्षकाणुक्रिया",
+        "जीवद्रव्यकुंचन",
+        "सक्रिय ATP पंप",
+        "सरल विसरण (Diffusion — अधिक से कम सांद्रता की ओर)"
+      ],
+      "a": 3,
+      "e": "Gases ka exchange bina energy kharch kiye simple diffusion se hota hai.",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    },
+    {
+      "p_id": "ttt_bio_c3_10",
+      "qe": "What does 'Plasmolysis' specifically refer to in plants?",
+      "qh": "पौधों में 'जीवद्रव्यकुंचन' (Plasmolysis) का सटीक अर्थ क्या है?",
+      "oe": [
+        "Absorption of sunlight",
+        "Bursting of leaf cells",
+        "Shrinkage of cytoplasm/protoplast away from the cell wall when a plant cell loses water in a hypertonic solution",
+        "Division of nucleus"
+      ],
+      "oh": [
+        "धूप सोखना",
+        "पत्ती की कोशिका फटना",
+        "अतिपरासारी विलयन में पानी निकलने पर जीवद्रव्य का सिकुड़कर कोशिका भित्ति से दूर हट जाना",
+        "केंद्रक विभाजन"
+      ],
+      "a": 2,
+      "e": "Khet mein zyada chemical fertilizer dalne par mitti hypertonic ho jaati hai aur crop roots plasmolysis se sookh sakti hain!",
+      "topic_tag": "bio.cell_biology.membrane_transport"
+    }
+  ]
+}

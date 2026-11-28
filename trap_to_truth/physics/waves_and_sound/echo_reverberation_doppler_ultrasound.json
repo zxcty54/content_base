@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_waves_and_sound_echo_reverberation_doppler_ultrasound",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 6,
+  "chapter_slug": "waves_and_sound",
+  "chapter_title_en": "Waves & Sound",
+  "chapter_title_hi": "तरंगें एवं ध्वनि",
+  "subtopic_no": 3,
+  "slug": "echo_reverberation_doppler_ultrasound",
+  "title_en": "Echo, Reverberation, Ultrasound/SONAR & Doppler Effect",
+  "title_hi": "प्रतिध्वनि (Echo), अनुरणन, पराश्रव्य एवं डॉपलर प्रभाव",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.waves.sound_and_wave_motion",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_s3_01",
+      "qe": "Why are soldiers ordered to break their rhythmic marching step while crossing a suspension bridge?",
+      "qh": "झूला पुल (Suspension bridge) पार करते समय सैनिकों को कदम से कदम मिलाकर न चलने का आदेश क्यों दिया जाता है?",
+      "oe": [
+        "To avoid Doppler effect",
+        "To march faster",
+        "To reduce gravity",
+        "To prevent Resonance that could violently shake and collapse the bridge"
+      ],
+      "oh": [
+        "डॉपलर प्रभाव टालने हेतु",
+        "तेज चलने हेतु",
+        "गुरुत्व घटाने हेतु",
+        "अनुनाद (Resonance) से पुल में अत्यधिक कंपन होकर उसके टूटने से बचाने हेतु"
+      ],
+      "a": 3,
+      "e": "Marching frequency agar bridge ki natural frequency se match kar jaaye to Resonance se amplitude khatarnak badh jaata hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_02",
+      "qe": "To hear a distinct clear Echo in air at room temperature, what is the approximate minimum distance between the listener and the reflecting wall?",
+      "qh": "सामान्य ताप पर हवा में स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए श्रोता और परावर्तक सतह के बीच न्यूनतम दूरी लगभग कितनी होनी चाहिए?",
+      "oe": [
+        "5 metres",
+        "17.2 metres",
+        "100 metres",
+        "50 metres"
+      ],
+      "oh": [
+        "5 मीटर",
+        "17.2 मीटर",
+        "100 मीटर",
+        "50 मीटर"
+      ],
+      "a": 1,
+      "e": "Persistence of hearing 0.1 s mein sound ~34.4 m aana-jaana karta hai, isliye ek taraf ki doori ~17.2 m chahiye.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Saaf Echo sunne ke liye deewar aur speaker ke beech kam se kam ~17 metre doori honi chahiye (kyunki hamara kaan 0.1 sec tak awaaz yaad rakhta hai — Persistence of Hearing)!",
+    "why_students_fail": "Students Echo vs Reverberation mix karte hain, aur Bats/Dolphins/SONAR ke frequency type (Ultrasonic vs Infrasonic) mein confuse hote hain.",
+    "core_points": [
+      {
+        "heading": "Echo vs Reverberation",
+        "body": "Echo (प्रतिध्वनि): Saaf alag sunai dene wala reflection (Min distance ~17.2 m; Persistence of hearing = 0.1 s). Reverberation (अनुरणन): Bade khali hall mein sound ka baar-baar reflect hokar goonjna (Ise kam karne ke liye Cinema halls mein soft curtains, carpets aur perforated boards lagate hain!)."
+      },
+      {
+        "heading": "Infrasonic vs Ultrasonic",
+        "body": "Infrasonic (< 20 Hz): Earthquakes, Volcanoes, Whales, Elephants. Ultrasonic (> 20,000 Hz): Bats (echolocation), Dolphins, SONAR (ocean depth/submarine), Kidney stones todna (Lithotripsy), Metal crack check, Medical Ultrasound scan!"
+      },
+      {
+        "heading": "Resonance (अनुनाद) Trap",
+        "body": "Pul (Bridge) paar karte waqt sainikon ko kadam-taal (marching in step) todne ko kaha jaata hai — taaki unki frequency bridge ki natural frequency se match hokar RESONANCE se bridge na tod de!"
+      },
+      {
+        "heading": "Doppler Effect",
+        "body": "Source aur Listener ke beech relative motion se Pitch/Frequency mein aabhasi badlav! Paas aati train ki seeti TEZ (high pitch) aur door jaati train ki seeti BHAARI (low pitch) lagti hai. Light mein Redshift (galaxies door ja rahi hain — Big Bang proof!) aur Police speed radar isi par kaam karte hain."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Term",
+        "Definition / Value",
+        "Exam Application"
+      ],
+      "rows": [
+        [
+          "Min Distance for Echo",
+          "~17.2 metres (0.1 s persistence)",
+          "Hill/well reflection"
+        ],
+        [
+          "Reverberation Control",
+          "Sound-absorbing walls/curtains",
+          "Auditoriums & Cinema halls"
+        ],
+        [
+          "Ultrasonic (> 20 kHz)",
+          "High-frequency sound",
+          "Bats, SONAR, Ultrasound scan"
+        ],
+        [
+          "Doppler Effect",
+          "Apparent frequency shift",
+          "Approaching train siren, Redshift"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Sound mein Refraction aur Resonance dono hote hain — raat ko awaaz din se zyada door tak sound refraction ke kaaran sunai deti hai!",
+      "SONAR ka full form: Sound Navigation and Ranging."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_s3_03",
+      "qe": "Which type of waves do bats use to navigate and hunt insects in complete darkness?",
+      "qh": "चमगादड़ (Bats) घने अंधेरे में उड़ने और शिकार पकड़ने के लिए किन तरंगों का उपयोग करते हैं?",
+      "oe": [
+        "Infrared rays",
+        "Radio waves",
+        "Ultrasonic sound waves (> 20,000 Hz)",
+        "Infrasonic waves"
+      ],
+      "oh": [
+        "अवरक्त किरणें",
+        "रेडियो तरंगें",
+        "पराश्रव्य ध्वनि तरंगें (Ultrasonic)",
+        "अपश्रव्य तरंगें"
+      ],
+      "a": 2,
+      "e": "Bats high-frequency ultrasonic waves chhodte hain aur unke echo se rasta aur shikar detect karte hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_04",
+      "qe": "The apparent rise in pitch of an ambulance siren as it approaches you and drop as it passes away is explained by:",
+      "qh": "एम्बुलेंस के पास आने पर सायरन का स्वर तीखा और दूर जाने पर भारी सुनाई देना किस प्रभाव का उदाहरण है?",
+      "oe": [
+        "Tyndall effect",
+        "Photoelectric effect",
+        "Raman effect",
+        "Doppler effect"
+      ],
+      "oh": [
+        "टिंडल प्रभाव",
+        "प्रकाश-विद्युत प्रभाव",
+        "रमन प्रभाव",
+        "डॉपलर प्रभाव (Doppler effect)"
+      ],
+      "a": 3,
+      "e": "Christian Doppler ne source aur observer ke relative motion se hone wala frequency shift samjhaya tha.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_05",
+      "qe": "Why are the walls and ceilings of large auditoriums and cinema halls covered with acoustic boards, carpets, and heavy curtains?",
+      "qh": "बड़े सभागारों और सिनेमा हॉल की दीवारों व छतों पर ध्वनि-शोषक बोर्ड, कालीन और भारी पर्दे क्यों लगाए जाते हैं?",
+      "oe": [
+        "To increase sound speed",
+        "To block light",
+        "To increase echo",
+        "To reduce excessive Reverberation (echo persistence)"
+      ],
+      "oh": [
+        "ध्वनि की चाल बढ़ाने हेतु",
+        "प्रकाश रोकने हेतु",
+        "प्रतिध्वनि बढ़ाने हेतु",
+        "अत्यधिक अनुरणन (Reverberation) को कम करके ध्वनि स्पष्ट रखने हेतु"
+      ],
+      "a": 3,
+      "e": "Soft porous materials sound absorb karke hall ki goonj (reverberation) kam karte hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_06",
+      "qe": "SONAR, used by ships and submarines to locate underwater objects and measure sea depth, stands for:",
+      "qh": "जहाजों और पनडुब्बियों द्वारा उपयोग किए जाने वाले SONAR का पूरा नाम क्या है?",
+      "oe": [
+        "Sound Navigation and Ranging",
+        "Submarine Ocean Network Radar",
+        "Sonic Wave Air Receiver",
+        "Solar Navigation and Radar"
+      ],
+      "oh": [
+        "साउंड नेविगेशन एंड रेंजिंग (Sound Navigation and Ranging)",
+        "सबमरीन ओशन नेटवर्क",
+        "सोनिक वेव रिसीवर",
+        "सोलर नेविगेशन एंड रडार"
+      ],
+      "a": 0,
+      "e": "SONAR paani mein ultrasonic pulses bhejkar echo se underwater depth aur obstacles batata hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_07",
+      "qe": "Which frequency range of sound waves is generated during earthquakes before the main shock waves arrive?",
+      "qh": "भूकंप आने से ठीक पहले पृथ्वी से किस आवृत्ति श्रेणी की ध्वनि तरंगें उत्पन्न होती हैं (जिन्हें कई जानवर सुन लेते हैं)?",
+      "oe": [
+        "Audible mid-range",
+        "Gamma waves",
+        "Infrasonic (< 20 Hz)",
+        "Ultrasonic (> 20,000 Hz)"
+      ],
+      "oh": [
+        "श्रव्य मध्यम",
+        "गामा तरंगें",
+        "अपश्रव्य (Infrasonic < 20 Hz)",
+        "पराश्रव्य"
+      ],
+      "a": 2,
+      "e": "Earthquakes aur elephants low-frequency Infrasonic waves (< 20 Hz) paida karte hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_08",
+      "qe": "Which phenomenon causes distant sounds (like a train whistle) to be heard more clearly at night than during the day?",
+      "qh": "दिन की तुलना में रात में दूर की आवाज़ें (जैसे ट्रेन की सीटी) अधिक स्पष्ट क्यों सुनाई देती हैं?",
+      "oe": [
+        "Sound stops reflecting",
+        "Refraction of sound waves due to temperature layers",
+        "Polarization of sound",
+        "Gravity increase at night"
+      ],
+      "oh": [
+        "परावर्तन रुकना",
+        "तापमान परतों के कारण ध्वनि तरंगों का अपवर्तन (Refraction)",
+        "ध्वनि का ध्रुवण",
+        "रात में गुरुत्व बढ़ना"
+      ],
+      "a": 1,
+      "e": "Raat mein zameen ke paas thandi aur upar garam hawa hone se sound waves neeche dharti ki taraf bend (refract) ho jaati hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_09",
+      "qe": "Which medical technique uses high-frequency sound waves to image internal organs or a developing foetus safely without X-ray radiation?",
+      "qh": "बिना हानिकारक X-ray विकिरण के आंतरिक अंगों या गर्भस्थ शिशु की जाँच किस ध्वनि आधारित तकनीक से की जाती है?",
+      "oe": [
+        "Radiotherapy",
+        "MRI",
+        "Ultrasonography (Ultrasound)",
+        "CT Scan"
+      ],
+      "oh": [
+        "रेडियोथेरेपी",
+        "एमआरआई",
+        "अल्ट्रासोनोग्राफी (Ultrasound)",
+        "सीटी स्कैन"
+      ],
+      "a": 2,
+      "e": "Medical ultrasound >1 MHz ultrasonic waves ke reflection (echo) se safe image banata hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s3_10",
+      "qe": "What does 'Redshift' observed in light coming from distant galaxies tell astronomers (via Doppler effect)?",
+      "qh": "दूर की आकाशगंगाओं से आने वाले प्रकाश में दिखने वाला 'रेडशिफ्ट' (Redshift) डॉपलर प्रभाव द्वारा क्या बताता है?",
+      "oe": [
+        "Galaxies are cooling down",
+        "Galaxies are moving away from Earth (Universe is expanding)",
+        "Sun is turning red",
+        "Galaxies are approaching Earth"
+      ],
+      "oh": [
+        "आकाशगंगाएँ ठंडी हो रही हैं",
+        "आकाशगंगाएँ पृथ्वी से दूर जा रही हैं (ब्रह्मांड फैल रहा है)",
+        "सूर्य लाल हो रहा है",
+        "आकाशगंगाएँ पास आ रही हैं"
+      ],
+      "a": 1,
+      "e": "Door jaate source ki wavelength lambi (Red side shift) lagti hai — Edwin Hubble ka expanding universe proof.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    }
+  ]
+}

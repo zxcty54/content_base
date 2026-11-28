@@ -1,0 +1,284 @@
+{
+  "id": "ttt_physics_gravitation_work_energy_work_energy_conservation",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 3,
+  "chapter_slug": "gravitation_work_energy",
+  "chapter_title_en": "Gravitation, Work, Energy & Power",
+  "chapter_title_hi": "गुरुत्वाकर्षण, कार्य, ऊर्जा एवं शक्ति",
+  "subtopic_no": 3,
+  "slug": "work_energy_conservation",
+  "title_en": "Work (Zero-Work Traps), Energy & Energy Conversions",
+  "title_hi": "कार्य (शून्य-कार्य जाल), ऊर्जा एवं ऊर्जा रूपांतरण",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.mechanics.work_energy_power",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_w1_01",
+      "qe": "A porter carries a heavy suitcase on his head and walks along a flat horizontal railway platform. In Physics, the work done by gravity on the suitcase is:",
+      "qh": "एक कुली सिर पर भारी सूटकेस रखकर समतल प्लेटफॉर्म पर चलता है। भौतिकी में गुरुत्व द्वारा सूटकेस पर किया गया कार्य कितना होगा?",
+      "oe": [
+        "Negative",
+        "Zero",
+        "Positive and very large",
+        "Equal to his weight"
+      ],
+      "oh": [
+        "ऋणात्मक",
+        "शून्य (Zero)",
+        "धनात्मक और बहुत अधिक",
+        "उसके भार के बराबर"
+      ],
+      "a": 1,
+      "e": "Gravity neeche lagti hai aur motion horizontal hai — angle 90° hone ke kaaran work done zero hota hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_02",
+      "qe": "If the speed of a moving car is doubled, what happens to its Kinetic Energy?",
+      "qh": "यदि चलती हुई कार की गति दोगुनी कर दी जाए, तो उसकी गतिज ऊर्जा (Kinetic Energy) कितनी हो जाएगी?",
+      "oe": [
+        "Becomes four times",
+        "Doubles",
+        "Remains same",
+        "Becomes half"
+      ],
+      "oh": [
+        "चार गुनी (Four times)",
+        "दोगुनी",
+        "समान रहेगी",
+        "आधी"
+      ],
+      "a": 0,
+      "e": "K.E. velocity ke square (v²) ke proportional hoti hai; speed 2× hone par K.E. 4× ho jaati hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Kuli (Porter) sar par bojh rakhkar flat platform par chale, ya planet circle mein ghoome — Physics mein WORK DONE ZERO hota hai!",
+    "why_students_fail": "Students 'mehnat lagi = work hua' maante hain, aur Energy conversion devices (Dynamo vs Motor, Microphone vs Loudspeaker) ulta tick kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Zero-Work Traps (90° Angle!)",
+        "body": "Jab Force aur Displacement ke beech 90° ka angle ho (Coolie carrying load horizontally, Centripetal force in circular motion), ya Displacement ZERO ho (Deewar ko dhakka dena) → Physics mein Work Done = ZERO!"
+      },
+      {
+        "heading": "Kinetic vs Potential Energy",
+        "body": "Kinetic Energy (motion): K.E. ∝ v² (speed double to K.E. 4 times!). Potential Energy (position/shape): Stretched bow, Dam mein ruka paani, Wound spring of watch. Mechanical Energy = KE + PE (hamesha conserved in free fall)."
+      },
+      {
+        "heading": "Einstein's Mass-Energy Equivalence",
+        "body": "E = mc² (Nuclear reactions mein mass energy mein badalta hai)."
+      },
+      {
+        "heading": "Must-Know Energy Converters (SSC/BPSC Favourite)",
+        "body": "Dynamo/Generator: Mechanical → Electrical. Electric Motor: Electrical → Mechanical. Microphone: Sound → Electrical. Loudspeaker: Electrical → Sound. Solar Cell: Light → Electrical. Battery: Chemical → Electrical."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Device",
+        "Input Energy",
+        "Output Energy"
+      ],
+      "rows": [
+        [
+          "Dynamo / Generator",
+          "Mechanical",
+          "Electrical"
+        ],
+        [
+          "Electric Motor",
+          "Electrical",
+          "Mechanical"
+        ],
+        [
+          "Microphone",
+          "Sound",
+          "Electrical"
+        ],
+        [
+          "Loudspeaker",
+          "Electrical",
+          "Sound"
+        ],
+        [
+          "Solar Cell (Photovoltaic)",
+          "Light / Solar",
+          "Electrical"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Agar kisi object ki speed DOUBLE kar di jaaye, to Momentum double hoga par Kinetic Energy FOUR TIMES (4×) ho jaayegi!",
+      "Lightest aur heaviest bodies ka agar Momentum SAME ho, to HALKI (lighter) body ki Kinetic Energy zyada hoti hai!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_w1_03",
+      "qe": "Which device converts Mechanical Energy into Electrical Energy?",
+      "qh": "कौन-सा यंत्र यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है?",
+      "oe": [
+        "Transformer",
+        "Electric motor",
+        "Dynamo (Generator)",
+        "Invertor"
+      ],
+      "oh": [
+        "ट्रांसफार्मर",
+        "विद्युत मोटर",
+        "डायनेमो (जनरेटर)",
+        "इन्वर्टर"
+      ],
+      "a": 2,
+      "e": "Dynamo electromagnetic induction se mechanical rotation ko electricity mein badalta hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_04",
+      "qe": "What energy conversion takes place in a Microphone?",
+      "qh": "माइक्रोफ़ोन में ऊर्जा का कौन-सा रूपांतरण होता है?",
+      "oe": [
+        "Sound to Electrical",
+        "Light to Electrical",
+        "Electrical to Sound",
+        "Chemical to Sound"
+      ],
+      "oh": [
+        "ध्वनि से विद्युत (Sound to Electrical)",
+        "प्रकाश से विद्युत",
+        "विद्युत से ध्वनि",
+        "रासायनिक से ध्वनि"
+      ],
+      "a": 0,
+      "e": "Mic awaaz (Sound) ko electrical signal mein badalta hai; Loudspeaker electrical ko wapas sound mein.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_05",
+      "qe": "Water stored behind a high dam possesses which form of energy?",
+      "qh": "ऊँचे बांध के पीछे संचित जल में कौन-सी ऊर्जा होती है?",
+      "oe": [
+        "Gravitational potential energy",
+        "Thermal energy",
+        "Nuclear energy",
+        "Kinetic energy"
+      ],
+      "oh": [
+        "गुरुत्वीय स्थितिज ऊर्जा (Potential energy)",
+        "ऊष्मीय ऊर्जा",
+        "नाभिकीय ऊर्जा",
+        "गतिज ऊर्जा"
+      ],
+      "a": 0,
+      "e": "Height par ruke paani mein Potential Energy hoti hai jo girne par Kinetic Energy aur phir electricity mein badalti hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_06",
+      "qe": "If a heavy truck and a light bicycle have the EXACT same linear momentum, which one has greater Kinetic Energy?",
+      "qh": "यदि एक भारी ट्रक और एक हल्की साइकिल का संवेग (Momentum) बिल्कुल समान हो, तो किसकी गतिज ऊर्जा अधिक होगी?",
+      "oe": [
+        "The heavy truck",
+        "The light bicycle",
+        "Both have equal kinetic energy",
+        "Cannot be compared"
+      ],
+      "oh": [
+        "भारी ट्रक",
+        "हल्की साइकिल",
+        "दोनों की बराबर",
+        "तुलना नहीं हो सकती"
+      ],
+      "a": 1,
+      "e": "Same momentum ke liye K.E. mass ke inversely proportional hoti hai — halki cheez ko same momentum ke liye zyada tez chalna padta hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_07",
+      "qe": "During free fall of an object in a vacuum, what happens to its total mechanical energy (KE + PE)?",
+      "qh": "निर्वात में किसी वस्तु के मुक्त पतन के दौरान उसकी कुल यांत्रिक ऊर्जा (KE + PE) का क्या होता है?",
+      "oe": [
+        "It decreases to zero",
+        "It remains constant at every point",
+        "It increases continuously",
+        "It doubles halfway"
+      ],
+      "oh": [
+        "घटकर शून्य होती है",
+        "हर बिंदु पर स्थिर (Constant) रहती है",
+        "लगातार बढ़ती है",
+        "आधे रास्ते में दोगुनी होती है"
+      ],
+      "a": 1,
+      "e": "Potential energy ghatti hai aur utni hi Kinetic energy badhti hai — sum hamesha constant rehta hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_08",
+      "qe": "A solar cell directly converts:",
+      "qh": "सौर सेल (Solar cell) सीधे किस ऊर्जा को किसमें परिवर्तित करता है?",
+      "oe": [
+        "Heat energy into Mechanical",
+        "Chemical energy into Heat",
+        "Nuclear energy into Light",
+        "Solar/Light energy into Electrical energy"
+      ],
+      "oh": [
+        "ऊष्मा से यांत्रिक",
+        "रासायनिक से ऊष्मा",
+        "नाभिकीय से प्रकाश",
+        "सौर/प्रकाश ऊर्जा से विद्युत ऊर्जा"
+      ],
+      "a": 3,
+      "e": "Photovoltaic effect dwara silicon solar cell sunlight ko seedha DC electricity mein badalta hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_09",
+      "qe": "Which energy conversion occurs inside a discharging dry cell or lead-acid battery?",
+      "qh": "डिस्चार्ज होते समय शुष्क सेल या बैटरी के अंदर कौन-सा ऊर्जा रूपांतरण होता है?",
+      "oe": [
+        "Chemical to Electrical",
+        "Mechanical to Chemical",
+        "Thermal to Electrical",
+        "Electrical to Chemical"
+      ],
+      "oh": [
+        "रासायनिक से विद्युत (Chemical to Electrical)",
+        "यांत्रिक से रासायनिक",
+        "ऊष्मा से विद्युत",
+        "विद्युत से रासायनिक"
+      ],
+      "a": 0,
+      "e": "Use hote waqt Chemical → Electrical; charging ke waqt Electrical → Chemical.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    },
+    {
+      "p_id": "ttt_phy_w1_10",
+      "qe": "How much work is done by a person who pushes a rigid concrete wall for 10 minutes without moving it?",
+      "qh": "यदि कोई व्यक्ति 10 मिनट तक एक पक्की दीवार को धक्का देता है और दीवार बिल्कुल नहीं हिलती, तो किया गया कार्य कितना होगा?",
+      "oe": [
+        "Zero",
+        "Negative",
+        "Maximum",
+        "Positive"
+      ],
+      "oh": [
+        "शून्य (Zero)",
+        "ऋणात्मक",
+        "अधिकतम",
+        "धनात्मक"
+      ],
+      "a": 0,
+      "e": "Bina displacement ke Physics mein Work Done zero maana jaata hai.",
+      "topic_tag": "physics.mechanics.work_energy_power"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_electricity_magnetism_modern_static_current_ohms_law",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 8,
+  "chapter_slug": "electricity_magnetism_modern",
+  "chapter_title_en": "Electricity, Magnetism & Modern Physics",
+  "chapter_title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+  "subtopic_no": 1,
+  "slug": "static_current_ohms_law",
+  "title_en": "Static Charge, Ohm's Law & Series vs Parallel Wiring",
+  "title_hi": "स्थिर विद्युत, ओम का नियम एवं श्रेणी बनाम समानांतर क्रम",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.electricity.current_electricity",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_e1_01",
+      "qe": "Why are domestic electrical appliances (fans, bulbs, TV) connected in PARALLEL rather than in series?",
+      "qh": "घरेलू विद्युत उपकरण (पंखे, बल्ब, टीवी) श्रेणी क्रम (Series) के बजाय समानांतर क्रम (Parallel) में क्यों जोड़े जाते हैं?",
+      "oe": [
+        "So current remains identical in every appliance",
+        "So every appliance gets the full supply voltage and works independently if another fails",
+        "To increase total resistance",
+        "To save copper wire only"
+      ],
+      "oh": [
+        "सभी में धारा बराबर रखने के लिए",
+        "ताकि प्रत्येक उपकरण को पूरा वोल्टेज मिले और एक खराब होने पर बाकी बंद न हों",
+        "कुल प्रतिरोध बढ़ाने के लिए",
+        "ताँबा बचाने के लिए"
+      ],
+      "a": 1,
+      "e": "Parallel mein har branch ko equal 220V milta hai aur har switch alag kaam karta hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e1_02",
+      "qe": "How does increasing temperature affect the electrical resistance of a pure metal (like copper) versus a semiconductor (like silicon)?",
+      "qh": "तापमान बढ़ाने पर शुद्ध धातु (ताँबा) और अर्धचालक (सिलिकॉन) के विद्युत प्रतिरोध पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Both increase",
+        "Metal resistance increases; Semiconductor resistance decreases",
+        "Metal decreases; Semiconductor increases",
+        "Both become zero"
+      ],
+      "oh": [
+        "दोनों का बढ़ता है",
+        "धातु का प्रतिरोध बढ़ता है; अर्धचालक का प्रतिरोध घटता है",
+        "धातु का घटता है; अर्धचालक का बढ़ता है",
+        "दोनों शून्य होते हैं"
+      ],
+      "a": 1,
+      "e": "Metals mein collision badhne se resistance badhta hai; Semiconductors mein naye free charge carriers banne se resistance ghatta hai!",
+      "topic_tag": "physics.electricity.current_electricity"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Ghar ki saari bijli wiring PARALLEL mein hoti hai (taaki sabko full voltage mile aur ek bulb kharab ho to baaki na bujhein) — jabki FUSE aur SWITCH hamesha LIVE wire ke saath SERIES mein lagte hain!",
+    "why_students_fail": "Students Series vs Parallel resistance aur domestic wiring rules mein ulajh jaate hain, aur Lightning Conductor (Benjamin Franklin) aur car safety (Faraday cage) bhool jaate hain.",
+    "core_points": [
+      {
+        "heading": "Static Electricity & Lightning",
+        "body": "Lightning Conductor (Copper spike on roofs — Benjamin Franklin) aasmani bijli ko seedhe Earth mein bhejta hai. Thunderstorm mein Car ke andar baithna ped ke neeche khade hone se SURAKSHIT hai (metal body outer surface par charge rakhti hai — Electrostatic Shielding!)."
+      },
+      {
+        "heading": "Resistance Factors (Qualitative)",
+        "body": "Resistance badhta hai jab wire LAMBA ho ya MOTAI (area) KAM ho ya temperature badhe (Metals mein Temp ↑ → Resistance ↑; Semiconductors mein Temp ↑ → Resistance ↓!)."
+      },
+      {
+        "heading": "Series vs Parallel Traps",
+        "body": "Series: Same Current, Resistance BADHTA hai (agar ek appliance kharab to poori line band — Diwali fairy lights!). Parallel: Same Voltage, Total Resistance GHATTA hai (sabse chhote resistor se bhi kam!), ghar ke bulbs/fans PARALLEL mein lagte hain!"
+      },
+      {
+        "heading": "3-Pin Plug & Colour Code",
+        "body": "Live (Red/Brown), Neutral (Black/Blue), Earth (Green — mota aur lamba pin, leakage current ko zameen mein bhej kar shock se bachata hai!)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Circuit / Item",
+        "Connection / Rule",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "House Lights & Fans",
+          "Parallel",
+          "Same 220V voltage & independent switches"
+        ],
+        [
+          "Electric Fuse & Switch",
+          "Series with LIVE wire",
+          "Neutral wire mein nahi!"
+        ],
+        [
+          "Ammeter vs Voltmeter",
+          "Ammeter in Series, Voltmeter in Parallel",
+          "Ideal Ammeter resistance = 0; Voltmeter = ∞"
+        ],
+        [
+          "Temp ↑ on Resistance",
+          "Metals ↑ | Semiconductors ↓",
+          "Ulta behaviour in Silicon/Germanium!"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Lightning ke dauran khule maidan mein car ke andar khidkiyan band karke baithna sabse safe hai (Faraday cage effect).",
+      "Superconductors ka electrical resistance critical low temperature par bilkul ZERO ho jaata hai!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_e1_03",
+      "qe": "In household wiring, a safety fuse and an on/off switch must always be connected in:",
+      "qh": "घरेलू वायरिंग में सुरक्षा फ्यूज और स्विच को हमेशा किस तार के साथ और किस क्रम में जोड़ा जाता है?",
+      "oe": [
+        "Series with the Neutral wire",
+        "Series with the Live (Phase) wire",
+        "Parallel with the Earth wire",
+        "Parallel with the Neutral wire"
+      ],
+      "oh": [
+        "न्यूट्रल तार के साथ श्रेणी",
+        "लाइव (Phase) तार के साथ श्रेणी क्रम (Series) में",
+        "अर्थ तार के साथ समानांतर",
+        "न्यूट्रल तार के साथ समानांतर"
+      ],
+      "a": 1,
+      "e": "Live wire mein series lagane se switch/fuse katne par appliance mein current bilkul nahi aata.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e1_04",
+      "qe": "Why is the top Earth pin in a 3-pin electrical plug made thicker and slightly longer than the other two pins?",
+      "qh": "3-पिन प्लग में सबसे ऊपर वाला अर्थ (Earth) पिन बाकी दोनों पिनों से थोड़ा लंबा और मोटा क्यों बनाया जाता है?",
+      "oe": [
+        "To increase resistance",
+        "So Earth contact connects FIRST (and disconnects LAST) and handles heavy fault current safely",
+        "To carry high voltage",
+        "To hold the plug tightly only"
+      ],
+      "oh": [
+        "प्रतिरोध बढ़ाने हेतु",
+        "ताकि प्लग लगाते समय पहले अर्थिंग जुड़े और अधिक फॉल्ट करंट सुरक्षित जमीन में जाए",
+        "उच्च वोल्टेज ले जाने हेतु",
+        "केवल मजबूती के लिए"
+      ],
+      "a": 1,
+      "e": "Lamba pin pehle earth connect karke shock se bachata hai aur mota pin low-resistance path deta hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e1_05",
+      "qe": "During a severe lightning thunderstorm outdoors, which is the safest place to take shelter?",
+      "qh": "बाहर तेज़ बिजली कड़कने और तूफान के समय आश्रय लेने के लिए सबसे सुरक्षित स्थान कौन-सा है?",
+      "oe": [
+        "Inside a closed metal-roofed car",
+        "Under a tall isolated tree",
+        "Holding a metal umbrella in an open field",
+        "Standing near a lake"
+      ],
+      "oh": [
+        "बंद धातु की छत वाली कार के अंदर",
+        "ऊँचे अकेले पेड़ के नीचे",
+        "खुले मैदान में धातु की छतरी लेकर",
+        "झील के किनारे"
+      ],
+      "a": 0,
+      "e": "Electrostatic shielding (Faraday cage) ke kaaran charge car ki bahari satah se hokar zameen mein chala jaata hai.",
+      "topic_tag": "physics.electricity.electrostatics"
+    },
+    {
+      "p_id": "ttt_phy_e1_06",
+      "qe": "Who invented the Lightning Conductor (rod) used to protect tall buildings from lightning strikes?",
+      "qh": "ऊँची इमारतों को आकाशीय बिजली से बचाने वाले तड़ित चालक (Lightning Conductor) का आविष्कार किसने किया था?",
+      "oe": [
+        "Georg Ohm",
+        "Thomas Edison",
+        "Michael Faraday",
+        "Benjamin Franklin"
+      ],
+      "oh": [
+        "जॉर्ज ओम",
+        "थॉमस एडिसन",
+        "माइकल फैराडे",
+        "बेंजामिन फ्रैंकलिन"
+      ],
+      "a": 3,
+      "e": "Benjamin Franklin ne kite experiment ke baad copper lightning rod banayi thi.",
+      "topic_tag": "physics.electricity.electrostatics"
+    },
+    {
+      "p_id": "ttt_phy_e1_07",
+      "qe": "How are an Ammeter and a Voltmeter respectively connected in an electrical circuit?",
+      "qh": "किसी विद्युत परिपथ में अमीटर (Ammeter) और वोल्टमीटर (Voltmeter) क्रमशः किस क्रम में जोड़े जाते हैं?",
+      "oe": [
+        "Both in parallel",
+        "Ammeter in series, Voltmeter in parallel",
+        "Ammeter in parallel, Voltmeter in series",
+        "Both in series"
+      ],
+      "oh": [
+        "दोनों समानांतर",
+        "अमीटर श्रेणी (Series) में, वोल्टमीटर समानांतर (Parallel) में",
+        "अमीटर समानांतर में, वोल्टमीटर श्रेणी में",
+        "दोनों श्रेणी"
+      ],
+      "a": 1,
+      "e": "Ammeter current mapne ke liye series mein (low resistance) aur Voltmeter voltage mapne ke liye parallel mein (high resistance) lagta hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e1_08",
+      "qe": "Which material is commonly used for the heating coil in electric irons, toasters, and room heaters?",
+      "qh": "इलेक्ट्रिक आयरन, टोस्टर और रूम हीटर के हीटिंग एलिमेंट बनाने के लिए किस मिश्रधातु का उपयोग किया जाता है?",
+      "oe": [
+        "Copper",
+        "Tungsten",
+        "Lead-Tin solder",
+        "Nichrome"
+      ],
+      "oh": [
+        "ताँबा",
+        "टंगस्टन",
+        "सोल्डर",
+        "नाइक्रोम (Nichrome)"
+      ],
+      "a": 3,
+      "e": "Nichrome (Ni+Cr+Mn+Fe) ka high resistance aur high melting point hota hai aur garm hone par jaldi oxidize nahi hota.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e1_09",
+      "qe": "Why is Tungsten used as the filament in incandescent electric bulbs, and why is Argon/Nitrogen filled inside?",
+      "qh": "बल्ब का फिलामेंट टंगस्टन का क्यों बनता है और बल्ब के अंदर आर्गन/नाइट्रोजन गैस क्यों भरी जाती है?",
+      "oe": [
+        "To make bulb heavy",
+        "Tungsten is soft; gas cools it to 0°C",
+        "Low melting point; to burn brighter",
+        "Very high melting point (~3400°C); inert gas prevents oxidation of the hot filament"
+      ],
+      "oh": [
+        "बल्ब भारी करने हेतु",
+        "टंगस्टन नरम है; गैस ठंडा करती है",
+        "कम गलनांक; तेज जलने हेतु",
+        "अत्यधिक उच्च गलनांक; निष्क्रिय गैस गर्म फिलामेंट को ऑक्सीजन से जलकर टूटने से बचाती है"
+      ],
+      "a": 3,
+      "e": "Oxygen hoti to filament turant jal kar toot jaata; inert Argon/Nitrogen evaporation bhi rokta hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e1_10",
+      "qe": "What happens to electrical resistance when a copper wire is stretched to become longer and thinner?",
+      "qh": "किसी ताँबे के तार को खींचकर लंबा और पतला करने पर उसके विद्युत प्रतिरोध पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Increases significantly",
+        "Becomes zero",
+        "Remains unchanged",
+        "Decreases"
+      ],
+      "oh": [
+        "काफी बढ़ जाता है",
+        "शून्य हो जाता है",
+        "अपरिवर्तित रहता है",
+        "घट जाता है"
+      ],
+      "a": 0,
+      "e": "Length badhne aur cross-sectional area ghatne dono se resistance badh jaata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    }
+  ]
+}

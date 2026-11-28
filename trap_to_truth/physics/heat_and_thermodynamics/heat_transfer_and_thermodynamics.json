@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_heat_and_thermodynamics_heat_transfer_and_thermodynamics",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 5,
+  "chapter_slug": "heat_and_thermodynamics",
+  "chapter_title_en": "Heat & Thermodynamics",
+  "chapter_title_hi": "ऊष्मा एवं ऊष्मागतिकी",
+  "subtopic_no": 3,
+  "slug": "heat_transfer_and_thermodynamics",
+  "title_en": "Conduction, Convection, Radiation & Laws of Thermodynamics",
+  "title_hi": "चालन, संवहन, विकिरण एवं ऊष्मागतिकी के नियम",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_h3_01",
+      "qe": "Why are two thin blankets warmer on a winter night than a single blanket of double thickness?",
+      "qh": "सर्दियों की रात में एक मोटे कंबल की तुलना में दो पतले कंबल ओढ़ना अधिक गर्म क्यों लगता है?",
+      "oe": [
+        "Two blankets produce their own heat",
+        "A layer of air (poor conductor) gets trapped between the two blankets, preventing body heat escape",
+        "Cotton absorbs sunlight at night",
+        "Two blankets increase radiation loss"
+      ],
+      "oh": [
+        "दो कंबल खुद ऊष्मा पैदा करते हैं",
+        "दोनों कंबलों के बीच हवा की परत (ऊष्मा की कुचालक) फँस जाती है जो शरीर की गर्मी बाहर जाने से रोकती है",
+        "कपास रात में धूप सोखती है",
+        "दो कंबल विकिरण बढ़ाते हैं"
+      ],
+      "a": 1,
+      "e": "Trapped air heat ka bahut bada insulator hai — yahi principle woollen sweaters aur Eskimos ke Igloo mein kaam karta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_02",
+      "qe": "Why is a cloudy night noticeably warmer than a clear, cloudless night?",
+      "qh": "साफ आसमान वाली रात की तुलना में बादलों वाली रात अधिक गर्म क्यों होती है?",
+      "oe": [
+        "Clouds increase wind speed",
+        "Clouds block gravity",
+        "Clouds generate heat by friction",
+        "Clouds reflect back the Earth's outgoing infrared radiation toward the ground"
+      ],
+      "oh": [
+        "बादल हवा तेज करते हैं",
+        "बादल गुरुत्व रोकते हैं",
+        "बादल घर्षण से ऊष्मा बनाते हैं",
+        "बादल पृथ्वी से निकलने वाले अवरक्त विकिरण को वापस जमीन की ओर परावर्तित कर देते हैं"
+      ],
+      "a": 3,
+      "e": "Clean sky mein dharti ki heat space mein chali jaati hai; badal greenhouse blanket ki tarah heat rok lete hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Sun se Earth tak heat RADIATION se aati hai (bina medium ke!) — aur Thermos Flask ki double vacuum wall, silver lining aur cork cap teeno (Conduction, Convection, Radiation) ko rokte hain!",
+    "why_students_fail": "Students land/sea breeze (Convection) vs Sun heat (Radiation) mix karte hain, aur Black vs White surface ke emission/absorption rule mein confuse hote hain.",
+    "core_points": [
+      {
+        "heading": "Three Modes of Heat Transfer",
+        "body": "1) Conduction (चालन): Solids/Metals mein particles hilte nahi, heat pass karte hain (Silver best conductor; Wood/Air/Wool insulators!). 2) Convection (संवहन): Liquids & Gases mein actual movement of fluid (Sea breeze, Land breeze, Refrigerator freezer upar kyun hota hai, AC upar kyun lagta hai!). 3) Radiation (विकिरण): No medium needed — fastest (speed of light), Sun to Earth!"
+      },
+      {
+        "heading": "Black Body & Kirchhoff's Law",
+        "body": "Good absorbers are GOOD emitters! Black/rough surfaces heat sabse tez absorb karti hain aur sabse tez emit/cool bhi hoti hain. Isliye garmi mein White/light kapde (reflects heat) aur khana pakane wale bartan ka tala Black/copper ka rakhte hain."
+      },
+      {
+        "heading": "Woollen Clothes & Igloo Mystery",
+        "body": "Oon (Wool) aur Barf (Igloo) garmi paida NAHI karte — woh apne pores mein hawa (AIR = insulator) trap karke sharir ki heat bahar jaane se rokte hain! Do patle kambal ek mote kambal se zyada garam hote hain kyunki unke beech trapped air hoti hai."
+      },
+      {
+        "heading": "Thermos Flask & Laws",
+        "body": "Thermos: Vacuum between walls stops Conduction & Convection; Silvered shiny inner surface stops Radiation! Zeroth Law = Temperature; 1st Law = Energy Conservation; 2nd Law = Entropy / Heat flows Hot → Cold naturally."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Mode / Device",
+        "Mechanism",
+        "Key Example"
+      ],
+      "rows": [
+        [
+          "Conduction",
+          "Solids (no particle travel)",
+          "Metal spoon heating in tea; Air/Wool = Insulator"
+        ],
+        [
+          "Convection",
+          "Fluids (actual circulation)",
+          "Sea & Land Breeze; Fridge freezer at TOP"
+        ],
+        [
+          "Radiation",
+          "Electromagnetic waves (no medium)",
+          "Sun's heat to Earth; Room heater glow"
+        ],
+        [
+          "Thermos Flask",
+          "Blocks all 3 modes",
+          "Vacuum (Cond+Conv) + Silver wall (Radiation)"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Refrigerator ka freezer aur room AC hamesha UPAR lagaye jaate hain taaki thandi hawa neeche aaye aur garam hawa upar jaakar CONVECTION current ban sake!",
+      "Badalon wali raat (Cloudy night) saaf raat se zyada garam hoti hai kyunki badal dharti ki outgoing thermal radiation ko wapas reflect kar dete hain."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_h3_03",
+      "qe": "By which mode of heat transfer does heat from the Sun reach the Earth through the vacuum of space?",
+      "qh": "सूर्य की ऊष्मा अंतरिक्ष के निर्वात से होकर पृथ्वी तक किस विधि द्वारा पहुँचती है?",
+      "oe": [
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "Evaporation"
+      ],
+      "oh": [
+        "चालन",
+        "संवहन",
+        "विकिरण (Radiation)",
+        "वाष्पीकरण"
+      ],
+      "a": 2,
+      "e": "Conduction aur Convection ke liye material medium chahiye; sirf Radiation vacuum mein travel kar sakta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_04",
+      "qe": "In a thermos flask, what is the exact purpose of the silvered shiny inner glass walls?",
+      "qh": "थर्मस फ्लास्क की भीतरी कांच की दीवारों पर चाँदी जैसी चमकदार परत (Silvering) क्यों चढ़ाई जाती है?",
+      "oe": [
+        "To stop convection",
+        "To minimize heat loss or gain by Radiation",
+        "To stop conduction",
+        "To increase glass weight"
+      ],
+      "oh": [
+        "संवहन रोकने हेतु",
+        "विकिरण (Radiation) द्वारा ऊष्मा की हानि या प्रवेश को कम करने हेतु",
+        "चालन रोकने हेतु",
+        "वजन बढ़ाने हेतु"
+      ],
+      "a": 1,
+      "e": "Vacuum wall Conduction aur Convection rokti hai, aur silvered shiny surface Radiation ko reflect karke rokti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_05",
+      "qe": "Sea breeze (during day) and Land breeze (during night) in coastal cities are classic examples of:",
+      "qh": "तटीय शहरों में दिन में समुद्री समीर और रात में स्थलीय समीर किसका उदाहरण हैं?",
+      "oe": [
+        "Convection",
+        "Sublimation",
+        "Radiation",
+        "Conduction"
+      ],
+      "oh": [
+        "संवहन (Convection)",
+        "ऊर्ध्वपातन",
+        "विकिरण",
+        "चालन"
+      ],
+      "a": 0,
+      "e": "Din mein zameen jaldi garam hone se garam hawa upar uthti hai aur samudra se thandi hawa convection se zameen ki taraf aati hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_06",
+      "qe": "Why is the freezer compartment always placed at the TOP of a household refrigerator?",
+      "qh": "घरेलू रेफ्रिजरेटर में फ्रीज़र हमेशा सबसे ऊपर क्यों लगाया जाता है?",
+      "oe": [
+        "Heat rises so top is hottest",
+        "For easy eye-level reach",
+        "To prevent radiation",
+        "So cold dense air sinks and sets up convection currents to cool the whole fridge"
+      ],
+      "oh": [
+        "ऊपर सबसे गर्म होने से",
+        "आँखों के सामने रखने हेतु",
+        "विकिरण रोकने हेतु",
+        "ताकि ठंडी भारी हवा नीचे आए और संवहन धाराओं से पूरा फ्रिज ठंडा हो सके"
+      ],
+      "a": 3,
+      "e": "Thandi hawa dense hokar neeche jaati hai aur neeche ki garam hawa upar aakar thandi hoti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_07",
+      "qe": "According to Kirchhoff's Law of thermal radiation, good absorbers of heat are:",
+      "qh": "ऊष्मीय विकिरण के किरचॉफ के नियम के अनुसार, ऊष्मा के अच्छे अवशोषक होते हैं:",
+      "oe": [
+        "Good emitters",
+        "Perfect conductors",
+        "Poor emitters",
+        "Zero reflectors only"
+      ],
+      "oh": [
+        "अच्छे उत्सर्जक (Good emitters)",
+        "पूर्ण सुचालक",
+        "खराब उत्सर्जक",
+        "केवल परावर्तक"
+      ],
+      "a": 0,
+      "e": "Black rough surface din mein tez garmi sokhti hai aur raat mein tez cool (emit) bhi hoti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_08",
+      "qe": "Why are white or light-coloured cotton clothes preferred in hot Indian summers?",
+      "qh": "भारत की तपती गर्मियों में सफेद या हल्के रंग के कपड़े क्यों पसंद किए जाते हैं?",
+      "oe": [
+        "White conducts electricity",
+        "Dark clothes freeze sweat",
+        "They absorb all heat",
+        "White surfaces reflect most incident heat radiation and keep the body cooler"
+      ],
+      "oh": [
+        "सफेद बिजली चलाता है",
+        "गहरे कपड़े पसीना जमाते हैं",
+        "वे सारी ऊष्मा सोखते हैं",
+        "सफेद सतह अधिकांश आपतित ऊष्मीय विकिरण को परावर्तित कर देती है"
+      ],
+      "a": 3,
+      "e": "Dark colours heat absorb karte hain, white colours heat reflect karte hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_09",
+      "qe": "Which metal is the BEST conductor of both heat and electricity?",
+      "qh": "कौन-सी धातु ऊष्मा और विद्युत दोनों की सर्वोत्तम सुचालक (Best conductor) है?",
+      "oe": [
+        "Silver",
+        "Copper",
+        "Gold",
+        "Aluminium"
+      ],
+      "oh": [
+        "चाँदी (Silver)",
+        "ताँबा",
+        "सोना",
+        "एल्युमिनियम"
+      ],
+      "a": 0,
+      "e": "Silver sabse best conductor hai, uske baad Copper aur Aluminium aate hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h3_10",
+      "qe": "Which law of thermodynamics is essentially a statement of the Law of Conservation of Energy?",
+      "qh": "ऊष्मागतिकी का कौन-सा नियम मूल रूप से ऊर्जा संरक्षण के सिद्धांत को व्यक्त करता है?",
+      "oe": [
+        "First law of thermodynamics",
+        "Third law of thermodynamics",
+        "Zeroth law",
+        "Second law of thermodynamics"
+      ],
+      "oh": [
+        "ऊष्मागतिकी का प्रथम नियम",
+        "तृतीय नियम",
+        "शून्यवाँ नियम",
+        "द्वितीय नियम"
+      ],
+      "a": 0,
+      "e": "Zeroth law temperature define karta hai; First law energy conservation (ΔQ = ΔU + ΔW) batata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ]
+}

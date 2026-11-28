@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_electricity_magnetism_modern_magnetism_and_em_induction",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 8,
+  "chapter_slug": "electricity_magnetism_modern",
+  "chapter_title_en": "Electricity, Magnetism & Modern Physics",
+  "chapter_title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+  "subtopic_no": 3,
+  "slug": "magnetism_and_em_induction",
+  "title_en": "Magnetism, Magnetic Materials & Faraday's Induction",
+  "title_hi": "चुंबकत्व, चुंबकीय पदार्थ एवं फैराडे का विद्युत-चुंबकीय प्रेरण",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.magnetism.magnetic_fields",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_m5_01",
+      "qe": "Which material is used to make the core of an Electromagnet and a Transformer, and why?",
+      "qh": "विद्युत चुंबक (Electromagnet) और ट्रांसफार्मर का क्रोड (Core) किस पदार्थ का बनाया जाता है और क्यों?",
+      "oe": [
+        "Aluminium, because it is light",
+        "Hard steel, because it retains magnetism permanently",
+        "Soft iron, because it magnetizes and demagnetizes easily with low energy loss",
+        "Copper, because it is diamagnetic"
+      ],
+      "oh": [
+        "एल्युमिनियम",
+        "कठोर स्टील, क्योंकि यह स्थायी चुंबकत्व रखता है",
+        "नरम लोहा (Soft iron), क्योंकि यह आसानी से चुंबकित और विचुंबकित हो जाता है",
+        "ताँबा, क्योंकि यह प्रतिचुंबकीय है"
+      ],
+      "a": 2,
+      "e": "Switch ON par turant strong magnet aur OFF par turant demagnetize hone ke liye Soft Iron best hai.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    },
+    {
+      "p_id": "ttt_phy_m5_02",
+      "qe": "What is the 'Curie Temperature' of a ferromagnetic substance like iron?",
+      "qh": "लोहे जैसे लौह-चुंबकीय पदार्थ का 'क्यूरी तापमान' (Curie Temperature) क्या होता है?",
+      "oe": [
+        "Temperature at which it freezes",
+        "Temperature above which it loses its ferromagnetic property and becomes paramagnetic",
+        "Temperature at which it melts into liquid",
+        "Temperature where resistance becomes zero"
+      ],
+      "oh": [
+        "जिस पर वह जमता है",
+        "वह तापमान जिसके ऊपर वह अपना लौह-चुंबकत्व खोकर अनुचुंबकीय बन जाता है",
+        "जिस पर वह पिघलता है",
+        "जिस पर प्रतिरोध शून्य होता है"
+      ],
+      "a": 1,
+      "e": "Curie temperature ke upar thermal agitation magnetic domains ko tod deta hai.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Permanent magnet HARD STEEL se banta hai, jabki Electromagnet / Transformer Core SOFT IRON (नरम लोहा) se — aur Curie Temperature ke upar har magnet apna chumbakatva kho deta hai!",
+    "why_students_fail": "Students Soft Iron vs Steel ke uses ulta tick kar dete hain, aur Diamagnetic / Paramagnetic / Ferromagnetic ke examples mein galti karte hain.",
+    "core_points": [
+      {
+        "heading": "Magnet Basics & Curie Temperature",
+        "body": "Poles hamesha pairs mein hote hain (ek pole alag nahi ho sakta!). Magnet ko peetne, girane ya CURIE TEMPERATURE se zyada garm karne par magnetism khatam ho jaata hai!"
+      },
+      {
+        "heading": "Soft Iron vs Steel (Classic Trap!)",
+        "body": "Soft Iron: Jaldi magnetize aur jaldi demagnetize hota hai → Electromagnets, Electric Bell, Transformer Core! Steel: Mushkil se magnetize hota hai par der tak tikta hai → Permanent Magnets!"
+      },
+      {
+        "heading": "3 Types of Magnetic Substances",
+        "body": "1) Diamagnetic (Weakly repelled — Bismuth, Copper, Water, Gold, Diamond!). 2) Paramagnetic (Weakly attracted — Aluminium, Oxygen, Platinum, Sodium!). 3) Ferromagnetic (Strongly attracted — Iron, Cobalt, Nickel, Gadolinium!)."
+      },
+      {
+        "heading": "Electromagnetism & Induction",
+        "body": "Oersted (1820): Current-carrying wire magnetic field banata hai. Faraday: Badalte magnetic field se current banta hai (Electromagnetic Induction — Generator/Transformer!). Lenz's Law = Energy Conservation (induced current apni wajah ka virodh karta hai)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Material / Law",
+        "Property / Use",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Soft Iron",
+          "Temporary Electromagnet & Transformer Core",
+          "Permanent magnet nahi!"
+        ],
+        [
+          "Hard Steel / Alnico",
+          "Permanent Magnet",
+          "Alnico = Al + Ni + Co"
+        ],
+        [
+          "Ferromagnetic",
+          "Iron, Cobalt, Nickel",
+          "Strongly attracted"
+        ],
+        [
+          "Diamagnetic",
+          "Bismuth, Copper, Water, Gold",
+          "Repelled by magnet!"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Magnetic field lines magnet ke BAHAR North → South aur ANDAR South → North closed loops banati hain.",
+      "Earth ke Equator par Angle of Dip = 0° aur Magnetic Poles par Angle of Dip = 90° hota hai!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_m5_03",
+      "qe": "Which three metals are the classic Ferromagnetic elements strongly attracted by a magnet?",
+      "qh": "कौन-सी तीन धातुएँ प्रमुख लौह-चुंबकीय (Ferromagnetic) तत्व हैं जो चुंबक से प्रबल आकर्षित होती हैं?",
+      "oe": [
+        "Aluminium, Sodium, Platinum",
+        "Copper, Silver, Gold",
+        "Zinc, Lead, Tin",
+        "Iron, Cobalt, Nickel"
+      ],
+      "oh": [
+        "एल्युमिनियम, सोडियम, प्लैटिनम",
+        "ताँबा, चाँदी, सोना",
+        "जस्ता, सीसा, टिन",
+        "लोहा, कोबाल्ट, निकेल (Iron, Cobalt, Nickel)"
+      ],
+      "a": 3,
+      "e": "Iron, Cobalt, Nickel (aur Alnico alloy) strongly ferromagnetic hote hain.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    },
+    {
+      "p_id": "ttt_phy_m5_04",
+      "qe": "Who discovered Electromagnetic Induction — the principle behind electric generators and transformers?",
+      "qh": "विद्युत जनरेटर और ट्रांसफार्मर के पीछे का सिद्धांत 'विद्युत-चुंबकीय प्रेरण' किसने खोजा था?",
+      "oe": [
+        "Georg Ohm",
+        "Hans Christian Oersted",
+        "James Watt",
+        "Michael Faraday"
+      ],
+      "oh": [
+        "जॉर्ज ओम",
+        "हंस क्रिश्चियन ओर्स्टेड",
+        "जेम्स वाट",
+        "माइकल फैराडे (Michael Faraday)"
+      ],
+      "a": 3,
+      "e": "Oersted ne current se magnetism dikhaya (1820); Faraday ne magnetism se current (1831) banakar dikhaya!",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    },
+    {
+      "p_id": "ttt_phy_m5_05",
+      "qe": "Lenz's Law of electromagnetic induction is a direct consequence of the:",
+      "qh": "विद्युत-चुंबकीय प्रेरण का लेंज़ का नियम (Lenz's Law) किस संरक्षण सिद्धांत का प्रत्यक्ष परिणाम है?",
+      "oe": [
+        "Conservation of Mass",
+        "Conservation of Energy",
+        "Conservation of Momentum",
+        "Conservation of Charge"
+      ],
+      "oh": [
+        "द्रव्यमान संरक्षण",
+        "ऊर्जा संरक्षण (Conservation of Energy)",
+        "संवेग संरक्षण",
+        "आवेश संरक्षण"
+      ],
+      "a": 1,
+      "e": "Induced current hamesha us kaaran ka virodh karta hai jisse woh paida hota hai, taaki bina mechanical kaam ke muft energy na ban sake.",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    },
+    {
+      "p_id": "ttt_phy_m5_06",
+      "qe": "What happens if a bar magnet is cut into two equal halves along its middle?",
+      "qh": "यदि एक छड़ चुंबक को बीच से दो बराबर भागों में काट दिया जाए, तो क्या होगा?",
+      "oe": [
+        "One piece is only North pole and the other is only South pole",
+        "Each piece becomes a complete new magnet with both North and South poles",
+        "Both pieces lose magnetism",
+        "Only one piece remains magnetic"
+      ],
+      "oh": [
+        "एक टुकड़ा केवल उत्तरी और दूसरा केवल दक्षिणी ध्रुव होगा",
+        "प्रत्येक टुकड़ा उत्तरी और दक्षिणी दोनों ध्रुवों वाला नया पूर्ण चुंबक बन जाएगा",
+        "दोनों चुंबकत्व खो देंगे",
+        "केवल एक टुकड़ा चुंबक रहेगा"
+      ],
+      "a": 1,
+      "e": "Isolated magnetic monopole exist nahi karta; har tukde mein N aur S poles saath bante hain.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    },
+    {
+      "p_id": "ttt_phy_m5_07",
+      "qe": "Which substance among the following is DIAMAGNETIC (weakly repelled by a magnetic field)?",
+      "qh": "निम्नलिखित में से कौन-सा पदार्थ प्रतिचुंबकीय (Diamagnetic — चुंबक से हल्का प्रतिकर्षित) है?",
+      "oe": [
+        "Cobalt",
+        "Aluminium",
+        "Bismuth (or Copper / Water)",
+        "Oxygen"
+      ],
+      "oh": [
+        "कोबाल्ट",
+        "एल्युमिनियम",
+        "बिस्मथ (या ताँबा / जल)",
+        "ऑक्सीजन"
+      ],
+      "a": 2,
+      "e": "Bismuth, Copper, Water, Gold diamagnetic hain; Oxygen aur Aluminium paramagnetic hain.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    },
+    {
+      "p_id": "ttt_phy_m5_08",
+      "qe": "What is the value of the Angle of Dip (inclination) at the Earth's Magnetic Equator and Magnetic Poles respectively?",
+      "qh": "पृथ्वी के चुंबकीय विषुवत वृत्त (Equator) और चुंबकीय ध्रुवों (Poles) पर नति कोण (Angle of Dip) क्रमशः कितना होता है?",
+      "oe": [
+        "45° and 45°",
+        "90° and 0°",
+        "0° and 90°",
+        "180° and 0°"
+      ],
+      "oh": [
+        "45° और 45°",
+        "90° और 0°",
+        "0° और 90°",
+        "180° और 0°"
+      ],
+      "a": 2,
+      "e": "Equator par magnetic needle horizontal (0°) aur Poles par bilkul vertical (90°) rehti hai.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    },
+    {
+      "p_id": "ttt_phy_m5_09",
+      "qe": "Inside a bar magnet, magnetic field lines travel from:",
+      "qh": "एक छड़ चुंबक के अंदर चुंबकीय बल रेखाओं की दिशा किधर होती है?",
+      "oe": [
+        "North pole to South pole",
+        "South pole to North pole",
+        "Centre outward to both ends",
+        "They do not exist inside"
+      ],
+      "oh": [
+        "उत्तरी ध्रुव से दक्षिणी ध्रुव",
+        "दक्षिणी ध्रुव से उत्तरी ध्रुव (South to North)",
+        "केंद्र से बाहर",
+        "अंदर नहीं होतीं"
+      ],
+      "a": 1,
+      "e": "Magnet ke BAHAR North → South aur ANDAR South → North jaakar closed loops banti hain.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    },
+    {
+      "p_id": "ttt_phy_m5_10",
+      "qe": "Why is an electrical instrument like a sensitive galvanometer or watch kept inside an iron casing or away from strong magnets?",
+      "qh": "संवेदनशील उपकरणों को लोहे के आवरण में या तेज चुंबकों से दूर क्यों रखा जाता है?",
+      "oe": [
+        "Iron conducts light",
+        "Soft iron shields the interior from stray external magnetic fields",
+        "Iron creates vacuum",
+        "Magnets melt plastic"
+      ],
+      "oh": [
+        "लोहा प्रकाश चलाता है",
+        "नरम लोहा बाहरी अवांछित चुंबकीय क्षेत्रों से अंदर के उपकरण की रक्षा (Magnetic shielding) करता है",
+        "लोहा निर्वात बनाता है",
+        "चुंबक प्लास्टिक पिघलाता है"
+      ],
+      "a": 1,
+      "e": "High permeability ke kaaran magnetic field lines soft iron ki diwaron se guzar jaati hain, andar nahi jaatin.",
+      "topic_tag": "physics.magnetism.magnetic_fields"
+    }
+  ]
+}

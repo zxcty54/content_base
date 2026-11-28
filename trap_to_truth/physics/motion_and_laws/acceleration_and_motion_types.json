@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_motion_and_laws_acceleration_and_motion_types",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 2,
+  "chapter_slug": "motion_and_laws",
+  "chapter_title_en": "Motion, Force & Newton's Laws",
+  "chapter_title_hi": "गति, बल एवं न्यूटन के नियम",
+  "subtopic_no": 2,
+  "slug": "acceleration_and_motion_types",
+  "title_en": "Uniform Circular Motion, Projectile & Acceleration",
+  "title_hi": "एकसमान वृत्तीय गति, प्रक्षेप्य गति एवं त्वरण",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.motion.kinematics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_m2_01",
+      "qe": "At what launch angle (neglecting air resistance) does a javelin or projectile achieve maximum horizontal range?",
+      "qh": "वायु प्रतिरोध को नगण्य मानते हुए, भाले या प्रक्षेप्य को किस कोण पर फेंकने से अधिकतम क्षैतिज दूरी (Range) प्राप्त होती है?",
+      "oe": [
+        "45°",
+        "30°",
+        "90°",
+        "60°"
+      ],
+      "oh": [
+        "45°",
+        "30°",
+        "90°",
+        "60°"
+      ],
+      "a": 0,
+      "e": "45° angle par sin(2θ) = sin(90°) = 1 maximum hota hai, isliye horizontal range max milti hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_02",
+      "qe": "If a girl swinging on a swing suddenly stands up, what happens to the time period of the swing?",
+      "qh": "झूले पर झूलती हुई लड़की यदि अचानक खड़ी हो जाए, तो झूले का आवर्तकाल (Time period) क्या होगा?",
+      "oe": [
+        "Decreases (swing becomes faster)",
+        "Remains unchanged",
+        "Becomes zero",
+        "Increases (swing slows down)"
+      ],
+      "oh": [
+        "घट जाएगा (झूला तेज़ चलेगा)",
+        "अपरिवर्तित रहेगा",
+        "शून्य हो जाएगा",
+        "बढ़ जाएगा (झूला धीमा होगा)"
+      ],
+      "a": 0,
+      "e": "Khade hone se Centre of Gravity upar chali jaati hai jisse effective length ghatti hai aur time period kam (tez) ho jaata hai.",
+      "topic_tag": "physics.motion.kinematics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Uniform Circular Motion mein speed constant hoti hai par acceleration ZERO nahi hota — aur Javelin/Long jump mein maximum horizontal range 45° angle par milti hai!",
+    "why_students_fail": "Students 'Uniform' shabd padhkar Circular Motion ko zero-acceleration motion maan lete hain aur projectile ke top-most point par velocity/acceleration dono zero samajh lete hain.",
+    "core_points": [
+      {
+        "heading": "Uniform Circular Motion (UCM)",
+        "body": "Speed constant rehti hai, par direction lagatar badalne se Velocity badalti hai → Isliye UCM ek ACCELERATED motion hai (Centripetal acceleration centre ki taraf lagta hai)."
+      },
+      {
+        "heading": "Projectile Motion (Parabolic Path)",
+        "body": "Tirchha phenki gayi ball/missile ka path Parabolic hota hai. Maximum horizontal range ke liye launch angle 45° hona chahiye!"
+      },
+      {
+        "heading": "Top-most Point of Projectile Trap",
+        "body": "Highest point par vertical velocity ZERO hoti hai, par horizontal velocity aur downward gravity acceleration (g) ZERO NAHI hote!"
+      },
+      {
+        "heading": "Simple Pendulum & Time Period",
+        "body": "Pendulum ka time period sirf Length (L) aur Gravity (g) par depend karta hai — bob ke MASS par bilkul depend nahi karta!"
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Motion Type",
+        "Key Rule",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Uniform Circular Motion",
+          "Constant speed, Changing velocity",
+          "Acceleration ZERO nahi hota!"
+        ],
+        [
+          "Projectile Max Range",
+          "45° launch angle",
+          "Air resistance ignore karne par 45°"
+        ],
+        [
+          "Projectile Highest Point",
+          "Vertical velocity = 0",
+          "Horizontal velocity & 'g' abhi bhi rehte hain"
+        ],
+        [
+          "Pendulum Time Period",
+          "Depends on Length & g",
+          "Bob ke Mass par depend NAHI karta"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Garmi (Summer) mein metallic pendulum ki length badhne se time period badhta hai aur ghadi SLOW ho jaati hai!",
+      "Jhule par baithi ladki khadi ho jaaye to centre of mass upar uthne se effective length ghatti hai aur jhula TEZ (time period kam) ho jaata hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_m2_03",
+      "qe": "Why does a simple pendulum clock tend to run SLOW during hot summers?",
+      "qh": "गर्मियों में साधारण पेंडुलम वाली घड़ी धीमी (Slow) क्यों हो जाती है?",
+      "oe": [
+        "Thermal expansion increases the pendulum's length, increasing its time period",
+        "Air becomes denser",
+        "The bob's mass increases",
+        "Gravity decreases in summer"
+      ],
+      "oh": [
+        "ऊष्मीय प्रसार से पेंडुलम की लंबाई बढ़ जाती है, जिससे आवर्तकाल बढ़ता है",
+        "हवा सघन हो जाती है",
+        "लोलक का द्रव्यमान बढ़ता है",
+        "गर्मी में गुरुत्व घटता है"
+      ],
+      "a": 0,
+      "e": "Time period length ke square root ke proportional hai; length badhne par har oscillation mein zyada waqt lagta hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_04",
+      "qe": "What is the shape of the trajectory of a projectile (like a cannonball) in the absence of air resistance?",
+      "qh": "वायु प्रतिरोध की अनुपस्थिति में किसी प्रक्षेप्य (जैसे तोप के गोले) का पथ कैसा होता है?",
+      "oe": [
+        "Circular",
+        "Parabolic",
+        "Straight vertical line",
+        "Hyperbolic"
+      ],
+      "oh": [
+        "वृत्ताकार",
+        "परवलयाकार (Parabolic)",
+        "सीधी ऊर्ध्वाधर रेखा",
+        "अतिपरवलयाकार"
+      ],
+      "a": 1,
+      "e": "Constant horizontal velocity aur constant vertical gravity milkar parabolic path banate hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_05",
+      "qe": "At the highest point of a projectile's path, the angle between its velocity and acceleration (gravity) is:",
+      "qh": "प्रक्षेप्य पथ के उच्चतम बिंदु पर उसके वेग और त्वरण (गुरुत्व) के बीच का कोण कितना होता है?",
+      "oe": [
+        "90°",
+        "0°",
+        "45°",
+        "180°"
+      ],
+      "oh": [
+        "90°",
+        "0°",
+        "45°",
+        "180°"
+      ],
+      "a": 0,
+      "e": "Top par velocity sirf horizontal hoti hai aur gravity vertically downward — isliye angle 90° hota hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_06",
+      "qe": "Which property of the pendulum bob has NO effect on the time period of a simple pendulum?",
+      "qh": "सरल लोलक के आवर्तकाल पर गोलक (Bob) के किस गुण का कोई प्रभाव नहीं पड़ता?",
+      "oe": [
+        "Mass of the bob",
+        "Length of string",
+        "Location's latitude",
+        "Acceleration due to gravity"
+      ],
+      "oh": [
+        "गोलक का द्रव्यमान (Mass)",
+        "धागे की लंबाई",
+        "स्थान का अक्षांश",
+        "गुरुत्वीय त्वरण"
+      ],
+      "a": 0,
+      "e": "Bhari ya halke bob se time period par koi farq nahi padta; sirf length aur 'g' matter karte hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_07",
+      "qe": "In uniform circular motion, in which direction does the acceleration always point?",
+      "qh": "एकसमान वृत्तीय गति में त्वरण की दिशा सदैव किधर होती है?",
+      "oe": [
+        "Away from the centre",
+        "Opposite to speed",
+        "Along the tangent",
+        "Towards the centre of the circle"
+      ],
+      "oh": [
+        "केंद्र से बाहर की ओर",
+        "चाल के विपरीत",
+        "स्पर्श रेखा के अनुदिश",
+        "वृत्त के केंद्र की ओर"
+      ],
+      "a": 3,
+      "e": "Centripetal acceleration aur centripetal force dono hamesha centre ki taraf lagte hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_08",
+      "qe": "If two complementary angles of projection (e.g., 30° and 60°) are used with the same speed, what is equal for both?",
+      "qh": "समान चाल से दो पूरक कोणों (जैसे 30° और 60°) पर फेंके गए प्रक्षेप्यों में क्या समान होगा?",
+      "oe": [
+        "Horizontal range",
+        "Vertical velocity",
+        "Time of flight",
+        "Maximum height"
+      ],
+      "oh": [
+        "क्षैतिज परास (Horizontal range)",
+        "ऊर्ध्वाधर वेग",
+        "उड्डयन काल",
+        "अधिकतम ऊँचाई"
+      ],
+      "a": 0,
+      "e": "θ aur (90° − θ) par horizontal range bilkul same milti hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_09",
+      "qe": "If a pendulum clock is taken to the Moon where gravity is 1/6th of Earth's, how will it behave?",
+      "qh": "यदि किसी पेंडुलम घड़ी को चंद्रमा पर ले जाया जाए (जहाँ गुरुत्व पृथ्वी का 1/6 है), तो वह कैसे चलेगी?",
+      "oe": [
+        "Stop oscillating only due to mass",
+        "Show exact Earth time",
+        "Run slower",
+        "Run faster"
+      ],
+      "oh": [
+        "द्रव्यमान के कारण रुकेगी",
+        "सही समय दिखाएगी",
+        "धीमी (Slow) चलेगी",
+        "तेज़ चलेगी"
+      ],
+      "a": 2,
+      "e": "Moon par 'g' kam hone se time period badh jaata hai aur pendulum clock slow ho jaati hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m2_10",
+      "qe": "Motion of the hands of a clock or blades of a ceiling fan at steady speed is an example of:",
+      "qh": "स्थिर गति से चलती घड़ी की सुइयों या छत के पंखे के ब्लेड की गति किसका उदाहरण है?",
+      "oe": [
+        "Projectile motion",
+        "Random motion",
+        "Uniform circular / Rotational motion",
+        "Linear motion"
+      ],
+      "oh": [
+        "प्रक्षेप्य गति",
+        "यादृच्छिक गति",
+        "एकसमान वृत्तीय / घूर्णन गति",
+        "रैखिक गति"
+      ],
+      "a": 2,
+      "e": "Fixed axis ke chaaron taraf constant angular speed rotational/circular motion hai.",
+      "topic_tag": "physics.motion.kinematics"
+    }
+  ]
+}

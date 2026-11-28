@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_waves_and_sound_mechanical_vs_em_waves",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 6,
+  "chapter_slug": "waves_and_sound",
+  "chapter_title_en": "Waves & Sound",
+  "chapter_title_hi": "तरंगें एवं ध्वनि",
+  "subtopic_no": 1,
+  "slug": "mechanical_vs_em_waves",
+  "title_en": "Mechanical vs Electromagnetic Waves & EM Spectrum",
+  "title_hi": "यांत्रिक बनाम विद्युत-चुंबकीय तरंगें एवं EM स्पेक्ट्रम",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.waves.sound_and_wave_motion",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_s1_01",
+      "qe": "Why can two astronauts standing right next to each other on the Moon NOT hear each other's voice directly?",
+      "qh": "चंद्रमा पर एक-दूसरे के बिल्कुल पास खड़े दो अंतरिक्ष यात्री सीधे एक-दूसरे की आवाज़ क्यों नहीं सुन सकते?",
+      "oe": [
+        "Sunlight absorbs sound",
+        "Cold freezes sound",
+        "Gravity is weak on Moon",
+        "Sound is a mechanical wave and needs a material medium like air, which is absent on the Moon"
+      ],
+      "oh": [
+        "धूप ध्वनि सोख लेती है",
+        "ठंड ध्वनि जमा देती है",
+        "चंद्रमा पर गुरुत्व कम है",
+        "ध्वनि एक यांत्रिक तरंग है जिसे चलने के लिए हवा जैसे माध्यम की आवश्यकता होती है, जो चंद्रमा पर नहीं है"
+      ],
+      "a": 3,
+      "e": "Moon par vacuum hone ke kaaran sound travel nahi kar sakta — astronauts radio (EM waves) se baat karte hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_02",
+      "qe": "Which phenomenon proves that Light is a TRANSVERSE wave while Sound in air is a LONGITUDINAL wave?",
+      "qh": "कौन-सी घटना यह सिद्ध करती है कि प्रकाश एक अनुप्रस्थ (Transverse) तरंग है जबकि हवा में ध्वनि अनुदैर्घ्य (Longitudinal) तरंग है?",
+      "oe": [
+        "Reflection",
+        "Diffraction",
+        "Refraction",
+        "Polarization"
+      ],
+      "oh": [
+        "परावर्तन",
+        "विवर्तन",
+        "अपवर्तन",
+        "ध्रुवण (Polarization)"
+      ],
+      "a": 3,
+      "e": "Reflection, Refraction, Diffraction dono mein hote hain, par Polarization SIRF transverse waves (Light) mein hota hai, sound in air mein nahi!",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Sound waves LONGITUDINAL mechanical waves hain jo vacuum mein nahi chal saktin — jabki Light/X-ray/Radio TRANSVERSE EM waves hain jo vacuum mein bhi chalti hain!",
+    "why_students_fail": "Students X-ray/Ultrasound ko mix karte hain (Ultrasound sound hai, X-ray EM wave!), aur EM spectrum ka wavelength/frequency order bhool jaate hain.",
+    "core_points": [
+      {
+        "heading": "Mechanical vs Electromagnetic (EM) Waves",
+        "body": "Mechanical (Sound, Seismic, Water ripples): Medium ZAROOLI hai (Vacuum mein nahi chal sakti — Chand par astronauts bina radio ke baat nahi kar sakte!). EM Waves (Light, Radio, Microwave, IR, UV, X-ray, Gamma): Vacuum mein speed of light (c) se chalti hain aur TRANSVERSE hoti hain."
+      },
+      {
+        "heading": "Longitudinal vs Transverse Trap",
+        "body": "Air mein Sound waves = LONGITUDINAL (Compression & Rarefaction; Polarization nahi ho sakta!). Light & EM waves = TRANSVERSE (Crest & Trough; Polarization SIRF transverse waves mein hota hai!)."
+      },
+      {
+        "heading": "EM Spectrum Order (Frequency ↑ / Wavelength ↓)",
+        "body": "Radio → Microwave → Infrared → Visible → Ultraviolet → X-ray → Gamma rays. (Gamma = max frequency/energy/penetration; Radio = longest wavelength!)."
+      },
+      {
+        "heading": "Key Daily Uses of EM Waves",
+        "body": "Radio: TV/FM/Radar. Microwave: Oven, RADAR. Infrared (IR): TV Remote Control, Night vision goggles, Greenhouse warming! UV: Water purifier, Fake currency check, Vitamin D. X-ray: Bone fracture, Airport bag scan. Gamma: Cancer radiotherapy."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Wave Type",
+        "Transverse / Longitudinal",
+        "Vacuum & Key Use"
+      ],
+      "rows": [
+        [
+          "Sound in Air",
+          "Longitudinal (Mechanical)",
+          "Cannot travel in vacuum; No polarization"
+        ],
+        [
+          "Light & All EM Waves",
+          "Transverse (Non-mechanical)",
+          "Travel in vacuum; Can be polarized"
+        ],
+        [
+          "Infrared (IR)",
+          "EM Wave",
+          "TV Remote, Night-vision, Heat radiation"
+        ],
+        [
+          "Gamma Rays",
+          "Highest frequency EM wave",
+          "Maximum penetrating power, Cancer therapy"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Cathode rays, Alpha rays, Beta rays aur Ultrasonic waves ELECTROMAGNETIC waves NAHI hain!",
+      "TV remote mein Infrared (IR) rays aur RADAR mein Microwaves / Radio waves use hoti hain."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_s1_03",
+      "qe": "Which type of electromagnetic waves is used in common TV remote controls?",
+      "qh": "सामान्य टीवी रिमोट कंट्रोल में किन विद्युत-चुंबकीय तरंगों का उपयोग किया जाता है?",
+      "oe": [
+        "Infrared rays",
+        "X-rays",
+        "Gamma rays",
+        "Ultraviolet rays"
+      ],
+      "oh": [
+        "अवरक्त किरणें (Infrared rays)",
+        "एक्स-रे",
+        "गामा किरणें",
+        "पराबैंगनी किरणें"
+      ],
+      "a": 0,
+      "e": "TV remote LED se Infrared pulses nikalti hai jo TV sensor padhta hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_04",
+      "qe": "Which of the following is NOT an electromagnetic wave?",
+      "qh": "निम्नलिखित में से कौन एक विद्युत-चुंबकीय (Electromagnetic) तरंग नहीं है?",
+      "oe": [
+        "X-rays",
+        "Microwaves",
+        "Infrared rays",
+        "Ultrasonic waves"
+      ],
+      "oh": [
+        "एक्स-रे",
+        "सूक्ष्म तरंगें",
+        "अवरक्त किरणें",
+        "पराश्रव्य तरंगें (Ultrasonic waves)"
+      ],
+      "a": 3,
+      "e": "Ultrasonic waves high-frequency SOUND (mechanical) waves hoti hain, EM waves nahi.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_05",
+      "qe": "Which electromagnetic radiation has the HIGHEST frequency and greatest penetrating power?",
+      "qh": "किस विद्युत-चुंबकीय विकिरण की आवृत्ति और वेधन क्षमता सर्वाधिक होती है?",
+      "oe": [
+        "X-rays",
+        "Radio waves",
+        "Gamma rays",
+        "Ultraviolet rays"
+      ],
+      "oh": [
+        "एक्स-रे",
+        "रेडियो तरंगें",
+        "गामा किरणें (Gamma rays)",
+        "पराबैंगनी किरणें"
+      ],
+      "a": 2,
+      "e": "EM spectrum mein Gamma rays ki frequency, photon energy aur penetrating power sabse zyada hoti hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_06",
+      "qe": "Which radiation has the LONGEST wavelength in the electromagnetic spectrum (used for broadcasting)?",
+      "qh": "विद्युत-चुंबकीय स्पेक्ट्रम में सबसे लंबी तरंगदैर्घ्य (Wavelength) किसकी होती है?",
+      "oe": [
+        "X-rays",
+        "Radio waves",
+        "Visible light",
+        "Gamma rays"
+      ],
+      "oh": [
+        "एक्स-रे",
+        "रेडियो तरंगें (Radio waves)",
+        "दृश्य प्रकाश",
+        "गामा किरणें"
+      ],
+      "a": 1,
+      "e": "Longest wavelength = Radio waves; Shortest wavelength = Gamma rays.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_07",
+      "qe": "Which electromagnetic rays are used in water purifiers to kill bacteria and to detect counterfeit currency notes?",
+      "qh": "जल शोधक (Water purifier) में जीवाणु मारने और नकली नोट पहचानने के लिए किन किरणों का उपयोग होता है?",
+      "oe": [
+        "Microwaves",
+        "Radio waves",
+        "Infrared",
+        "Ultraviolet (UV) rays"
+      ],
+      "oh": [
+        "माइक्रोवेव",
+        "रेडियो तरंगें",
+        "अवरक्त",
+        "पराबैंगनी (UV) किरणें"
+      ],
+      "a": 3,
+      "e": "UV rays microbes ka DNA destroy karti hain aur security ink ko fluoresce karati hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_08",
+      "qe": "Which waves are used in RADAR (Radio Detection and Ranging) to locate aircraft?",
+      "qh": "विमानों की स्थिति का पता लगाने के लिए रडार (RADAR) में किन तरंगों का उपयोग किया जाता है?",
+      "oe": [
+        "Infrared rays",
+        "Radio waves / Microwaves",
+        "Ultrasonic sound waves",
+        "Gamma rays"
+      ],
+      "oh": [
+        "अवरक्त किरणें",
+        "रेडियो तरंगें / सूक्ष्म तरंगें",
+        "पराश्रव्य ध्वनि तरंगें",
+        "गामा किरणें"
+      ],
+      "a": 1,
+      "e": "RADAR radio/microwaves bhejkar aircraft ki doori aur speed detect karta hai; SONAR paani mein sound use karta hai!",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_09",
+      "qe": "In a sound wave travelling through air, the particles of air vibrate:",
+      "qh": "हवा में चलती हुई ध्वनि तरंग के दौरान हवा के कण किस दिशा में कंपन करते हैं?",
+      "oe": [
+        "They do not vibrate",
+        "In vertical circles",
+        "Perpendicular to wave travel",
+        "Parallel (back and forth) along the direction of wave travel"
+      ],
+      "oh": [
+        "कंपन नहीं करते",
+        "ऊर्ध्वाधर वृत्त में",
+        "तरंग की दिशा के लंबवत",
+        "तरंग के चलने की दिशा के समानांतर (आगे-पीछे)"
+      ],
+      "a": 3,
+      "e": "Longitudinal wave mein particle vibration aur wave propagation ki direction same (parallel) hoti hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s1_10",
+      "qe": "Which waves are used in night-vision thermal cameras and physiotherapy heat lamps?",
+      "qh": "नाइट-विज़न थर्मल कैमरों और फिजियोथेरेपी हीट लैंप में किन तरंगों का उपयोग होता है?",
+      "oe": [
+        "X-rays",
+        "Ultraviolet rays",
+        "Infrared rays",
+        "Gamma rays"
+      ],
+      "oh": [
+        "एक्स-रे",
+        "पराबैंगनी किरणें",
+        "अवरक्त किरणें (Infrared)",
+        "गामा किरणें"
+      ],
+      "a": 2,
+      "e": "Har garam shareer Infrared radiation emit karta hai jise thermal night-vision cameras detect karte hain.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    }
+  ]
+}

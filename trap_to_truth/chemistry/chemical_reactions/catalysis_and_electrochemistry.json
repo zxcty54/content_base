@@ -1,0 +1,275 @@
+{
+  "id": "ttt_chemistry_chemical_reactions_catalysis_and_electrochemistry",
+  "widget_type": "trap_to_truth",
+  "subject": "chemistry",
+  "chapter_no": 4,
+  "chapter_slug": "chemical_reactions",
+  "chapter_title_en": "Chemical Reactions, Redox & Electrochemistry",
+  "chapter_title_hi": "रासायनिक अभिक्रियाएँ, रेडॉक्स एवं विद्युत रसायन",
+  "subtopic_no": 3,
+  "slug": "catalysis_and_electrochemistry",
+  "title_en": "Catalysts, Industrial Processes & Dry Cell vs Lead-Acid Battery",
+  "title_hi": "उत्प्रेरक, प्रमुख औद्योगिक प्रक्रम तथा शुष्क सेल बनाम लेड-एसिड बैटरी",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "chemistry.chemical_kinetics.catalysis",
+  "trap_questions": [
+    {
+      "p_id": "ttt_chem_r3_01",
+      "qe": "Which catalyst is used industrially in the Hydrogenation of liquid vegetable oils into solid Vanaspati ghee?",
+      "qh": "वनस्पति तेलों के हाइड्रोजनीकरण द्वारा वनस्पति घी बनाने के उद्योग में किस उत्प्रेरक (Catalyst) का उपयोग होता है?",
+      "oe": [
+        "Nickel (Ni)",
+        "Copper",
+        "Vanadium pentoxide",
+        "Iron"
+      ],
+      "oh": [
+        "निकेल (Nickel)",
+        "ताँबा",
+        "वैनेडियम पेंटॉक्साइड",
+        "लोहा"
+      ],
+      "a": 0,
+      "e": "Unsaturated vegetable oils + H₂ gas in presence of Nickel catalyst (~200°C) → Saturated Vanaspati ghee.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "ttt_chem_r3_02",
+      "qe": "Which acid serves as the liquid electrolyte inside an automobile or home-inverter Lead-Acid storage battery?",
+      "qh": "कार और घरेलू इन्वर्टर की लेड-एसिड बैटरी के अंदर विद्युत-अपघट्य (Electrolyte) के रूप में किस अम्ल का उपयोग होता है?",
+      "oe": [
+        "Hydrochloric acid",
+        "Acetic acid",
+        "Nitric acid",
+        "Dilute Sulphuric acid (H₂SO₄)"
+      ],
+      "oh": [
+        "हाइड्रोक्लोरिक अम्ल",
+        "एसिटिक अम्ल",
+        "नाइट्रिक अम्ल",
+        "तनु सल्फ्यूरिक अम्ल (H₂SO₄)"
+      ],
+      "a": 3,
+      "e": "Lead storage battery mein Lead anode, PbO₂ cathode aur ~38% dilute H₂SO₄ electrolyte hota hai.",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Catalyst reaction ki SPEED badalta hai bina khud kharch hue — aur Lead-Acid Car Battery mein DILUTE SULPHURIC ACID (H₂SO₄) electrolyte hota hai!",
+    "why_students_fail": "Students industrial catalysts (Haber = Iron, Hydrogenation = Nickel, Contact = V₂O₅) aur Dry Cell vs Lead Storage Battery ke electrodes/electrolytes mix kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Catalysts (Berzelius coined term)",
+        "body": "Reaction rate badal kar khud unchanged rehta hai. Positive Catalyst: Speed badhata hai. Negative Catalyst (Inhibitor): Speed ghatata hai (e.g., Glycerol/Phosphoric acid H₂O₂ decomposition rokne ke liye). Bio-catalysts = ENZYMES (Proteins)!"
+      },
+      {
+        "heading": "Top Industrial Catalysts (SSC/BPSC Classic!)",
+        "body": "1) Haber Process (Ammonia NH₃): Finely divided IRON (Fe) catalyst + Molybdenum (Mo) promoter! 2) Hydrogenation of Vegetable Oils → Vanaspati Ghee: NICKEL (Ni) catalyst! 3) Contact Process (Sulphuric Acid H₂SO₄): Vanadium Pentoxide (V₂O₅) or Platinum! 4) Ostwald Process (Nitric Acid HNO₃): Platinum gauze!"
+      },
+      {
+        "heading": "Primary vs Secondary Cells (Batteries)",
+        "body": "Primary Cell (Non-rechargeable): Dry Cell / Leclanche Cell → Zinc container (Anode -), Graphite rod (Cathode +), Paste = NH₄Cl + ZnCl₂ (+ MnO₂ depolarizer). Secondary Cell (Rechargeable): Lead-Acid Car/Inverter Battery → Lead (Anode), Lead Dioxide PbO₂ (Cathode), Electrolyte = 38% Dilute H₂SO₄! Lithium-ion = Mobile/Laptop/EVs."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Process / Cell",
+        "Catalyst / Electrolyte",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Haber Process (NH₃)",
+          "Iron (Fe) + Molybdenum promoter",
+          "Mo promoter hai, main catalyst Fe hai!"
+        ],
+        [
+          "Vegetable Oil → Ghee",
+          "Nickel (Ni) + H₂ gas",
+          "Hydrogenation (Unsaturated → Saturated)"
+        ],
+        [
+          "Contact Process (H₂SO₄)",
+          "V₂O₅ (Vanadium pentoxide)",
+          "Ostwald (HNO₃) mein Platinum hota hai"
+        ],
+        [
+          "Car / Inverter Battery",
+          "Dilute H₂SO₄ + Lead plates",
+          "Secondary (Rechargeable) cell"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Catalyst reaction shuru nahi karta aur na hi final equilibrium product quantity badalta hai — woh sirf activation energy kam karke raasta aasaan banata hai!",
+      "Dry Cell poori tarah dry nahi hota — usmein moist paste of Ammonium Chloride (NH₄Cl) hota hai!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_chem_r3_03",
+      "qe": "In Haber's process for manufacturing Ammonia (N₂ + 3H₂ ⇌ 2NH₃), which metal acts as the main catalyst?",
+      "qh": "अमोनिया निर्माण की हैबर विधि (Haber's process) में मुख्य उत्प्रेरक के रूप में किस धातु का उपयोग होता है?",
+      "oe": [
+        "Silver",
+        "Finely divided Iron (with Molybdenum promoter)",
+        "Nickel",
+        "Zinc"
+      ],
+      "oh": [
+        "चाँदी",
+        "बारीक लोहा (मॉलिब्डेनम वर्धक के साथ)",
+        "निकेल",
+        "जस्ता"
+      ],
+      "a": 1,
+      "e": "Iron catalyst aur Molybdenum promoter (catalyst ki efficiency badhane wala) use hota hai.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "ttt_chem_r3_04",
+      "qe": "Which catalyst is used in the Contact Process for manufacturing Sulphuric Acid (H₂SO₄)?",
+      "qh": "सल्फ्यूरिक अम्ल (H₂SO₄) के उत्पादन की संपर्क विधि (Contact Process) में कौन-सा उत्प्रेरक प्रयोग किया जाता है?",
+      "oe": [
+        "Nickel",
+        "Manganese dioxide",
+        "Vanadium pentoxide (V₂O₅)",
+        "Iron"
+      ],
+      "oh": [
+        "निकेल",
+        "मैंगनीज डाइऑक्साइड",
+        "वैनेडियम पेंटॉक्साइड (V₂O₅)",
+        "लोहा"
+      ],
+      "a": 2,
+      "e": "SO₂ ko SO₃ mein oxidize karne ke liye V₂O₅ catalyst lagta hai.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "ttt_chem_r3_05",
+      "qe": "In a standard Dry Cell (torch battery), what acts as the Negative electrode (Anode) and Positive electrode (Cathode)?",
+      "qh": "टॉर्च के सामान्य शुष्क सेल (Dry Cell) में क्रमशः ऋणात्मक (Anode) और धनात्मक (Cathode) इलेक्ट्रोड क्या होते हैं?",
+      "oe": [
+        "Copper and Iron",
+        "Zinc outer casing (Anode) and Central Carbon/Graphite rod (Cathode)",
+        "Lead and PbO₂",
+        "Lithium and Cobalt"
+      ],
+      "oh": [
+        "ताँबा और लोहा",
+        "जस्ते का बाहरी पात्र (Anode) और बीच की कार्बन/ग्रेफाइट छड़ (Cathode)",
+        "सीसा और PbO₂",
+        "लिथियम और कोबाल्ट"
+      ],
+      "a": 1,
+      "e": "Zinc casing anode aur Carbon rod surrounded by MnO₂ cathode hoti hai; paste = NH₄Cl + ZnCl₂.",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "ttt_chem_r3_06",
+      "qe": "What does a Catalyst actually do to a chemical reaction?",
+      "qh": "कोई उत्प्रेरक (Catalyst) किसी रासायनिक अभिक्रिया में वास्तव में क्या करता है?",
+      "oe": [
+        "Alters the rate of reaction by lowering activation energy without being consumed itself",
+        "Changes reactants into different elements",
+        "Gets consumed permanently in the reaction",
+        "Increases the final yield above 100%"
+      ],
+      "oh": [
+        "स्वयं बिना खर्च हुए सक्रियण ऊर्जा कम करके अभिक्रिया की गति बदल देता है",
+        "तत्व बदल देता है",
+        "अभिक्रिया में स्वयं खर्च हो जाता है",
+        "अंतिम उपज 100% से बढ़ाता है"
+      ],
+      "a": 0,
+      "e": "Reaction ke end mein catalyst bilkul utni hi maatra mein wapas mil jaata hai.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "ttt_chem_r3_07",
+      "qe": "All living biochemical reactions inside our cells are speeded up by natural protein bio-catalysts called:",
+      "qh": "हमारे शरीर की कोशिकाओं में होने वाली सभी जैव-रासायनिक अभिक्रियाओं को तेज़ करने वाले प्राकृतिक प्रोटीन जैव-उत्प्रेरक क्या कहलाते हैं?",
+      "oe": [
+        "Minerals",
+        "Enzymes",
+        "Vitamins",
+        "Antibodies"
+      ],
+      "oh": [
+        "खनिज",
+        "एंजाइम (Enzymes)",
+        "विटामिन",
+        "एंटीबॉडी"
+      ],
+      "a": 1,
+      "e": "Enzymes jaise Amylase, Pepsin, Zymase biological catalysts hain.",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "ttt_chem_r3_08",
+      "qe": "Which of the following is a PRIMARY (non-rechargeable) cell vs a SECONDARY (rechargeable) cell respectively?",
+      "qh": "निम्नलिखित में से कौन-सा युग्म क्रमशः एक प्राथमिक (नॉन-रिचार्जेबल) और एक द्वितीयक (रिचार्जेबल) सेल दर्शाता है?",
+      "oe": [
+        "Lead-acid and Dry cell",
+        "Dry cell (Leclanche) and Lithium-ion / Lead-acid battery",
+        "Both are secondary",
+        "Solar cell and Fuel cell"
+      ],
+      "oh": [
+        "लेड-एसिड और शुष्क सेल",
+        "शुष्क सेल (प्राथमिक) और लिथियम-आयन / लेड-एसिड बैटरी (द्वितीयक)",
+        "दोनों द्वितीयक",
+        "सौर सेल और ईंधन सेल"
+      ],
+      "a": 1,
+      "e": "Dry cell aur Button cell ek baar use hote hain; Lead-acid aur Li-ion recharge ho sakte hain.",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    },
+    {
+      "p_id": "ttt_chem_r3_09",
+      "qe": "In Ostwald's process for manufacturing Nitric Acid (HNO₃) from Ammonia, which metal catalyst is used?",
+      "qh": "अमोनिया से नाइट्रिक अम्ल (HNO₃) बनाने की ओस्टवाल्ड विधि (Ostwald process) में कौन-सा धातु उत्प्रेरक प्रयुक्त होता है?",
+      "oe": [
+        "Platinum gauze",
+        "Mercury",
+        "Zinc",
+        "Lead"
+      ],
+      "oh": [
+        "प्लैटिनम जाली (Platinum gauze)",
+        "पारा",
+        "जस्ता",
+        "सीसा"
+      ],
+      "a": 0,
+      "e": "Haber = Fe; Contact = V₂O₅; Ostwald = Platinum; Hydrogenation = Nickel!",
+      "topic_tag": "chemistry.chemical_kinetics.catalysis"
+    },
+    {
+      "p_id": "ttt_chem_r3_10",
+      "qe": "Why is distilled water (not tap water) topped up in Lead-acid inverter batteries?",
+      "qh": "लेड-एसिड इन्वर्टर बैटरी में सादे नल के पानी की जगह आसुत जल (Distilled water) ही क्यों डाला जाता है?",
+      "oe": [
+        "Tap water contains dissolved mineral salts/chlorides that cause unwanted side reactions and corrode lead plates",
+        "Distilled water adds extra sulphuric acid",
+        "Tap water freezes at room temp",
+        "Tap water evaporates slower"
+      ],
+      "oh": [
+        "नल के पानी में घुले खनिज लवण व क्लोराइड बैटरी की प्लेटों को खराब और शॉर्ट कर सकते हैं",
+        "आसुत जल सल्फ्यूरिक अम्ल जोड़ता है",
+        "नल का पानी जमता है",
+        "नल का पानी धीरे उड़ता है"
+      ],
+      "a": 0,
+      "e": "Charging ke dauran sirf H₂O evaporate/electrolyze hota hai (acid andar hi rehta hai), isliye pure H₂O daalte hain.",
+      "topic_tag": "chem.electrochemistry.electrochemical_cells"
+    }
+  ]
+}

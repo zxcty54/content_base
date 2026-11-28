@@ -1,0 +1,275 @@
+{
+  "id": "ttt_biology_genetics_and_biotech_mendel_laws_dna_rna_and_chromosomes",
+  "widget_type": "trap_to_truth",
+  "subject": "biology",
+  "chapter_no": 9,
+  "chapter_slug": "genetics_and_biotech",
+  "chapter_title_en": "Genetics, Heredity & Biotechnology",
+  "chapter_title_hi": "आनुवंशिकी (Genetics) एवं जैव प्रौद्योगिकी",
+  "subtopic_no": 1,
+  "slug": "mendel_laws_dna_rna_and_chromosomes",
+  "title_en": "Mendel's Pea Experiments, DNA vs RNA & Central Dogma",
+  "title_hi": "मेंडल के मटर प्रयोग, DNA बनाम RNA एवं सेंट्रल डोग्मा",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "bio.genetics.mendelian_inheritance",
+  "trap_questions": [
+    {
+      "p_id": "ttt_bio_g1_01",
+      "qe": "In Mendel's classic Monohybrid cross between pure Tall (TT) and pure Dwarf (tt) pea plants, what are the Phenotypic and Genotypic ratios in the F₂ generation?",
+      "qh": "शुद्ध लंबे (TT) और शुद्ध बौने (tt) मटर के पौधों के बीच मेंडल के एकसंकर संकरण की F₂ पीढ़ी में दृश्यप्ररूप (Phenotypic) और जीनप्ररूप (Genotypic) अनुपात क्या होते हैं?",
+      "oe": [
+        "Both 3 : 1",
+        "Phenotypic 3 : 1 and Genotypic 1 : 2 : 1",
+        "Phenotypic 9 : 3 : 3 : 1",
+        "1 : 1 and 2 : 1"
+      ],
+      "oh": [
+        "दोनों 3 : 1",
+        "दृश्यप्ररूप 3 : 1 (लंबे:बौने) और जीनप्ररूप 1 : 2 : 1 (TT:Tt:tt)",
+        "9 : 3 : 3 : 1",
+        "1 : 1 और 2 : 1"
+      ],
+      "a": 1,
+      "e": "3 Tall : 1 Dwarf dikhta hai (Phenotype); andar genes 1 TT : 2 Tt : 1 tt hote hain (Genotype)!",
+      "topic_tag": "bio.genetics.mendelian_inheritance"
+    },
+    {
+      "p_id": "ttt_bio_g1_02",
+      "qe": "Which nitrogenous base is present in DNA (pairing with Adenine) but is replaced by URACIL in RNA?",
+      "qh": "DNA में एडेनिन से जुड़ने वाला कौन-सा नाइट्रोजनी क्षारक मौजूद होता है जिसके स्थान पर RNA में 'यूरेसिल' (Uracil) पाया जाता है?",
+      "oe": [
+        "Thymine (T)",
+        "Guanine",
+        "Cytosine",
+        "Phosphate"
+      ],
+      "oh": [
+        "थायमिन (Thymine — T)",
+        "ग्वानिन",
+        "साइटोसिन",
+        "फॉस्फेट"
+      ],
+      "a": 0,
+      "e": "DNA = A, T, G, C; RNA = A, U, G, C!",
+      "topic_tag": "bio.molecular_biology.nucleic_acids"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Gregor Mendel ('Father of Genetics') ne Garden Pea (Pisum sativum) par 7 pairs of traits chune — Monohybrid F2 Phenotypic ratio 3:1 (Genotypic 1:2:1) aur Dihybrid 9:3:3:1! DNA mein THYMINE hota hai, RNA mein URACIL!",
+    "why_students_fail": "Students DNA bases (A-T, G-C) vs RNA bases (A-U, G-C), Mendel's ratios (3:1 vs 1:2:1 vs 9:3:3:1), aur DNA double helix (Watson & Crick) vs Gene term (Johannsen) mix kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Gregor Mendel — Father of Genetics",
+        "body": "Plant: Garden Pea (Pisum sativum — 7 contrasting trait pairs!). Monohybrid Cross (1 trait, e.g. Tall TT × Dwarf tt): F1 = All Tall (Tt, Law of Dominance!); F2 Phenotype = 3 Tall : 1 Dwarf; F2 Genotype = 1 TT : 2 Tt : 1 tt! Dihybrid Cross (2 traits, e.g. Round-Yellow × Wrinkled-Green): F2 Phenotype = 9 : 3 : 3 : 1 (Law of Independent Assortment)!"
+      },
+      {
+        "heading": "DNA vs RNA (100% Exam Repeat!)",
+        "body": "DNA (Deoxyribonucleic Acid — Double-stranded Helix by Watson & Crick 1953, X-ray by Rosalind Franklin!): Sugar = Deoxyribose; Bases = Adenine (A) pairs with THYMINE (T), Guanine (G) pairs with Cytosine (C)! RNA (Ribonucleic Acid — usually Single-stranded!): Sugar = Ribose; Bases = A pairs with URACIL (U — NO Thymine!), G with C!"
+      },
+      {
+        "heading": "Central Dogma & Pioneers",
+        "body": "DNA → (Transcription) → mRNA → (Translation at Ribosome) → Protein! Term 'Genetics': Bateson; Term 'Gene': Johannsen; 'One Gene-One Enzyme' / Genetic Code Indian Nobel: Har Gobind Khorana (artificial gene synthesis)!"
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Feature / Pioneer",
+        "DNA / Mendel Detail",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Monohybrid F2 Ratio",
+          "Phenotype 3:1; Genotype 1:2:1",
+          "Dihybrid F2 = 9:3:3:1"
+        ],
+        [
+          "DNA vs RNA Sugar",
+          "Deoxyribose vs Ribose",
+          "DNA = Double strand; RNA = Single strand"
+        ],
+        [
+          "DNA vs RNA Base",
+          "Thymine (T) in DNA vs Uracil (U) in RNA",
+          "A-T (DNA) / A-U (RNA); G-C in both!"
+        ],
+        [
+          "Khorana vs Watson-Crick",
+          "Genetic code / Artificial gene vs DNA Helix",
+          "Term 'Gene' = Johannsen"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Virus mein DNA YA RNA koi ek hi genetic material hota hai (e.g., HIV aur Coronavirus RNA viruses hain — isliye tez mutate hote hain)!",
+      "DNA mein Adenine aur Thymine ke beech 2 Hydrogen bonds hote hain, jabki Guanine aur Cytosine ke beech 3 Hydrogen bonds!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_bio_g1_03",
+      "qe": "Who proposed the famous Double-Helix 3D model of DNA in 1953 (winning the 1962 Nobel Prize with Maurice Wilkins)?",
+      "qh": "1953 में DNA की प्रसिद्ध द्वि-कुंडलित (Double-Helix) संरचना का मॉडल किसने प्रस्तुत किया था?",
+      "oe": [
+        "Robert Hooke",
+        "Gregor Mendel",
+        "Charles Darwin",
+        "James Watson and Francis Crick"
+      ],
+      "oh": [
+        "रॉबर्ट हुक",
+        "ग्रेगर मेंडल",
+        "चार्ल्स डार्विन",
+        "जेम्स वाटसन और फ्रांसिस क्रिक (Watson & Crick)"
+      ],
+      "a": 3,
+      "e": "Rosalind Franklin ki X-ray diffraction photo ('Photo 51') ne Watson & Crick ko helix prove karne mein madad ki thi.",
+      "topic_tag": "bio.molecular_biology.nucleic_acids"
+    },
+    {
+      "p_id": "ttt_bio_g1_04",
+      "qe": "Which Indian-origin Nobel laureate cracked the Genetic Code and achieved the first laboratory synthesis of an artificial gene?",
+      "qh": "आनुवंशिक कूट (Genetic Code) को सुलझाने और प्रयोगशाला में कृत्रिम जीन संश्लेषण के लिए किस भारतीय मूल के वैज्ञानिक को नोबेल पुरस्कार मिला?",
+      "oe": [
+        "J.C. Bose",
+        "C.V. Raman",
+        "Venkatraman Ramakrishnan",
+        "Har Gobind Khorana (1968 Nobel)"
+      ],
+      "oh": [
+        "जे.सी. बोस",
+        "सी.वी. रमन",
+        "वेंकटरमन रामकृष्णन",
+        "हरगोबिंद खुराना (1968 नोबेल)"
+      ],
+      "a": 3,
+      "e": "Venki Ramakrishnan ko 2009 mein Ribosome structure ke liye Chemistry Nobel mila; Khorana ko 1968 mein Genetic code ke liye Medicine Nobel!",
+      "topic_tag": "bio.molecular_biology.gene_expression"
+    },
+    {
+      "p_id": "ttt_bio_g1_05",
+      "qe": "Why did Gregor Mendel choose the Garden Pea (Pisum sativum) for his landmark inheritance experiments?",
+      "qh": "ग्रेगर मेंडल ने अपने आनुवंशिकता प्रयोगों के लिए बगीचे की मटर (Pisum sativum) को ही क्यों चुना?",
+      "oe": [
+        "It grows in 10 years",
+        "Short life cycle, easy self/cross-pollination, large seeds, and clear contrasting pairs of traits (tall/dwarf, round/wrinkled)",
+        "It has only 1 chromosome",
+        "It needs no sunlight"
+      ],
+      "oh": [
+        "10 साल में उगती है",
+        "छोटा जीवन चक्र, आसान स्व व पर-परागण तथा स्पष्ट विपरीत लक्षण युग्म (लंबा/बौना, गोल/झुर्रीदार)",
+        "केवल 1 गुणसूत्र",
+        "धूप नहीं चाहिए"
+      ],
+      "a": 1,
+      "e": "Mendel ne 7 clear pairs of traits (Seed shape/colour, Pod shape/colour, Flower colour/position, Stem height) chune the.",
+      "topic_tag": "bio.genetics.mendelian_inheritance"
+    },
+    {
+      "p_id": "ttt_bio_g1_06",
+      "qe": "What does 'Transcription' vs 'Translation' mean in the Central Dogma of molecular biology?",
+      "qh": "आण्विक जीव विज्ञान के सेंट्रल डोग्मा में 'अनुलेखन' (Transcription) और 'अनुवादन' (Translation) का क्या अर्थ है?",
+      "oe": [
+        "Both happen inside lysosomes",
+        "Transcription copies DNA into mRNA (Nucleus); Translation decodes mRNA into Protein (Ribosomes)",
+        "Translation makes DNA from protein",
+        "Transcription makes lipids"
+      ],
+      "oh": [
+        "दोनों लाइसोसोम में",
+        "अनुलेखन = DNA से mRNA बनना; अनुवादन = राइबोसोम पर mRNA से प्रोटीन बनना",
+        "प्रोटीन से DNA",
+        "लिपिड बनना"
+      ],
+      "a": 1,
+      "e": "DNA → (Transcription) → RNA → (Translation) → Protein!",
+      "topic_tag": "bio.molecular_biology.protein_synthesis"
+    },
+    {
+      "p_id": "ttt_bio_g1_07",
+      "qe": "Who coined the short word 'Gene' in 1909 for Mendel's hereditary 'factors', and who coined the term 'Genetics'?",
+      "qh": "मेंडल के आनुवंशिक 'कारकों' के लिए 'जीन' (Gene) शब्द किसने दिया और 'जेनेटिक्स' (Genetics) शब्द किसने गढ़ा?",
+      "oe": [
+        "Mendel and Darwin",
+        "Watson and Crick",
+        "Wilhelm Johannsen ('Gene') and William Bateson ('Genetics')",
+        "Morgan and Khorana"
+      ],
+      "oh": [
+        "मेंडल और डार्विन",
+        "वाटसन और क्रिक",
+        "विल्हेम जोहानसन ('Gene') और विलियम बेटसन ('Genetics')",
+        "मॉर्गन और खुराना"
+      ],
+      "a": 2,
+      "e": "Mendel ne 'Factor' kaha tha; Johannsen ne 'Gene' aur Bateson ne 'Genetics' naam diya.",
+      "topic_tag": "bio.genetics.mendelian_inheritance"
+    },
+    {
+      "p_id": "ttt_bio_g1_08",
+      "qe": "In Mendel's Dihybrid cross (Round-Yellow RRYY × Wrinkled-Green rryy), what phenotypic ratio appears in F₂?",
+      "qh": "मेंडल के द्विसंकर संकरण (गोल-पीले × झुर्रीदार-हरे बीज) की F₂ पीढ़ी में कौन-सा दृश्यप्ररूप अनुपात प्राप्त होता है?",
+      "oe": [
+        "2 : 1 : 1",
+        "1 : 2 : 1",
+        "3 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "oh": [
+        "2 : 1 : 1",
+        "1 : 2 : 1",
+        "3 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "a": 3,
+      "e": "9 Round-Yellow : 3 Round-Green : 3 Wrinkled-Yellow : 1 Wrinkled-Green — proves traits inherit independently!",
+      "topic_tag": "bio.genetics.mendelian_inheritance"
+    },
+    {
+      "p_id": "ttt_bio_g1_09",
+      "qe": "Which two types of RNA carry the genetic message from the nucleus and fetch specific Amino Acids to the ribosome respectively?",
+      "qh": "केंद्रक से आनुवंशिक संदेश ले जाने वाला और राइबोसोम तक अमीनो अम्ल लाने वाला RNA क्रमशः कौन-से हैं?",
+      "oe": [
+        "mRNA (Messenger RNA) and tRNA (Transfer RNA)",
+        "Only rRNA",
+        "tRNA and rRNA",
+        "rRNA and DNA"
+      ],
+      "oh": [
+        "mRNA (संदेशवाहक) और tRNA (स्थानांतरण RNA)",
+        "केवल rRNA",
+        "tRNA और rRNA",
+        "rRNA और DNA"
+      ],
+      "a": 0,
+      "e": "mRNA = Message, tRNA = Transfers amino acids, rRNA = builds Ribosome!",
+      "topic_tag": "bio.molecular_biology.protein_synthesis"
+    },
+    {
+      "p_id": "ttt_bio_g1_10",
+      "qe": "What are the repeating monomer building blocks ('Nucleotides') of DNA made of?",
+      "qh": "DNA की दोहराई जाने वाली मूल इकाई 'न्यूक्लियोटाइड' (Nucleotide) किन तीन घटकों से मिलकर बनी होती है?",
+      "oe": [
+        "Amino acid, Fat, Iron",
+        "Protein, Lipid, Calcium",
+        "Glucose, Starch, Nitrogen",
+        "Pentose Sugar (Deoxyribose), Phosphate group, and a Nitrogenous Base"
+      ],
+      "oh": [
+        "अमीनो अम्ल, वसा",
+        "प्रोटीन, लिपिड",
+        "ग्लूकोज, स्टार्च",
+        "पेंटोज शर्करा (डीऑक्सीराइबोज), फॉस्फेट समूह और एक नाइट्रोजनी क्षारक"
+      ],
+      "a": 3,
+      "e": "Sugar + Base = Nucleoside; Sugar + Base + Phosphate = Nucleotide!",
+      "topic_tag": "bio.molecular_biology.nucleic_acids"
+    }
+  ]
+}

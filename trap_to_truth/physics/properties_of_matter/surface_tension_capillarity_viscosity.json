@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_properties_of_matter_surface_tension_capillarity_viscosity",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 4,
+  "chapter_slug": "properties_of_matter",
+  "chapter_title_en": "Properties of Matter & Fluid Mechanics",
+  "chapter_title_hi": "द्रव्य के गुण एवं तरल यांत्रिकी",
+  "subtopic_no": 3,
+  "slug": "surface_tension_capillarity_viscosity",
+  "title_en": "Surface Tension, Capillarity, Viscosity & Bernoulli",
+  "title_hi": "पृष्ठ तनाव, केशिकत्व, श्यानता एवं बर्नौली का सिद्धांत",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_p3_01",
+      "qe": "Why are falling raindrops naturally spherical in shape?",
+      "qh": "वर्षा की गिरती हुई बूँदें स्वाभाविक रूप से गोलाकार (Spherical) क्यों होती हैं?",
+      "oe": [
+        "Capillary action",
+        "Viscosity of air",
+        "Atmospheric pressure",
+        "Surface tension"
+      ],
+      "oh": [
+        "केशिकत्व",
+        "हवा की श्यानता",
+        "वायुमंडलीय दाब",
+        "पृष्ठ तनाव (Surface tension)"
+      ],
+      "a": 3,
+      "e": "Surface tension ke kaaran liquid minimum surface area lena chahta hai, aur diye gaye volume ke liye sphere ka area sabse kam hota hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_02",
+      "qe": "Why are roofs made of tin sheets often blown UPWARD and away during a severe storm?",
+      "qh": "तेज़ आँधी-तूफान में टिन की छतें अक्सर ऊपर उठकर क्यों उड़ जाती हैं?",
+      "oe": [
+        "High pressure builds up on top of the roof",
+        "Surface tension breaks",
+        "Gravity weakens in wind",
+        "Fast wind above creates LOW pressure while higher pressure below pushes the roof up (Bernoulli's principle)"
+      ],
+      "oh": [
+        "छत के ऊपर अधिक दाब बन जाता है",
+        "पृष्ठ तनाव टूटता है",
+        "हवा में गुरुत्व घटता है",
+        "छत के ऊपर तेज़ हवा से कम दाब बनता है और नीचे की अधिक दाब वाली हवा छत को ऊपर उछाल देती है (बर्नौली सिद्धांत)"
+      ],
+      "a": 3,
+      "e": "Bernoulli principle: jahan wind speed zyada (roof ke upar), wahan pressure kam — isliye neeche ka normal air pressure roof ko upar uda deta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Baarish ki boondein GOL (Spherical) SURFACE TENSION ke kaaran hoti hain, par lamp ki batti mein tel chadhna CAPILLARITY (केशिकत्व) ke kaaran!",
+    "why_students_fail": "Students Surface Tension (drop shape, hot soup tasty, oil on water) aur Capillarity (blotting paper, lamp wick, plant xylem) ke examples mix kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Surface Tension (Cohesive Force)",
+        "body": "Liquid apna surface area MINIMUM karne ki koshish karta hai (Sphere ka area sabse kam hota hai!). Examples: Spherical raindrops, Floating needle on water, Shaving brush bristles sticking when wet, Hot soup tasty lagna (garm karne par surface tension ghatta hai!), Machharon ke larvae maarne ke liye paani par kerosene chhidakna (surface tension kam hokar larvae doob jaate hain)."
+      },
+      {
+        "heading": "Capillarity (Adhesive > Cohesive)",
+        "body": "Patli tubes (capillaries) mein liquid ka upar chadhna ya neeche utarna. Examples: Diye/lantern ki batti mein tel chadhna, Blotting paper se ink sokhna, Towel se sharir sukhaana, Farmers dwara barish ke baad khet ki jutai karna (capillaries tod kar moisture bachane ke liye!)."
+      },
+      {
+        "heading": "Viscosity (Fluid Friction)",
+        "body": "Liquids ki layers ke beech lagne wala friction (Honey > Water > Petrol). Temperature badhane par LIQUIDS ki viscosity GHATTI hai (garm tel patla ho jaata hai), par GASES ki viscosity BADHTI hai!"
+      },
+      {
+        "heading": "Bernoulli's Principle",
+        "body": "Jahan fluid ki SPEED badhti hai, wahan PRESSURE GHAT JAATA hai! Examples: Tez aandhi mein tin ki chhat ud jaana, Tez train ke paas khade vyakti ka track ki taraf khinchna, Aeroplane wing lift, Atomizer/Perfume spray."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Phenomenon",
+        "Core Rule",
+        "Classic Exam Example"
+      ],
+      "rows": [
+        [
+          "Surface Tension",
+          "Minimum surface area; drops on heating/detergent",
+          "Spherical raindrops, Hot soup, Kerosene on stagnant water"
+        ],
+        [
+          "Capillarity",
+          "Rise in narrow pores/tubes",
+          "Lamp wick, Blotting paper, Soil ploughing"
+        ],
+        [
+          "Viscosity",
+          "Liquid temp ↑ → Viscosity ↓ (Gas ↑)",
+          "Honey is more viscous than water"
+        ],
+        [
+          "Bernoulli's Theorem",
+          "Speed ↑ → Pressure ↓",
+          "Tin roof blowing off in storm, Train pull"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Detergent ya garm paani milane se paani ka Surface Tension GHATTA hai — isliye kapde zyada saaf dhulte hain!",
+      "Pani glass ko bhigota hai (Adhesive > Cohesive), par Mercury glass ko nahi bhigota (Cohesive > Adhesive)."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_p3_03",
+      "qe": "Oil rises up the cotton wick of an earthen lamp (diya) due to:",
+      "qh": "मिट्टी के दीये की रूई की बत्ती में तेल किस क्रिया के कारण ऊपर चढ़ता है?",
+      "oe": [
+        "Capillary action (Capillarity)",
+        "Gravity",
+        "Viscosity",
+        "Buoyancy"
+      ],
+      "oh": [
+        "केशिकत्व (Capillary action)",
+        "गुरुत्वाकर्षण",
+        "श्यानता",
+        "उत्प्लावन"
+      ],
+      "a": 0,
+      "e": "Cotton fibres ke beech bani sukshma naliyon (capillaries) se tel upar chadhta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_04",
+      "qe": "Why is kerosene oil sprayed over stagnant water pools to control mosquito breeding?",
+      "qh": "मच्छरों के प्रजनन को रोकने के लिए रुके हुए पानी पर मिट्टी का तेल (Kerosene) क्यों छिड़का जाता है?",
+      "oe": [
+        "Mosquitoes dislike blue colour",
+        "Kerosene lowers the surface tension of water so mosquito larvae sink and drown",
+        "Kerosene freezes the water",
+        "Kerosene increases surface tension"
+      ],
+      "oh": [
+        "मच्छर नीला रंग नापसंद करते हैं",
+        "यह पानी का पृष्ठ तनाव कम कर देता है जिससे मच्छर के लार्वा डूबकर मर जाते हैं",
+        "केरोसिन पानी जमा देता है",
+        "यह पृष्ठ तनाव बढ़ाता है"
+      ],
+      "a": 1,
+      "e": "Surface tension ghatne se larvae surface par tair nahi paate aur saans na le paane se mar jaate hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_05",
+      "qe": "Adding detergent to water helps clean greasy clothes better mainly because detergent:",
+      "qh": "पानी में डिटर्जेंट मिलाने से चिकनाई वाले कपड़े बेहतर साफ क्यों होते हैं?",
+      "oe": [
+        "Increases water viscosity",
+        "Makes water freeze faster",
+        "Increases water density",
+        "Reduces the surface tension of water so it penetrates fabric pores easily"
+      ],
+      "oh": [
+        "श्यानता बढ़ाता है",
+        "पानी को जल्दी जमाता है",
+        "पानी का घनत्व बढ़ाता है",
+        "यह पानी का पृष्ठ तनाव कम करता है जिससे पानी रेशों के अंदर आसानी से पहुँचता है"
+      ],
+      "a": 3,
+      "e": "Surface tension kam hone se paani kapde ke fine pores mein ghus kar gandagi bahar nikalta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_06",
+      "qe": "What happens to the viscosity of a liquid (like cooking oil or honey) when its temperature is increased?",
+      "qh": "तापमान बढ़ाने पर किसी द्रव (जैसे तेल या शहद) की श्यानता (Viscosity) पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Decreases",
+        "Becomes infinite",
+        "Increases",
+        "Remains constant"
+      ],
+      "oh": [
+        "घटती है (Decreases)",
+        "अनंत हो जाती है",
+        "बढ़ती है",
+        "स्थिर रहती है"
+      ],
+      "a": 0,
+      "e": "Liquids ko garm karne par intermolecular forces kamzor hote hain aur viscosity ghatti hai (ulta Gases mein badhti hai!).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_07",
+      "qe": "Why does hot soup taste much better than cold soup?",
+      "qh": "ठंडे सूप की तुलना में गर्म सूप अधिक स्वादिष्ट क्यों लगता है?",
+      "oe": [
+        "Hot soup has higher viscosity",
+        "Hot soup has LOWER surface tension, so it spreads more uniformly over the taste buds",
+        "Cold soup has no salt",
+        "Hot soup increases atmospheric pressure"
+      ],
+      "oh": [
+        "गर्म सूप की श्यानता अधिक होती है",
+        "गर्म सूप का पृष्ठ तनाव कम होता है जिससे वह जीभ की स्वाद कलिकाओं पर अच्छी तरह फैलता है",
+        "ठंडे सूप में नमक नहीं होता",
+        "गर्म सूप वायुदाब बढ़ाता है"
+      ],
+      "a": 1,
+      "e": "Kam surface tension hone se soup poori jeebh par fail jaata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_08",
+      "qe": "Why do farmers plough their fields immediately after rain to conserve soil moisture?",
+      "qh": "किसान बारिश के बाद मिट्टी की नमी बचाने के लिए खेत की जुताई क्यों करते हैं?",
+      "oe": [
+        "To freeze soil water",
+        "To increase surface tension",
+        "To break soil capillaries so underground water cannot rise and evaporate",
+        "To increase capillary tubes"
+      ],
+      "oh": [
+        "मिट्टी का पानी जमाने हेतु",
+        "पृष्ठ तनाव बढ़ाने हेतु",
+        "मिट्टी की केशिका नलियाँ तोड़ने हेतु ताकि नीचे का पानी ऊपर आकर भाप न बने",
+        "केशिका नलियाँ बढ़ाने हेतु"
+      ],
+      "a": 2,
+      "e": "Jutai karne se mitti ke pores toot jaate hain aur capillarity se paani upar aakar ud nahi paata.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_09",
+      "qe": "Why does water wet a clean glass plate, whereas mercury does NOT wet glass?",
+      "qh": "पानी साफ कांच को भिगो देता है जबकि पारा (Mercury) कांच को नहीं भिगोता, क्यों?",
+      "oe": [
+        "In water, adhesive force with glass is stronger than cohesive force; in mercury, cohesive force is stronger",
+        "Water is colder",
+        "Mercury is a solid",
+        "Glass dissolves in water"
+      ],
+      "oh": [
+        "पानी में आसंजक (Adhesive) बल अधिक है; पारे में ससंजक (Cohesive) बल अधिक है",
+        "पानी ठंडा होता है",
+        "पारा ठोस है",
+        "कांच पानी में घुलता है"
+      ],
+      "a": 0,
+      "e": "Cohesive = same molecules ke beech; Adhesive = alag materials (liquid-glass) ke beech attraction.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p3_10",
+      "qe": "Why are passengers advised to stand behind the yellow line on a railway platform when a fast express train passes?",
+      "qh": "तेज़ रफ्तार ट्रेन गुजरते समय यात्रियों को प्लेटफॉर्म की पीली रेखा के पीछे रहने की सलाह क्यों दी जाती है?",
+      "oe": [
+        "Fast air between train and person drops pressure, pushing the person toward the train (Bernoulli's principle)",
+        "Train noise breaks eardrums",
+        "Capillary suction",
+        "Magnetic attraction of rails"
+      ],
+      "oh": [
+        "ट्रेन और व्यक्ति के बीच तेज़ हवा से दाब कम हो जाता है, जिससे बाहर की हवा व्यक्ति को ट्रेन की ओर धकेलती है",
+        "शोर से कान फट सकते हैं",
+        "केशिकीय खिंचाव",
+        "पटरियों का चुंबकीय आकर्षण"
+      ],
+      "a": 0,
+      "e": "Bernoulli's principle ke kaaran fast moving air low-pressure zone banati hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ]
+}
