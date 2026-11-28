@@ -105,12 +105,36 @@ def write_widget(widget: str, records: list[dict]):
     (root / "subjects.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def validate_cross_widget_uniqueness(ttt_records: list[dict], cb_records: list[dict]):
+    def normalize(text: str) -> str:
+        return " ".join(text.casefold().split())
+
+    def questions(records: list[dict]):
+        for record in records:
+            yield from (record["trap_questions"] + record["rapid_mcqs"]
+                        if record["widget_type"] == "trap_to_truth"
+                        else record["drill_mcqs"])
+
+    ttt = list(questions(ttt_records))
+    cb = list(questions(cb_records))
+    english_ttt = {normalize(q["qe"]) for q in ttt}
+    hindi_ttt = {normalize(q["qh"]) for q in ttt}
+    duplicate_en = english_ttt & {normalize(q["qe"]) for q in cb}
+    duplicate_hi = hindi_ttt & {normalize(q["qh"]) for q in cb}
+    assert not duplicate_en, ("TTT/CB duplicate English stems", sorted(duplicate_en)[:10])
+    assert not duplicate_hi, ("TTT/CB duplicate Hindi stems", sorted(duplicate_hi)[:10])
+
+
 def main():
-    for widget in ("ttt", "cb"):
-        records = load_builders(widget)
-        count = validate(widget, records)
-        write_widget(widget, records)
-        print(f"{widget}: emitted {len(records)} subtopics / {count} unique MCQs")
+    ttt_records = load_builders("ttt")
+    cb_records = load_builders("cb")
+    ttt_count = validate("ttt", ttt_records)
+    cb_count = validate("cb", cb_records)
+    validate_cross_widget_uniqueness(ttt_records, cb_records)
+    write_widget("ttt", ttt_records)
+    write_widget("cb", cb_records)
+    print(f"ttt: emitted {len(ttt_records)} subtopics / {ttt_count} unique MCQs")
+    print(f"cb: emitted {len(cb_records)} subtopics / {cb_count} unique MCQs")
 
 if __name__ == "__main__":
     main()

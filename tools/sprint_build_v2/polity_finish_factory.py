@@ -11,13 +11,22 @@ def _records(chapter_no, widget):
         for i,(concept,concept_hi,answer,answer_hi) in enumerate(facts):
             # Rotate distractors within the same conceptual unit, so each option is factual
             # somewhere in the lesson but only one answers this precise stem.
-            distractor_ids=[(i+2)%10,(i+5)%10,(i+7)%10]
+            if widget=='ttt':
+                distractor_ids=[(i+2)%10,(i+5)%10,(i+7)%10]
+                qe=f"For {u['title']}, which statement correctly describes {concept}?"
+                qh=f"{u['title_hi']} के संदर्भ में {concept_hi} का सही वर्णन कौन-सा कथन करता है?"
+                explanation=f"{answer} This is the key rule to distinguish {concept} from the other institutions and procedures in this chapter."
+            else:
+                target=(i+1)%10
+                target_concept,target_hi,target_answer,target_answer_hi=facts[target]
+                distractor_ids=[i,(i+3)%10,(i+6)%10]
+                qe=f"In {u['title']}, which rule belongs to {target_concept} rather than {concept}?"
+                qh=f"{u['title_hi']} में {concept_hi} और {target_hi} का अंतर करते हुए, कौन-सा नियम {target_hi} से जुड़ता है?"
+                explanation=f"{target_answer} This belongs to {target_concept}; the contrasting rule for {concept} is: {answer}"
+                answer,answer_hi=target_answer,target_answer_hi
             oe=[answer]+[facts[j][2] for j in distractor_ids]
             oh=[answer_hi]+[facts[j][3] for j in distractor_ids]
-            qe=f"For {u['title']}, which statement correctly describes {concept}?"
-            qh=f"{u['title_hi']} के संदर्भ में {concept_hi} का सही वर्णन कौन-सा कथन करता है?"
-            qs.append(mcq(f"{widget}_pol_{chapter_no}_{u['slug']}_{i+1:02d}",qe,qh,oe,oh,0,
-                          f"{answer} This is the key rule to distinguish {concept} from the other institutions and procedures in this chapter.",tag))
+            qs.append(mcq(f"{widget}_pol_{chapter_no}_{u['slug']}_{i+1:02d}",qe,qh,oe,oh,0,explanation,tag))
         if widget=='ttt':
             points=[]
             for i in range(0,10,2):

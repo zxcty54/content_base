@@ -10,11 +10,20 @@ def _records(chapter,chapter_no,widget):
  for n,u in enumerate(chapter['units'],1):
   qs=[];facts=u['facts'];tag=u['tag']
   for i,(concept,concept_hi,answer,answer_hi) in enumerate(facts):
-   distractors=[(i+2)%10,(i+5)%10,(i+7)%10]
-   qe=f"In {u['title']}, which statement correctly describes {concept}?"
-   qh=f"{u['title_hi']} में {concept_hi} का सही वर्णन कौन-सा है?"
-   qs.append(mcq(f"{widget}_geo_{chapter_no}_{u['slug']}_{i+1:02d}",qe,qh,[answer]+[facts[j][2] for j in distractors],[answer_hi]+[facts[j][3] for j in distractors],0,
-     f"{answer} Keep this definition connected to the other processes and locations in this lesson.",tag))
+   if widget=='ttt':
+    distractors=[(i+2)%10,(i+5)%10,(i+7)%10]
+    qe=f"In {u['title']}, which statement correctly describes {concept}?"
+    qh=f"{u['title_hi']} में {concept_hi} का सही वर्णन कौन-सा है?"
+    explanation=f"{answer} Keep this definition connected to the other processes and locations in this lesson."
+   else:
+    target=(i+1)%10
+    target_concept,target_hi,target_answer,target_answer_hi=facts[target]
+    distractors=[i,(i+3)%10,(i+6)%10]
+    qe=f"In {u['title']}, which statement belongs to {target_concept} rather than {concept}?"
+    qh=f"{u['title_hi']} में {concept_hi} और {target_hi} का अंतर करते हुए, कौन-सा कथन {target_hi} से जुड़ता है?"
+    explanation=f"{target_answer} The contrast is with {concept}, whose defining fact is: {answer}"
+    answer,answer_hi=target_answer,target_answer_hi
+   qs.append(mcq(f"{widget}_geo_{chapter_no}_{u['slug']}_{i+1:02d}",qe,qh,[answer]+[facts[j][2] for j in distractors],[answer_hi]+[facts[j][3] for j in distractors],0,explanation,tag))
   if widget=='ttt':
    points=[]
    for i in range(0,10,2):

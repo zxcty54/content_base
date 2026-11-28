@@ -630,7 +630,7 @@ def build_chemistry_cb_1():
                 "मेंडेलीफ द्वारा छोड़े गए रिक्त स्थानों एका-बोरॉन, एका-एल्युमिनियम और एका-सिलिकॉन से क्रमशः किन तीन तत्वों की सही भविष्यवाणी हुई?",
                 ["Sodium, Magnesium, Iron", "Scandium, Gallium, and Germanium", "Helium, Neon, Argon", "Gold, Silver, Mercury"],
                 ["सोडियम, मैग्नीशियम, लोहा", "स्कैंडियम, गैलियम और जर्मेनियम (Sc, Ga, Ge)", "हीलियम, नियॉन, आर्गन", "सोना, चाँदी, पारा"],
-                1, "Eka-Boron = Scandium; Eka-Aluminium = Gallium; Eka-Silicon = Germanium!",
+                1, "Mendeleev's blank positions later matched Scandium, Gallium and Germanium, supporting his periodic predictions.",
                 "chemistry.periodic_table.element_classification"),
             mcq("cb_chem_p1_03",
                 "In the Modern Periodic Table, what do all elements in the SAME vertical Group share vs the SAME horizontal Period?",
