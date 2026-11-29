@@ -1,0 +1,258 @@
+{
+  "id": "cb_biology_respiration_and_circulation_blood_groups_heart_chambers_ecg_bp",
+  "widget_type": "confusion_buster",
+  "subject": "biology",
+  "chapter_no": 5,
+  "chapter_slug": "respiration_and_circulation",
+  "chapter_title_en": "Respiration & Circulatory System",
+  "chapter_title_hi": "श्वसन एवं परिसंचरण तंत्र",
+  "subtopic_no": 4,
+  "slug": "blood_groups_heart_chambers_ecg_bp",
+  "title_en": "ABO/Rh Blood Groups, Heart Circulation, Arteries vs Veins & BP",
+  "title_hi": "ABO/Rh रक्त समूह, हृदय परिसंचरण, धमनी बनाम शिरा तथा रक्तचाप (BP)",
+  "pair_a_en": "Arteries (Oxygenated Blood)",
+  "pair_a_hi": "धमनियाँ (ऑक्सीजनयुक्त रक्त)",
+  "pair_b_en": "Veins (Deoxygenated Blood)",
+  "pair_b_hi": "शिराएँ (ऑक्सीजन-रहित रक्त)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "bio.human_physiology.circulatory_system",
+  "quick_anchor": "Arteries = Heart se bahar (Thick walls, Oxygenated — Pulmonary EXCEPTION!). Veins = Heart ki taraf (Thin walls, Deoxygenated). Universal Donor = O(-ve); Universal Recipient = AB(+ve)!",
+  "comparison_rows": [
+    {
+      "criteria": "Blood Flow Direction",
+      "a": "Arteries: Heart se bahar (Away from heart)",
+      "b": "Veins: Heart ki taraf (Towards heart)"
+    },
+    {
+      "criteria": "Wall Thickness",
+      "a": "Arteries: THICK, elastic walls (high pressure)",
+      "b": "Veins: THIN walls + Valves (backflow rokne ke liye)"
+    },
+    {
+      "criteria": "Oxygen Content",
+      "a": "Arteries: Oxygenated (Pulmonary Artery EXCEPTION — Deoxygenated!)",
+      "b": "Veins: Deoxygenated (Pulmonary Vein EXCEPTION — Oxygenated!)"
+    },
+    {
+      "criteria": "Universal Donor vs Recipient",
+      "a": "Universal Donor: O Negative (O-ve)",
+      "b": "Universal Recipient: AB Positive (AB+ve)"
+    },
+    {
+      "criteria": "BP Reading",
+      "a": "Systolic: 120 mmHg (Heart contracts)",
+      "b": "Diastolic: 80 mmHg (Heart relaxes)"
+    }
+  ],
+  "exception_alerts": [
+    "Pulmonary Artery (Heart se Lungs tak) DEOXYGENATED blood le jaati hai aur Pulmonary Vein (Lungs se Heart tak) OXYGENATED blood laati hai — naam ulta lagta hai par yehi sahi hai!",
+    "Normal BP = 120/80 mmHg (Systolic/Diastolic); ECG Heart ki electrical activity record karta hai!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_bio_19_01",
+      "qe": "What is the difference between Arteries and Veins?",
+      "qh": "धमनियों (Arteries) और शिराओं (Veins) में क्या अंतर है?",
+      "oe": [
+        "Both carry same blood",
+        "Arteries: Heart se bahar (Thick walls, Oxygenated); Veins: Heart ki taraf (Thin walls, Deoxygenated)",
+        "Veins carry oxygenated blood",
+        "Arteries carry deoxygenated blood"
+      ],
+      "oh": [
+        "दोनों समान रक्त ले जाती हैं",
+        "धमनियाँ: हृदय से बाहर (मोटी दीवार, ऑक्सीजनयुक्त); शिराएँ: हृदय की ओर (पतली दीवार, ऑक्सीजन-रहित)",
+        "शिराएँ ऑक्सीजनयुक्त ले जाती हैं",
+        "धमनियाँ ऑक्सीजन-रहित ले जाती हैं"
+      ],
+      "a": 1,
+      "e": "Arteries = away from heart; Veins = towards heart.",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_02",
+      "qe": "Which blood group is called the Universal Donor?",
+      "qh": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "oe": [
+        "O Negative (O-ve)",
+        "A Positive",
+        "AB Positive",
+        "B Negative"
+      ],
+      "oh": [
+        "O निगेटिव (O-ve)",
+        "A पॉजिटिव",
+        "AB पॉजिटिव",
+        "B निगेटिव"
+      ],
+      "a": 0,
+      "e": "O-ve = Universal Donor (no A/B antigens).",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_03",
+      "qe": "Which blood group is called the Universal Recipient?",
+      "qh": "किस रक्त समूह को 'सार्वभौमिक प्राप्तकर्ता' (Universal Recipient) कहा जाता है?",
+      "oe": [
+        "A Negative",
+        "AB Positive (AB+ve)",
+        "O Positive",
+        "O Negative"
+      ],
+      "oh": [
+        "A निगेटिव",
+        "AB पॉजिटिव (AB+ve)",
+        "O पॉजिटिव",
+        "O निगेटिव"
+      ],
+      "a": 1,
+      "e": "AB+ve = Universal Recipient (all antigens).",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_04",
+      "qe": "What is Normal Blood Pressure (BP) in humans?",
+      "qh": "मनुष्यों में सामान्य रक्तचाप (BP) कितना होता है?",
+      "oe": [
+        "160/100 mmHg",
+        "100/60 mmHg",
+        "140/90 mmHg",
+        "120/80 mmHg"
+      ],
+      "oh": [
+        "160/100 mmHg",
+        "100/60 mmHg",
+        "140/90 mmHg",
+        "120/80 mmHg"
+      ],
+      "a": 3,
+      "e": "Normal BP = 120/80 mmHg (Systolic/Diastolic).",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_05",
+      "qe": "How many chambers does the Human Heart have?",
+      "qh": "मानव हृदय में कितने कोष्ठ (Chambers) होते हैं?",
+      "oe": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "oh": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "a": 0,
+      "e": "Human heart = 4 chambers (2 Atria + 2 Ventricles).",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_06",
+      "qe": "Which artery carries Deoxygenated blood (Exception)?",
+      "qh": "कौन-सी धमनी अपवाद स्वरूप ऑक्सीजन-रहित रक्त ले जाती है?",
+      "oe": [
+        "Aorta",
+        "Pulmonary Artery (Heart → Lungs)",
+        "Carotid artery",
+        "Renal artery"
+      ],
+      "oh": [
+        "महाधमनी",
+        "फुफ्फुसीय धमनी (Pulmonary Artery — हृदय से फेफड़ों तक)",
+        "कैरोटिड धमनी",
+        "वृक्क धमनी"
+      ],
+      "a": 1,
+      "e": "Pulmonary Artery = Deoxygenated (Heart se Lungs).",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_07",
+      "qe": "Which vein carries Oxygenated blood (Exception)?",
+      "qh": "कौन-सी शिरा अपवाद स्वरूप ऑक्सीजनयुक्त रक्त ले जाती है?",
+      "oe": [
+        "Pulmonary Vein (Lungs → Heart)",
+        "Jugular vein",
+        "Vena cava",
+        "Hepatic vein"
+      ],
+      "oh": [
+        "फुफ्फुसीय शिरा (Pulmonary Vein — फेफड़ों से हृदय तक)",
+        "जुगुलर शिरा",
+        "महाशिरा",
+        "यकृत शिरा"
+      ],
+      "a": 0,
+      "e": "Pulmonary Vein = Oxygenated (Lungs se Heart).",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_08",
+      "qe": "What does ECG record?",
+      "qh": "ECG (इलेक्ट्रोकार्डियोग्राम) क्या रिकॉर्ड करता है?",
+      "oe": [
+        "Brain waves",
+        "Heart's electrical activity",
+        "Lung capacity",
+        "Blood pressure"
+      ],
+      "oh": [
+        "मस्तिष्क तरंगें",
+        "हृदय की विद्युत गतिविधि",
+        "फेफड़ों की क्षमता",
+        "रक्तचाप"
+      ],
+      "a": 1,
+      "e": "ECG = Heart electrical activity.",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_09",
+      "qe": "What is the function of Valves in Veins?",
+      "qh": "शिराओं में कपाटों (Valves) का कार्य क्या है?",
+      "oe": [
+        "Pump blood",
+        "Produce RBCs",
+        "Prevent backflow of blood",
+        "Filter blood"
+      ],
+      "oh": [
+        "रक्त पंप करना",
+        "RBC बनाना",
+        "रक्त के पीछे बहने को रोकना",
+        "रक्त छानना"
+      ],
+      "a": 2,
+      "e": "Vein valves backflow rokte hain.",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "cb_bio_19_10",
+      "qe": "Which blood group is the Rarest?",
+      "qh": "कौन-सा रक्त समूह सबसे दुर्लभ होता है?",
+      "oe": [
+        "O Positive",
+        "A Positive",
+        "AB Negative (AB-ve)",
+        "B Positive"
+      ],
+      "oh": [
+        "O पॉजिटिव",
+        "A पॉजिटिव",
+        "AB निगेटिव (AB-ve)",
+        "B पॉजिटिव"
+      ],
+      "a": 2,
+      "e": "AB-ve = rarest blood group.",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    }
+  ]
+}

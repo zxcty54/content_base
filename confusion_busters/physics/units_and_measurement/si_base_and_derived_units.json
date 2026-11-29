@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_units_and_measurement_si_base_and_derived_units",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 1,
+  "chapter_slug": "units_and_measurement",
+  "chapter_title_en": "Units, Dimensions & Measuring Instruments",
+  "chapter_title_hi": "मात्रक, विमाएँ एवं मापक यंत्र",
+  "subtopic_no": 1,
+  "slug": "si_base_and_derived_units",
+  "title_en": "Luminous Intensity (Candela) vs Luminous Flux (Lumen) & Force vs Pressure",
+  "title_hi": "ज्योति तीव्रता (कैंडेला) बनाम ज्योति फ्लक्स (ल्यूमेन) तथा बल बनाम दाब",
+  "pair_a_en": "Candela / Force / Magnetic Flux (Weber)",
+  "pair_a_hi": "कैंडेला / बल / चुंबकीय फ्लक्स (वेबर)",
+  "pair_b_en": "Lumen / Pressure / Flux Density (Tesla)",
+  "pair_b_hi": "ल्यूमेन / दाब / फ्लक्स घनत्व (टेस्ला)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.measurement.units_and_instruments",
+  "quick_anchor": "Candela = Source ki chamak (SI Base Unit); Lumen = Total light flow (Derived). Force = Newton (Vector); Pressure = Pascal (Scalar)!",
+  "comparison_rows": [
+    {
+      "criteria": "Light Source vs Light Flow",
+      "a": "Candela: Luminous Intensity (SI Base Unit)",
+      "b": "Lumen: Luminous Flux (Derived Unit); Lux = Illuminance"
+    },
+    {
+      "criteria": "Force vs Pressure",
+      "a": "Force = Newton (Vector, kg·m/s²)",
+      "b": "Pressure = Pascal (N/m², Scalar)"
+    },
+    {
+      "criteria": "Magnetic Flux vs Flux Density",
+      "a": "Magnetic Flux = Weber (Wb)",
+      "b": "Magnetic Flux Density (Field) = Tesla (Wb/m²)"
+    },
+    {
+      "criteria": "Work/Energy vs Power",
+      "a": "Work/Energy = Joule (CGS: Erg)",
+      "b": "Power = Watt (Joule/sec)"
+    },
+    {
+      "criteria": "Plane Angle vs Solid Angle",
+      "a": "Plane Angle = Radian (2D)",
+      "b": "Solid Angle = Steradian (3D cone)"
+    }
+  ],
+  "exception_alerts": [
+    "Degree Celsius SI base unit NAHI hai — Kelvin SI base unit hai!",
+    "Impulse aur Linear Momentum ki SI unit (N·s / kg·m/s) aur dimension bilkul SAME hoti hain."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_u1_01",
+      "qe": "Which physical quantity is measured in Candela (SI base unit), as opposed to Lumen?",
+      "qh": "ल्यूमेन के विपरीत कैंडेला (SI मूल मात्रक) में कौन-सी भौतिक राशि मापी जाती है?",
+      "oe": [
+        "Light speed",
+        "Illuminance",
+        "Luminous flux",
+        "Luminous intensity"
+      ],
+      "oh": [
+        "प्रकाश की चाल",
+        "प्रदीप्ति घनत्व",
+        "ज्योति फ्लक्स",
+        "ज्योति तीव्रता (Luminous intensity)"
+      ],
+      "a": 3,
+      "e": "Source ki directional brightness = Candela (base unit); total emitted light = Lumen.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_02",
+      "qe": "Which pair matches Magnetic Flux and Magnetic Field (Flux Density) SI units in correct order?",
+      "qh": "चुंबकीय फ्लक्स और चुंबकीय क्षेत्र (फ्लक्स घनत्व) की SI इकाइयों का सही क्रम वाला युग्म कौन-सा है?",
+      "oe": [
+        "Weber and Tesla",
+        "Tesla and Weber",
+        "Henry and Farad",
+        "Ohm and Ampere"
+      ],
+      "oh": [
+        "वेबर और टेस्ला (Weber and Tesla)",
+        "टेस्ला और वेबर",
+        "हेनरी और फैराड",
+        "ओम और एम्पियर"
+      ],
+      "a": 0,
+      "e": "Magnetic Flux = Weber (Wb); Magnetic Flux Density = Tesla (Wb/m²).",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_03",
+      "qe": "Which two physical quantities share the exact same SI unit 'Pascal'?",
+      "qh": "निम्नलिखित में से किन दो भौतिक राशियों का SI मात्रक 'पास्कल' (Pascal) समान होता है?",
+      "oe": [
+        "Work and Power",
+        "Pressure and Stress",
+        "Impulse and Energy",
+        "Force and Torque"
+      ],
+      "oh": [
+        "कार्य और शक्ति",
+        "दाब और प्रतिबल (Pressure and Stress)",
+        "आवेग और ऊर्जा",
+        "बल और बल आघूर्ण"
+      ],
+      "a": 1,
+      "e": "Pressure aur Stress (plus Young's Modulus) teeno Force/Area hain, isliye SI unit Pascal hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_04",
+      "qe": "Which SI unit belongs to 'Amount of Substance' among the seven SI base quantities?",
+      "qh": "सात SI मूल राशियों में 'पदार्थ की मात्रा' (Amount of Substance) का SI मात्रक क्या है?",
+      "oe": [
+        "Candela",
+        "Mole",
+        "Kelvin",
+        "Kilogram"
+      ],
+      "oh": [
+        "कैंडेला",
+        "मोल (Mole)",
+        "केल्विन",
+        "किलोग्राम"
+      ],
+      "a": 1,
+      "e": "Mass = Kilogram, jabki particles ki ginti / Amount of substance = Mole.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_05",
+      "qe": "Radian and Steradian are classified in the SI system as:",
+      "qh": "रेडियन और स्टेरेडियन को SI प्रणाली में किस श्रेणी में रखा गया है?",
+      "oe": [
+        "Astronomical units",
+        "CGS units",
+        "Supplementary units",
+        "Base units"
+      ],
+      "oh": [
+        "खगोलीय मात्रक",
+        "CGS मात्रक",
+        "पूरक मात्रक (Supplementary units)",
+        "मूल मात्रक"
+      ],
+      "a": 2,
+      "e": "2D plane angle ke liye Radian aur 3D solid angle ke liye Steradian.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_06",
+      "qe": "How do the SI unit and CGS unit of Work/Energy differ?",
+      "qh": "कार्य/ऊर्जा के SI मात्रक और CGS मात्रक कौन-से हैं?",
+      "oe": [
+        "Watt and Horsepower",
+        "Newton and Dyne",
+        "Joule and Erg",
+        "Pascal and Bar"
+      ],
+      "oh": [
+        "वाट और अश्वशक्ति",
+        "न्यूटन और डाइन",
+        "जूल और अर्ग (Joule and Erg)",
+        "पास्कल और बार"
+      ],
+      "a": 2,
+      "e": "Work: SI = Joule, CGS = Erg; Force: SI = Newton, CGS = Dyne.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_07",
+      "qe": "What is the SI unit of Electrical Capacitance (charge stored per unit voltage)?",
+      "qh": "विद्युत धारिता (Capacitance) का SI मात्रक क्या है?",
+      "oe": [
+        "Coulomb",
+        "Tesla",
+        "Farad",
+        "Henry"
+      ],
+      "oh": [
+        "कूलॉम",
+        "टेस्ला",
+        "फैराड (Farad)",
+        "हेनरी"
+      ],
+      "a": 2,
+      "e": "Capacitance = Farad; Inductance = Henry; Charge = Coulomb.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_08",
+      "qe": "Which physical quantity has the SI unit 'Watt'?",
+      "qh": "किस भौतिक राशि का SI मात्रक 'वाट' (Watt) है?",
+      "oe": [
+        "Energy",
+        "Power",
+        "Momentum",
+        "Heat"
+      ],
+      "oh": [
+        "ऊर्जा",
+        "शक्ति (Power)",
+        "संवेग",
+        "ऊष्मा"
+      ],
+      "a": 1,
+      "e": "Watt = Joule per second (rate of doing work).",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_09",
+      "qe": "Torque (turning effect of force) has the same dimensional formula as:",
+      "qh": "बल आघूर्ण (Torque) का विमीय सूत्र किस भौतिक राशि के समान होता है?",
+      "oe": [
+        "Momentum",
+        "Work / Energy",
+        "Pressure",
+        "Power"
+      ],
+      "oh": [
+        "संवेग",
+        "कार्य / ऊर्जा (Work / Energy)",
+        "दाब",
+        "शक्ति"
+      ],
+      "a": 1,
+      "e": "Torque (Force × perpendicular distance) aur Work (Force × displacement) ki dimension same hoti hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u1_10",
+      "qe": "What is the SI unit of Electrical Resistance?",
+      "qh": "विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या है?",
+      "oe": [
+        "Siemen",
+        "Ampere",
+        "Volt",
+        "Ohm (Ω)"
+      ],
+      "oh": [
+        "सीमेंस",
+        "एम्पियर",
+        "वोल्ट",
+        "ओम (Ohm)"
+      ],
+      "a": 3,
+      "e": "Resistance = Ohm (Ω); Conductance = Siemen / Mho.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_motion_and_laws_acceleration_and_motion_types",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 2,
+  "chapter_slug": "motion_and_laws",
+  "chapter_title_en": "Motion, Force & Newton's Laws",
+  "chapter_title_hi": "गति, बल एवं न्यूटन के नियम",
+  "subtopic_no": 2,
+  "slug": "acceleration_and_motion_types",
+  "title_en": "Uniform Linear Motion vs Uniform Circular Motion",
+  "title_hi": "एकसमान रेखीय गति बनाम एकसमान वृत्तीय गति",
+  "pair_a_en": "Uniform Linear Motion",
+  "pair_a_hi": "एकसमान रेखीय गति",
+  "pair_b_en": "Uniform Circular Motion",
+  "pair_b_hi": "एकसमान वृत्तीय गति",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.motion.kinematics",
+  "quick_anchor": "Uniform Linear Motion mein Acceleration ZERO hota hai; Uniform Circular Motion mein Speed constant hone par bhi Acceleration ZERO NAHI hota!",
+  "comparison_rows": [
+    {
+      "criteria": "Speed & Direction",
+      "a": "Speed constant AND Direction constant",
+      "b": "Speed constant BUT Direction changes continuously"
+    },
+    {
+      "criteria": "Velocity",
+      "a": "Constant velocity",
+      "b": "Continuously changing velocity (tangent direction)"
+    },
+    {
+      "criteria": "Acceleration",
+      "a": "ZERO acceleration",
+      "b": "NON-ZERO Centripetal acceleration (toward centre)"
+    },
+    {
+      "criteria": "Net Force",
+      "a": "Zero net force required (Newton 1st Law)",
+      "b": "Centripetal force continuously required"
+    },
+    {
+      "criteria": "Work Done by Force",
+      "a": "No net force acting",
+      "b": "Work done by centripetal force = ZERO (90° angle)"
+    }
+  ],
+  "exception_alerts": [
+    "Uniform Circular Motion mein Kinetic Energy aur Speed constant rehti hain, par Velocity aur Momentum lagatar badalte rehte hain!",
+    "Projectile motion mein horizontal velocity constant aur vertical acceleration (g) constant rehta hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_m2_01",
+      "qe": "Compare Uniform Linear Motion and Uniform Circular Motion in terms of Acceleration:",
+      "qh": "त्वरण (Acceleration) के आधार पर एकसमान रेखीय गति और एकसमान वृत्तीय गति की तुलना करें:",
+      "oe": [
+        "Both have zero acceleration",
+        "Linear has zero acceleration; Circular has continuous centripetal acceleration",
+        "Linear has acceleration; Circular has zero",
+        "Both have zero velocity"
+      ],
+      "oh": [
+        "दोनों में त्वरण शून्य",
+        "रेखीय में त्वरण शून्य; वृत्तीय में निरंतर अभिकेंद्रीय त्वरण होता है",
+        "रेखीय में त्वरण; वृत्तीय में शून्य",
+        "दोनों में वेग शून्य"
+      ],
+      "a": 1,
+      "e": "Circular motion mein direction badalne se acceleration hamesha maujood rehta hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_02",
+      "qe": "In Uniform Circular Motion, which pair of quantities remains CONSTANT while the object revolves?",
+      "qh": "एकसमान वृत्तीय गति में घूमती वस्तु की कौन-सी दो राशियाँ स्थिर (Constant) रहती हैं?",
+      "oe": [
+        "Speed and Kinetic Energy",
+        "Acceleration and Force vector",
+        "Displacement and Velocity",
+        "Velocity and Momentum"
+      ],
+      "oh": [
+        "चाल और गतिज ऊर्जा (Speed and Kinetic Energy)",
+        "त्वरण और बल सदिश",
+        "विस्थापन और वेग",
+        "वेग और संवेग"
+      ],
+      "a": 0,
+      "e": "Direction par depend na karne wali scalar quantities (Speed, KE) constant rehti hain; Velocity aur Momentum vectors badalte hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_03",
+      "qe": "Compare the work done by Centripetal force in Uniform Circular Motion vs Gravity on a vertically falling stone:",
+      "qh": "एकसमान वृत्तीय गति में अभिकेंद्रीय बल के कार्य और ऊपर से गिरते पत्थर पर गुरुत्व के कार्य की तुलना करें:",
+      "oe": [
+        "Both do positive work",
+        "Centripetal force does ZERO work (90° angle), while gravity does positive work on falling stone",
+        "Centripetal force does maximum work",
+        "Both do zero work"
+      ],
+      "oh": [
+        "दोनों धनात्मक कार्य करते हैं",
+        "अभिकेंद्रीय बल शून्य कार्य करता है (90° कोण), जबकि गिरते पत्थर पर गुरुत्व धनात्मक कार्य करता है",
+        "अभिकेंद्रीय बल अधिकतम कार्य करता है",
+        "दोनों शून्य"
+      ],
+      "a": 1,
+      "e": "Circle mein force centre ki taraf aur motion tangent ke along (90°) hota hai → Work = 0.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_04",
+      "qe": "If the string of a stone whirled in a horizontal circle suddenly snaps, the stone flies off:",
+      "qh": "क्षैतिज वृत्त में घूमते पत्थर की डोरी अचानक टूट जाए, तो पत्थर किस दिशा में जाएगा?",
+      "oe": [
+        "Along the straight tangent at the point of release",
+        "Radially outward from the centre",
+        "Straight upward",
+        "Straight towards the centre"
+      ],
+      "oh": [
+        "छूटने के बिंदु पर स्पर्श रेखा (Tangent) की दिशा में सीधा",
+        "केंद्र से बाहर त्रिज्या के अनुदिश",
+        "सीधे ऊपर",
+        "सीधे केंद्र की ओर"
+      ],
+      "a": 0,
+      "e": "Inertia of direction ke kaaran stone tangent ki line mein seedha nikal jaata hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_05",
+      "qe": "Compare Horizontal velocity and Vertical velocity of a projectile at the topmost point of its trajectory:",
+      "qh": "प्रक्षेप्य पथ के उच्चतम बिंदु पर उसके क्षैतिज वेग और ऊर्ध्वाधर वेग की तुलना करें:",
+      "oe": [
+        "Both are zero",
+        "Horizontal velocity is unchanged (non-zero); Vertical velocity is zero",
+        "Vertical velocity is maximum; Horizontal is zero",
+        "Both are maximum"
+      ],
+      "oh": [
+        "दोनों शून्य",
+        "क्षैतिज वेग अपरिवर्तित (अशून्य) रहता है; ऊर्ध्वाधर वेग शून्य होता है",
+        "ऊर्ध्वाधर अधिकतम",
+        "दोनों अधिकतम"
+      ],
+      "a": 1,
+      "e": "Gravity sirf vertical motion badalti hai; top par vertical rukta hai par horizontal chalta rehta hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_06",
+      "qe": "For a simple pendulum, compare the effect of doubling Length vs doubling Bob Mass on its time period:",
+      "qh": "सरल लोलक के आवर्तकाल पर लंबाई बढ़ाने बनाम गोलक (Bob) का द्रव्यमान दोगुना करने का क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Both increase time period",
+        "Increasing length increases time period; changing bob mass has ZERO effect",
+        "Bob mass increases time period; length has no effect",
+        "Neither affects time period"
+      ],
+      "oh": [
+        "दोनों आवर्तकाल बढ़ाते हैं",
+        "लंबाई बढ़ाने से आवर्तकाल बढ़ता है; द्रव्यमान बदलने का कोई प्रभाव नहीं पड़ता",
+        "द्रव्यमान बढ़ाता है",
+        "कोई प्रभाव नहीं"
+      ],
+      "a": 1,
+      "e": "Time period sirf length aur gravity par depend karta hai, mass par nahi.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_07",
+      "qe": "Compare the maximum horizontal range angle (45°) vs maximum vertical height angle (90°) for a projectile:",
+      "qh": "प्रक्षेप्य गति में अधिकतम क्षैतिज दूरी (45°) और अधिकतम ऊँचाई (90°) के कोणों में क्या अंतर है?",
+      "oe": [
+        "Both occur at 45°",
+        "45° gives maximum horizontal range; 90° (straight up) gives maximum height",
+        "60° gives max range",
+        "30° gives max height"
+      ],
+      "oh": [
+        "दोनों 45° पर",
+        "45° पर अधिकतम क्षैतिज दूरी मिलती है; 90° (सीधा ऊपर) पर अधिकतम ऊँचाई मिलती है",
+        "60° पर अधिकतम दूरी",
+        "30° पर अधिकतम ऊँचाई"
+      ],
+      "a": 1,
+      "e": "Long jump / Javelin = 45°; High jump vertical reach = 90°.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_08",
+      "qe": "In Uniform Linear Motion, what does the Velocity-Time graph look like?",
+      "qh": "एकसमान रेखीय गति में वेग-समय (Velocity-Time) ग्राफ कैसा दिखता है?",
+      "oe": [
+        "A curved parabola",
+        "A vertical line",
+        "A straight horizontal line parallel to the time axis",
+        "A steep inclined line"
+      ],
+      "oh": [
+        "परवलय वक्र",
+        "ऊर्ध्वाधर रेखा",
+        "समय अक्ष के समानांतर एक सीधी क्षैतिज रेखा",
+        "तिरछी रेखा"
+      ],
+      "a": 2,
+      "e": "Velocity constant hone se har time par same value rehti hai (horizontal line).",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_09",
+      "qe": "Compare Linear Momentum and Kinetic Energy in Uniform Circular Motion:",
+      "qh": "एकसमान वृत्तीय गति में रैखिक संवेग और गतिज ऊर्जा की तुलना करें:",
+      "oe": [
+        "Both stay constant",
+        "Kinetic Energy stays constant, while Linear Momentum keeps changing direction",
+        "Linear Momentum stays constant, KE changes",
+        "Both are zero"
+      ],
+      "oh": [
+        "दोनों स्थिर",
+        "गतिज ऊर्जा स्थिर रहती है, जबकि रैखिक संवेग की दिशा लगातार बदलती रहती है",
+        "संवेग स्थिर",
+        "दोनों शून्य"
+      ],
+      "a": 1,
+      "e": "Momentum vector hai (direction changes); KE scalar hai (speed constant → KE constant).",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m2_10",
+      "qe": "Why does a pendulum clock run faster in winter than in summer?",
+      "qh": "गर्मियों की तुलना में सर्दियों में पेंडुलम घड़ी तेज़ क्यों चलने लगती है?",
+      "oe": [
+        "Cold contracts the metal rod, shortening its length and reducing the time period",
+        "Gravity doubles in winter",
+        "Winter air pushes bob",
+        "Bob loses mass in cold"
+      ],
+      "oh": [
+        "ठंड में धातु की छड़ सिकुड़कर छोटी हो जाती है, जिससे आवर्तकाल कम होता है और घड़ी तेज़ चलती है",
+        "सर्दियों में गुरुत्व दोगुना",
+        "ठंडी हवा धकेलती है",
+        "ठंड में द्रव्यमान घटता है"
+      ],
+      "a": 0,
+      "e": "Winter mein contraction se length ghatti hai → kam time period → fast clock!",
+      "topic_tag": "physics.motion.kinematics"
+    }
+  ]
+}

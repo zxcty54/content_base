@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_heat_and_thermodynamics_latent_heat_boiling_evaporation",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 5,
+  "chapter_slug": "heat_and_thermodynamics",
+  "chapter_title_en": "Heat & Thermodynamics",
+  "chapter_title_hi": "ऊष्मा एवं ऊष्मागतिकी",
+  "subtopic_no": 2,
+  "slug": "latent_heat_boiling_evaporation",
+  "title_en": "Latent Heat, Pressure Cooker, Freezing Mixture & Evaporation",
+  "title_hi": "गुप्त ऊष्मा, प्रेशर कुकर, हिम-मिश्रण एवं वाष्पीकरण",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_h2_01",
+      "qe": "Why do burns caused by steam at 100°C cause far more severe injury than boiling water at 100°C?",
+      "qh": "100°C पर उबलते पानी की तुलना में 100°C की भाप से जलना अधिक गंभीर क्यों होता है?",
+      "oe": [
+        "Steam carries extra hidden energy called Latent Heat of Vaporization",
+        "Steam has higher density",
+        "Steam is hotter than 100°C always",
+        "Water evaporates slower"
+      ],
+      "oh": [
+        "भाप में 'वाष्पन की गुप्त ऊष्मा' (Latent Heat) के रूप में अतिरिक्त ऊर्जा छिपी होती है",
+        "भाप का घनत्व अधिक होता है",
+        "भाप हमेशा 100°C से अधिक गर्म होती है",
+        "पानी धीरे वाष्पित होता है"
+      ],
+      "a": 0,
+      "e": "100°C steam skin par condense hote waqt extra latent heat release karti hai, isliye zyada jalati hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_02",
+      "qe": "Why does food cook much faster inside a pressure cooker?",
+      "qh": "प्रेशर कुकर में खाना बहुत जल्दी क्यों पक जाता है?",
+      "oe": [
+        "It traps heat radiation only",
+        "Increased steam pressure inside raises the boiling point of water above 100°C",
+        "It lowers the boiling point of water",
+        "It reduces latent heat"
+      ],
+      "oh": [
+        "यह केवल विकिरण रोकता है",
+        "अंदर दाब बढ़ने से पानी का क्वथनांक (Boiling point) 100°C से ऊपर बढ़ जाता है",
+        "यह क्वथनांक घटाता है",
+        "गुप्त ऊष्मा कम करता है"
+      ],
+      "a": 1,
+      "e": "High pressure par paani 100°C ke bajay ~120°C par ubalta hai, jisse khaane ko zyada temperature milta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "100°C ki STEAM se jalna 100°C ke ubalte paani se zyada khatarnak hai kyunki Steam mein extra LATENT HEAT chhupi hoti hai — aur Pressure Cooker paani ko 100°C se UPAR ubalta hai!",
+    "why_students_fail": "Students sochte hain Pressure Cooker mein pressure khane ko pichka kar galata hai (asli wajah high boiling point hai!), aur barf par namak daalne ka effect ulta samajh lete hain.",
+    "core_points": [
+      {
+        "heading": "Latent Heat (Gupt Ushma)",
+        "body": "State badalte waqt (Ice→Water ya Water→Steam) TEMPERATURE constant rehta hai; heat sirf bonds todne mein jaati hai! Steam at 100°C has much higher heat than water at 100°C (Latent heat of vaporization) → severe burns!"
+      },
+      {
+        "heading": "Pressure Effect on Boiling Point",
+        "body": "Pressure BADHEGA → Boiling Point BADHEGA! Pressure Cooker mein steam pressure badhne se paani ~120°C par ubalta hai → khaana jaldi pakta hai! Pahadon par pressure kam hone se paani <100°C par hi ubal jaata hai → daal der se galti hai."
+      },
+      {
+        "heading": "Salt on Ice (Freezing Mixture)",
+        "body": "Barf mein Namak (NaCl) milane par uska Melting/Freezing Point GHAT JAATA hai (0°C se -22°C tak!) → Sadakon ki barf pighlane aur Kulfi/Ice-cream jamane mein use hota hai!"
+      },
+      {
+        "heading": "Evaporation Causes Cooling",
+        "body": "Earthen pot (Matka) ka paani pores se evaporation ke kaaran thanda hota hai. Paseena sookhna (fan ke neeche), hatheli par Petrol/Spirit/Acetone thanda lagna, Desert cooler (dry summer mein best, humid monsoon mein bekaar!)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Process / Case",
+        "Effect",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "Steam at 100°C vs Water at 100°C",
+          "Steam burns are more severe",
+          "Extra Latent Heat of Vaporization"
+        ],
+        [
+          "Pressure Cooker",
+          "Food cooks faster",
+          "High pressure raises Boiling Point (>100°C)"
+        ],
+        [
+          "Cooking on Mountains",
+          "Takes longer",
+          "Low pressure lowers Boiling Point (<100°C)"
+        ],
+        [
+          "Adding Salt to Ice",
+          "Melting point drops below 0°C",
+          "Freezing mixture for kulfi / de-icing roads"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Paani mein namak ya koi impurity milane par Boiling Point BADHTA hai, par Freezing Point GHATTA hai!",
+      "Evaporation kisi bhi temperature par sirf surface se hota hai, jabki Boiling fixed temperature par poore liquid mein hota hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_h2_03",
+      "qe": "Why does an earthen pitcher (matka) keep drinking water cool during summer?",
+      "qh": "गर्मियों में मिट्टी के घड़े (मटका) का पानी ठंडा क्यों रहता है?",
+      "oe": [
+        "Clay absorbs heat from air",
+        "Clay is a good conductor",
+        "Air pressure drops inside",
+        "Water seeps through tiny pores and cools the pitcher by evaporation"
+      ],
+      "oh": [
+        "मिट्टी हवा से गर्मी सोखती है",
+        "मिट्टी सुचालक है",
+        "अंदर वायुदाब घटता है",
+        "सूक्ष्म छिद्रों से रिसकर बाहर आने वाले पानी के वाष्पीकरण (Evaporation) से ठंडक होती है"
+      ],
+      "a": 3,
+      "e": "Evaporation ke liye zaroori latent heat matke ke bache hue paani se li jaati hai, jisse paani thanda hota hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_04",
+      "qe": "Why is common salt sprinkled on snow-covered roads in cold countries and mixed with ice by kulfi sellers?",
+      "qh": "ठंडे देशों में बर्फ जमी सड़कों पर और कुल्फी वालों द्वारा बर्फ में नमक क्यों मिलाया जाता है?",
+      "oe": [
+        "Salt raises the melting point",
+        "Salt lowers the freezing/melting point of ice well below 0°C",
+        "Salt makes ice float",
+        "Salt heats the ice chemically"
+      ],
+      "oh": [
+        "नमक गलनांक बढ़ाता है",
+        "नमक बर्फ के गलनांक/हिमांक को 0°C से काफी नीचे गिरा देता है",
+        "नमक बर्फ को तैराता है",
+        "नमक बर्फ को गर्म करता है"
+      ],
+      "a": 1,
+      "e": "Impurities milane se melting point ghatta hai — road par barf pighal jaati hai aur kulfi ke charon taraf -20°C thand banti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_05",
+      "qe": "Why do desert air coolers work poorly during humid monsoon weather compared to dry summer days?",
+      "qh": "शुष्क गर्मियों की तुलना में उमस भरे मानसून के दिनों में डेजर्ट कूलर कम ठंडक क्यों देते हैं?",
+      "oe": [
+        "High atmospheric humidity slows down the rate of evaporation of water",
+        "Air becomes hotter",
+        "Water freezes in pads",
+        "Motor slows down"
+      ],
+      "oh": [
+        "हवा में अधिक नमी (आर्द्रता) होने से पानी के वाष्पीकरण की दर बहुत धीमी पड़ जाती है",
+        "हवा अधिक गर्म होती है",
+        "पैड में पानी जम जाता है",
+        "मोटर धीमी होती है"
+      ],
+      "a": 0,
+      "e": "Hawa pehle se nami se bhari ho to evaporation ruk jaata hai, isliye cooling nahi hoti.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_06",
+      "qe": "What happens to the temperature of water WHILE it is actively boiling in an open pot?",
+      "qh": "खुले बर्तन में पानी के उबलते समय उसके तापमान का क्या होता है?",
+      "oe": [
+        "Remains constant at 100°C until all water turns into steam",
+        "Keeps rising steadily",
+        "Drops immediately",
+        "Oscillates up and down"
+      ],
+      "oh": [
+        "जब तक पूरा पानी भाप न बन जाए तब तक 100°C पर स्थिर रहता है",
+        "लगातार बढ़ता रहता है",
+        "तुरंत गिरता है",
+        "ऊपर-नीचे होता है"
+      ],
+      "a": 0,
+      "e": "Saari heat latent heat of vaporization ban kar bonds todne mein kharch hoti hai; temperature nahi badhta.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_07",
+      "qe": "Why do we feel an instant cooling sensation when a drop of spirit, petrol, or sanitizer evaporates from our palm?",
+      "qh": "हथेली पर स्पिरिट, पेट्रोल या सैनिटाइज़र की बूँद लगाने पर तुरंत ठंडक क्यों महसूस होती है?",
+      "oe": [
+        "They are stored at 0°C",
+        "They evaporate rapidly by absorbing latent heat directly from our palm",
+        "They release oxygen",
+        "They block blood flow"
+      ],
+      "oh": [
+        "वे 0°C पर रखे होते हैं",
+        "वे तेजी से वाष्पित होते हुए हमारी हथेली से गुप्त ऊष्मा सोख लेते हैं",
+        "वे ऑक्सीजन छोड़ते हैं",
+        "वे रक्त प्रवाह रोकते हैं"
+      ],
+      "a": 1,
+      "e": "Volatile liquids low boiling point ke kaaran tezi se heat kheench kar ud jaate hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_08",
+      "qe": "Why does cooking pulses (dal) take longer in an open vessel at high-altitude hill stations like Shimla or Leh?",
+      "qh": "शिमला या लेह जैसे ऊँचे पहाड़ी स्थानों पर खुले बर्तन में दाल पकने में अधिक समय क्यों लगता है?",
+      "oe": [
+        "Wood burns hotter",
+        "Gravity is weaker",
+        "Lower atmospheric pressure lowers the boiling point of water below 100°C",
+        "Water freezes while boiling"
+      ],
+      "oh": [
+        "लकड़ी तेज जलती है",
+        "गुरुत्व कम है",
+        "कम वायुमंडलीय दाब के कारण पानी 100°C से कम तापमान पर ही उबलने लगता है",
+        "उबलते समय पानी जमता है"
+      ],
+      "a": 2,
+      "e": "90°C par ubalne se paani bhaap banne lagta hai par daal pakne layak high temp nahi milta.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_09",
+      "qe": "Adding common salt to cooking water while boiling vegetables or eggs actually:",
+      "qh": "सब्जियाँ या अंडे उबालते समय पानी में थोड़ा नमक डालने से क्या होता है?",
+      "oe": [
+        "Makes water freeze faster",
+        "Raises the boiling point of water slightly above 100°C",
+        "Lowers the boiling point",
+        "Prevents evaporation completely"
+      ],
+      "oh": [
+        "पानी जल्दी जमता है",
+        "पानी का क्वथनांक 100°C से थोड़ा ऊपर बढ़ जाता है",
+        "क्वथनांक घटता है",
+        "वाष्पीकरण पूर्णतः रुकता है"
+      ],
+      "a": 1,
+      "e": "Non-volatile solute (salt) milane par Boiling Point Elevation hota hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_h2_10",
+      "qe": "By pressing two blocks of ice hard together and then releasing them, they join into a single block. This phenomenon is called:",
+      "qh": "बर्फ के दो टुकड़ों को आपस में कसकर दबाकर छोड़ने पर वे एक टुकड़ा बन जाते हैं। इस घटना को क्या कहते हैं?",
+      "oe": [
+        "Sublimation",
+        "Vaporization",
+        "Regelation (pressure lowers melting point, then refreezes)",
+        "Condensation"
+      ],
+      "oh": [
+        "ऊर्ध्वपातन",
+        "वाष्पीकरण",
+        "पुनर्हिमायन (Regelation)",
+        "संघनन"
+      ],
+      "a": 2,
+      "e": "Dabav se barf ka melting point ghat kar thoda paani banta hai, aur pressure hatane par wapas jam kar chipak jaata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ]
+}

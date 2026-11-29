@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_optics_and_light_refraction_and_tir",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 7,
+  "chapter_slug": "optics_and_light",
+  "chapter_title_en": "Optics: Mirrors, Lenses & Human Eye",
+  "chapter_title_hi": "प्रकाशिकी: दर्पण, लेंस एवं मानव नेत्र",
+  "subtopic_no": 2,
+  "slug": "refraction_and_tir",
+  "title_en": "Refraction, Atmospheric Refraction & Total Internal Reflection",
+  "title_hi": "अपवर्तन, वायुमंडलीय अपवर्तन एवं पूर्ण आंतरिक परावर्तन (TIR)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.optics.light_and_optics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_o2_01",
+      "qe": "When a ray of light passes from air into glass or water, which property of the light wave remains COMPLETELY UNCHANGED?",
+      "qh": "जब प्रकाश की किरण हवा से कांच या पानी में प्रवेश करती है, तो उसकी कौन-सी विशेषता बिल्कुल अपरिवर्तित रहती है?",
+      "oe": [
+        "Wavelength",
+        "Speed",
+        "Direction",
+        "Frequency"
+      ],
+      "oh": [
+        "तरंगदैर्घ्य",
+        "चाल",
+        "दिशा",
+        "आवृत्ति (Frequency)"
+      ],
+      "a": 3,
+      "e": "Medium badalne par Speed aur Wavelength badal jaati hain, par source par depend karne wali Frequency nahi badalti.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_02",
+      "qe": "Which optical phenomenon is primarily responsible for the brilliant sparkling of a cut diamond and working of optical fibres?",
+      "qh": "तराशे हुए हीरे के चमकने और ऑप्टिकल फाइबर के कार्य करने के पीछे मुख्य प्रकाशिक घटना कौन-सी है?",
+      "oe": [
+        "Scattering",
+        "Total Internal Reflection (TIR)",
+        "Polarization",
+        "Dispersion"
+      ],
+      "oh": [
+        "प्रकीर्णन",
+        "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+        "ध्रुवण",
+        "वर्ण विक्षेपण"
+      ],
+      "a": 1,
+      "e": "Diamond ka high refractive index (~2.42) critical angle ko bahut chhota (~24.4°) bana deta hai, jisse andar baar-baar TIR hota hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Taaron ka timtimana aur Paani mein sikka upar dikhna REFRACTION hai — jabki Heere ka chamakna, Mirage (Mrig-marichika), aur Optical Fibre TOTAL INTERNAL REFLECTION (TIR) hain!",
+    "why_students_fail": "Students Refraction, TIR, Dispersion aur Scattering ke real-life examples ek dusre mein mila dete hain — jabki SSC/BPSC mein har saal ek pair zaroor poochha jaata hai!",
+    "core_points": [
+      {
+        "heading": "Refraction (Medium Change = Speed Change!)",
+        "body": "Rarer → Denser medium mein light Normal ki taraf bend hoti hai (Speed & Wavelength ghatti hai, par FREQUENCY KABHI NAHI BADALTI!). Examples: Paani mein rakhi pencil tedhi dikhna, Swimming pool ka tala kam gehra dikhna, Taaron ka timtimana (Twinkling of stars), Sunrise se 2 min pehle aur Sunset ke 2 min baad tak Suraj dikhna!"
+      },
+      {
+        "heading": "Total Internal Reflection (TIR) — 2 Conditions",
+        "body": "1) Light DENSER se RARER medium mein jaaye! 2) Angle of incidence > Critical Angle!"
+      },
+      {
+        "heading": "TIR Classic Examples (Must Memorize!)",
+        "body": "1) Sparkling of Diamond (Heere ka chamakna — high refractive index ~2.42, small critical angle!). 2) Mirage (Registan mein paani ka bhram). 3) Optical Fibre (Endoscopy aur high-speed Internet!). 4) Paani mein air bubble ka chamakna aur kaanch ki darar (crack) ka chamakna!"
+      },
+      {
+        "heading": "Refractive Index & Medium Speed",
+        "body": "Jitna zyada Refractive Index (μ), utni hi KAM us medium mein Light ki speed! Vacuum (μ = 1, fastest) > Air > Water (1.33) > Glass (1.5) > Diamond (2.42, slowest)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Phenomenon",
+        "Exact Principle",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Twinkling of Stars / Early Sunrise",
+          "Atmospheric Refraction",
+          "Scattering ya TIR nahi!"
+        ],
+        [
+          "Sparkling of Diamond",
+          "Total Internal Reflection (TIR)",
+          "Refraction nahi, TIR (small critical angle)"
+        ],
+        [
+          "Mirage in Desert",
+          "Total Internal Reflection + Refraction",
+          "Hot air near sand rarer hoti hai"
+        ],
+        [
+          "Optical Fibre / Endoscope",
+          "Total Internal Reflection (TIR)",
+          "Bina signal loss data/light bhejta hai"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Light ek medium se dusre medium mein jaane par uski SPEED aur WAVELENGTH badalti hain, par FREQUENCY bilkul constant rehti hai!",
+      "Optical Fibre ka avishkar Narinder Singh Kapany (Father of Fibre Optics) se joda jaata hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_o2_03",
+      "qe": "Why do stars appear to twinkle in the night sky while planets generally do not?",
+      "qh": "रात के आकाश में तारे टिमटिमाते हुए क्यों दिखते हैं जबकि ग्रह सामान्यतः नहीं टिमटिमाते?",
+      "oe": [
+        "Atmospheric refraction of starlight from point-sized distant stars",
+        "Stars turn on and off",
+        "Scattering by ozone",
+        "Total internal reflection in space"
+      ],
+      "oh": [
+        "बिंदु-स्रोत जैसे दूर के तारों के प्रकाश का वायुमंडलीय अपवर्तन",
+        "तारे जलते-बुझते हैं",
+        "ओजोन द्वारा प्रकीर्णन",
+        "अंतरिक्ष में TIR"
+      ],
+      "a": 0,
+      "e": "Stars point source hain aur hawa ki density badalne se unki apparent position aur brightness hilte hain; planets paas aur extended disc hone se average out ho jaate hain.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_04",
+      "qe": "A coin placed at the bottom of a bucket filled with water appears raised above its actual position due to:",
+      "qh": "पानी से भरी बाल्टी के तल में रखा सिक्का अपनी वास्तविक गहराई से ऊपर उठा हुआ क्यों दिखाई देता है?",
+      "oe": [
+        "Refraction of light",
+        "Diffraction",
+        "Scattering",
+        "Reflection"
+      ],
+      "oh": [
+        "प्रकाश का अपवर्तन (Refraction)",
+        "विवर्तन",
+        "प्रकीर्णन",
+        "परावर्तन"
+      ],
+      "a": 0,
+      "e": "Denser (water) se rarer (air) mein aate waqt light normal se door mudti hai aur sikka upar dikhta hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_05",
+      "qe": "Mirage (optical illusion of water on hot desert sand or highways) is caused mainly by:",
+      "qh": "रेगिस्तान या गर्म सड़क पर पानी का भ्रम (मृगमरीचिका / Mirage) मुख्यतः किसके कारण होता है?",
+      "oe": [
+        "Rayleigh scattering",
+        "Total Internal Reflection and atmospheric refraction",
+        "Diffraction",
+        "Polarization"
+      ],
+      "oh": [
+        "रेले प्रकीर्णन",
+        "पूर्ण आंतरिक परावर्तन (TIR) एवं वायुमंडलीय अपवर्तन",
+        "विवर्तन",
+        "ध्रुवण"
+      ],
+      "a": 1,
+      "e": "Zameen ke paas garm rarer air aur upar thandi denser air hone se TIR hota hai aur aasman ka ulta reflection paani jaisa dikhta hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_06",
+      "qe": "What are the two essential conditions for Total Internal Reflection (TIR) to occur?",
+      "qh": "पूर्ण आंतरिक परावर्तन (TIR) होने के लिए दो आवश्यक शर्तें क्या हैं?",
+      "oe": [
+        "Light travels from rarer to denser medium at small angle",
+        "Light travels in vacuum only",
+        "Mirror coating must be silver",
+        "Light travels from denser to rarer medium AND angle of incidence exceeds critical angle"
+      ],
+      "oh": [
+        "प्रकाश विरल से सघन माध्यम में जाए",
+        "प्रकाश केवल निर्वात में चले",
+        "कांच पर चाँदी की परत हो",
+        "प्रकाश सघन से विरल माध्यम में जाए और आपतन कोण क्रांतिक कोण से अधिक हो"
+      ],
+      "a": 3,
+      "e": "Rarer-to-Denser mein TIR KABHI nahi hota — hamesha Denser-to-Rarer aur i > critical angle chahiye.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_07",
+      "qe": "Why is the Sun visible about 2 minutes BEFORE actual sunrise and 2 minutes AFTER actual sunset?",
+      "qh": "सूर्य वास्तविक सूर्योदय से लगभग 2 मिनट पहले और सूर्यास्त के 2 मिनट बाद तक क्यों दिखाई देता है?",
+      "oe": [
+        "Polarization",
+        "Dispersion",
+        "Atmospheric refraction",
+        "Scattering of red light"
+      ],
+      "oh": [
+        "ध्रुवण",
+        "वर्ण विक्षेपण",
+        "वायुमंडलीय अपवर्तन (Atmospheric refraction)",
+        "लाल प्रकाश का प्रकीर्णन"
+      ],
+      "a": 2,
+      "e": "Earth ke atmosphere se light bend hokar horizon ke neeche maujood Sun ko thoda upar dikhati hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_08",
+      "qe": "Medical Endoscope (used to inspect the inside of the stomach) and high-speed telecom cables work on:",
+      "qh": "पेट के अंदर जाँच करने वाला मेडिकल एंडोस्कोप और हाई-स्पीड ऑप्टिकल फाइबर केबल किस सिद्धांत पर काम करते हैं?",
+      "oe": [
+        "Photoelectric effect",
+        "Interference",
+        "Total Internal Reflection",
+        "Refraction only"
+      ],
+      "oh": [
+        "प्रकाश-विद्युत प्रभाव",
+        "व्यतिकरण",
+        "पूर्ण आंतरिक परावर्तन (TIR)",
+        "केवल अपवर्तन"
+      ],
+      "a": 2,
+      "e": "Flexible glass/plastic fibres ke andar light wall se baar-baar TIR hokar bina energy loss ke aage jaati hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_09",
+      "qe": "When light enters from air into water, it bends:",
+      "qh": "जब प्रकाश हवा से पानी में प्रवेश करता है, तो वह किधर मुड़ता है?",
+      "oe": [
+        "Towards the normal",
+        "Straight without bending",
+        "Back into air immediately",
+        "Away from the normal"
+      ],
+      "oh": [
+        "अभिलंब की ओर (Towards the normal)",
+        "बिना मुड़े सीधा",
+        "तुरंत वापस हवा में",
+        "अभिलंब से दूर"
+      ],
+      "a": 0,
+      "e": "Rarer (air) se Denser (water) mein jaane par speed kam hoti hai aur ray normal ki taraf jhukti hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "ttt_phy_o2_10",
+      "qe": "Why does a crack in a window glass pane appear silvery bright when viewed at an angle?",
+      "qh": "कांच की खिड़की में आई दरार तिरछे कोण से देखने पर चाँदी की तरह चमकदार क्यों दिखती है?",
+      "oe": [
+        "Dispersion",
+        "Scattering",
+        "Total Internal Reflection at the glass-air boundary inside the crack",
+        "Silver paint inside glass"
+      ],
+      "oh": [
+        "वर्ण विक्षेपण",
+        "प्रकीर्णन",
+        "दरार की कांच-हवा सीमा पर पूर्ण आंतरिक परावर्तन (TIR) के कारण",
+        "कांच के अंदर चाँदी का रंग"
+      ],
+      "a": 2,
+      "e": "Denser glass se crack ke andar ki air layer par light takrakar TIR ho jaati hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    }
+  ]
+}

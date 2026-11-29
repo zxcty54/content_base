@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_optics_and_light_refraction_and_tir",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 7,
+  "chapter_slug": "optics_and_light",
+  "chapter_title_en": "Optics: Mirrors, Lenses & Human Eye",
+  "chapter_title_hi": "प्रकाशिकी: दर्पण, लेंस एवं मानव नेत्र",
+  "subtopic_no": 2,
+  "slug": "refraction_and_tir",
+  "title_en": "Refraction vs Total Internal Reflection (TIR)",
+  "title_hi": "अपवर्तन (Refraction) बनाम पूर्ण आंतरिक परावर्तन (TIR)",
+  "pair_a_en": "Atmospheric / Liquid Refraction",
+  "pair_a_hi": "अपवर्तन (Refraction)",
+  "pair_b_en": "Total Internal Reflection (TIR)",
+  "pair_b_hi": "पूर्ण आंतरिक परावर्तन (TIR)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.optics.light_and_optics",
+  "quick_anchor": "Refraction = Twinkling of stars, Raised coin in water, Early sunrise! TIR = Diamond sparkle, Mirage, Optical Fibre, Endoscope!",
+  "comparison_rows": [
+    {
+      "criteria": "Boundary Behaviour",
+      "a": "Light crosses into 2nd medium and bends",
+      "b": "Light reflects 100% back into SAME denser medium"
+    },
+    {
+      "criteria": "Medium Direction Rule",
+      "a": "Can happen both Rarer→Denser and Denser→Rarer",
+      "b": "MUST travel DENSER → RARER + i > Critical Angle"
+    },
+    {
+      "criteria": "Everyday / Nature Examples",
+      "a": "Bent pencil in water, Raised pool floor, Twinkling stars, Early sunrise",
+      "b": "Desert Mirage, Looming in cold seas, Sparkling Diamond"
+    },
+    {
+      "criteria": "Tech / Medical Uses",
+      "a": "Eyeglasses, Camera & Microscope lenses",
+      "b": "Optical fibre internet, Medical Endoscope"
+    },
+    {
+      "criteria": "Speed & Frequency",
+      "a": "Speed & Wavelength change; Frequency UNCHANGED",
+      "b": "Bounces in same medium → Speed, Wavelength, Frequency unchanged"
+    }
+  ],
+  "exception_alerts": [
+    "Heera (Diamond) Dispersion se nahi balki TOTAL INTERNAL REFLECTION (TIR) se chamakta hai!",
+    "Optical Fibre signal transmission ke liye TIR use karta hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_o2_01",
+      "qe": "Contrast (A) Twinkling of Stars vs (B) Sparkling of a Diamond:",
+      "qh": "तुलना करें: (A) तारों का टिमटिमाना बनाम (B) हीरे का चमकना:",
+      "oe": [
+        "Both are TIR",
+        "A is Atmospheric Refraction; B is Total Internal Reflection (TIR)",
+        "A is TIR; B is Scattering",
+        "Both are Dispersion"
+      ],
+      "oh": [
+        "दोनों TIR",
+        "A वायुमंडलीय अपवर्तन (Refraction) है; B पूर्ण आंतरिक परावर्तन (TIR) है",
+        "A TIR; B प्रकीर्णन",
+        "दोनों वर्ण विक्षेपण"
+      ],
+      "a": 1,
+      "e": "Stars = Atmospheric Refraction; Diamond = TIR.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_02",
+      "qe": "Contrast (A) A coin appearing raised in a bucket of water vs (B) A Mirage on a hot desert road:",
+      "qh": "तुलना करें: (A) पानी की बाल्टी में सिक्का ऊपर उठा दिखना बनाम (B) गर्म सड़क/रेगिस्तान पर मृगमरीचिका (Mirage):",
+      "oe": [
+        "A is TIR; B is Reflection",
+        "A is simple Refraction; B involves Total Internal Reflection (with atmospheric refraction)",
+        "Both are Scattering",
+        "Both are Interference"
+      ],
+      "oh": [
+        "A TIR; B परावर्तन",
+        "A साधारण अपवर्तन है; B पूर्ण आंतरिक परावर्तन (TIR) और वायुमंडलीय अपवर्तन पर आधारित है",
+        "दोनों प्रकीर्णन",
+        "दोनों व्यतिकरण"
+      ],
+      "a": 1,
+      "e": "Coin se light water→air cross karke aankh mein aati hai (Refraction); Mirage mein light upar ki denser cool air se neeche hot air par TIR hoti hai.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_03",
+      "qe": "Compare Rarer-to-Denser vs Denser-to-Rarer ray bending in Refraction:",
+      "qh": "अपवर्तन में विरल से सघन बनाम सघन से विरल माध्यम में जाने पर प्रकाश किरण के मुड़ने की तुलना करें:",
+      "oe": [
+        "Bends away from normal in both",
+        "Rarer→Denser bends TOWARD normal; Denser→Rarer bends AWAY from normal",
+        "Rarer→Denser bends away",
+        "Never bends"
+      ],
+      "oh": [
+        "दोनों में अभिलंब से दूर",
+        "विरल→सघन में अभिलंब की ओर मुड़ती है; सघन→विरल में अभिलंब से दूर हटती है",
+        "विरल→सघन में दूर",
+        "कभी नहीं मुड़ती"
+      ],
+      "a": 1,
+      "e": "TIR sirf Denser→Rarer mein tab hota hai jab ray itni zyada away bend ho jaaye ki boundary ke andar hi laut aaye!",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_04",
+      "qe": "Why can TIR NEVER occur when light travels from Air into Glass or Water?",
+      "qh": "जब प्रकाश हवा से कांच या पानी में जाता है, तो पूर्ण आंतरिक परावर्तन (TIR) कभी क्यों नहीं हो सकता?",
+      "oe": [
+        "Glass absorbs all light",
+        "Because light is going from a Rarer to a Denser medium (bends toward normal, never crosses 90°)",
+        "Air is denser than glass",
+        "Air has no refractive index"
+      ],
+      "oh": [
+        "कांच सारा प्रकाश सोखता है",
+        "क्योंकि प्रकाश विरल से सघन माध्यम में जा रहा है (अभिलंब की ओर मुड़ने से 90° से आगे नहीं जा सकता)",
+        "हवा कांच से अधिक सघन है",
+        "हवा का अपवर्तनांक नहीं"
+      ],
+      "a": 1,
+      "e": "TIR ki pehli shart hi Denser → Rarer hai!",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_05",
+      "qe": "Compare Copper Telecom Cables vs Optical Fibre Cables:",
+      "qh": "ताँबे के टेलीकॉम तार बनाम ऑप्टिकल फाइबर केबल की तुलना करें:",
+      "oe": [
+        "Optical fibre conducts electricity",
+        "Copper sends electrical signals (resistance loss); Optical fibre sends light pulses via TIR (ultra-fast, minimal loss)",
+        "Both use TIR",
+        "Optical fibre slows light to zero"
+      ],
+      "oh": [
+        "ऑप्टिकल फाइबर बिजली चलाता है",
+        "ताँबा विद्युत संकेत भेजता है; ऑप्टिकल फाइबर TIR द्वारा प्रकाश तरंगें भेजता है (अत्यधिक तेज़, नगण्य हानि)",
+        "दोनों TIR",
+        "ऑप्टिकल फाइबर प्रकाश रोकता है"
+      ],
+      "a": 1,
+      "e": "TIR ke kaaran bina leak hue thousands of km tak optical signals jaate hain.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_06",
+      "qe": "Contrast 'Early Sunrise' (2 min early) vs 'Red Sunrise' (red colour of rising Sun):",
+      "qh": "'सूर्योदय से 2 मिनट पहले सूर्य दिखना' और 'उगते सूर्य का लाल दिखना' — दोनों घटनाओं में क्या अंतर है?",
+      "oe": [
+        "Both are Scattering",
+        "Early visibility = Atmospheric Refraction; Red colour = Scattering of short blue wavelengths",
+        "Both are TIR",
+        "Early visibility = Dispersion"
+      ],
+      "oh": [
+        "दोनों प्रकीर्णन",
+        "पहले दिखना = वायुमंडलीय अपवर्तन (Refraction); लाल रंग = प्रकाश का प्रकीर्णन (Scattering)",
+        "दोनों TIR",
+        "पहले दिखना = विक्षेपण"
+      ],
+      "a": 1,
+      "e": "Position/time shift = Refraction; Colour shift = Scattering!",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_07",
+      "qe": "Compare Speed, Wavelength, and Frequency when light refracts from Air into Water:",
+      "qh": "जब प्रकाश हवा से पानी में अपवर्तित होता है, तो चाल, तरंगदैर्घ्य और आवृत्ति में क्या बदलता है और क्या नहीं?",
+      "oe": [
+        "Frequency changes, speed stays same",
+        "Speed and Wavelength DECREASE, while Frequency stays UNCHANGED",
+        "All three increase",
+        "All three remain unchanged"
+      ],
+      "oh": [
+        "आवृत्ति बदलती है",
+        "चाल और तरंगदैर्घ्य घटते हैं, जबकि आवृत्ति (Frequency) बिल्कुल नहीं बदलती",
+        "तीनों बढ़ते हैं",
+        "तीनों समान"
+      ],
+      "a": 1,
+      "e": "Frequency source se decide hoti hai; medium badalne par nahi badalti.",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_08",
+      "qe": "Contrast a Silvered Plane Mirror Reflection vs Total Internal Reflection (TIR) inside a prism:",
+      "qh": "चाँदी चढ़े समतल दर्पण से परावर्तन और प्रिज्म के अंदर पूर्ण आंतरिक परावर्तन (TIR) की तुलना करें:",
+      "oe": [
+        "Plane mirror reflects 100%",
+        "Plane mirror absorbs a small fraction of light; TIR reflects practically 100% of incident light with no silver coating needed",
+        "TIR loses 50% light",
+        "Both need silver coating"
+      ],
+      "oh": [
+        "दर्पण 100% परावर्तन करता है",
+        "दर्पण थोड़ी रोशनी सोखता है; TIR बिना चाँदी की परत के लगभग 100% प्रकाश लौटाता है",
+        "TIR 50% खोता है",
+        "दोनों को चाँदी चाहिए"
+      ],
+      "a": 1,
+      "e": "Isliye high-grade binoculars aur periscopes mein mirrors ki jagah TIR prisms lagaye jaate hain!",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_09",
+      "qe": "Compare Refractive Index and Speed of Light in Diamond vs Air:",
+      "qh": "हीरे (Diamond) और हवा में अपवर्तनांक तथा प्रकाश की चाल की तुलना करें:",
+      "oe": [
+        "Light is faster in diamond",
+        "Diamond has much higher refractive index (~2.42) so light travels much SLOWER in diamond than in air",
+        "Equal speed in both",
+        "Air has higher refractive index"
+      ],
+      "oh": [
+        "हीरे में प्रकाश तेज है",
+        "हीरे का अपवर्तनांक (~2.42) बहुत अधिक है, इसलिए हीरे में प्रकाश की चाल हवा से बहुत कम होती है",
+        "दोनों में समान",
+        "हवा का अपवर्तनांक अधिक"
+      ],
+      "a": 1,
+      "e": "High Refractive Index = Low Light Speed = Small Critical Angle!",
+      "topic_tag": "physics.optics.light_and_optics"
+    },
+    {
+      "p_id": "cb_phy_o2_10",
+      "qe": "Contrast a pencil appearing bent in water vs an empty glass test tube dipped in water appearing silvery bright:",
+      "qh": "पानी में डूबी पेंसिल के टेढ़ी दिखने बनाम पानी में डूबी खाली परखनली (Test tube) के चाँदी जैसे चमकने की तुलना करें:",
+      "oe": [
+        "Both are Dispersion",
+        "Bent pencil = Refraction; Silvery bright empty test tube = Total Internal Reflection (water→air inside tube)",
+        "Both are Scattering",
+        "Silvery tube = Absorption"
+      ],
+      "oh": [
+        "दोनों वर्ण विक्षेपण",
+        "टेढ़ी पेंसिल = अपवर्तन; चमकती खाली परखनली = पूर्ण आंतरिक परावर्तन (TIR)",
+        "दोनों प्रकीर्णन",
+        "परखनली अवशोषण"
+      ],
+      "a": 1,
+      "e": "Water (denser) se tube ki air (rarer) boundary par TIR hone se tube mirror ki tarah chamakti hai!",
+      "topic_tag": "physics.optics.light_and_optics"
+    }
+  ]
+}

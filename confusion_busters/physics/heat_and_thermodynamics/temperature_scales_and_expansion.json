@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_heat_and_thermodynamics_temperature_scales_and_expansion",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 5,
+  "chapter_slug": "heat_and_thermodynamics",
+  "chapter_title_en": "Heat & Thermodynamics",
+  "chapter_title_hi": "ऊष्मा एवं ऊष्मागतिकी",
+  "subtopic_no": 1,
+  "slug": "temperature_scales_and_expansion",
+  "title_en": "Celsius vs Fahrenheit vs Kelvin & Mercury vs Alcohol Thermometer",
+  "title_hi": "सेल्सियस बनाम फारेनहाइट बनाम केल्विन तथा पारा बनाम अल्कोहल थर्मामीटर",
+  "pair_a_en": "Celsius / Mercury Thermometer",
+  "pair_a_hi": "सेल्सियस / पारा थर्मामीटर",
+  "pair_b_en": "Kelvin / Alcohol Thermometer",
+  "pair_b_hi": "केल्विन / अल्कोहल थर्मामीटर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "quick_anchor": "Kelvin SI base unit hai (kabhi negative nahi!); -40° par Celsius aur Fahrenheit EQUAL! Mercury -39°C par jamta hai, Alcohol -115°C par!",
+  "comparison_rows": [
+    {
+      "criteria": "SI Standard vs Everyday Scale",
+      "a": "Celsius (°C): Melting 0°, Boiling 100° | Fahrenheit (°F): 32° to 212°",
+      "b": "Kelvin (K): SI Base Unit (273.15 K to 373.15 K); No negative values"
+    },
+    {
+      "criteria": "Common Point & Body Temp",
+      "a": "-40°C = -40°F (Only equal point)",
+      "b": "Human Body = 37°C = 98.6°F = 310 K"
+    },
+    {
+      "criteria": "Mercury vs Alcohol Thermometer",
+      "a": "Mercury: Freezes at -39°C, boils ~357°C (Clinical/Lab)",
+      "b": "Alcohol: Freezes at -115°C (Arctic / Extreme cold regions)"
+    },
+    {
+      "criteria": "Clinical vs Laboratory Thermometer",
+      "a": "Clinical: 35°C–42°C, HAS a kink (mercury stays)",
+      "b": "Lab: -10°C to 110°C, NO kink"
+    },
+    {
+      "criteria": "Water Expansion (0°C–4°C)",
+      "a": "Normal substances expand on heating",
+      "b": "Water from 0°C to 4°C CONTRACTS (Max density at 4°C)"
+    }
+  ],
+  "exception_alerts": [
+    "Kelvin value ke aage kabhi 'degree (°)' symbol nahi lagate (310 K likhte hain, 310°K nahi!).",
+    "Mercury thermometer se extremely cold Siberia/Antarctica temperature nahi map sakte — wahan Alcohol use hota hai!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_h1_01",
+      "qe": "Contrast Celsius and Kelvin scales regarding negative temperature readings:",
+      "qh": "ऋणात्मक तापमान पाठ्यांक के संबंध में सेल्सियस और केल्विन पैमानों की तुलना करें:",
+      "oe": [
+        "Kelvin can go below zero, Celsius cannot",
+        "Celsius can have negative temperatures, whereas Kelvin (Absolute scale) can NEVER be negative",
+        "Both stop at 0",
+        "Fahrenheit cannot be negative"
+      ],
+      "oh": [
+        "केल्विन शून्य से नीचे जा सकता है",
+        "सेल्सियस ऋणात्मक हो सकता है, जबकि केल्विन (परम पैमाना) कभी ऋणात्मक नहीं होता",
+        "दोनों 0 पर रुकते हैं",
+        "फारेनहाइट ऋणात्मक नहीं होता"
+      ],
+      "a": 1,
+      "e": "0 K = -273.15°C (Absolute Zero) sabse kam possible temperature hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_02",
+      "qe": "Contrast a Mercury thermometer and an Alcohol thermometer for measuring sub-zero polar weather:",
+      "qh": "शून्य से बहुत नीचे के ध्रुवीय मौसम को मापने के लिए पारा थर्मामीटर बनाम अल्कोहल थर्मामीटर की तुलना करें:",
+      "oe": [
+        "Mercury works down to -115°C",
+        "Mercury freezes at -39°C (useless in extreme cold), while Alcohol stays liquid down to -115°C",
+        "Alcohol boils at 0°C",
+        "Both freeze at 0°C"
+      ],
+      "oh": [
+        "पारा -115°C तक काम करता है",
+        "पारा -39°C पर जम जाता है, जबकि अल्कोहल -115°C तक द्रव बना रहता है",
+        "अल्कोहल 0°C पर उबलता है",
+        "दोनों 0°C पर जमते हैं"
+      ],
+      "a": 1,
+      "e": "Extreme cold = Alcohol; Moderate to high (~300°C) = Mercury.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_03",
+      "qe": "Contrast a Clinical Thermometer and a Laboratory Thermometer:",
+      "qh": "डॉक्टरी (क्लिनिकल) थर्मामीटर और प्रयोगशाला थर्मामीटर की बनावट में मुख्य अंतर क्या है?",
+      "oe": [
+        "Lab thermometer has a kink",
+        "Clinical thermometer has a narrow kink near the bulb (range 35–42°C); Lab thermometer has no kink (wider range)",
+        "Both have kinks",
+        "Clinical measures up to 200°C"
+      ],
+      "oh": [
+        "प्रयोगशाला थर्मामीटर में किंक होता है",
+        "क्लिनिकल थर्मामीटर में बल्ब के पास एक मोड़ (Kink) होता है (35–42°C); प्रयोगशाला वाले में किंक नहीं होता",
+        "दोनों में किंक है",
+        "क्लिनिकल 200°C तक मापता है"
+      ],
+      "a": 1,
+      "e": "Kink ke kaaran muh se nikalne par reading girne se bach jaati hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_04",
+      "qe": "Compare normal metals vs water when heated from 0°C to 4°C:",
+      "qh": "0°C से 4°C तक गर्म करने पर सामान्य धातुओं बनाम पानी के आयतन की तुलना करें:",
+      "oe": [
+        "Both expand",
+        "Metals expand, whereas water CONTRACTS (anomalous expansion) from 0°C to 4°C",
+        "Both contract",
+        "Water turns into gas at 4°C"
+      ],
+      "oh": [
+        "दोनों फैलते हैं",
+        "धातुएँ फैलती हैं, जबकि पानी 0°C से 4°C के बीच सिकुड़ता (Contract) है",
+        "दोनों सिकुड़ते हैं",
+        "पानी 4°C पर गैस बनता है"
+      ],
+      "a": 1,
+      "e": "4°C ke baad hi paani normal liquids ki tarah expand karna shuru karta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_05",
+      "qe": "Contrast Heat and Temperature as physical concepts:",
+      "qh": "भौतिक अवधारणाओं के रूप में ऊष्मा (Heat) और तापमान (Temperature) में क्या अंतर है?",
+      "oe": [
+        "Both have Joule as SI unit",
+        "Heat is energy in transit (SI unit: Joule); Temperature measures degree of hotness (SI unit: Kelvin)",
+        "Temperature is energy; Heat is degree of hotness",
+        "Both are vectors"
+      ],
+      "oh": [
+        "दोनों का मात्रक जूल",
+        "ऊष्मा प्रवाहित होने वाली ऊर्जा है (मात्रक: जूल); तापमान गर्माहट की कोटि/स्तर है (मात्रक: केल्विन)",
+        "तापमान ऊर्जा है",
+        "दोनों सदिश"
+      ],
+      "a": 1,
+      "e": "Heat flow ki direction hamesha high Temperature se low Temperature ki taraf hoti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_06",
+      "qe": "Contrast the SI unit of Temperature vs the most common medical/weather scale in India:",
+      "qh": "तापमान के SI मात्रक बनाम भारत में मौसम/बुखार मापने के प्रचलित पैमानों की तुलना करें:",
+      "oe": [
+        "SI is Kelvin; Weather uses Celsius and fever thermometers commonly use Fahrenheit (98.6°F)",
+        "All use Rankine",
+        "SI is Fahrenheit",
+        "SI is Celsius; Weather is Kelvin"
+      ],
+      "oh": [
+        "SI मात्रक केल्विन (K) है; मौसम में सेल्सियस और बुखार में अक्सर फारेनहाइट (98.6°F) प्रयोग होता है",
+        "सभी रैंकिन",
+        "SI फारेनहाइट है",
+        "SI सेल्सियस है"
+      ],
+      "a": 0,
+      "e": "37°C = 98.6°F = 310 K.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_07",
+      "qe": "Compare expansion of a Bimetallic Strip (Brass + Iron riveted together) when heated:",
+      "qh": "पीतल और लोहे की जुड़ी हुई द्विधातु पट्टी (Bimetallic strip) को गर्म करने पर दोनों धातुओं की तुलना करें:",
+      "oe": [
+        "Both expand equally so strip stays straight",
+        "Brass expands MORE than iron, causing the strip to bend (used in electric iron thermostats)",
+        "Iron expands more than brass",
+        "Both shrink on heating"
+      ],
+      "oh": [
+        "दोनों समान फैलती हैं",
+        "पीतल लोहे से अधिक फैलता है जिससे पट्टी मुड़ जाती है (इलेक्ट्रिक आयरन के थर्मोस्टेट में प्रयुक्त)",
+        "लोहा अधिक फैलता है",
+        "दोनों सिकुड़ती हैं"
+      ],
+      "a": 1,
+      "e": "Different thermal expansion coefficients ke kaaran strip bend hokar circuit cut karti hai (automatic iron!).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_08",
+      "qe": "Compare why a thick glass cracks with boiling water vs why Pyrex (borosilicate) glass resists cracking:",
+      "qh": "उबलते पानी से मोटा साधारण कांच चटक जाता है जबकि पायरेक्स (बोरोसिलिकेट) कांच नहीं चटकता — दोनों में क्या अंतर है?",
+      "oe": [
+        "Pyrex is metallic",
+        "Pyrex conducts electricity",
+        "Pyrex has an extremely low coefficient of thermal expansion compared to ordinary soda glass",
+        "Ordinary glass melts at 100°C"
+      ],
+      "oh": [
+        "पायरेक्स धातु है",
+        "पायरेक्स बिजली चलाता है",
+        "साधारण कांच की तुलना में पायरेक्स का ऊष्मीय प्रसार गुणांक बहुत कम होता है",
+        "साधारण कांच 100°C पर पिघलता है"
+      ],
+      "a": 2,
+      "e": "Kam expansion ke kaaran Pyrex beaker aur ovenware heat shock jhel lete hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_09",
+      "qe": "Compare the temperature at which Celsius & Fahrenheit agree vs the temperature of water's maximum density:",
+      "qh": "सेल्सियस और फारेनहाइट के समान होने वाले तापमान बनाम जल के अधिकतम घनत्व वाले तापमान की तुलना करें:",
+      "oe": [
+        "Both are 0°C",
+        "Scales agree at -40°; Water density is maximum at +4°C",
+        "Scales agree at 4°; Water max at -40°",
+        "Both are 37°C"
+      ],
+      "oh": [
+        "दोनों 0°C",
+        "पैमाने -40° पर समान होते हैं; जल का अधिकतम घनत्व +4°C पर होता है",
+        "पैमाने 4° पर समान",
+        "दोनों 37°C"
+      ],
+      "a": 1,
+      "e": "Classic exam pair: -40° (C=F) aur +4°C (Max density of water).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h1_10",
+      "qe": "Compare overhead electric power cables strung in Summer vs Winter:",
+      "qh": "गर्मियों और सर्दियों में बिजली के खंभों के बीच खिंचे तारों की तुलना करें:",
+      "oe": [
+        "Tight in summer, loose in winter",
+        "Cables sag (looser) in summer due to expansion and tighten in winter due to contraction",
+        "No change",
+        "Break only in summer"
+      ],
+      "oh": [
+        "गर्मियों में तने रहते हैं",
+        "गर्मियों में प्रसार से तार ढीले (झूले हुए) रहते हैं और सर्दियों में सिकुड़कर तन जाते हैं",
+        "कोई बदलाव नहीं",
+        "केवल गर्मियों में टूटते हैं"
+      ],
+      "a": 1,
+      "e": "Isi liye winter mein taar tootne se bachane ko unhein thoda dheela chhoda jaata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ]
+}

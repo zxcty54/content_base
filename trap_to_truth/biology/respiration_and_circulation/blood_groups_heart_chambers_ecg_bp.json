@@ -1,0 +1,275 @@
+{
+  "id": "ttt_biology_respiration_and_circulation_blood_groups_heart_chambers_ecg_bp",
+  "widget_type": "trap_to_truth",
+  "subject": "biology",
+  "chapter_no": 5,
+  "chapter_slug": "respiration_and_circulation",
+  "chapter_title_en": "Respiration & Circulatory System",
+  "chapter_title_hi": "श्वसन एवं परिसंचरण तंत्र",
+  "subtopic_no": 4,
+  "slug": "blood_groups_heart_chambers_ecg_bp",
+  "title_en": "ABO/Rh Blood Groups, Heart Circulation, Arteries vs Veins & BP",
+  "title_hi": "ABO/Rh रक्त समूह, हृदय परिसंचरण, धमनी बनाम शिरा तथा रक्तचाप (BP)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "bio.human_physiology.circulatory_system",
+  "trap_questions": [
+    {
+      "p_id": "ttt_bio_rc4_01",
+      "qe": "Which blood vessel is an ARTERY yet carries DEOXYGENATED blood, and which is a VEIN yet carries OXYGENATED blood?",
+      "qh": "कौन-सी धमनी (Artery) होने के बावजूद अशुद्ध (ऑक्सीजन-रहित) रक्त ले जाती है और कौन-सी शिरा (Vein) होने के बावजूद शुद्ध रक्त लाती है?",
+      "oe": [
+        "Pulmonary Artery (deoxygenated) and Pulmonary Vein (oxygenated)",
+        "Coronary artery and Hepatic vein",
+        "Aorta and Vena Cava",
+        "Renal artery and Vena cava"
+      ],
+      "oh": [
+        "फुफ्फुस धमनी (अशुद्ध) और फुफ्फुस शिरा (शुद्ध)",
+        "कोरोनरी धमनी",
+        "महाधमनी और महाशिरा",
+        "वृक्क धमनी"
+      ],
+      "a": 0,
+      "e": "Artery/Vein ki definition O₂ se nahi, HEART ki direction se hoti hai: Away from heart = Artery; Towards heart = Vein!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_02",
+      "qe": "Including the Rh factor, which exact blood types are the true Universal Donor and Universal Recipient respectively?",
+      "qh": "Rh कारक सहित क्रमशः वास्तविक सर्वदाता (Universal Donor) और सर्वग्राही (Universal Recipient) रक्त समूह कौन-से हैं?",
+      "oe": [
+        "A Positive and B Negative",
+        "O Positive and AB Negative",
+        "O Negative (O⁻) and AB Positive (AB⁺)",
+        "AB Positive and O Negative"
+      ],
+      "oh": [
+        "A पॉजिटिव और B नेगेटिव",
+        "O पॉजिटिव और AB नेगेटिव",
+        "O नेगेटिव (O⁻) और AB पॉजिटिव (AB⁺)",
+        "AB पॉजिटिव और O नेगेटिव"
+      ],
+      "a": 2,
+      "e": "O⁻ mein A, B, Rh koi antigen nahi hota (Donor); AB⁺ mein koi anti-A, anti-B, anti-Rh antibody nahi hoti (Recipient)!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    }
+  ],
+  "truth_theory": {
+    "hook": "PULMONARY ARTERY ekmatra Artery hai jo DEOXYGENATED (ganda) blood le jaati hai, aur PULMONARY VEIN ekmatra Vein hai jo OXYGENATED (shuddh) blood laati hai! Universal Donor = O⁻; Universal Recipient = AB⁺!",
+    "why_students_fail": "Students Pulmonary Artery/Vein exception, Universal Donor (O⁻ vs O) aur Recipient (AB⁺ vs AB), SA Node ('Pacemaker'), aur Systolic/Diastolic BP (120/80 mmHg) bhool jaate hain.",
+    "core_points": [
+      {
+        "heading": "ABO & Rh Blood Groups (Karl Landsteiner)",
+        "body": "RBC surface par Antigens (A, B) aur Plasma mein opposite Antibodies (anti-b, anti-a)! O group: NO Antigens → Universal Donor (strictly O Negative / O⁻!). AB group: NO Antibodies → Universal Recipient (strictly AB Positive / AB⁺!). Rh factor (Rhesus monkey se khoja): Rh⁻ mother + Rh⁺ 2nd baby = Erythroblastosis foetalis (Anti-D injection prevents it!)."
+      },
+      {
+        "heading": "4-Chambered Heart & Double Circulation",
+        "body": "Right Atrium ← Vena Cava (Deoxygenated) → Right Ventricle → PULMONARY ARTERY → Lungs (O₂ pick) → PULMONARY VEIN → Left Atrium → Left Ventricle (Thickest muscular wall — poore body mein pump!) → AORTA (largest artery)! SA Node (Right Atrium) = Natural 'Pacemaker'!"
+      },
+      {
+        "heading": "Arteries vs Veins & Blood Pressure",
+        "body": "Arteries: Heart se BAHAR le jaati hain (thick elastic walls, high pressure, NO valves, usually oxygenated EXCEPT Pulmonary Artery!). Veins: Heart ke ANDAR laati hain (thin walls, VALVES to prevent backflow, usually deoxygenated EXCEPT Pulmonary Vein!). Normal BP = 120 (Systolic contraction) / 80 (Diastolic relaxation) mmHg (Sphygmomanometer)!"
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Vessel / Group",
+        "Exact Feature",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "O⁻ vs AB⁺",
+          "Universal Donor vs Universal Recipient",
+          "O has 0 antigens; AB has 0 antibodies"
+        ],
+        [
+          "Pulmonary Artery",
+          "Heart (RV) → Lungs",
+          "Carries DEOXYGENATED blood (Artery exception!)"
+        ],
+        [
+          "Pulmonary Vein",
+          "Lungs → Heart (LA)",
+          "Carries OXYGENATED blood (Vein exception!)"
+        ],
+        [
+          "SA Node & BP",
+          "Natural Pacemaker & 120/80 mmHg",
+          "ECG records Heart electrical waves"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Left Ventricle ki muscular wall Right Ventricle se lagbhag 3× moti hoti hai kyunki use blood poore sharir (head to toe) tak pump karna padta hai!",
+      "Heart ki 'LUB-DUB' sound valves band hone se aati hai: LUB = Tricuspid/Bicuspid (AV) valves band; DUB = Semilunar valves band!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_bio_rc4_03",
+      "qe": "Who discovered the ABO Blood Group system (winning the 1930 Nobel Prize), and who discovered Blood Circulation?",
+      "qh": "ABO रक्त समूह प्रणाली की खोज किसने की और मानव शरीर में रक्त परिसंचरण (Blood Circulation) की खोज किसने की?",
+      "oe": [
+        "William Harvey and Landsteiner",
+        "Darwin and Mendel",
+        "Karl Landsteiner (ABO groups) and William Harvey (Blood circulation)",
+        "Fleming and Jenner"
+      ],
+      "oh": [
+        "हार्वे और लैंडस्टीनर",
+        "डार्विन और मेंडल",
+        "कार्ल लैंडस्टीनर (ABO रक्त समूह) और विलियम हार्वे (रक्त परिसंचरण)",
+        "फ्लेमिंग और जेनर"
+      ],
+      "a": 2,
+      "e": "Landsteiner (+ Wiener ne Rh factor); William Harvey (1628) ne double blood circulation bataya.",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_04",
+      "qe": "Which chamber of the human Heart has the THICKEST muscular wall, and why?",
+      "qh": "मानव हृदय के किस कक्ष (Chamber) की पेशीय दीवार सबसे अधिक मोटी होती है और क्यों?",
+      "oe": [
+        "Left Atrium",
+        "Right Atrium",
+        "Left Ventricle — because it must pump oxygenated blood at high pressure to the entire body",
+        "Right Ventricle"
+      ],
+      "oh": [
+        "बायाँ आलिंद",
+        "दायाँ आलिंद",
+        "बायाँ निलय (Left Ventricle) — क्योंकि इसे पूरे शरीर में उच्च दाब से रक्त पंप करना होता है",
+        "दायाँ निलय"
+      ],
+      "a": 2,
+      "e": "Right ventricle ko sirf bagal ke lungs tak pump karna hota hai; Left ventricle ko head se toe tak!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_05",
+      "qe": "Which structure in the upper wall of the Right Atrium generates electrical impulses automatically and is called the Heart's 'Natural Pacemaker'?",
+      "qh": "दाएँ आलिंद की दीवार में स्थित कौन-सा भाग स्वतः विद्युत आवेग उत्पन्न कर हृदय का 'प्राकृतिक पेसमेकर' कहलाता है?",
+      "oe": [
+        "SA Node (Sino-Atrial Node)",
+        "Mitral valve",
+        "Aorta",
+        "Vena cava"
+      ],
+      "oh": [
+        "SA नोड (Sino-Atrial Node)",
+        "माइट्रल वाल्व",
+        "महाधमनी",
+        "महाशिरा"
+      ],
+      "a": 0,
+      "e": "Human heart myogenic hai — SA node (72 beats/min) khud heartbeat shuru karta hai!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_06",
+      "qe": "Why do Veins have internal one-way VALVES inside them, whereas Arteries normally do not?",
+      "qh": "शिराओं (Veins) के भीतर एक-तरफा कपाट (Valves) क्यों होते हैं जबकि धमनियों में सामान्यतः नहीं होते?",
+      "oe": [
+        "Arteries have no blood",
+        "Blood in veins flows at low pressure against gravity back toward the heart, so valves prevent backward pooling",
+        "Veins carry oxygen",
+        "Valves pump air"
+      ],
+      "oh": [
+        "धमनियों में रक्त नहीं",
+        "शिराओं में रक्त कम दाब पर गुरुत्वाकर्षण के विरुद्ध हृदय की ओर लौटता है, अतः कपाट रक्त को उल्टा बहने से रोकते हैं",
+        "शिराओं में ऑक्सीजन है",
+        "हवा रोकते हैं"
+      ],
+      "a": 1,
+      "e": "Arteries mein heart ka high pressure blood ko ek hi direction mein tezi se bhejta hai.",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_07",
+      "qe": "In a healthy adult's normal blood pressure reading of 120/80 mmHg (measured by Sphygmomanometer), what do 120 and 80 represent?",
+      "qh": "स्वस्थ वयस्क के सामान्य रक्तचाप 120/80 mmHg (स्फिग्मोमैनोमीटर से मापा गया) में 120 और 80 क्रमशः क्या दर्शाते हैं?",
+      "oe": [
+        "Venous / Lymphatic pressure",
+        "Pulse rate / Breathing rate",
+        "Diastolic / Systolic",
+        "Systolic pressure (ventricular contraction) / Diastolic pressure (ventricular relaxation)"
+      ],
+      "oh": [
+        "शिरा दाब",
+        "नाड़ी दर / श्वसन",
+        "अनुशिथिलन / प्रकुंचन",
+        "प्रकुंचन दाब (Systolic — संकुचन) / अनुशिथिलन दाब (Diastolic — शिथिलन)"
+      ],
+      "a": 3,
+      "e": "120 = Systolic (contraction peak); 80 = Diastolic (relaxation); persistently ≥ 140/90 = Hypertension!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_08",
+      "qe": "What diagnostic medical test — 'ECG' — records the electrical activity of the Heart?",
+      "qh": "हृदय की विद्युत गतिविधि को रिकॉर्ड करने वाले चिकित्सा परीक्षण 'ECG' का पूरा नाम क्या है?",
+      "oe": [
+        "Electrocardiogram (Electrocardiograph)",
+        "Echocardiogram sound",
+        "Electroencephalogram",
+        "Endoscopic Graph"
+      ],
+      "oh": [
+        "इलेक्ट्रोकार्डियोग्राम (Electrocardiogram)",
+        "इकोकार्डियोग्राम",
+        "इलेक्ट्रोएन्सेफलोग्राम",
+        "एंडोस्कोपिक ग्राफ"
+      ],
+      "a": 0,
+      "e": "ECG = Heart; EEG (Electroencephalogram) = BRAIN!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_09",
+      "qe": "What causes the characteristic 'LUB-DUB' sounds of a beating heart heard through a Stethoscope?",
+      "qh": "स्टेथोस्कोप से सुनाई देने वाली हृदय की 'लब-डब' (LUB-DUB) ध्वनि किस कारण उत्पन्न होती है?",
+      "oe": [
+        "Air entering heart",
+        "Diaphragm rubbing lungs",
+        "Sequential closing of Heart Valves (AV valves closing = LUB; Semilunar valves closing = DUB)",
+        "Blood hitting ribs"
+      ],
+      "oh": [
+        "हृदय में हवा जाने से",
+        "डायाफ्राम से",
+        "हृदय के कपाटों (Valves) के क्रमशः बंद होने से (AV कपाट = लब; अर्धचंद्राकार कपाट = डब)",
+        "पसलियों से टकराने से"
+      ],
+      "a": 2,
+      "e": "Valves ke close hone se LUB aur DUB sounds banti hain!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    },
+    {
+      "p_id": "ttt_bio_rc4_10",
+      "qe": "Which blood vessel brings oxygenated blood from the Lungs back into the Left Atrium, and which largest artery carries it out from the Left Ventricle?",
+      "qh": "फेफड़ों से शुद्ध रक्त को बाएँ आलिंद में लाने वाली वाहिका और बाएँ निलय से पूरे शरीर में ले जाने वाली सबसे बड़ी धमनी क्रमशः कौन-सी हैं?",
+      "oe": [
+        "Hepatic Vein and Renal Artery",
+        "Pulmonary Artery and Vena Cava",
+        "Pulmonary Vein and Aorta",
+        "Vena Cava and Pulmonary Artery"
+      ],
+      "oh": [
+        "यकृत शिरा",
+        "फुफ्फुस धमनी",
+        "फुफ्फुस शिरा (Pulmonary Vein) और महाधमनी (Aorta)",
+        "महाशिरा और फुफ्फुस धमनी"
+      ],
+      "a": 2,
+      "e": "Lungs → Pulmonary Vein → Left Atrium → Left Ventricle → Aorta → Body!",
+      "topic_tag": "bio.human_physiology.circulatory_system"
+    }
+  ]
+}

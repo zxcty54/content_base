@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_electricity_magnetism_modern_heating_fuse_ac_dc_transformer",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 8,
+  "chapter_slug": "electricity_magnetism_modern",
+  "chapter_title_en": "Electricity, Magnetism & Modern Physics",
+  "chapter_title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+  "subtopic_no": 2,
+  "slug": "heating_fuse_ac_dc_transformer",
+  "title_en": "Electric Fuse, AC vs DC, Rectifier, Inverter & Transformer",
+  "title_hi": "फ्यूज तार, AC बनाम DC, रेक्टिफायर, इन्वर्टर एवं ट्रांसफार्मर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.electromagnetism.electromagnetic_induction",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_e2_01",
+      "qe": "What should be the ideal properties of an electric safety fuse wire?",
+      "qh": "एक अच्छे विद्युत सुरक्षा फ्यूज तार में कौन-से गुण होने चाहिए?",
+      "oe": [
+        "Low resistance and low melting point",
+        "High resistance and high melting point",
+        "Low resistance and high melting point",
+        "High resistance and low melting point"
+      ],
+      "oh": [
+        "कम प्रतिरोध और निम्न गलनांक",
+        "उच्च प्रतिरोध और उच्च गलनांक",
+        "कम प्रतिरोध और उच्च गलनांक",
+        "उच्च प्रतिरोध और निम्न गलनांक (High resistance, Low melting point)"
+      ],
+      "a": 3,
+      "e": "High resistance se jaldi garm hota hai aur Low melting point (Tin-Lead alloy) se overload hote hi turant pighal jaata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_02",
+      "qe": "Which statement about a Transformer is TRUE?",
+      "qh": "ट्रांसफार्मर के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "oe": [
+        "It generates electricity from mechanical energy",
+        "It converts DC into AC",
+        "It works ONLY on Alternating Current (AC) and never on DC",
+        "It increases the frequency of AC supply"
+      ],
+      "oh": [
+        "यह यांत्रिक ऊर्जा से बिजली बनाता है",
+        "यह DC को AC में बदलता है",
+        "यह केवल प्रत्यावर्ती धारा (AC) पर कार्य करता है, DC पर नहीं",
+        "यह AC की आवृत्ति बढ़ाता है"
+      ],
+      "a": 2,
+      "e": "Transformer Faraday ke Mutual Induction par kaam karta hai jiske liye lagatar badalta (AC) current zaroori hai.",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    }
+  ],
+  "truth_theory": {
+    "hook": "FUSE wire ka Melting Point KAM aur Resistance ZYADA hota hai — aur TRANSFORMER sirf AC par kaam karta hai, DC par KABHI NAHI!",
+    "why_students_fail": "Students Fuse ke Melting point (Low!) aur Heater/Bulb ke Melting point (High!) ko mix kar dete hain, aur Rectifier vs Inverter ka kaam ulta tick kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Electric Fuse (Tin + Lead Alloy)",
+        "body": "Heating effect of current par kaam karta hai. Characteristics: LOW Melting Point + HIGH Resistance (taaki overload/short-circuit par turant pighal kar circuit tod de!). Aajkal MCB (Miniature Circuit Breaker) magnetic/thermal trip par kaam karta hai."
+      },
+      {
+        "heading": "Transformer (Mutual Induction)",
+        "body": "SIRF AC (Alternating Current) par kaam karta hai! Step-up transformer voltage badhata hai (long-distance transmission mein heat loss kam karne ke liye); Step-down voltage ghatata hai. Transformer FREQUENCY nahi badalta!"
+      },
+      {
+        "heading": "Rectifier vs Inverter (Must-Know Pair)",
+        "body": "Rectifier (Diode/Phone charger): AC → DC! Inverter (Home battery backup): DC → AC!"
+      },
+      {
+        "heading": "Indian Domestic AC Supply",
+        "body": "Voltage = 220 V (RMS), Frequency = 50 Hz (DC ki frequency = 0 Hz!). Fluorescent tube/CFL mein Argon + Mercury vapour bhara hota hai; LED (Light Emitting Diode) sabse efficient hai."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Device / Component",
+        "Key Function / Property",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Fuse Wire (Sn + Pb)",
+          "High Resistance, LOW Melting Point",
+          "Heater/Tungsten mein HIGH melting point hota hai!"
+        ],
+        [
+          "Transformer",
+          "Changes AC Voltage (Mutual Induction)",
+          "DC par kaam NAHI karta; Frequency same rehti hai"
+        ],
+        [
+          "Rectifier",
+          "Converts AC → DC",
+          "Mobile/laptop charger adapter"
+        ],
+        [
+          "Inverter",
+          "Converts DC → AC",
+          "Battery se ghar ke AC fans/lights chalana"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Long-distance power lines mein electricity HIGH VOLTAGE aur LOW CURRENT par bheji jaati hai taaki I²Rt heat loss kam ho!",
+      "DC supply par Transformer lagane se uski primary coil jal sakti hai kyunki changing magnetic flux nahi banta."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_e2_03",
+      "qe": "Which device converts Alternating Current (AC) into Direct Current (DC) in a mobile charger?",
+      "qh": "मोबाइल चार्जर में AC को DC में बदलने के लिए किस उपकरण का उपयोग किया जाता है?",
+      "oe": [
+        "Inverter",
+        "Rectifier",
+        "Transformer only",
+        "Dynamo"
+      ],
+      "oh": [
+        "इन्वर्टर",
+        "रेक्टिफायर (Rectifier)",
+        "केवल ट्रांसफार्मर",
+        "डायनेमो"
+      ],
+      "a": 1,
+      "e": "Rectifier (semiconductor diode) AC ko DC mein badalta hai; Inverter DC ko AC mein badalta hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_04",
+      "qe": "What are the standard voltage and frequency of domestic AC electricity supplied to homes in India?",
+      "qh": "भारत में घरों को दी जाने वाली मानक घरेलू AC बिजली का वोल्टेज और आवृत्ति कितनी होती है?",
+      "oe": [
+        "220 V, 0 Hz",
+        "110 V, 60 Hz",
+        "220 V, 50 Hz",
+        "440 V, 100 Hz"
+      ],
+      "oh": [
+        "220 V, 0 Hz",
+        "110 V, 60 Hz",
+        "220 V, 50 Hz",
+        "440 V, 100 Hz"
+      ],
+      "a": 2,
+      "e": "India mein 220 V / 50 Hz standard hai (USA mein 110 V / 60 Hz).",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_05",
+      "qe": "Which device converts Direct Current (DC) stored in a battery into Alternating Current (AC) during a power cut?",
+      "qh": "बिजली जाने पर बैटरी में जमा DC को घरेलू उपकरणों के लिए AC में कौन बदलता है?",
+      "oe": [
+        "Rectifier",
+        "Galvanometer",
+        "Rheostat",
+        "Inverter"
+      ],
+      "oh": [
+        "रेक्टिफायर",
+        "गैल्वेनोमीटर",
+        "रियोस्टैट",
+        "इन्वर्टर (Inverter)"
+      ],
+      "a": 3,
+      "e": "Battery DC store karti hai; Inverter use 220V AC mein badal kar pankhe aur lights chalata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_06",
+      "qe": "Why is electrical power transmitted over long distances at VERY HIGH voltage?",
+      "qh": "विद्युत ऊर्जा को लंबी दूरी तक भेजने के लिए बहुत उच्च वोल्टेज (High Voltage) पर क्यों भेजा जाता है?",
+      "oe": [
+        "To convert AC to DC",
+        "To make wires thicker",
+        "To increase current",
+        "To reduce current and minimize heat energy loss in transmission cables"
+      ],
+      "oh": [
+        "AC को DC बनाने हेतु",
+        "तार मोटे करने हेतु",
+        "धारा बढ़ाने के लिए",
+        "धारा कम करके तारों में ऊष्मा के रूप में होने वाली ऊर्जा हानि घटाने के लिए"
+      ],
+      "a": 3,
+      "e": "High voltage par same power ke liye current kam lagta hai, jisse I²R heating loss bahut ghat jaata hai.",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    },
+    {
+      "p_id": "ttt_phy_e2_07",
+      "qe": "The safety fuse wire is commonly made of an alloy of:",
+      "qh": "विद्युत फ्यूज का तार सामान्यतः किन धातुओं की मिश्रधातु का बनाया जाता है?",
+      "oe": [
+        "Copper and Zinc",
+        "Aluminium and Nickel",
+        "Iron and Chromium",
+        "Tin and Lead"
+      ],
+      "oh": [
+        "ताँबा और जस्ता",
+        "एल्युमिनियम और निकेल",
+        "लोहा और क्रोमियम",
+        "टिन और सीसा (Tin and Lead)"
+      ],
+      "a": 3,
+      "e": "Tin + Lead alloy ka melting point kaafi kam hota hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_08",
+      "qe": "What gas and vapour are typically filled inside a conventional fluorescent tube light?",
+      "qh": "पारंपरिक फ्लोरोसेंट ट्यूबलाइट के अंदर सामान्यतः कौन-सी गैस और वाष्प भरी होती है?",
+      "oe": [
+        "Oxygen and Hydrogen",
+        "Nitrogen and Chlorine",
+        "Argon (inert gas) and Mercury vapour",
+        "Carbon dioxide and Neon"
+      ],
+      "oh": [
+        "ऑक्सीजन और हाइड्रोजन",
+        "नाइट्रोजन और क्लोरीन",
+        "आर्गन गैस और पारे की वाष्प (Mercury vapour)",
+        "CO₂ और नियॉन"
+      ],
+      "a": 2,
+      "e": "Mercury vapour UV rays banata hai jo tube ki phosphor coating ko safed roshni mein chamkata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_09",
+      "qe": "What is the frequency of pure Direct Current (DC) obtained from a battery?",
+      "qh": "बैटरी से मिलने वाली शुद्ध दिष्ट धारा (Direct Current - DC) की आवृत्ति कितनी होती है?",
+      "oe": [
+        "0 Hz",
+        "100 Hz",
+        "60 Hz",
+        "50 Hz"
+      ],
+      "oh": [
+        "0 Hz (शून्य)",
+        "100 Hz",
+        "60 Hz",
+        "50 Hz"
+      ],
+      "a": 0,
+      "e": "DC ek hi direction mein constant chalta hai aur apni polarity nahi badalta, isliye frequency zero hoti hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_e2_10",
+      "qe": "Which device is used in modern homes instead of a melting fuse wire and can simply be switched back ON after tripping?",
+      "qh": "आधुनिक घरों में पिघलने वाले फ्यूज तार की जगह किसका उपयोग होता है जिसे ट्रिप होने के बाद केवल ऑन किया जा सकता है?",
+      "oe": [
+        "MCB (Miniature Circuit Breaker)",
+        "Thermistor",
+        "Capacitor",
+        "Transformer"
+      ],
+      "oh": [
+        "MCB (मिनिएचर सर्किट ब्रेकर)",
+        "थर्मिस्टर",
+        "संधारित्र",
+        "ट्रांसफार्मर"
+      ],
+      "a": 0,
+      "e": "MCB magnetic/thermal switch hai jo short circuit par turant trip ho jaata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    }
+  ]
+}

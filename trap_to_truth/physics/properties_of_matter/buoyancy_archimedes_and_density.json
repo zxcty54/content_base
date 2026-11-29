@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_properties_of_matter_buoyancy_archimedes_and_density",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 4,
+  "chapter_slug": "properties_of_matter",
+  "chapter_title_en": "Properties of Matter & Fluid Mechanics",
+  "chapter_title_hi": "द्रव्य के गुण एवं तरल यांत्रिकी",
+  "subtopic_no": 2,
+  "slug": "buoyancy_archimedes_and_density",
+  "title_en": "Buoyancy, Archimedes' Principle & Floatation",
+  "title_hi": "उत्प्लावन बल, आर्किमिडीज सिद्धांत एवं प्लवन के नियम",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_p2_01",
+      "qe": "A piece of ice is floating in a glass filled to the brim with water. When the ice melts completely, the water level will:",
+      "qh": "पानी से लबालब भरे गिलास में बर्फ का एक टुकड़ा तैर रहा है। जब बर्फ पूरी तरह पिघल जाएगी, तो पानी का स्तर:",
+      "oe": [
+        "Overflow immediately",
+        "Remain exactly the same",
+        "Drop noticeably",
+        "First overflow then drop"
+      ],
+      "oh": [
+        "तुरंत छलक जाएगा",
+        "बिल्कुल समान रहेगा",
+        "काफी घट जाएगा",
+        "पहले छलकेगा फिर घटेगा"
+      ],
+      "a": 1,
+      "e": "Tairti hui barf pighalne par utna hi paani banati hai jitna volume usne pehle se displace kiya hua tha — level bilkul same rehta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_02",
+      "qe": "What happens when a loaded cargo ship sails from a freshwater river into the salty sea?",
+      "qh": "जब कोई लदा हुआ जहाज मीठे पानी की नदी से खारे समुद्र में प्रवेश करता है, तो क्या होता है?",
+      "oe": [
+        "It rises slightly higher in the water",
+        "It stays at the exact same depth",
+        "It sinks slightly deeper",
+        "It loses its mass"
+      ],
+      "oh": [
+        "वह पानी में थोड़ा ऊपर उठ जाता है",
+        "बिल्कुल उसी गहराई पर रहता है",
+        "वह थोड़ा और डूब जाता है",
+        "उसका द्रव्यमान घट जाता है"
+      ],
+      "a": 0,
+      "e": "Namkeen samudri paani ki density zyada hone se zyada upthrust milta hai, isliye ship thoda upar uth jaata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Agar paani mein tairta hua ICE cube pighal jaaye, to glass ke paani ka level BILKUL NAHI BADHTA — aur samudra mein tairna nadi se AASAAN hota hai!",
+    "why_students_fail": "Students sochte hain ice pighalne se paani chhalak jaayega, ya iron needle aur iron ship ka difference density se confuse kar dete hain.",
+    "core_points": [
+      {
+        "heading": "Archimedes' Principle",
+        "body": "Jab koi cheez liquid mein duboi jaati hai, to us par upar ki taraf Buoyant Force (Upthrust) lagta hai jo uske dwara hataye gaye (displaced) liquid ke weight ke barabar hota hai. Uses: Submarines, Ships, Lactometer, Hydrometer."
+      },
+      {
+        "heading": "Iron Needle vs Iron Ship",
+        "body": "Iron needle solid hone se kam paani hatati hai aur doob jaati hai; Iron ship ko khokhla (hollow) banaya jaata hai taaki uski average density paani se kam ho aur woh apne weight jitna paani displace kar sake."
+      },
+      {
+        "heading": "River vs Sea Swimming",
+        "body": "Samudra ke khare paani (Salt water) ki density nadi ke meethe paani se ZYADA hoti hai → Isliye samudra mein zyada upthrust milta hai aur tairna aasaan hota hai! Ship nadi se samudra mein jaane par thoda UPAR uth jaata hai!"
+      },
+      {
+        "heading": "Melting Ice Trap (Classic!)",
+        "body": "Paani mein tairti barf (Ice) apna ~90% hissa andar rakhkar utna hi paani displace karti hai jitna pighalne par banega → Isliye ice pighalne par paani ka level SAME rehta hai!"
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Situation",
+        "Result",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "Ice floating in water melts",
+          "Water level UNCHANGED",
+          "Displaced volume == Melted water volume"
+        ],
+        [
+          "Ship enters Sea from River",
+          "Ship rises slightly UP",
+          "Sea water density > River water density"
+        ],
+        [
+          "Dead Sea swimming",
+          "Person floats effortlessly",
+          "Extremely high salt density"
+        ],
+        [
+          "Iron needle vs Iron ship",
+          "Needle sinks, Ship floats",
+          "Hollow ship average density < water"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "4°C par paani ki density MAXIMUM hoti hai (isliye thande deshon mein jheel ki satah jamne par bhi neeche 4°C paani mein machhliyan zinda rehti hain!).",
+      "Garm karne par aam liquids phelte hain, par 0°C se 4°C ke beech paani SIKUDTA (contracts) hai — Anomalous Expansion!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_p2_03",
+      "qe": "Why does an iron nail sink in water while a huge iron ship floats?",
+      "qh": "लोहे की कील पानी में डूब जाती है जबकि लोहे का विशाल जहाज तैरता रहता है, क्यों?",
+      "oe": [
+        "Sea water cannot wet a ship",
+        "Ship is made of special floating iron",
+        "Ship's hollow shape displaces a huge volume of water, making its average density less than water",
+        "Magnetism pushes the ship up"
+      ],
+      "oh": [
+        "समुद्री पानी जहाज को भिगोता नहीं",
+        "जहाज विशेष तैरने वाले लोहे का बनता है",
+        "जहाज की खोखली बनावट बहुत पानी विस्थापित करती है जिससे उसका औसत घनत्व पानी से कम हो जाता है",
+        "चुंबकत्व जहाज को ऊपर धकेलता है"
+      ],
+      "a": 2,
+      "e": "Hollow design se ship ke andar hawa rehti hai aur overall density paani se kam ho jaati hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_04",
+      "qe": "Why is it easier to swim in seawater than in river water?",
+      "qh": "नदी के पानी की तुलना में समुद्र के पानी में तैरना आसान क्यों होता है?",
+      "oe": [
+        "River water has higher density",
+        "Seawater has no gravity",
+        "Seawater is warmer",
+        "Seawater has higher density due to dissolved salts, giving greater buoyant force"
+      ],
+      "oh": [
+        "नदी के पानी का घनत्व अधिक होता है",
+        "समुद्र में गुरुत्व नहीं होता",
+        "समुद्री पानी गर्म होता है",
+        "घुलित लवणों के कारण समुद्री पानी का घनत्व अधिक होता है, जिससे अधिक उत्प्लावन बल मिलता है"
+      ],
+      "a": 3,
+      "e": "Density zyada hone se buoyant upthrust badh jaata hai aur shareer aasani se tairta hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_05",
+      "qe": "At what temperature does pure water have its MAXIMUM density?",
+      "qh": "शुद्ध जल का घनत्व किस तापमान पर अधिकतम होता है?",
+      "oe": [
+        "-4°C",
+        "4°C",
+        "100°C",
+        "0°C"
+      ],
+      "oh": [
+        "-4°C",
+        "4°C",
+        "100°C",
+        "0°C"
+      ],
+      "a": 1,
+      "e": "Anomalous expansion ke kaaran paani 4°C par sabse zyada dense aur minimum volume par hota hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_06",
+      "qe": "On what principle does a submarine rise and dive beneath the ocean?",
+      "qh": "पनडुब्बी (Submarine) समुद्र के अंदर डूबने और ऊपर आने के लिए किस सिद्धांत का उपयोग करती है?",
+      "oe": [
+        "Doppler effect",
+        "Pascal's law",
+        "Newton's cooling law",
+        "Archimedes' principle (changing weight via ballast tanks)"
+      ],
+      "oh": [
+        "डॉपलर प्रभाव",
+        "पास्कल नियम",
+        "न्यूटन का शीतलन नियम",
+        "आर्किमिडीज का सिद्धांत (बैलास्ट टैंकों में पानी भरकर/निकालकर)"
+      ],
+      "a": 3,
+      "e": "Ballast tanks mein paani bharne par weight upthrust se badh jaata hai aur submarine doobti hai; hawa bharne par upar aati hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_07",
+      "qe": "Why does ice float on liquid water?",
+      "qh": "बर्फ तरल पानी की सतह पर क्यों तैरती है?",
+      "oe": [
+        "Ice has lower density than liquid water due to its open cage-like crystal structure",
+        "Water pushes solids upward always",
+        "Ice has higher density than water",
+        "Ice contains salt"
+      ],
+      "oh": [
+        "खुली जालीदार संरचना के कारण बर्फ का घनत्व तरल पानी से कम होता है",
+        "पानी हमेशा ठोस को ऊपर धकेलता है",
+        "बर्फ का घनत्व पानी से अधिक है",
+        "बर्फ में नमक होता है"
+      ],
+      "a": 0,
+      "e": "Hydrogen bonding se ice ka volume badh jaata hai aur density ~0.9 g/cm³ (< 1.0) hone se woh tairti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_08",
+      "qe": "When a body is completely submerged in a liquid, the upward buoyant force equals:",
+      "qh": "जब कोई वस्तु किसी द्रव में पूरी तरह डूबी हो, तो उस पर लगने वाला उत्प्लावन बल किसके बराबर होता है?",
+      "oe": [
+        "Density of the object",
+        "Weight of the object",
+        "Weight of the liquid displaced by the object",
+        "Atmospheric pressure"
+      ],
+      "oh": [
+        "वस्तु के घनत्व के",
+        "वस्तु के भार के",
+        "वस्तु द्वारा विस्थापित द्रव के भार के",
+        "वायुमंडलीय दाब के"
+      ],
+      "a": 2,
+      "e": "Yahi Archimedes ka mool siddhant hai — Upthrust = Weight of displaced fluid.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_09",
+      "qe": "A fresh egg sinks in pure tap water, but floats if plenty of common salt is dissolved in the water because:",
+      "qh": "ताजा अंडा सादे पानी में डूब जाता है, लेकिन पानी में खूब नमक घोलने पर तैरने लगता है, क्यों?",
+      "oe": [
+        "Salt makes the egg lighter",
+        "Egg absorbs salt",
+        "Salt creates bubbles under the egg",
+        "Salt increases the density of the water above the egg's density"
+      ],
+      "oh": [
+        "नमक अंडे को हल्का कर देता है",
+        "अंडा नमक सोख लेता है",
+        "नमक नीचे बुलबुले बनाता है",
+        "नमक घोलने से पानी का घनत्व अंडे के घनत्व से अधिक हो जाता है"
+      ],
+      "a": 3,
+      "e": "Salt solution ki density badhne se upthrust egg ke weight se zyada ho jaata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_p2_10",
+      "qe": "Which two everyday testing instruments work directly on Archimedes' principle of floatation?",
+      "qh": "दैनिक जीवन के कौन-से दो परीक्षण यंत्र सीधे आर्किमिडीज के प्लवन सिद्धांत पर कार्य करते हैं?",
+      "oe": [
+        "Lactometer and Hydrometer",
+        "Thermometer and Pyrometer",
+        "Ammeter and Voltmeter",
+        "Barometer and Anemometer"
+      ],
+      "oh": [
+        "लैक्टोमीटर और हाइड्रोमीटर",
+        "थर्मामीटर और पायरोमीटर",
+        "अमीटर और वोल्टमीटर",
+        "बैरोमीटर और एनीमोमीटर"
+      ],
+      "a": 0,
+      "e": "Dono liquids ki specific gravity/density mein doobne ki depth ke aadhar par reading dete hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ]
+}
