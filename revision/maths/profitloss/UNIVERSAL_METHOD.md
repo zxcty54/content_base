@@ -38,6 +38,8 @@ Net profit% = (m₁ × m₂ × ... − 1) × 100
 
 Bas itna. "Successive discount", "false weight", "same SP wale do articles", "MP–discount–profit" — sab isi ek machine ke andar aa jaate hain. Alag-alag formula yaad karne ki zaroorat nahi.
 
+> **Statement samajhne mein dikkat ho to:** saath wala `STATEMENT_DECODER.md` padho — wahan har exam phrase ka matlab aur question ko 4 symbols (Q, CP, SP, MP) mein badalne ka tarika hai.
+
 ---
 
 ## 1. Ek table jo poora chapter aasaan kar deta hai
