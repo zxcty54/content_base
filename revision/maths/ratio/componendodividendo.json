@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "componendodividendo_1",
+    "qe": "If x/y = 9, then find the value of (x² + y²)/(x² − y²).",
+    "qh": "यदि x/y = 9 है, तो (x² + y²)/(x² − y²) का मान ज्ञात कीजिए।",
+    "oe": [
+      "37/40",
+      "41/40",
+      "47/40",
+      "43/40"
+    ],
+    "oh": [
+      "37/40",
+      "41/40",
+      "47/40",
+      "43/40"
+    ],
+    "a": 1,
+    "e": "Method 1 (Divide by y²):\n$\\frac{x^2+y^2}{x^2-y^2}=\\frac{(x/y)^2+1}{(x/y)^2-1}$\n$=\\frac{9^2+1}{9^2-1}=\\frac{81+1}{81-1}=\\frac{82}{80}=\\frac{41}{40}$.\nAtah sahi vikalp 41/40 hai.\n\nMethod 2 (Take Values):\n$x=9$, $y=1$ maanein: $\\frac{81+1}{81-1}=\\frac{82}{80}=\\frac{41}{40}$.\nExam point: ratio diya ho to numerator aur denominator ko usi power se divide karein.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "componendodividendo_2",
+    "qe": "If (x + y)/(x − y) = 5/3, find x : y.",
+    "qh": "यदि (x + y)/(x − y) = 5/3 है, तो x : y ज्ञात कीजिए।",
+    "oe": [
+      "4:1",
+      "5:3",
+      "3:1",
+      "2:1"
+    ],
+    "oh": [
+      "4:1",
+      "5:3",
+      "3:1",
+      "2:1"
+    ],
+    "a": 0,
+    "e": "Method 1 (Componendo-Dividendo):\n$\\frac{x+y}{x-y}=\\frac53$\nComponendo-dividendo se: $\\frac{(x+y)+(x-y)}{(x+y)-(x-y)}=\\frac{5+3}{5-3}$\n$\\frac{2x}{2y}=\\frac{8}{2} \\Rightarrow \\frac{x}{y}=4$\n$x:y=4:1$.\nAtah sahi vikalp 4:1 hai.\n\nMethod 2 (Cross Multiply):\n$3x+3y=5x-5y \\Rightarrow 8y=2x \\Rightarrow x:y=4:1$.\nExam point: componendo-dividendo ka formula $\\frac{x}{y}=\\frac{a+b}{a-b}$ yahan seedha lagta hai.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "componendodividendo_3",
+    "qe": "If x/y = 7/3, find (x + y)/(x − y).",
+    "qh": "यदि x/y = 7/3 है, तो (x + y)/(x − y) ज्ञात कीजिए।",
+    "oe": [
+      "5:2",
+      "7:3",
+      "2:5",
+      "3:7"
+    ],
+    "oh": [
+      "5:2",
+      "7:3",
+      "2:5",
+      "3:7"
+    ],
+    "a": 0,
+    "e": "Method 1 (Componendo-Dividendo):\n$\\frac{x+y}{x-y}=\\frac{7+3}{7-3}=\\frac{10}{4}=\\frac52$\nAtah sahi vikalp 5:2 hai.\n\nMethod 2 (Values):\n$x=7$, $y=3$: $\\frac{7+3}{7-3}=\\frac{10}{4}=5:2$.\nExam point: $\\frac{x}{y}=\\frac{a}{b}$ ho to $\\frac{x+y}{x-y}=\\frac{a+b}{a-b}$.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "componendodividendo_4",
+    "qe": "If (a + b)/(a − b) = 9/5, find a/b.",
+    "qh": "यदि (a + b)/(a − b) = 9/5 है, तो a/b ज्ञात कीजिए।",
+    "oe": [
+      "7:2",
+      "9:5",
+      "5:9",
+      "2:7"
+    ],
+    "oh": [
+      "7:2",
+      "9:5",
+      "5:9",
+      "2:7"
+    ],
+    "a": 0,
+    "e": "Method 1 (Componendo-Dividendo):\n$\\frac{a+b}{a-b}=\\frac95$\n$\\frac{a}{b}=\\frac{9+5}{9-5}=\\frac{14}{4}=\\frac72$\nAtah sahi vikalp 7:2 hai.\n\nMethod 2 (Cross Multiply):\n$5a+5b=9a-9b \\Rightarrow 14b=4a \\Rightarrow a:b=7:2$.\nExam point: dono taraf ka sum/difference ratio diya ho to original ratio invert formula se nikalta hai.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "compoundratio_1",
+    "qe": "A long-distance train has passengers in first class, second class and sleeper class in the ratio 2:3:5. The ticket fares for these three classes are in the ratio 8:7:3. If the total revenue collected from ticket sales is ₹96,200, find the amount of revenue generated from second-class tickets.",
+    "qh": "एक लंबी दूरी की ट्रेन में प्रथम श्रेणी, द्वितीय श्रेणी और स्लीपर श्रेणी के यात्रियों का अनुपात 2:3:5 है। इन तीनों श्रेणियों का किराया 8:7:3 के अनुपात में है। यदि टिकट बिक्री से कुल राजस्व ₹96,200 है, तो द्वितीय श्रेणी के टिकटों से प्राप्त राजस्व ज्ञात कीजिए।",
+    "oe": [
+      "₹39,800",
+      "₹42,600",
+      "₹42,000",
+      "₹38,850"
+    ],
+    "oh": [
+      "₹39,800",
+      "₹42,600",
+      "₹42,000",
+      "₹38,850"
+    ],
+    "a": 3,
+    "e": "Method 1 (Compound Ratio Method):\nRevenue $=$ passengers $\\times$ fare, isliye revenue ratio dono ratios ko term-wise multiply karke milega.\n$2 \\times 8 : 3 \\times 7 : 5 \\times 3 = 16:21:15$\nTotal parts $=16+21+15=52$\n$52$ parts $=96,200 \\Rightarrow 1$ part $=1,850$\nSecond class revenue $=21 \\times 1,850=38,850$.\nAtah sahi vikalp ₹38,850 hai.\n\nMethod 2 (Fraction Check):\nSecond class ka hissa $=\\frac{21}{52}$; $\\frac{21}{52} \\times 96,200=38,850$ ✓\nExam point: jab do ratios alag-alag quantities ki hon (passengers aur fare), revenue ke liye unhe multiply karein.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "compoundratio_2",
+    "qe": "Find the compound ratio of 2:3, 3:4 and 4:5.",
+    "qh": "2:3, 3:4 और 4:5 का संयुक्त अनुपात ज्ञात कीजिए।",
+    "oe": [
+      "2:5",
+      "8:15",
+      "1:2",
+      "3:5"
+    ],
+    "oh": [
+      "2:5",
+      "8:15",
+      "1:2",
+      "3:5"
+    ],
+    "a": 0,
+    "e": "Method 1 (Multiplying Antecedents and Consequents):\nCompound ratio $=(2 \\times 3 \\times 4):(3 \\times 4 \\times 5)=24:60=2:5$.\nAtah sahi vikalp 2:5 hai.\n\nMethod 2 (Cancellation):\n$\\frac{2}{3} \\times \\frac{3}{4} \\times \\frac{4}{5}=\\frac{2}{5}$ — beech ke terms cancel ho jaate hain.\nExam point: compound ratio mein sabhi antecedents ka product : sabhi consequents ka product hota hai.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "compoundratio_3",
+    "qe": "If a:b = 3:4 and b:c = 8:9, find a:c.",
+    "qh": "यदि a:b = 3:4 और b:c = 8:9 है, तो a:c ज्ञात कीजिए।",
+    "oe": [
+      "2:3",
+      "3:4",
+      "8:9",
+      "4:9"
+    ],
+    "oh": [
+      "2:3",
+      "3:4",
+      "8:9",
+      "4:9"
+    ],
+    "a": 0,
+    "e": "Method 1 (Making b Equal):\n$b$ ko common banane ke liye pehle ratio ko 2 se multiply karein: $a:b=6:8$.\nAb $a:b=6:8$ aur $b:c=8:9$.\n$a:c=6:9=2:3$.\nAtah sahi vikalp 2:3 hai.\n\nMethod 2 (Fraction Method):\n$\\frac{a}{c}=\\frac{a}{b} \\times \\frac{b}{c}=\\frac34 \\times \\frac89=\\frac23$.\nExam point: chain ratio mein beech wala term equal karke aage badhein.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "compoundratio_4",
+    "qe": "Find the compounded ratio of (a+b):(a−b) and (a−b)²:(a+b)².",
+    "qh": "(a+b):(a−b) और (a−b)²:(a+b)² का संयुक्त अनुपात ज्ञात कीजिए।",
+    "oe": [
+      "(a−b):(a+b)",
+      "(a+b):(a−b)",
+      "1:1",
+      "(a+b)²:(a−b)²"
+    ],
+    "oh": [
+      "(a−b):(a+b)",
+      "(a+b):(a−b)",
+      "1:1",
+      "(a+b)²:(a−b)²"
+    ],
+    "a": 0,
+    "e": "Method 1 (Multiplication of Ratios):\n$\\frac{a+b}{a-b} \\times \\frac{(a-b)^2}{(a+b)^2}=\\frac{a-b}{a+b}$\nAtah compound ratio $(a-b):(a+b)$ hai.\nAtah sahi vikalp (a−b):(a+b) hai.\n\nMethod 2 (Power Cancellation):\nEk $(a+b)$ aur ek $(a-b)$ cancel ho jaate hain, isliye ulta ratio bachta hai.\nExam point: compound ratio mein powers ko cancel karke simplify karein.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  }
+]

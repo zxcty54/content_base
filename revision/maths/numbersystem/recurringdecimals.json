@@ -1,0 +1,62 @@
+[
+  {
+    "p_id": "recurringdecimals_1",
+    "qe": "The number $1.\\overline{074}$, when written in the form p/q in lowest terms, is equal to:",
+    "qh": "संख्या $1.\\overline{074}$ को न्यूनतम रूप में p/q के रूप में लिखने पर क्या प्राप्त होता है?",
+    "oe": [
+      "29/27",
+      "37/27",
+      "1073/999",
+      "74/99"
+    ],
+    "oh": [
+      "29/27",
+      "37/27",
+      "1073/999",
+      "74/99"
+    ],
+    "a": 0,
+    "e": "Method 1 (Recurring Decimal Formula):\n$x=1.074074\\ldots$\nDono taraf 1000 se multiply karein: $1000x=1074.074074\\ldots$\n$1000x-x=1074.074\\ldots-1.074\\ldots=1073$\n$999x=1073 \\Rightarrow x=\\frac{1073}{999}$\n$1073=29 \\times 37$ aur $999=27 \\times 37$, isliye lowest terms $=\\frac{29}{27}$.\nAtah sahi vikalp 29/27 hai.\n\nMethod 2 (Mixed Recurring Formula):\n$1.\\overline{074}=1+\\frac{74}{999}=1+\\frac{2}{27}=\\frac{29}{27}$.\nExam point: 3 repeating digits ke liye 999 se divide karein, phir lowest terms mein badlein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "recurringdecimals_2",
+    "qe": "Evaluate $6.\\overline{841}-2.\\overline{691}$.",
+    "qh": "$6.\\overline{841}-2.\\overline{691}$ का मान ज्ञात कीजिए।",
+    "oe": [
+      "3735/900",
+      "3635/900",
+      "3745/900",
+      "3735/999"
+    ],
+    "oh": [
+      "3735/900",
+      "3635/900",
+      "3745/900",
+      "3735/999"
+    ],
+    "a": 0,
+    "e": "Method 1 (Mixed Recurring Formula):\n$6.\\overline{841}=\\frac{6841-6}{999}=\\frac{6835}{999}$\n$2.\\overline{691}=\\frac{2691-2}{999}=\\frac{2689}{999}$\nDifference $=\\frac{6835-2689}{999}=\\frac{4146}{999}$\nIse 900 wale denominator mein likhne ke liye: $6.\\overline{841}=\\frac{6841-684}{900}=\\frac{6157}{900}$ aur $2.\\overline{691}=\\frac{2691-269}{900}=\\frac{2422}{900}$\nDifference $=\\frac{6157-2422}{900}=\\frac{3735}{900}$.\nAtah sahi vikalp 3735/900 hai.\n\nMethod 2 (Decimal Check):\n$6.841841\\ldots-2.691691\\ldots=4.150150\\ldots=4.15$, aur $\\frac{3735}{900}=4.15$ ✓\nExam point: mixed recurring decimal mein non-repeating digits ke liye 0 aur repeating digits ke liye 9 lagayein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "recurringdecimals_3",
+    "qe": "If the decimal number $0.15\\overline{201}$ can be expressed in the form a/b, where a and b are co-primes, then find the value of $\\sqrt{b-a+281}$.",
+    "qh": "यदि दशमलव संख्या $0.15\\overline{201}$ को a/b के रूप में लिखा जा सकता है, जहाँ a और b सह-अभाज्य हैं, तो $\\sqrt{b-a+281}$ का मान ज्ञात कीजिए।",
+    "oe": [
+      "98",
+      "105",
+      "145",
+      "120"
+    ],
+    "oh": [
+      "98",
+      "105",
+      "145",
+      "120"
+    ],
+    "a": 3,
+    "e": "Method 1 (Mixed Recurring Formula):\n$0.15\\overline{201}=\\frac{15201-15}{99900}=\\frac{15186}{99900}$\nHCF(15186, 99900) = 6, isliye $\\frac{15186}{99900}=\\frac{2531}{16650}$\n$a=2531$, $b=16650$\n$b-a+281=16650-2531+281=14400$\n$\\sqrt{14400}=120$.\nAtah sahi vikalp 120 hai.\n\nMethod 2 (Digit Count Check):\n2 non-repeating digits hain isliye 99 ke baad do 0 (99900), aur 3 repeating digits ke liye teen 9.\nExam point: non-repeating digits ke liye 0, repeating digits ke liye 9 — yahi sequence yaad rakhein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  }
+]

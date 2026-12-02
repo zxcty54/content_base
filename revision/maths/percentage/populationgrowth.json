@@ -1,0 +1,122 @@
+[
+  {
+    "p_id": "populationgrowth_1",
+    "qe": "A city's population decreases by 15% in the first year and by another 10% in the second year. In the third and fourth years, new development causes the population to grow by a constant rate of y% per year. If the population of the city at the end of four years is 92.565% of the original size, what is the value of y?",
+    "qh": "एक शहर की जनसंख्या पहले वर्ष 15% घट जाती है और दूसरे वर्ष 10% और घट जाती है। तीसरे और चौथे वर्ष नए विकास के कारण जनसंख्या प्रति वर्ष y% की स्थिर दर से बढ़ती है। यदि चार वर्षों के अंत में शहर की जनसंख्या मूल आकार की 92.565% है, तो y का मान क्या है?",
+    "oe": [
+      "10",
+      "20",
+      "15",
+      "5"
+    ],
+    "oh": [
+      "10",
+      "20",
+      "15",
+      "5"
+    ],
+    "a": 0,
+    "e": "Method 1 (Successive Percentage Method):\nMool janसंख्या $=100$ maanein.\nPehle do saalon ke baad:\n$100 \\times 0.85 \\times 0.90 = 76.5$\nAgle do saalon mein $y\\%$ ki growth:\n$76.5\\left(1+\\frac{y}{100}\\right)^2 = 92.565$\n$\\left(1+\\frac{y}{100}\\right)^2=\\frac{92.565}{76.5}=1.21$\n$1+\\frac{y}{100}=1.1 \\Rightarrow y=10$.\nAtah sahi vikalp 10 hai.\n\nMethod 2 (Factor Check):\n$1.21=(1.1)^2$, isliye growth rate $10\\%$ hi hogi.\nExam point: successive change mein har saal ka factor multiply hota hai, add nahi.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "populationgrowth_2",
+    "qe": "Due to a water crisis, 28% of the initial population left the village and 50% of the remaining population left the village for pursuing jobs. If presently 4450 people inhabit the village, what is the ratio of the initial population to the present population?",
+    "qh": "पानी की समस्या के कारण गाँव की प्रारंभिक जनसंख्या का 28% हिस्सा गाँव छोड़ गया और शेष जनसंख्या का 50% हिस्सा नौकरी के लिए गाँव छोड़ गया। यदि वर्तमान में गाँव में 4450 लोग रहते हैं, तो प्रारंभिक जनसंख्या और वर्तमान जनसंख्या का अनुपात क्या है?",
+    "oe": [
+      "25:9",
+      "25:11",
+      "106:83",
+      "107:87"
+    ],
+    "oh": [
+      "25:9",
+      "25:11",
+      "106:83",
+      "107:87"
+    ],
+    "a": 0,
+    "e": "Method 1 (Fraction of Population Remaining):\n28% jaane ke baad bacha $=72\\%$\nUska 50% bhi chala gaya, isliye bacha $=72\\% \\times \\frac12 = 36\\%$\nInitial : Present $=100:36=25:9$.\nAtah sahi vikalp 25:9 hai.\n\nMethod 2 (Check with 4450):\nPresent $=36\\%$ of initial $\\Rightarrow$ initial $=\\frac{4450}{0.36}\\approx12361$, jo poora number nahi hai — figure approximate hai, lekin ratio 25:9 hi rehta hai.\nExam point: ratio poocha ho to actual population ki zaroorat nahi, percentage se hi kaam ho jata hai.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "populationgrowth_3",
+    "qe": "The population of a district is 3,76,000, out of which 2,30,000 are males. 11% of the population is literate. If 11% of males are literate, then what percentage of females are literate?",
+    "qh": "एक जिले की जनसंख्या 3,76,000 है, जिसमें 2,30,000 पुरुष हैं। जनसंख्या का 11% साक्षर है। यदि 11% पुरुष साक्षर हैं, तो कितने प्रतिशत महिलाएँ साक्षर हैं?",
+    "oe": [
+      "11%",
+      "9%",
+      "8%",
+      "12%"
+    ],
+    "oh": [
+      "11%",
+      "9%",
+      "8%",
+      "12%"
+    ],
+    "a": 0,
+    "e": "Method 1 (Literate Count Method):\nMahilayein $=3,76,000-2,30,000=1,46,000$\nKul sakshar $=11\\% \\times 3,76,000=41,360$\nSakshar purush $=11\\% \\times 2,30,000=25,300$\nSakshar mahilayein $=41,360-25,300=16,060$\nPercentage $=\\frac{16,060}{1,46,000} \\times 100=11\\%$.\nAtah sahi vikalp 11% hai.\n\nMethod 2 (Equal Rate Trick):\nJab poore group aur ek subgroup ka rate same ho, to doosre subgroup ka rate bhi wahi hota hai.\nExam point: same percentage hone par weighted average bhi wahi rehta hai.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "populationgrowth_4",
+    "qe": "The population of Pune in 2023 and 2024 was 71,66,000 and 73,45,850, respectively. What was the percentage increase in the population from 2023 to 2024? (Rounded off to one decimal place)",
+    "qh": "पुणे की जनसंख्या 2023 और 2024 में क्रमशः 71,66,000 और 73,45,850 थी। 2023 से 2024 तक जनसंख्या में प्रतिशत वृद्धि क्या थी? (एक दशमलव स्थान तक पूर्णांकित)",
+    "oe": [
+      "9.8%",
+      "2.5%",
+      "4%",
+      "1.8%"
+    ],
+    "oh": [
+      "9.8%",
+      "2.5%",
+      "4%",
+      "1.8%"
+    ],
+    "a": 1,
+    "e": "Method 1 (Percentage Increase Formula):\nIncrease $=73,45,850-71,66,000=1,79,850$\n$\\%$ increase $=\\frac{1,79,850}{71,66,000} \\times 100$\n$\\approx 2.5098\\% \\approx 2.5\\%$.\nAtah sahi vikalp 2.5% hai.\n\nMethod 2 (Approximation):\n$1.8$ lakh on $71.66$ lakh $\\approx \\frac{1.8}{71.66}\\times100 \\approx 2.5\\%$.\nExam point: percentage increase ka base purana (old) value hota hai, naya nahi.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "populationgrowth_5",
+    "qe": "Three years ago, the populations of Villages S and T were in the ratio 7:2. Since then, S's population has increased by 3% per year, while T's population has decreased by 3% per year. If their combined population today is 36,155, what was the population of Village T three years ago? (Round your answer to the nearest integer)",
+    "qh": "तीन वर्ष पहले गाँव S और T की जनसंख्या 7:2 के अनुपात में थी। तब से S की जनसंख्या प्रति वर्ष 3% बढ़ी है, जबकि T की जनसंख्या प्रति वर्ष 3% घटी है। यदि आज उनकी संयुक्त जनसंख्या 36,155 है, तो तीन वर्ष पहले गाँव T की जनसंख्या क्या थी? (निकटतम पूर्णांक तक पूर्णांकित)",
+    "oe": [
+      "7,532",
+      "7,632",
+      "7,732",
+      "7,432"
+    ],
+    "oh": [
+      "7,532",
+      "7,632",
+      "7,732",
+      "7,432"
+    ],
+    "a": 1,
+    "e": "Method 1 (Growth Factor Method):\nTeen saal pehle $S=7k$, $T=2k$.\n$a=3\\%$ ke liye factor $(1.03)^3=1.092727$ aur $(0.97)^3=0.912673$.\nAaj $S=7k \\times 1.092727=7.649089k$\nAaj $T=2k \\times 0.912673=1.825346k$\nTotal $=9.474435k=36,155$\n$k=\\frac{36,155}{9.474435}\\approx3816.06$\n$T=2k\\approx7632.12 \\approx 7632$.\nAtah sahi vikalp 7,632 hai.\n\nMethod 2 (Approximation):\n$+3\\%$ aur $-3\\%$ cancel nahi karte; S thoda zyada badha aur T thoda kam hua, isliye total lagbhag $9.47k$ hi rehta hai.\nExam point: alag bases par percentage change kabhi cancel nahi hota.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "populationgrowth_6",
+    "qe": "The population of a town increases by 10% in the first year and decreases by 10% in the next year. If the present population is 99,000, what was the population two years ago?",
+    "qh": "एक कस्बे की जनसंख्या पहले वर्ष 10% बढ़ जाती है और अगले वर्ष 10% घट जाती है। यदि वर्तमान जनसंख्या 99,000 है, तो दो वर्ष पहले जनसंख्या क्या थी?",
+    "oe": [
+      "1,00,000",
+      "99,000",
+      "1,01,000",
+      "98,900"
+    ],
+    "oh": [
+      "1,00,000",
+      "99,000",
+      "1,01,000",
+      "98,900"
+    ],
+    "a": 0,
+    "e": "Method 1 (Net Factor Method):\nDo saalon ka net factor $=1.10 \\times 0.90=0.99$\n$0.99 \\times P=99,000 \\Rightarrow P=1,00,000$.\nAtah sahi vikalp 1,00,000 hai.\n\nMethod 2 (Successive Percentage):\nNet change $=+10-10-\\frac{10 \\times 10}{100}=-1\\%$, isliye population 1% kam hui; $99\\%$ of $P=99,000$.\nExam point: equal increase aur decrease ka net effect hamesha loss hota hai, $\\frac{x^2}{100}\\%$.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  }
+]

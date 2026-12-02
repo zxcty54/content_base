@@ -1,0 +1,142 @@
+[
+  {
+    "p_id": "primenumbers_1",
+    "qe": "The number of prime numbers lying between 415 and 428 is:",
+    "qh": "415 और 428 के बीच स्थित अभाज्य संख्याओं की संख्या है:",
+    "oe": [
+      "7",
+      "4",
+      "2",
+      "6"
+    ],
+    "oh": [
+      "7",
+      "4",
+      "2",
+      "6"
+    ],
+    "a": 2,
+    "e": "Method 1 (Checking Each Number):\n415 se 428 tak ki numbers check karein:\n$417=3 \\times 139$, $423=3 \\times 141$, $425=5 \\times 85$, $427=7 \\times 61$ — yeh composite hain.\n$419$ aur $421$ kisi bhi prime se divide nahi hote (square root tak ke primes: 2, 3, 5, 7, 11, 13, 17, 19).\nIsliye sirf 2 prime numbers hain: 419 aur 421.\nAtah sahi vikalp 2 hai.\n\nMethod 2 (Even/Odd Filter):\nEven numbers aur 5 par khatam hone wale numbers hata dein; bache numbers mein 419, 421, 423, 427 mein se 423 aur 427 composite hain.\nExam point: 415–428 range mein sirf 419 aur 421 prime hain.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "primenumbers_2",
+    "qe": "The sum of prime numbers upto 75 is:",
+    "qh": "75 तक की अभाज्य संख्याओं का योग है:",
+    "oe": [
+      "714",
+      "712",
+      "713",
+      "711"
+    ],
+    "oh": [
+      "714",
+      "712",
+      "713",
+      "711"
+    ],
+    "a": 1,
+    "e": "Method 1 (Listing and Adding):\n75 tak ke primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73.\nInka sum:\n$2+3+5+7=17$\n$+11+13+17+19=77$\n$+23+29+31=160$\n$+37+41+43=281$\n$+47+53+59=440$\n$+61+67+71+73=712$\nAtah sahi vikalp 712 hai.\n\nMethod 2 (Grouping):\nPehle 1–50 ka sum $=328$, phir 53, 59, 61, 67, 71, 73 jodein $=384$; total $=712$.\nExam point: 75 tak ke primes ki list aur unka sum yaad rakhna useful hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "primenumbers_3",
+    "qe": "Let p and q be two distinct prime numbers greater than 3. A number N is defined as N = p²q + pq². Which of the following statements is always true?",
+    "qh": "मान लीजिए p और q दो भिन्न अभाज्य संख्याएँ हैं जो 3 से बड़ी हैं। एक संख्या N = p²q + pq² के रूप में परिभाषित है। निम्नलिखित में से कौन-सा कथन सदैव सत्य है?",
+    "oe": [
+      "N is divisible by p − q",
+      "N is coprime with both p and q",
+      "N is a prime number",
+      "N is exactly divisible by the product of p and q"
+    ],
+    "oh": [
+      "N is divisible by p − q",
+      "N is coprime with both p and q",
+      "N is a prime number",
+      "N is exactly divisible by the product of p and q"
+    ],
+    "a": 3,
+    "e": "Method 1 (Factorisation Method):\n$N=p^2q+pq^2=pq(p+q)$\nYahan $pq$ clearly factor hai, isliye $N$ humesha $p \\times q$ se exactly divisible hoga.\nAtah sahi vikalp \"N is exactly divisible by the product of p and q\" hai.\n\nMethod 2 (Elimination):\n$p-q$ se divisibility zaroori nahi; $N$ khud composite hai isliye prime nahi; $N$ mein $p$ aur $q$ dono factors hain, isliye dono se coprime bhi nahi.\nExam point: expression ko factor karke common factor dekhna sabse tez approach hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "primenumbers_4",
+    "qe": "Which of the following pairs of numbers is co-prime?",
+    "qh": "निम्नलिखित में से कौन-सा युग्म सह-अभाज्य संख्याओं का है?",
+    "oe": [
+      "(14, 28)",
+      "(17, 54)",
+      "(21, 33)",
+      "(28, 49)"
+    ],
+    "oh": [
+      "(14, 28)",
+      "(17, 54)",
+      "(21, 33)",
+      "(28, 49)"
+    ],
+    "a": 1,
+    "e": "Method 1 (HCF Check):\nCo-prime numbers ka HCF 1 hota hai.\n$\\gcd(14,28)=14$ — nahi\n$\\gcd(17,54)=1$ — haan\n$\\gcd(21,33)=3$ — nahi\n$\\gcd(28,49)=7$ — nahi\nAtah sahi vikalp (17, 54) hai.\n\nMethod 2 (Prime Check):\n$17$ prime hai aur $54=2 \\times 3^3$; dono mein koi common prime factor nahi, isliye coprime hain.\nExam point: co-prime hone ke liye dono numbers ka prime hona zaroori nahi.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "primenumbers_5",
+    "qe": "Let a, b, α and β be prime numbers. n is the number of ordered pairs of a and b where 2 < a < b < 50 and b − a = 2. Also, α and β are the least and the greatest prime numbers less than 50. What is the value of n(α + β)?",
+    "qh": "मान लीजिए a, b, α और β अभाज्य संख्याएँ हैं। n उन क्रमित युग्मों (a, b) की संख्या है जहाँ 2 < a < b < 50 और b − a = 2 है। साथ ही α और β 50 से छोटी सबसे छोटी तथा सबसे बड़ी अभाज्य संख्याएँ हैं। n(α + β) का मान क्या है?",
+    "oe": [
+      "294",
+      "598",
+      "354",
+      "493"
+    ],
+    "oh": [
+      "294",
+      "598",
+      "354",
+      "493"
+    ],
+    "a": 0,
+    "e": "Method 1 (Twin Prime Listing):\n$b-a=2$ wale twin prime pairs (2 se bada a):\n(3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43) → $n=6$\n50 se chhoti least prime $\\alpha=2$, greatest prime $\\beta=47$.\n$n(\\alpha+\\beta)=6 \\times (2+47)=6 \\times 49=294$.\nAtah sahi vikalp 294 hai.\n\nMethod 2 (Careful Counting):\n(2, 4) valid nahi kyunki 4 prime nahi; (23, 25) valid nahi; isliye 6 pairs hi bachte hain.\nExam point: twin primes ko pairs mein yaad rakhein — (3,5), (5,7), (11,13), (17,19), (29,31), (41,43).",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "primenumbers_6",
+    "qe": "Let both a and b be prime numbers such that a² + b is also a prime number less than 20. What is the number of possible values of b?",
+    "qh": "मान लीजिए a और b दोनों अभाज्य संख्याएँ हैं तथा a² + b भी 20 से छोटी एक अभाज्य संख्या है। b के संभावित मानों की संख्या क्या है?",
+    "oe": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "oh": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "a": 2,
+    "e": "Method 1 (Case Analysis):\n$2 < a$ ki condition nahi hai, isliye $a=2$ aur $a=3$ try karein.\n$a=2$: $4+b<20 \\Rightarrow b<16$. $b$ prime: 3, 5, 7, 11, 13.\n$4+3=7$ ✓, $4+5=9$ ✗, $4+7=11$ ✓, $4+11=15$ ✗, $4+13=17$ ✓ → $b=3,7,13$\n$a=3$: $9+b<20 \\Rightarrow b<11$. $b=2$: $11$ ✓; $b=3$: $12$ ✗; $b=5$: $14$ ✗; $b=7$: $16$ ✗ → $b=2$\n$a=5$: $25>20$ — aage koi case nahi.\nPossible $b$ values: 2, 3, 7, 13 → 4 values.\nAtah sahi vikalp 4 hai.\n\nMethod 2 (Odd/Even Check):\n$b=2$ ke alawa sab primes odd hain, isliye $a^2+b$ ko prime banne ke liye sum odd hona chahiye.\nExam point: aise questions mein chhote primes par case banakar check karein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "primenumbers_7",
+    "qe": "A molecular compound contains atoms A and B, where their counts per molecule are the 5th and 7th prime numbers from the starting, respectively. The compound consists of 10 identical molecules. After a reaction, the number of B atoms per molecule doubles, and C atoms (equal to the 3rd prime number from the starting) are added. What is the total number of A, B, and C atoms in all 10 molecules after the reaction?",
+    "qh": "एक आणविक यौगिक में A और B परमाणु हैं, जिनकी प्रति अणु संख्या क्रमशः आरंभ से 5वीं और 7वीं अभाज्य संख्या है। यौगिक में 10 समान अणु हैं। अभिक्रिया के बाद प्रति अणु B परमाणुओं की संख्या दोगुनी हो जाती है और C परमाणु (आरंभ से तीसरी अभाज्य संख्या के बराबर) जोड़े जाते हैं। अभिक्रिया के बाद सभी 10 अणुओं में A, B और C परमाणुओं की कुल संख्या क्या है?",
+    "oe": [
+      "500",
+      "690",
+      "330",
+      "550"
+    ],
+    "oh": [
+      "500",
+      "690",
+      "330",
+      "550"
+    ],
+    "a": 0,
+    "e": "Method 1 (Prime Position Method):\nPrimes ka order: 2, 3, 5, 7, 11, 13, 17, …\n5th prime $=11 \\Rightarrow$ A atoms per molecule $=11$\n7th prime $=17 \\Rightarrow$ B atoms per molecule $=17$\n3rd prime $=5 \\Rightarrow$ C atoms per molecule $=5$\nReaction ke baad: A $=11$, B $=2 \\times 17=34$, C $=5$\nPer molecule total $=11+34+5=50$\n10 molecules mein total $=10 \\times 50=500$.\nAtah sahi vikalp 500 hai.\n\nMethod 2 (Direct Multiplication):\n$(11+34+5) \\times 10 = 500$.\nExam point: \"nth prime\" ka matlab position se hai, value se nahi.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  }
+]
