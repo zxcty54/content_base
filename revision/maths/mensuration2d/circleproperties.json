@@ -1,0 +1,262 @@
+[
+  {
+    "p_id": "circleproperties_1",
+    "qe": "A circle has a diameter of 20 cm. Two equal chords AB and CD are parallel. BC is a diameter of the circle. If chord AB is 6 cm away from the centre, find the length of chord CD (in cm).",
+    "qh": "एक वृत्त का व्यास 20 सेमी है। दो समान जीवाएँ AB और CD समांतर हैं। BC वृत्त का व्यास है। यदि जीवा AB केंद्र से 6 सेमी दूर है, तो जीवा CD की लंबाई (सेमी में) ज्ञात कीजिए।",
+    "oe": [
+      "8 cm",
+      "16 cm",
+      "24 cm",
+      "32 cm"
+    ],
+    "oh": [
+      "8 cm",
+      "16 cm",
+      "24 cm",
+      "32 cm"
+    ],
+    "a": 1,
+    "e": "Method 1 (Perpendicular from Centre):\nRadius $=10$ cm. Centre se chord par perpendicular, chord ko bisect karta hai.\nAB ke liye: half chord $=\\sqrt{10^2-6^2}=\\sqrt{64}=8$ cm.\nKyunki BC ek diameter hai, AB aur CD centre ke opposite sides par barabar doori par hain, isliye CD bhi centre se 6 cm door hai.\nCD $=2 \\times 8=16$ cm.\nAtah sahi vikalp 16 cm hai.\n\nMethod 2 (Symmetry):\nEqual chords centre se barabar doori par hote hain; isliye CD ki lambai AB ke barabar hogi.\nExam point: chord ki lambai ke liye $2\\sqrt{r^2-d^2}$ formula lagayein.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_2",
+    "qe": "A tangent is drawn to a circle of radius 55 cm at point A. A chord BC is parallel to this tangent. If the perpendicular distance from centre O to chord BC is 33 cm, what is the length of chord BC?",
+    "qh": "55 सेमी त्रिज्या वाले एक वृत्त के बिंदु A पर स्पर्श रेखा खींची गई है। जीवा BC इस स्पर्श रेखा के समांतर है। यदि केंद्र O से जीवा BC तक लंबवत दूरी 33 सेमी है, तो जीवा BC की लंबाई क्या है?",
+    "oe": [
+      "74 cm",
+      "85 cm",
+      "88 cm",
+      "96 cm"
+    ],
+    "oh": [
+      "74 cm",
+      "85 cm",
+      "88 cm",
+      "96 cm"
+    ],
+    "a": 2,
+    "e": "Method 1 (Right Triangle in Circle):\nRadius $OB=55$ cm aur centre se chord ki doori $=33$ cm.\nHalf chord $=\\sqrt{55^2-33^2}=\\sqrt{3025-1089}=\\sqrt{1936}=44$ cm.\nBC $=2 \\times 44=88$ cm.\nAtah sahi vikalp 88 cm hai.\n\nMethod 2 (Pythagorean Triplet):\n$33, 44, 55$ ek $3:4:5$ triplet hai, isliye half chord seedha 44 milta hai.\nExam point: $r$, distance aur half-chord ka right triangle banta hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_3",
+    "qe": "A sector of a circle has a perimeter of 45 cm and its radius is 12 cm. Find the angle of the sector in radians.",
+    "qh": "एक वृत्त के त्रिज्यखंड का परिमाप 45 सेमी है और उसकी त्रिज्या 12 सेमी है। त्रिज्यखंड का कोण रेडियन में ज्ञात कीजिए।",
+    "oe": [
+      "1.75 radians",
+      "2.54 radians",
+      "3.65 radians",
+      "5.78 radians"
+    ],
+    "oh": [
+      "1.75 रेडियन",
+      "2.54 रेडियन",
+      "3.65 रेडियन",
+      "5.78 रेडियन"
+    ],
+    "a": 0,
+    "e": "Method 1 (Sector Perimeter):\nSector ka perimeter $=2r+\\text{arc}$\n$45=2(12)+\\text{arc} \\Rightarrow \\text{arc}=21$ cm\n$\\theta=\\frac{\\text{arc}}{r}=\\frac{21}{12}=1.75$ radians.\nAtah sahi vikalp 1.75 radians hai.\n\nMethod 2 (Check):\n$1.75$ rad $\\approx 100.3^\\circ$; arc $=12 \\times 1.75=21$ cm aur perimeter $=24+21=45$ ✓\nExam point: sector perimeter mein dono radii jodna na bhoolein.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_4",
+    "qe": "If in a circle with centre O, two chords PQ and RS are equal such that ∠POQ = 70° and ∠ORS = p°, calculate 3p° − 50°.",
+    "qh": "यदि केंद्र O वाले एक वृत्त में दो जीवाएँ PQ और RS बराबर हैं, ∠POQ = 70° और ∠ORS = p° है, तो 3p° − 50° का मान ज्ञात कीजिए।",
+    "oe": [
+      "105°",
+      "115°",
+      "125°",
+      "135°"
+    ],
+    "oh": [
+      "105°",
+      "115°",
+      "125°",
+      "135°"
+    ],
+    "a": 1,
+    "e": "Method 1 (Equal Chords, Equal Angles):\nEqual chords centre par equal angles banate hain, isliye $\\angle ROS=\\angle POQ=70^\\circ$.\nTriangle ORS mein $OR=OS$ (radii), isliye base angles barabar hain:\n$p=\\frac{180^\\circ-70^\\circ}{2}=55^\\circ$\n$3p-50=165-50=115^\\circ$.\nAtah sahi vikalp 115° hai.\n\nMethod 2 (Isosceles Check):\n$\\angle ORS=\\angle OSR=55^\\circ$, sum $=70+55+55=180$ ✓\nExam point: equal chords ke central angles bhi barabar hote hain.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_5",
+    "qe": "In a circle, chord AB subtends an angle of 42° at point P on the circumference. Find the angle subtended by the same chord at another point Q lying on the same segment.",
+    "qh": "एक वृत्त में जीवा AB परिधि पर स्थित बिंदु P पर 42° का कोण बनाती है। उसी वृत्तखंड में स्थित दूसरे बिंदु Q पर उसी जीवा द्वारा बनाया गया कोण ज्ञात कीजिए।",
+    "oe": [
+      "21°",
+      "42°",
+      "69°",
+      "111°"
+    ],
+    "oh": [
+      "21°",
+      "42°",
+      "69°",
+      "111°"
+    ],
+    "a": 1,
+    "e": "Method 1 (Angles in the Same Segment):\nEk hi segment ke sabhi points par chord ka angle barabar hota hai.\nIsliye $\\angle AQB=\\angle APB=42^\\circ$.\nAtah sahi vikalp 42° hai.\n\nMethod 2 (Cyclic Quadrilateral Check):\nAgar Q doosre segment mein hota to angle $180^\\circ-42^\\circ=138^\\circ$ hota; \"same segment\" kaha hai isliye 42°.\nExam point: same segment = equal angle, opposite segment = supplementary.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_6",
+    "qe": "Two circles of radii 13 cm and 15 cm intersect, and the distance between their centres is 14 cm. Find the length of their common chord.",
+    "qh": "13 सेमी और 15 सेमी त्रिज्या वाले दो वृत्त प्रतिच्छेद करते हैं और उनके केंद्रों के बीच की दूरी 14 सेमी है। उनकी उभयनिष्ठ जीवा की लंबाई ज्ञात कीजिए।",
+    "oe": [
+      "5 cm",
+      "12 cm",
+      "17 cm",
+      "24 cm"
+    ],
+    "oh": [
+      "5 cm",
+      "12 cm",
+      "17 cm",
+      "24 cm"
+    ],
+    "a": 3,
+    "e": "Method 1 (Two Right Triangles):\nMaan lijiye common chord centre 1 se $x$ doori par hai, to centre 2 se $(14-x)$.\n$13^2-x^2=15^2-(14-x)^2$\n$169-x^2=225-(196-28x+x^2)$\n$169=29+28x \\Rightarrow x=5$\nHalf chord $=\\sqrt{169-25}=12$ cm.\nCommon chord $=2 \\times 12=24$ cm.\nAtah sahi vikalp 24 cm hai.\n\nMethod 2 (Heron's Formula):\nTriangle with sides 13, 15, 14 ka area $=84$; height $=\\frac{2 \\times 84}{14}=12$; chord $=24$.\nExam point: common chord dono centres ki line se perpendicularly bisect hoti hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_7",
+    "qe": "In a circle of radius 28 cm, an arc subtends an angle of 45° at the centre. Find the length of the arc. (Take π = 22/7)",
+    "qh": "28 सेमी त्रिज्या वाले एक वृत्त में एक चाप केंद्र पर 45° का कोण बनाता है। चाप की लंबाई ज्ञात कीजिए। (π = 22/7 लीजिए)",
+    "oe": [
+      "27 cm",
+      "15 cm",
+      "22 cm",
+      "18 cm"
+    ],
+    "oh": [
+      "27 cm",
+      "15 cm",
+      "22 cm",
+      "18 cm"
+    ],
+    "a": 2,
+    "e": "Method 1 (Arc Length Formula):\n$\\text{Arc}=\\frac{\\theta}{360^\\circ} \\times 2\\pi r$\n$=\\frac{45}{360} \\times 2 \\times \\frac{22}{7} \\times 28$\n$=\\frac18 \\times 176=22$ cm.\nAtah sahi vikalp 22 cm hai.\n\nMethod 2 (Fraction of Circumference):\n45° poore circle ka $\\frac18$ hai; circumference $=2 \\times \\frac{22}{7} \\times 28=176$; $\\frac{176}{8}=22$.\nExam point: arc length angle ke proportion mein hoti hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_8",
+    "qe": "In a cyclic quadrilateral ABCD, ∠A = (4x + 20)° and ∠C = (3x − 15)°. Find the value of x.",
+    "qh": "एक चक्रीय चतुर्भुज ABCD में ∠A = (4x + 20)° और ∠C = (3x − 15)° है। x का मान ज्ञात कीजिए।",
+    "oe": [
+      "18",
+      "21",
+      "27",
+      "25"
+    ],
+    "oh": [
+      "18",
+      "21",
+      "27",
+      "25"
+    ],
+    "a": 3,
+    "e": "Method 1 (Opposite Angles of Cyclic Quadrilateral):\nCyclic quadrilateral ke opposite angles ka sum $180^\\circ$ hota hai.\n$(4x+20)+(3x-15)=180$\n$7x+5=180 \\Rightarrow 7x=175 \\Rightarrow x=25$.\nAtah sahi vikalp 25 hai.\n\nMethod 2 (Check):\n$\\angle A=120^\\circ$, $\\angle C=60^\\circ$, sum $=180^\\circ$ ✓\nExam point: cyclic quadrilateral mein $\\angle A+\\angle C=\\angle B+\\angle D=180^\\circ$.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_9",
+    "qe": "The circumference of a circle is 100π cm. A chord in this circle has a length of 60 cm. What is the distance of this chord from the centre?",
+    "qh": "एक वृत्त की परिधि 100π सेमी है। इस वृत्त की एक जीवा की लंबाई 60 सेमी है। केंद्र से इस जीवा की दूरी क्या है?",
+    "oe": [
+      "20 cm",
+      "40 cm",
+      "60 cm",
+      "80 cm"
+    ],
+    "oh": [
+      "20 cm",
+      "40 cm",
+      "60 cm",
+      "80 cm"
+    ],
+    "a": 1,
+    "e": "Method 1 (Radius then Pythagoras):\n$2\\pi r=100\\pi \\Rightarrow r=50$ cm\nHalf chord $=30$ cm.\nDistance $=\\sqrt{50^2-30^2}=\\sqrt{2500-900}=\\sqrt{1600}=40$ cm.\nAtah sahi vikalp 40 cm hai.\n\nMethod 2 (Triplet):\n$30, 40, 50$ ek $3:4:5$ triplet hai, isliye distance 40.\nExam point: circumference se pehle radius nikaalein, phir chord-distance formula.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_10",
+    "qe": "AT is a tangent to a circle at A, and ABC is an inscribed triangle with BC as a chord. If the angle between the tangent and chord AC is ∠CAT = 50°, what is the inscribed angle ∠ABC?",
+    "qh": "AT एक वृत्त के बिंदु A पर स्पर्श रेखा है और ABC एक अंतर्निहित त्रिभुज है जिसमें BC एक जीवा है। यदि स्पर्श रेखा और जीवा AC के बीच का कोण ∠CAT = 50° है, तो अंतर्निहित कोण ∠ABC क्या है?",
+    "oe": [
+      "30°",
+      "50°",
+      "70°",
+      "90°"
+    ],
+    "oh": [
+      "30°",
+      "50°",
+      "70°",
+      "90°"
+    ],
+    "a": 1,
+    "e": "Method 1 (Alternate Segment Theorem):\nTangent aur chord ke beech ka angle, alternate segment ke inscribed angle ke barabar hota hai.\n$\\angle CAT=\\angle ABC=50^\\circ$.\nAtah sahi vikalp 50° hai.\n\nMethod 2 (Angle Sum Check):\n$\\angle ABC$ chord AC ke alternate segment mein hai, isliye wo tangent-chord angle ke barabar hoga.\nExam point: alternate segment theorem — tangent-chord angle = opposite segment ka angle.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_11",
+    "qe": "If the angle between two tangents drawn from a point P to a circle of radius 3 cm is 60°, what is the length of each tangent?",
+    "qh": "एक वृत्त (त्रिज्या 3 सेमी) के बाहरी बिंदु P से खींची गई दो स्पर्श रेखाओं के बीच का कोण 60° है। प्रत्येक स्पर्श रेखा की लंबाई क्या है?",
+    "oe": [
+      "3√3 cm",
+      "5 cm",
+      "4√2 cm",
+      "7 cm"
+    ],
+    "oh": [
+      "3√3 cm",
+      "5 cm",
+      "4√2 cm",
+      "7 cm"
+    ],
+    "a": 0,
+    "e": "Method 1 (Right Triangle with Radius):\nOP angle ko bisect karta hai, isliye half angle $=30^\\circ$.\nRadius tangent par perpendicular hota hai:\n$\\tan30^\\circ=\\frac{3}{PT} \\Rightarrow PT=\\frac{3}{\\tan30^\\circ}=3\\sqrt3$ cm.\nAtah sahi vikalp 3√3 cm hai.\n\nMethod 2 (Formula):\nTangent length $=r\\cot\\left(\\frac{\\theta}{2}\\right)=3\\cot30^\\circ=3\\sqrt3$.\nExam point: do tangents ki length barabar hoti hai aur OP angle ko bisect karta hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_12",
+    "qe": "The ratio of the areas of two concentric circles is 25:16. If the width of the ring formed is 9 m, find the radius of the smaller circle.",
+    "qh": "दो संकेंद्रीय वृत्तों के क्षेत्रफलों का अनुपात 25:16 है। यदि बने वलय की चौड़ाई 9 मीटर है, तो छोटे वृत्त की त्रिज्या ज्ञात कीजिए।",
+    "oe": [
+      "20 m",
+      "45 m",
+      "28 m",
+      "36 m"
+    ],
+    "oh": [
+      "20 m",
+      "45 m",
+      "28 m",
+      "36 m"
+    ],
+    "a": 3,
+    "e": "Method 1 (Radius Ratio from Area Ratio):\nArea ratio $=25:16$, isliye radius ratio $=5:4$.\nMaan lijiye radii $5k$ aur $4k$ hain.\nRing ki chaudai $=5k-4k=k=9$ m.\nChhote circle ki radius $=4k=36$ m.\nAtah sahi vikalp 36 m hai.\n\nMethod 2 (Check):\nBade circle ka area $\\propto 25$, chhote ka $\\propto 16$; $\\frac{25}{16}=\\left(\\frac{45}{36}\\right)^2$ ✓\nExam point: area ratio ka square root lene par radius ratio milta hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "circleproperties_13",
+    "qe": "A triangle ABC is inscribed in a semicircle with diameter AB. If ∠BAC = 50°, what is the measure of ∠ABC?",
+    "qh": "एक अर्धवृत्त जिसका व्यास AB है, में त्रिभुज ABC अंतर्निहित है। यदि ∠BAC = 50° है, तो ∠ABC का माप क्या है?",
+    "oe": [
+      "40°",
+      "50°",
+      "90°",
+      "130°"
+    ],
+    "oh": [
+      "40°",
+      "50°",
+      "90°",
+      "130°"
+    ],
+    "a": 0,
+    "e": "Method 1 (Angle in a Semicircle):\nDiameter AB par bana angle $\\angle ACB=90^\\circ$ hota hai.\nTriangle ke angle sum se:\n$\\angle ABC=180^\\circ-90^\\circ-50^\\circ=40^\\circ$.\nAtah sahi vikalp 40° hai.\n\nMethod 2 (Thales Theorem):\nSemicircle mein inscribed triangle hamesha right-angled hota hai, isliye baaki do angles ka sum 90°.\nExam point: semicircle mein angle $90^\\circ$ — yeh sabse fast hint hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  }
+]

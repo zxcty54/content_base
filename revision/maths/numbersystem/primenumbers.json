@@ -50,10 +50,10 @@
       "N is exactly divisible by the product of p and q"
     ],
     "oh": [
-      "N is divisible by p − q",
-      "N is coprime with both p and q",
-      "N is a prime number",
-      "N is exactly divisible by the product of p and q"
+      "N, p − q से विभाज्य है",
+      "N, p और q दोनों से सह-अभाज्य है",
+      "N एक अभाज्य संख्या है",
+      "N, p और q के गुणनफल से पूर्णतः विभाज्य है"
     ],
     "a": 3,
     "e": "Method 1 (Factorisation Method):\n$N=p^2q+pq^2=pq(p+q)$\nYahan $pq$ clearly factor hai, isliye $N$ humesha $p \\times q$ se exactly divisible hoga.\nAtah sahi vikalp \"N is exactly divisible by the product of p and q\" hai.\n\nMethod 2 (Elimination):\n$p-q$ se divisibility zaroori nahi; $N$ khud composite hai isliye prime nahi; $N$ mein $p$ aur $q$ dono factors hain, isliye dono se coprime bhi nahi.\nExam point: expression ko factor karke common factor dekhna sabse tez approach hai.",
