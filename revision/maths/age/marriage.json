@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "marriage_1",
+    "qe": "The average age of a husband and wife at the time of their marriage was 28 years. Their daughter was born two years after their marriage. If the present average age of all three family members is 24 years, how many years ago from now did the couple get married?",
+    "qh": "विवाह के समय पति और पत्नी की औसत आयु 28 वर्ष थी। उनकी बेटी विवाह के दो वर्ष बाद पैदा हुई। यदि वर्तमान में तीनों परिवार के सदस्यों की औसत आयु 24 वर्ष है, तो विवाह अब से कितने वर्ष पहले हुआ था?",
+    "oe": [
+      "8",
+      "4",
+      "6",
+      "7"
+    ],
+    "oh": [
+      "8",
+      "4",
+      "6",
+      "7"
+    ],
+    "a": 2,
+    "e": "Method 1 (Equation Method):\nVivah ke samay couple ki age ka sum $=28 \\times 2=56$.\nMaan lijiye vivah $n$ saal pehle hua.\nCouple ki present age ka sum $=56+2n$\nBeti ki age $=n-2$ (kyunki wo vivah ke 2 saal baad paida hui).\nTeeno ka present sum $=56+2n+n-2=54+3n$\n$54+3n=24 \\times 3=72$\n$3n=18 \\Rightarrow n=6$.\nAtah sahi vikalp 6 hai.\n\nMethod 2 (Check):\nVivah 6 saal pehle: couple ka sum $56+12=68$, beti $4$ → total $72$, average $24$ ✓\nExam point: beti ki age $(n-2)$ hoti hai, $n$ nahi.",
+    "topic_tag": "maths.age.age_problems"
+  },
+  {
+    "p_id": "marriage_2",
+    "qe": "The average age of a couple at the time of their marriage, 10 years ago, was 26 years. Their daughter was born 4 years after the marriage. What is the present average age of the family of three?",
+    "qh": "10 वर्ष पहले विवाह के समय एक दंपति की औसत आयु 26 वर्ष थी। उनकी बेटी विवाह के 4 वर्ष बाद पैदा हुई। तीन सदस्यों वाले परिवार की वर्तमान औसत आयु क्या है?",
+    "oe": [
+      "26",
+      "24",
+      "25",
+      "27"
+    ],
+    "oh": [
+      "26",
+      "24",
+      "25",
+      "27"
+    ],
+    "a": 0,
+    "e": "Method 1 (Age Sum Method):\nVivah ke samay sum $=26 \\times 2=52$.\n10 saal mein couple ki age $52+20=72$.\nBeti ki age $=10-4=6$.\nTotal $=72+6=78$\nAverage $=\\frac{78}{3}=26$.\nAtah sahi vikalp 26 hai.\n\nMethod 2 (Shortcut):\nCouple ka average 10 saal mein $26+10=36$ ho gaya; unka sum $72$. Beti 6 ki age jodne par $78$, average 26.\nExam point: \"born after\" ka matlab age mein wo gap ghataana hai.",
+    "topic_tag": "maths.age.age_problems"
+  },
+  {
+    "p_id": "marriage_3",
+    "qe": "The present average age of a husband, wife and their daughter is 24 years. If the daughter is 6 years old and the couple got married 10 years ago, what was the average age of the couple at the time of marriage?",
+    "qh": "पति, पत्नी और उनकी बेटी की वर्तमान औसत आयु 24 वर्ष है। यदि बेटी 6 वर्ष की है और दंपति का विवाह 10 वर्ष पहले हुआ था, तो विवाह के समय दंपति की औसत आयु क्या थी?",
+    "oe": [
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "oh": [
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "a": 1,
+    "e": "Method 1 (Back Calculation):\nTeeno ka present sum $=24 \\times 3=72$\nBeti $=6$ → couple ka present sum $=66$\n10 saal pehle couple ka sum $=66-20=46$\nAverage $=\\frac{46}{2}=23$.\nAtah sahi vikalp 23 hai.\n\nMethod 2 (Check):\nVivah ke samay sum 46, ab 66; beti 6 → total 72; average 24 ✓\nExam point: couple ki age har saal 2 se badhti hai, 1 se nahi.",
+    "topic_tag": "maths.age.age_problems"
+  },
+  {
+    "p_id": "marriage_4",
+    "qe": "A couple got married 12 years ago when their average age was 24 years. Their daughter was born 3 years after the marriage. What is the present average age of the three family members?",
+    "qh": "एक दंपति का विवाह 12 वर्ष पहले हुआ था, जब उनकी औसत आयु 24 वर्ष थी। उनकी बेटी विवाह के 3 वर्ष बाद पैदा हुई। तीनों परिवार के सदस्यों की वर्तमान औसत आयु क्या है?",
+    "oe": [
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "oh": [
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "a": 2,
+    "e": "Method 1 (Sum Method):\nVivah ke samay sum $=24 \\times 2=48$\n12 saal baad couple ka sum $=48+24=72$\nBeti ki age $=12-3=9$\nTotal $=72+9=81$\nAverage $=\\frac{81}{3}=27$.\nAtah sahi vikalp 27 hai.\n\nMethod 2 (Check):\nCouple ki present average $24+12=36$; dono ka sum 72; beti 9 → 81/3 = 27 ✓\nExam point: vivah ke baad paida hue bachche ki age \"saal − gap\" hoti hai.",
+    "topic_tag": "maths.age.age_problems"
+  }
+]

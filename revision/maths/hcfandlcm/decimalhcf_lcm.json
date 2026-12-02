@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "decimalhcf_lcm_1",
+    "qe": "The LCM of the numbers 0.9, 3.7 and 0.54 is:",
+    "qh": "संख्याओं 0.9, 3.7 और 0.54 का लघुत्तम समापवर्त्य (LCM) है:",
+    "oe": [
+      "99.9",
+      "105",
+      "106",
+      "100"
+    ],
+    "oh": [
+      "99.9",
+      "105",
+      "106",
+      "100"
+    ],
+    "a": 0,
+    "e": "Method 1 (Equal Decimal Places):\nSabhi decimals ko 2 decimal places tak likhein: $0.90, 3.70, 0.54$.\nAb inhe hundredths mein whole numbers maanein: $90, 370, 54$.\n$90=2 \\times 3^2 \\times 5$, $370=2 \\times 5 \\times 37$, $54=2 \\times 3^3$\nLCM $=2 \\times 3^3 \\times 5 \\times 37=9990$\nWapas decimal: $9990$ hundredths $=99.90=99.9$.\nAtah sahi vikalp 99.9 hai.\n\nMethod 2 (Check):\n$99.9 \\div 0.9=111$, $99.9 \\div 3.7=27$, $99.9 \\div 0.54=185$ — teeno poore numbers ✓\nExam point: decimal LCM mein pehle decimal places barabar karein, phir decimal hata kar LCM nikaalein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "decimalhcf_lcm_2",
+    "qe": "The HCF of the numbers 0.36, 0.6 and 1.2 is:",
+    "qh": "संख्याओं 0.36, 0.6 और 1.2 का महत्तम समापवर्तक (HCF) है:",
+    "oe": [
+      "0.12",
+      "0.6",
+      "0.24",
+      "1.2"
+    ],
+    "oh": [
+      "0.12",
+      "0.6",
+      "0.24",
+      "1.2"
+    ],
+    "a": 0,
+    "e": "Method 1 (Equal Decimal Places):\nSabko 2 decimal places mein likhein: $0.36, 0.60, 1.20$.\nWhole numbers: $36, 60, 120$.\n$36=2^2 \\times 3^2$, $60=2^2 \\times 3 \\times 5$, $120=2^3 \\times 3 \\times 5$\nHCF $=2^2 \\times 3=12$\nDecimal wapas: $12$ hundredths $=0.12$.\nAtah sahi vikalp 0.12 hai.\n\nMethod 2 (Check):\n$0.36 \\div 0.12=3$, $0.6 \\div 0.12=5$, $1.2 \\div 0.12=10$ — sab exact ✓\nExam point: HCF nikaalne ke baad decimal places ki ginti se point wapas lagayein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "decimalhcf_lcm_3",
+    "qe": "The LCM of 0.6, 1.5 and 0.25 is:",
+    "qh": "0.6, 1.5 और 0.25 का LCM है:",
+    "oe": [
+      "3",
+      "1.5",
+      "6",
+      "0.3"
+    ],
+    "oh": [
+      "3",
+      "1.5",
+      "6",
+      "0.3"
+    ],
+    "a": 0,
+    "e": "Method 1 (Hundredths Method):\n$0.60, 1.50, 0.25$ → $60, 150, 25$\n$60=2^2 \\times 3 \\times 5$, $150=2 \\times 3 \\times 5^2$, $25=5^2$\nLCM $=2^2 \\times 3 \\times 5^2=300$\n$300$ hundredths $=3.00=3$.\nAtah sahi vikalp 3 hai.\n\nMethod 2 (Check):\n$3 \\div 0.6=5$, $3 \\div 1.5=2$, $3 \\div 0.25=12$ ✓\nExam point: 2 decimal places hain isliye 100 se divide karke point lagayein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "decimalhcf_lcm_4",
+    "qe": "The HCF of 2.4, 3.6 and 4.8 is:",
+    "qh": "2.4, 3.6 और 4.8 का HCF है:",
+    "oe": [
+      "1.2",
+      "0.12",
+      "0.6",
+      "2.4"
+    ],
+    "oh": [
+      "1.2",
+      "0.12",
+      "0.6",
+      "2.4"
+    ],
+    "a": 0,
+    "e": "Method 1 (Tenths Method):\n$2.4, 3.6, 4.8$ → $24, 36, 48$ (tenths)\n$24=2^3 \\times 3$, $36=2^2 \\times 3^2$, $48=2^4 \\times 3$\nHCF $=2^2 \\times 3=12$\n$12$ tenths $=1.2$.\nAtah sahi vikalp 1.2 hai.\n\nMethod 2 (Check):\n$2.4 \\div 1.2=2$, $3.6 \\div 1.2=3$, $4.8 \\div 1.2=4$ ✓\nExam point: ek hi decimal place ho to 10 se divide karke point lagayein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  }
+]
