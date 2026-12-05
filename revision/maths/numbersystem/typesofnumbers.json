@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "typesofnumbers_1",
+    "qe": "The product of two consecutive odd numbers is 16383. Which is the smaller one?",
+    "qh": "दो क्रमागत विषम संख्याओं का गुणनफल 16383 है। इनमें से छोटी संख्या कौन-सी है?",
+    "oe": [
+      "123",
+      "127",
+      "125",
+      "129"
+    ],
+    "oh": [
+      "123",
+      "127",
+      "125",
+      "129"
+    ],
+    "a": 1,
+    "e": "Method 1 (Algebraic Method):\nMaan lijiye dono consecutive odd numbers $n-1$ aur $n+1$ hain.\n$(n-1)(n+1)=n^2-1=16383$\n$n^2=16384 \\Rightarrow n=128$\nIsliye numbers $128-1=127$ aur $128+1=129$ hain.\nChhoti sankhya = 127.\nAtah sahi vikalp 127 hai.\n\nMethod 2 (Option Verification):\n$127 \\times 129 = 16383$ — yeh direct check ho jata hai.\nExam point: consecutive numbers ke product par $(n-1)(n+1)=n^2-1$ identity turant lagayein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "typesofnumbers_2",
+    "qe": "If a and b are two coprime numbers such that a + b = 41, then what is the maximum possible value of a × b?",
+    "qh": "यदि a और b दो सह-अभाज्य संख्याएँ हैं तथा a + b = 41 है, तो a × b का अधिकतम संभव मान क्या होगा?",
+    "oe": [
+      "540",
+      "420",
+      "360",
+      "210"
+    ],
+    "oh": [
+      "540",
+      "420",
+      "360",
+      "210"
+    ],
+    "a": 1,
+    "e": "Method 1 (Fixed Sum, Maximum Product):\nJab do numbers ka sum fixed ho, to unka product tab maximum hota hai jab dono numbers ek dusre ke jitne paas hon.\n$41$ odd hai, isliye sabse paas wala pair $20$ aur $21$ hai.\n$\\gcd(20,21)=1$, yaani dono coprime hain (condition satisfy).\nMaximum $a \\times b = 20 \\times 21 = 420$.\nAtah sahi vikalp 420 hai.\n\nMethod 2 (Checking Options):\n$540$ ke factors ka sum 41 nahi banta; $420 = 20 \\times 21$ se sum 41 aur coprime condition dono milti hain; $360$ aur $210$ par product kam hai.\nExam point: fixed sum par product maximum — numbers ko barabar karein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "typesofnumbers_3",
+    "qe": "The product of two consecutive even numbers is 168. Which is the larger number?",
+    "qh": "दो क्रमागत सम संख्याओं का गुणनफल 168 है। बड़ी संख्या कौन-सी है?",
+    "oe": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "oh": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "a": 1,
+    "e": "Method 1 (Algebraic Method):\nConsecutive even numbers ko $n$ aur $n+2$ maanein.\n$n(n+2)=168$\n$n^2+2n-168=0$\n$n^2+14n-12n-168=0 \\Rightarrow (n+14)(n-12)=0$\n$n=12$ (positive value).\nNumbers $12$ aur $14$ hain, isliye badi sankhya $14$ hai.\nAtah sahi vikalp 14 hai.\n\nMethod 2 (Factor Pair):\n$168 = 12 \\times 14$ — dono consecutive even hain, isliye answer 14.\nExam point: consecutive even/odd product mein factor pair ko seedha check karna sabse tez hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "typesofnumbers_4",
+    "qe": "Two coprime numbers have a sum of 31. What is the maximum possible value of their product?",
+    "qh": "दो सह-अभाज्य संख्याओं का योग 31 है। उनके गुणनफल का अधिकतम संभव मान क्या होगा?",
+    "oe": [
+      "240",
+      "238",
+      "234",
+      "256"
+    ],
+    "oh": [
+      "240",
+      "238",
+      "234",
+      "256"
+    ],
+    "a": 0,
+    "e": "Method 1 (Closest Pair Method):\nFixed sum $31$ par product maximum tab hota hai jab numbers sabse paas hon.\n$31$ odd hai, isliye sabse paas ka pair $15$ aur $16$ hai.\n$\\gcd(15,16)=1$, dono coprime hain.\nMaximum product $= 15 \\times 16 = 240$.\nAtah sahi vikalp 240 hai.\n\nMethod 2 (Check):\n$14 \\times 17 = 238$ (par product kam), $13 \\times 18 = 234$, $16 \\times 16 = 256$ — lekin numbers barabar hain, isliye coprime nahi.\nExam point: coprime ki condition ke saath bhi closest pair hi maximum product deta hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  }
+]

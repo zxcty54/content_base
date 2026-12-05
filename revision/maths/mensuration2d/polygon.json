@@ -1,0 +1,122 @@
+[
+  {
+    "p_id": "polygon_1",
+    "qe": "What is the ratio of the sum of interior angles of a regular 7-sided polygon (heptagon) to that of a regular 9-sided polygon (nonagon)?",
+    "qh": "एक सम सप्तभुज (7 भुजाओं वाला बहुभुज) और एक सम नवभुज (9 भुजाओं वाला बहुभुज) के अंतःकोणों के योग का अनुपात क्या है?",
+    "oe": [
+      "5 : 7",
+      "6 : 7",
+      "5 : 8",
+      "8 : 5"
+    ],
+    "oh": [
+      "5 : 7",
+      "6 : 7",
+      "5 : 8",
+      "8 : 5"
+    ],
+    "a": 0,
+    "e": "Method 1 (Interior Angle Sum Formula):\n$n$ भुजाओं वाले बहुभुज के अंतःकोणों का योग $=(n-2) \\times 180^\\circ$.\nHeptagon: $(7-2) \\times 180=5 \\times 180$\nNonagon: $(9-2) \\times 180=7 \\times 180$\nRatio $=5:7$.\nAtah sahi vikalp 5 : 7 hai.\n\nMethod 2 (Difference Check):\nSirf $(n-2)$ ka ratio lein, kyunki $180^\\circ$ common hai: $5:7$.\nExam point: regular hone ki zaroorat nahi — sum sirf side count par depend karta hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "polygon_2",
+    "qe": "Two regular polygons have a number of sides in the ratio 1 : 4, and the difference between their exterior angles is 9°. What are the numbers of sides of these polygons?",
+    "qh": "दो सम बहुभुजों की भुजाओं की संख्या 1 : 4 के अनुपात में है और उनके बहिष्कोणों का अंतर 9° है। इन बहुभुजों की भुजाओं की संख्या क्या है?",
+    "oe": [
+      "30 sides and 110 sides",
+      "23 sides and 120 sides",
+      "21 sides and 110 sides",
+      "30 sides and 120 sides"
+    ],
+    "oh": [
+      "30 भुजाएँ और 110 भुजाएँ",
+      "23 भुजाएँ और 120 भुजाएँ",
+      "21 भुजाएँ और 110 भुजाएँ",
+      "30 भुजाएँ और 120 भुजाएँ"
+    ],
+    "a": 3,
+    "e": "Method 1 (Exterior Angle Formula):\nRegular polygon ka exterior angle $=\\frac{360^\\circ}{n}$.\nSides $n$ aur $4n$ maanein:\n$\\frac{360}{n}-\\frac{360}{4n}=9$\n$\\frac{270}{n}=9 \\Rightarrow n=30$\nSides $=30$ aur $120$.\nAtah sahi vikalp 30 sides and 120 sides hai.\n\nMethod 2 (Check):\nExterior angles $12^\\circ$ aur $3^\\circ$; difference $9^\\circ$ ✓\nExam point: exterior angles ka sum hamesha $360^\\circ$ hota hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "polygon_3",
+    "qe": "A regular hexagon is inscribed inside a circle of radius 14 cm. Find the area of the hexagon.",
+    "qh": "14 सेमी त्रिज्या वाले वृत्त के अंदर एक सम षट्भुज अंतर्निहित है। षट्भुज का क्षेत्रफल ज्ञात कीजिए।",
+    "oe": [
+      "287√3 cm²",
+      "259√7 cm²",
+      "224√3 cm²",
+      "294√3 cm²"
+    ],
+    "oh": [
+      "287√3 cm²",
+      "259√7 cm²",
+      "224√3 cm²",
+      "294√3 cm²"
+    ],
+    "a": 3,
+    "e": "Method 1 (Six Equilateral Triangles):\nCircle ke centre se regular hexagon ko 6 equilateral triangles mein baantein; har triangle ki side $=r=14$ cm.\nArea $=6 \\times \\frac{\\sqrt3}{4}a^2=6 \\times \\frac{\\sqrt3}{4} \\times 196$\n$=6 \\times 49\\sqrt3=294\\sqrt3$ cm².\nAtah sahi vikalp 294√3 cm² hai.\n\nMethod 2 (Standard Formula):\nRegular hexagon ka area $=\\frac{3\\sqrt3}{2}a^2=\\frac{3\\sqrt3}{2} \\times 196=294\\sqrt3$.\nExam point: circle mein inscribed regular hexagon ki side radius ke barabar hoti hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "polygon_4",
+    "qe": "A regular hexagon and a square have the same perimeter. If the area of the square is 196 cm², find the exact area of the hexagon.",
+    "qh": "एक सम षट्भुज और एक वर्ग का परिमाप समान है। यदि वर्ग का क्षेत्रफल 196 सेमी² है, तो षट्भुज का सटीक क्षेत्रफल ज्ञात कीजिए।",
+    "oe": [
+      "203√7/3 cm²",
+      "323√3/5 cm²",
+      "210√3/9 cm²",
+      "392√3/3 cm²"
+    ],
+    "oh": [
+      "203√7/3 cm²",
+      "323√3/5 cm²",
+      "210√3/9 cm²",
+      "392√3/3 cm²"
+    ],
+    "a": 3,
+    "e": "Method 1 (Same Perimeter):\nSquare ka area $196 \\Rightarrow$ side $=14$ cm, perimeter $=56$ cm.\nHexagon ki side $=\\frac{56}{6}=\\frac{28}{3}$ cm.\nArea $=\\frac{3\\sqrt3}{2}a^2=\\frac{3\\sqrt3}{2} \\times \\frac{784}{9}$\n$=\\frac{784\\sqrt3}{6}=\\frac{392\\sqrt3}{3}$ cm².\nAtah sahi vikalp 392√3/3 cm² hai.\n\nMethod 2 (Ratio):\nSame perimeter par hexagon ka area square se $\\frac{2\\sqrt3}{3}$ guna hota hai: $196 \\times \\frac{2\\sqrt3}{3}=\\frac{392\\sqrt3}{3}$.\nExam point: same perimeter par jiski sides zyada, uska area zyada hota hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "polygon_5",
+    "qe": "In a polygon, the largest angle is 12° more than the average of all its interior angles. If the largest angle measures 4/3 of a right angle, find the number of sides of the polygon.",
+    "qh": "एक बहुभुज का सबसे बड़ा कोण उसके सभी अंतःकोणों के औसत से 12° अधिक है। यदि सबसे बड़ा कोण समकोण का 4/3 है, तो बहुभुज की भुजाओं की संख्या ज्ञात कीजिए।",
+    "oe": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "oh": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "a": 3,
+    "e": "Method 1 (Average = Sum/n):\nSabse bada angle $=\\frac43 \\times 90^\\circ=120^\\circ$\nAverage $=120^\\circ-12^\\circ=108^\\circ$\n$n$ sides ke liye sum $=108n$ aur formula se $(n-2)180$:\n$108n=180n-360 \\Rightarrow 72n=360 \\Rightarrow n=5$.\nAtah sahi vikalp 5 hai.\n\nMethod 2 (Check):\nPentagon ka sum $=540^\\circ$, average $=108^\\circ$, largest $120^\\circ$ ✓\nExam point: average interior angle $=\\frac{(n-2)180}{n}$.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "polygon_6",
+    "qe": "What is the ratio of the interior angle to the exterior angle of a regular octagon?",
+    "qh": "एक सम अष्टभुज के अंतःकोण और बहिष्कोण का अनुपात क्या है?",
+    "oe": [
+      "2 : 3",
+      "3 : 4",
+      "3 : 1",
+      "3 : 2"
+    ],
+    "oh": [
+      "2 : 3",
+      "3 : 4",
+      "3 : 1",
+      "3 : 2"
+    ],
+    "a": 2,
+    "e": "Method 1 (Angle Values):\nExterior angle $=\\frac{360^\\circ}{8}=45^\\circ$\nInterior angle $=180^\\circ-45^\\circ=135^\\circ$\nRatio $=135:45=3:1$.\nAtah sahi vikalp 3 : 1 hai.\n\nMethod 2 (Formula):\nInterior $=\\frac{(n-2)180}{n}=135^\\circ$; ratio $=\\frac{135}{45}=3$.\nExam point: interior + exterior $=180^\\circ$ hamesha.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  }
+]

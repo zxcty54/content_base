@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "powerformhcf_lcm_1",
+    "qe": "Find the HCF of $2^5 \\times 3^4$ and $2^3 \\times 3^6$.",
+    "qh": "$2^5 \\times 3^4$ और $2^3 \\times 3^6$ का HCF ज्ञात कीजिए।",
+    "oe": [
+      "648",
+      "432",
+      "216",
+      "1296"
+    ],
+    "oh": [
+      "648",
+      "432",
+      "216",
+      "1296"
+    ],
+    "a": 0,
+    "e": "Method 1 (Lowest Powers for HCF):\nHCF mein har prime ki sabse chhoti power leti hai.\n$2$ ki powers: $5$ aur $3$ → chhoti $3$\n$3$ ki powers: $4$ aur $6$ → chhoti $4$\nHCF $=2^3 \\times 3^4=8 \\times 81=648$.\nAtah sahi vikalp 648 hai.\n\nMethod 2 (Check):\n$2^5 \\times 3^4 \\div 648=\\frac{32 \\times 81}{648}=4$ aur $\\frac{16 \\times 729}{648}=18$ — dono poore ✓\nExam point: HCF = minimum powers, LCM = maximum powers.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "powerformhcf_lcm_2",
+    "qe": "If x and y are co-prime, the LCM of $x^4y^3$ and $x^2y^5$ is:",
+    "qh": "यदि x और y सह-अभाज्य हैं, तो $x^4y^3$ और $x^2y^5$ का LCM है:",
+    "oe": [
+      "x⁴y⁵",
+      "x²y³",
+      "x⁴y³",
+      "x²y⁵"
+    ],
+    "oh": [
+      "x⁴y⁵",
+      "x²y³",
+      "x⁴y³",
+      "x²y⁵"
+    ],
+    "a": 0,
+    "e": "Method 1 (Highest Powers for LCM):\nLCM mein har variable ki sabse badi power aati hai.\n$x$ ki powers $4$ aur $2$ → $4$\n$y$ ki powers $3$ aur $5$ → $5$\nLCM $=x^4y^5$.\nAtah sahi vikalp x⁴y⁵ hai.\n\nMethod 2 (Product Relation):\nHCF $=x^2y^3$; $\\frac{x^4y^3 \\times x^2y^5}{x^2y^3}=x^4y^5$ ✓\nExam point: algebraic HCF/LCM mein bhi power ka min/max rule hi chalta hai.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "powerformhcf_lcm_3",
+    "qe": "Find the HCF of $12^3$ and $18^2$.",
+    "qh": "$12^3$ और $18^2$ का HCF ज्ञात कीजिए।",
+    "oe": [
+      "108",
+      "216",
+      "72",
+      "144"
+    ],
+    "oh": [
+      "108",
+      "216",
+      "72",
+      "144"
+    ],
+    "a": 0,
+    "e": "Method 1 (Prime Factorisation):\n$12^3=(2^2 \\times 3)^3=2^6 \\times 3^3$\n$18^2=(2 \\times 3^2)^2=2^2 \\times 3^4$\nHCF $=2^2 \\times 3^3=4 \\times 27=108$.\nAtah sahi vikalp 108 hai.\n\nMethod 2 (Check):\n$12^3=1728$, $18^2=324$; $1728 \\div 108=16$, $324 \\div 108=3$ ✓\nExam point: power form ko pehle prime factorisation mein badlein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "powerformhcf_lcm_4",
+    "qe": "The HCF of $x^{2.5}y^{0.5}$ and $x^{0.5}y^{1.5}$ (where x and y are co-prime) is:",
+    "qh": "$x^{2.5}y^{0.5}$ और $x^{0.5}y^{1.5}$ (जहाँ x और y सह-अभाज्य हैं) का HCF है:",
+    "oe": [
+      "√(xy)",
+      "xy",
+      "x√y",
+      "y√x"
+    ],
+    "oh": [
+      "√(xy)",
+      "xy",
+      "x√y",
+      "y√x"
+    ],
+    "a": 0,
+    "e": "Method 1 (Minimum Powers):\n$x$ ki powers $2.5$ aur $0.5$ → chhoti $0.5$\n$y$ ki powers $0.5$ aur $1.5$ → chhoti $0.5$\nHCF $=x^{0.5}y^{0.5}=\\sqrt{x}\\sqrt{y}=\\sqrt{xy}$.\nAtah sahi vikalp √(xy) hai.\n\nMethod 2 (Check):\nLCM $=x^{2.5}y^{1.5}$; HCF × LCM $=x^3y^2$, jo dono terms ke product ke barabar hai ✓\nExam point: decimal powers par bhi min/max rule lagta hai.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  }
+]

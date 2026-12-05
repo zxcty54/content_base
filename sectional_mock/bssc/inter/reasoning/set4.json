@@ -1,702 +1,702 @@
 [
   {
-    "p_id": "bssc_reason_106",
-    "qe": "Select the option that completes the relation: 64 : 512 :: 100 : ?",
-    "qh": "उस विकल्प का चयन कीजिए जो संबंध को पूरा करता है: 64 : 512 :: 100 : ?",
+    "p_id": "bssc_inter_reason_s4_01",
+    "qe": "Find the next term: 2, 4, 8, 16, ?",
+    "qh": "अगला पद ज्ञात कीजिए: 2, 4, 8, 16, ?",
     "oe": [
-      "1000",
-      "1100",
-      "1200",
-      "900"
+      "24",
+      "28",
+      "36",
+      "32"
     ],
     "oh": [
-      "1000",
-      "1100",
-      "1200",
-      "900"
+      "24",
+      "28",
+      "36",
+      "32"
     ],
-    "a": 0,
-    "e": "Step 1: Analyze the initial pair: $64 = 8^2$ and $512 = 8^3$. The logic is $n^2 : n^3$. Step 2: Apply to the next term: $100 = 10^2$, so the missing term must be $10^3$. Step 3: $10^3 = 1000$.",
-    "topic_tag": "reasoning.numeric_analogy.number_relationships"
+    "a": 3,
+    "e": "Step 1: Each term doubles.\nStep 2: 16 x 2 = 32.\nStep 3: Atah, sahi vikalp '32' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
-    "p_id": "bssc_reason_107",
-    "qe": "If the word 'PENCIL' is coded as 'MKNCIL' in a certain configuration, how will 'PAPER' be coded?",
-    "qh": "यदि एक निश्चित विन्यास में 'PENCIL' को 'MKNCIL' के रूप में कोडित किया जाता है, तो 'PAPER' को कैसे कोडित किया जाएगा?",
+    "p_id": "bssc_inter_reason_s4_02",
+    "qe": "Find the next term: 7, 10, 16, 25, 37, ?",
+    "qh": "अगला पद ज्ञात कीजिए: 7, 10, 16, 25, 37, ?",
     "oe": [
-      "MXPER",
-      "NXPER",
-      "MWPER",
-      "MAPER"
+      "52",
+      "49",
+      "50",
+      "55"
     ],
     "oh": [
-      "MXPER",
-      "NXPER",
-      "MWPER",
-      "MAPER"
+      "52",
+      "49",
+      "50",
+      "55"
     ],
     "a": 0,
-    "e": "Step 1: Analyze the pattern in 'PENCIL' -> 'MKNCIL'. Only the first two letters shift backward by 3 and 2 positions respectively: P(-3)->M, E(-2)->K, while 'NCIL' remains unchanged. Step 2: Apply this to 'PAPER'. First letter P(-3)->M, second letter A(-2)->X. Step 3: Keep the remaining letters 'PER' identical. The code is 'MXPER'.",
+    "e": "Step 1: Differences are 3, 6, 9, 12.\nStep 2: next difference 15 and 37 + 15 = 52.\nStep 3: Atah, sahi vikalp '52' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_03",
+    "qe": "Complete the series: D, G, K, O, ?",
+    "qh": "श्रेणी पूरी कीजिए: D, G, K, O, ?",
+    "oe": [
+      "S",
+      "U",
+      "T",
+      "V"
+    ],
+    "oh": [
+      "S",
+      "U",
+      "T",
+      "V"
+    ],
+    "a": 1,
+    "e": "Step 1: Gaps are +3, +4, +5.\nStep 2: next gap +6 and 15 + 6 = 21 = U.\nStep 3: Atah, sahi vikalp 'U' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_04",
+    "qe": "If A = 1, B = 2, ..., what is the value of RAIN?",
+    "qh": "यदि A = 1, B = 2, ... है, तो RAIN का मान क्या है?",
+    "oe": [
+      "40",
+      "41",
+      "42",
+      "44"
+    ],
+    "oh": [
+      "40",
+      "41",
+      "42",
+      "44"
+    ],
+    "a": 2,
+    "e": "Step 1: R18 + A1 + I9 + N14 = 42.\nStep 2: Atah, sahi vikalp '42' hai.",
+    "topic_tag": "reasoning.coding.number_coding"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_05",
+    "qe": "If DELHI is coded as EFMIJ, how will MUMBAI be coded?",
+    "qh": "यदि DELHI को EFMIJ के रूप में कूटबद्ध किया जाता है, तो MUMBAI का कूट क्या होगा?",
+    "oe": [
+      "NVNBJ",
+      "MVNCBJ",
+      "OWODCK",
+      "NVNCBJ"
+    ],
+    "oh": [
+      "NVNBJ",
+      "MVNCBJ",
+      "OWODCK",
+      "NVNCBJ"
+    ],
+    "a": 3,
+    "e": "Step 1: Each letter shifts +1.\nStep 2: M→N, U→V, M→N, B→C, A→B, I→J, giving NVNCBJ.\nStep 3: Atah, sahi vikalp 'NVNCBJ' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
-    "p_id": "bssc_reason_108",
-    "qe": "Choose the word which is least like the other words in the group based on scientific definitions.",
-    "qh": "वैज्ञानिक परिभाषाओं के आधार पर उस शब्द को चुनिए जो समूह के अन्य शब्दों से सबसे कम मिलता-जुलता है।",
+    "p_id": "bssc_inter_reason_s4_06",
+    "qe": "K is L's daughter. M is L's son. How is K related to M?",
+    "qh": "K, L की बेटी है। M, L का पुत्र है। K का M से क्या संबंध है?",
     "oe": [
-      "Diamond",
-      "Graphite",
-      "Charcoal",
-      "Silicon"
+      "Sister",
+      "Mother",
+      "Aunt",
+      "Cousin"
     ],
     "oh": [
-      "Diamond",
-      "Graphite",
-      "Charcoal",
-      "Silicon"
+      "Sister",
+      "Mother",
+      "Aunt",
+      "Cousin"
+    ],
+    "a": 0,
+    "e": "Step 1: Both are children of L and K is female.\nStep 2: K is M's sister.\nStep 3: Atah, sahi vikalp 'Sister' hai.",
+    "topic_tag": "reasoning.blood_relations.family_relationships"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_07",
+    "qe": "A man walks 5 km East and then 12 km South. How far is he from the start?",
+    "qh": "एक व्यक्ति 5 किमी पूर्व और फिर 12 किमी दक्षिण चलता है। प्रारंभ से कितनी दूर है?",
+    "oe": [
+      "17 km",
+      "13 km",
+      "15 km",
+      "12 km"
+    ],
+    "oh": [
+      "17 km",
+      "13 km",
+      "15 km",
+      "12 km"
+    ],
+    "a": 1,
+    "e": "Step 1: √(5² + 12²) = √169 = 13 km.\nStep 2: Atah, sahi vikalp '13 km' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_08",
+    "qe": "Find the odd one out: 1, 4, 9, 20.",
+    "qh": "विषम संख्या चुनिए: 1, 4, 9, 20.",
+    "oe": [
+      "1",
+      "4",
+      "20",
+      "9"
+    ],
+    "oh": [
+      "1",
+      "4",
+      "20",
+      "9"
+    ],
+    "a": 2,
+    "e": "Step 1: 1, 4 and 9 are perfect squares; 20 is not.\nStep 2: Atah, sahi vikalp '20' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_09",
+    "qe": "Complete the analogy: 10 : 100 :: 13 : ?",
+    "qh": "सादृश्य पूरा कीजिए: 10 : 100 :: 13 : ?",
+    "oe": [
+      "156",
+      "144",
+      "196",
+      "169"
+    ],
+    "oh": [
+      "156",
+      "144",
+      "196",
+      "169"
     ],
     "a": 3,
-    "e": "Step 1: Diamond, Graphite, and Charcoal are all allotropes of Carbon. Step 2: Silicon is a separate chemical element entirely. Step 3: Therefore, Silicon is the odd one out.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: 10² = 100 and 13² = 169.\nStep 2: Atah, sahi vikalp '169' hai.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
   {
-    "p_id": "bssc_reason_109",
-    "qe": "Identify the next logical term in the sequence: 3, 5, 9, 17, 33, ?",
-    "qh": "शृंखला में अगले तार्किक पद की पहचान कीजिए: 3, 5, 9, 17, 33, ?",
+    "p_id": "bssc_inter_reason_s4_10",
+    "qe": "Which letter is 5th to the right of the 18th letter from the left?",
+    "qh": "बाएँ से 18वें अक्षर के 5वें स्थान पर दाईं ओर कौन-सा अक्षर है?",
     "oe": [
-      "65",
-      "66",
-      "64",
-      "67"
+      "W",
+      "V",
+      "X",
+      "U"
     ],
     "oh": [
-      "65",
-      "66",
-      "64",
-      "67"
+      "W",
+      "V",
+      "X",
+      "U"
     ],
     "a": 0,
-    "e": "Step 1: Check the ascending gaps: $3(+2)\\rightarrow5(+4)\\rightarrow9(+8)\\rightarrow17(+16)\\rightarrow33$. Step 2: The addition difference doubles at each step ($\\times 2$). The next gap must be $16 \\times 2 = 32$. Step 3: Next term = $33 + 32 = 65$.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: 18th from left = R; five right of R gives W.\nStep 2: Atah, sahi vikalp 'W' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
-    "p_id": "bssc_reason_110",
-    "qe": "Complete the continuous repeating letter pattern: a_b_a_b_a_ba",
-    "qh": "सतत आवर्ती अक्षर पैटर्न को पूरा करें: a_b_a_b_a_ba",
+    "p_id": "bssc_inter_reason_s4_11",
+    "qe": "In a row of 55 students, D is 20th from the right. What is his position from the left?",
+    "qh": "55 विद्यार्थियों की पंक्ति में D दाएँ से 20वें स्थान पर है। बाएँ से स्थान क्या है?",
     "oe": [
-      "b, a, b",
-      "a, b, a",
-      "b, b, b",
-      "a, a, a"
+      "35th",
+      "36th",
+      "37th",
+      "34th"
     ],
     "oh": [
-      "b, a, b",
-      "a, b, a",
-      "b, b, b",
-      "a, a, a"
+      "35th",
+      "36th",
+      "37th",
+      "34th"
     ],
-    "a": 0,
-    "e": "Step 1: Break the series into segments to find the pattern structure. Step 2: The pattern alternates uniformly as 'ab', 'ab', 'ab'. Step 3: Filling 'b', 'a', 'b' completes the continuous sequence 'abababab'.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 1,
+    "e": "Step 1: Left rank = 55 - 20 + 1 = 36th.\nStep 2: Atah, sahi vikalp '36th' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
-    "p_id": "bssc_reason_111",
-    "qe": "Introducing a man to her husband, a woman said, 'His sister's father is the only son of my grandfather.' How is the woman related to this man?",
-    "qh": "अपने पति से एक पुरुष का परिचय कराते हुए एक महिला ने कहा, 'उसकी बहन के पिता मेरे दादा के इकलौते बेटे हैं।' वह महिला उस पुरुष से किस प्रकार संबंधित है?",
+    "p_id": "bssc_inter_reason_s4_12",
+    "qe": "Statements: All fruits have seeds. Mango is a fruit. Conclusion:",
+    "qh": "कथन: सभी फलों में बीज होते हैं। आम एक फल है। निष्कर्ष:",
+    "oe": [
+      "No fruit has seeds",
+      "Mango is not a fruit",
+      "Mango has seeds",
+      "Some fruits have no seeds"
+    ],
+    "oh": [
+      "No fruit has seeds",
+      "Mango is not a fruit",
+      "Mango has seeds",
+      "Some fruits have no seeds"
+    ],
+    "a": 2,
+    "e": "Step 1: Mango lies inside the class of fruits, and all fruits have seeds.\nStep 2: mango has seeds.\nStep 3: Atah, sahi vikalp 'Mango has seeds' hai.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_13",
+    "qe": "What is the angle between the hands of a clock at 5:00?",
+    "qh": "5:00 बजे घड़ी की सुइयों के बीच का कोण क्या है?",
+    "oe": [
+      "120°",
+      "180°",
+      "90°",
+      "150°"
+    ],
+    "oh": [
+      "120°",
+      "180°",
+      "90°",
+      "150°"
+    ],
+    "a": 3,
+    "e": "Step 1: Five hour spaces.\nStep 2: 5 x 30° = 150°.\nStep 3: Atah, sahi vikalp '150°' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_14",
+    "qe": "If today is Sunday, what day will it be after 72 days?",
+    "qh": "यदि आज रविवार है, तो 72 दिनों बाद कौन-सा दिन होगा?",
+    "oe": [
+      "Tuesday",
+      "Monday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "oh": [
+      "Tuesday",
+      "Monday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "a": 0,
+    "e": "Step 1: 72 = 7 x 10 + 2.\nStep 2: Sunday + 2 days = Tuesday.\nStep 3: Atah, sahi vikalp 'Tuesday' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_15",
+    "qe": "Find the next prime in the series: 11, 13, 17, 19, ?",
+    "qh": "श्रेणी में अगली अभाज्य संख्या ज्ञात कीजिए: 11, 13, 17, 19, ?",
+    "oe": [
+      "21",
+      "23",
+      "25",
+      "27"
+    ],
+    "oh": [
+      "21",
+      "23",
+      "25",
+      "27"
+    ],
+    "a": 1,
+    "e": "Step 1: After 19 the next prime number is 23; 21 and 25 are composite.\nStep 2: Atah, sahi vikalp '23' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_16",
+    "qe": "If TRAIN is coded as USBJO, how will PLANE be coded?",
+    "qh": "यदि TRAIN को USBJO के रूप में कूटबद्ध किया जाता है, तो PLANE का कूट क्या होगा?",
+    "oe": [
+      "QMBNF",
+      "RNCPG",
+      "QMBOF",
+      "OMZMD"
+    ],
+    "oh": [
+      "QMBNF",
+      "RNCPG",
+      "QMBOF",
+      "OMZMD"
+    ],
+    "a": 2,
+    "e": "Step 1: Each letter shifts +1.\nStep 2: P→Q, L→M, A→B, N→O, E→F, giving QMBOF.\nStep 3: Atah, sahi vikalp 'QMBOF' hai.",
+    "topic_tag": "reasoning.coding.letter_coding"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_17",
+    "qe": "Find the odd one out: 17, 19, 23, 27.",
+    "qh": "विषम संख्या चुनिए: 17, 19, 23, 27.",
+    "oe": [
+      "17",
+      "19",
+      "23",
+      "27"
+    ],
+    "oh": [
+      "17",
+      "19",
+      "23",
+      "27"
+    ],
+    "a": 3,
+    "e": "Step 1: 17, 19 and 23 are prime; 27 = 3 x 9 is composite.\nStep 2: Atah, sahi vikalp '27' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_18",
+    "qe": "P's father is Q's son. How is P related to Q?",
+    "qh": "P के पिता Q के पुत्र हैं। P का Q से क्या संबंध है?",
+    "oe": [
+      "Grandson",
+      "Son",
+      "Nephew",
+      "Brother"
+    ],
+    "oh": [
+      "Grandson",
+      "Son",
+      "Nephew",
+      "Brother"
+    ],
+    "a": 0,
+    "e": "Step 1: Q's son is P's father.\nStep 2: P is Q's grandchild; the option grandson fits a male child.\nStep 3: Atah, sahi vikalp 'Grandson' hai.",
+    "topic_tag": "reasoning.blood_relations.family_relationships"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_19",
+    "qe": "A man facing North-West turns 180°. Which direction is he facing now?",
+    "qh": "उत्तर-पश्चिम की ओर मुख किया व्यक्ति 180° मुड़ता है। अब किस दिशा में है?",
+    "oe": [
+      "South-West",
+      "South-East",
+      "North-East",
+      "South"
+    ],
+    "oh": [
+      "South-West",
+      "South-East",
+      "North-East",
+      "South"
+    ],
+    "a": 1,
+    "e": "Step 1: A 180° turn reverses direction.\nStep 2: North-West becomes South-East.\nStep 3: Atah, sahi vikalp 'South-East' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_20",
+    "qe": "Find the next term: 5, 7, 11, 17, 25, ?",
+    "qh": "अगला पद ज्ञात कीजिए: 5, 7, 11, 17, 25, ?",
+    "oe": [
+      "33",
+      "37",
+      "35",
+      "34"
+    ],
+    "oh": [
+      "33",
+      "37",
+      "35",
+      "34"
+    ],
+    "a": 2,
+    "e": "Step 1: Differences are 2, 4, 6, 8.\nStep 2: next difference 10 and 25 + 10 = 35.\nStep 3: Atah, sahi vikalp '35' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_21",
+    "qe": "Complete the analogy: Bird : Nest :: Bee : ?",
+    "qh": "सादृश्य पूरा कीजिए: Bird : Nest :: Bee : ?",
+    "oe": [
+      "Web",
+      "Den",
+      "Cave",
+      "Hive"
+    ],
+    "oh": [
+      "Web",
+      "Den",
+      "Cave",
+      "Hive"
+    ],
+    "a": 3,
+    "e": "Step 1: A bird lives in a nest; a bee lives in a hive.\nStep 2: Atah, sahi vikalp 'Hive' hai.",
+    "topic_tag": "reasoning.analogy.word_analogy"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_22",
+    "qe": "Complete the series: M, O, Q, S, ?",
+    "qh": "श्रेणी पूरी कीजिए: M, O, Q, S, ?",
+    "oe": [
+      "U",
+      "T",
+      "V",
+      "R"
+    ],
+    "oh": [
+      "U",
+      "T",
+      "V",
+      "R"
+    ],
+    "a": 0,
+    "e": "Step 1: Each letter moves +2.\nStep 2: S + 2 = U.\nStep 3: Atah, sahi vikalp 'U' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_23",
+    "qe": "A is 9th from the left and 11th from the right. How many students are in the row?",
+    "qh": "A बाएँ से 9वें और दाएँ से 11वें स्थान पर है। पंक्ति में कितने विद्यार्थी हैं?",
+    "oe": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "oh": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "a": 1,
+    "e": "Step 1: Total = 9 + 11 - 1 = 19.\nStep 2: Atah, sahi vikalp '19' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_24",
+    "qe": "If 6 = 48 and 7 = 63, then 8 = ?",
+    "qh": "यदि 6 = 48 और 7 = 63 है, तो 8 = ?",
+    "oe": [
+      "72",
+      "64",
+      "80",
+      "88"
+    ],
+    "oh": [
+      "72",
+      "64",
+      "80",
+      "88"
+    ],
+    "a": 2,
+    "e": "Step 1: Rule is n x (n + 2).\nStep 2: 8 x 10 = 80.\nStep 3: Atah, sahi vikalp '80' hai.",
+    "topic_tag": "reasoning.coding.number_coding"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_25",
+    "qe": "My mother's sister is my ______.",
+    "qh": "मेरी माँ की बहन मेरी ______ है।",
     "oe": [
       "Sister",
-      "Daughter",
-      "Mother",
+      "Cousin",
+      "Niece",
       "Aunt"
     ],
     "oh": [
       "Sister",
-      "Daughter",
-      "Mother",
+      "Cousin",
+      "Niece",
       "Aunt"
     ],
-    "a": 0,
-    "e": "Step 1: 'Only son of my grandfather' means the woman's father. Step 2: 'His sister's father' means that man's father as well. Step 3: Since they share the same father, the woman is the man's sister.",
+    "a": 3,
+    "e": "Step 1: Mother's sister is the maternal aunt.\nStep 2: Atah, sahi vikalp 'Aunt' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
-    "p_id": "bssc_reason_112",
-    "qe": "At 3:00 PM, the minute hand of a clock points towards the East. In which direction will the hour hand point at the same time?",
-    "qh": "दोपहर 3:00 बजे, एक घड़ी की मिनट की सुई पूर्व की ओर इशारा करती है। उसी समय घंटे की सुई किस दिशा की ओर इशारा करेगी?",
+    "p_id": "bssc_inter_reason_s4_26",
+    "qe": "Find the next term: 3, 12, 27, 48, 75, ?",
+    "qh": "अगला पद ज्ञात कीजिए: 3, 12, 27, 48, 75, ?",
     "oe": [
-      "South",
-      "North",
-      "East",
-      "West"
+      "108",
+      "96",
+      "100",
+      "120"
     ],
     "oh": [
-      "South",
-      "North",
-      "East",
-      "West"
+      "108",
+      "96",
+      "100",
+      "120"
     ],
     "a": 0,
-    "e": "Step 1: At 3:00 PM, the minute hand is at 12 (pointing straight up) and the hour hand is at 3 (pointing right). Step 2: If the minute hand (12 o'clock position) points East, then turning $90^\\circ$ clockwise (3 o'clock position) points South. Step 3: The hour hand points South.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: Terms are 3n²: 3, 12, 27, 48, 75.\nStep 2: next = 3 x 36 = 108.\nStep 3: Atah, sahi vikalp '108' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
-    "p_id": "bssc_reason_113",
-    "qe": "Which of the following figures best represents the relationship among: Humans, Teachers, Engineers?",
-    "qh": "निम्नलिखित में से कौन सी आकृति इनके बीच सही संबंध दर्शाती है: मानव, शिक्षक, इंजीनियर?",
+    "p_id": "bssc_inter_reason_s4_27",
+    "qe": "Find the odd one out: 5, 10, 15, 20, 26.",
+    "qh": "विषम संख्या चुनिए: 5, 10, 15, 20, 26.",
     "oe": [
-      "Two intersecting circles completely enclosed within a larger third circle",
-      "Three intersecting circles",
-      "Three concentric circles",
-      "Two separate circles inside a larger circle"
-    ],
-    "oh": [
-      "Two intersecting circles completely enclosed within a larger third circle",
-      "Three intersecting circles",
-      "Three concentric circles",
-      "Two separate circles inside a larger circle"
-    ],
-    "a": 0,
-    "e": "Step 1: Both Teachers and Engineers are subsets of Humans, so both circles must be inside the 'Humans' circle. Step 2: Some teachers can be engineers and vice versa, meaning their circles intersect. Step 3: This matches option A.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_114",
-    "qe": "If '$\\times$' denotes '$+$', '$-$' denotes '$\\div$', '$+$' denotes '$\\times$', and '$\\div$' denotes '$-$', evaluate: $14 - 2 \\times 6 + 2 \\div 5$.",
-    "qh": "यदि '$\\times$' का अर्थ '$+$', '$-$' का अर्थ '$\\div$', '$+$' का अर्थ '$\\times$', और '$\\div$' का अर्थ '$-$' है, तो मान ज्ञात कीजिए: $14 - 2 \\times 6 + 2 \\div 5$।",
-    "oe": [
-      "14",
-      "12",
-      "16",
-      "10"
-    ],
-    "oh": [
-      "14",
-      "12",
-      "16",
-      "10"
-    ],
-    "a": 0,
-    "e": "Step 1: Swap operators per instructions: $14 \\div 2 + 6 \\times 2 - 5$. Step 2: Solve division and multiplication: $7 + 12 - 5$. Step 3: $19 - 5 = 14$.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
-  },
-  {
-    "p_id": "bssc_reason_115",
-    "qe": "Determine the missing numerical value in the matrix:\n| 5 | 4 | 9 |\n| 6 | 3 | 9 |\n| 7 | 2 | ? |",
-    "qh": "मैट्रिक्स में लुप्त संख्यात्मक मान का निर्धारण करें:\n| 5 | 4 | 9 |\n| 6 | 3 | 9 |\n| 7 | 2 | ? |",
-    "oe": [
-      "9",
-      "14",
-      "12",
-      "5"
-    ],
-    "oh": [
-      "9",
-      "14",
-      "12",
-      "5"
-    ],
-    "a": 0,
-    "e": "Step 1: Check the row logic: Row 1: $5 + 4 = 9$. Row 2: $6 + 3 = 9$. Step 2: The rule is $Col_1 + Col_2 = Col_3$. Step 3: Row 3: $7 + 2 = 9$.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_116",
-    "qe": "Arrange the following words according to English dictionary order: 1. Benchmark, 2. Beautiful, 3. Beauty, 4. Because.",
-    "qh": "अंग्रेजी शब्दकोश क्रम के अनुसार निम्नलिखित शब्दों को व्यवस्थित कीजिए: 1. Benchmark, 2. Beautiful, 3. Beauty, 4. Because।",
-    "oe": [
-      "2, 3, 4, 1",
-      "3, 2, 4, 1",
-      "2, 4, 3, 1",
-      "4, 2, 3, 1"
-    ],
-    "oh": [
-      "2, 3, 4, 1",
-      "3, 2, 4, 1",
-      "2, 4, 3, 1",
-      "4, 2, 3, 1"
-    ],
-    "a": 0,
-    "e": "Step 1: Compare the words letter by letter. All start with 'Be'. Step 2: 'Beau-' comes before 'Bec-' and 'Ben-'. Between 'Beautiful' (2) and 'Beauty' (3), 'Beautiful' comes first. Step 3: 'Because' (4) comes next, followed by 'Benchmark' (1). Order is 2, 3, 4, 1.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_117",
-    "qe": "In a row of girls, Seema is 10th from the left and Pinky is 12th from the right. If they interchange positions, Seema becomes 15th from the left. How many girls are there in the row?",
-    "qh": "लड़कियों की एक कतार में, सीमा बाएं से 10वें और पिंकी दाएं से 12वें स्थान पर है। यदि वे आपस में स्थान बदलती हैं, तो सीमा बाएं से 15वें स्थान पर आ जाती है। कतार में कुल कितनी लड़कियां हैं?",
-    "oe": [
+      "5",
       "26",
-      "27",
-      "25",
-      "28"
+      "10",
+      "15"
     ],
     "oh": [
+      "5",
       "26",
-      "27",
-      "25",
-      "28"
+      "10",
+      "15"
     ],
-    "a": 0,
-    "e": "Step 1: After changing positions, Seema occupies Pinky's original position which is 12th from the right. Step 2: Seema's position from the left is now 15th. Step 3: Total girls = $\\text{Left} + \\text{Right} - 1 = 15 + 12 - 1 = 26$.",
-    "topic_tag": "reasoning.ranking.position_and_order"
+    "a": 1,
+    "e": "Step 1: 5, 10, 15 and 20 are multiples of 5; 26 is not.\nStep 2: Atah, sahi vikalp '26' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out"
   },
   {
-    "p_id": "bssc_reason_118",
-    "qe": "Statements: (I) All singers are actors. (II) All actors are dancers. Conclusions: (1) All singers are dancers. (2) Some dancers are singers.",
-    "qh": "कथन: (I) सभी गायक अभिनेता हैं। (II) सभी अभिनेता नर्तक हैं। निष्कर्ष: (1) सभी गायक नर्तक हैं। (2) कुछ नर्तक गायक हैं।",
+    "p_id": "bssc_inter_reason_s4_28",
+    "qe": "A man walks 7 km North and then 24 km East. How far is he from the start?",
+    "qh": "एक व्यक्ति 7 किमी उत्तर और फिर 24 किमी पूर्व चलता है। प्रारंभ से कितनी दूर है?",
     "oe": [
-      "Both conclusions follow",
-      "Only conclusion (1) follows",
-      "Only conclusion (2) follows",
-      "Neither follows"
+      "30 km",
+      "31 km",
+      "25 km",
+      "24 km"
     ],
     "oh": [
-      "Both conclusions follow",
-      "Only conclusion (1) follows",
-      "Only conclusion (2) follows",
-      "Neither follows"
+      "30 km",
+      "31 km",
+      "25 km",
+      "24 km"
+    ],
+    "a": 2,
+    "e": "Step 1: √(7² + 24²) = √625 = 25 km.\nStep 2: Atah, sahi vikalp '25 km' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_29",
+    "qe": "If CLOUD is coded as DMPVE, how will STORM be coded?",
+    "qh": "यदि CLOUD को DMPVE के रूप में कूटबद्ध किया जाता है, तो STORM का कूट क्या होगा?",
+    "oe": [
+      "TUPSM",
+      "SUPSN",
+      "UVQTO",
+      "TUPSN"
+    ],
+    "oh": [
+      "TUPSM",
+      "SUPSN",
+      "UVQTO",
+      "TUPSN"
+    ],
+    "a": 3,
+    "e": "Step 1: Each letter shifts +1.\nStep 2: S→T, T→U, O→P, R→S, M→N, giving TUPSN.\nStep 3: Atah, sahi vikalp 'TUPSN' hai.",
+    "topic_tag": "reasoning.coding.letter_coding"
+  },
+  {
+    "p_id": "bssc_inter_reason_s4_30",
+    "qe": "Statements: All bags are boxes. Some boxes are red. Conclusion:",
+    "qh": "कथन: सभी बैग बक्से हैं। कुछ बक्से लाल हैं। निष्कर्ष:",
+    "oe": [
+      "Some boxes are bags",
+      "All boxes are red",
+      "No bag is red",
+      "Some bags are red"
+    ],
+    "oh": [
+      "Some boxes are bags",
+      "All boxes are red",
+      "No bag is red",
+      "Some bags are red"
     ],
     "a": 0,
-    "e": "Step 1: Singers circle is entirely inside Actors, and Actors circle is entirely inside Dancers. This means Singers are inside Dancers, so Conclusion 1 follows. Step 2: Since Singers are inside Dancers, the overlapping region implies Some dancers are singers. Conclusion 2 follows. Step 3: Both conclusions follow.",
+    "e": "Step 1: 'All bags are boxes' converts to 'Some boxes are bags'; the red boxes may not be bags.\nStep 2: Atah, sahi vikalp 'Some boxes are bags' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
-    "p_id": "bssc_reason_119",
-    "qe": "A, B, C, and D are sitting around a circular table facing inward. C is to the immediate right of A. B is opposite to C. Who is sitting to the immediate left of A?",
-    "qh": "A, B, C, और D एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। C, A के ठीक दाईं ओर बैठा है। B, C के विपरीत है। A के ठीक बाईं ओर कौन बैठा है?",
+    "p_id": "bssc_inter_reason_s4_31",
+    "qe": "What is the angle between the hands of a clock at 8:00?",
+    "qh": "8:00 बजे घड़ी की सुइयों के बीच का कोण क्या है?",
     "oe": [
-      "D",
-      "B",
-      "C",
-      "A"
+      "150°",
+      "120°",
+      "90°",
+      "180°"
     ],
     "oh": [
-      "D",
-      "B",
-      "C",
-      "A"
+      "150°",
+      "120°",
+      "90°",
+      "180°"
     ],
-    "a": 0,
-    "e": "Step 1: Place A at the bottom. C is to the immediate right of A (counter-clockwise). Step 2: B is opposite C. Step 3: The remaining spot to the immediate left of A must be filled by D.",
-    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+    "a": 1,
+    "e": "Step 1: Four hour spaces.\nStep 2: 4 x 30° = 120°.\nStep 3: Atah, sahi vikalp '120°' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
   },
   {
-    "p_id": "bssc_reason_120",
-    "qe": "Find the total number of triangles in a simple square containing one internal diagonal path lines.",
-    "qh": "एक आंतरिक विकर्ण रेखा वाले एक साधारण वर्ग में त्रिभुजों की कुल संख्या ज्ञात कीजिए।",
+    "p_id": "bssc_inter_reason_s4_32",
+    "qe": "15 August 2023 was a Tuesday. What day was 15 August 2024?",
+    "qh": "15 अगस्त 2023 को मंगलवार था। 15 अगस्त 2024 को कौन-सा दिन था?",
     "oe": [
-      "2",
-      "4",
-      "3",
-      "1"
+      "Wednesday",
+      "Friday",
+      "Thursday",
+      "Saturday"
     ],
     "oh": [
-      "2",
-      "4",
-      "3",
-      "1"
+      "Wednesday",
+      "Friday",
+      "Thursday",
+      "Saturday"
     ],
-    "a": 0,
-    "e": "Step 1: A single diagonal line splits a square cleanly into 2 distinct right-angled triangles. Step 2: No smaller or combined triangles are generated. Step 3: Count is exactly 2.",
-    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+    "a": 2,
+    "e": "Step 1: The period includes 29 February 2024.\nStep 2: 366 days = +2 odd days; Tuesday + 2 = Thursday.\nStep 3: Atah, sahi vikalp 'Thursday' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
   },
   {
-    "p_id": "bssc_reason_121",
-    "qe": "Complete the relationship sequence: Triangle : 3 sides :: Pentagon : ?.",
-    "qh": "संबंध अनुक्रम को पूरा करें: त्रिभुज : 3 भुजाएं :: पंचभुज : ?.",
+    "p_id": "bssc_inter_reason_s4_33",
+    "qe": "Find the next term: 1, 3, 7, 15, 31, ?",
+    "qh": "अगला पद ज्ञात कीजिए: 1, 3, 7, 15, 31, ?",
     "oe": [
-      "5 sides",
-      "4 sides",
-      "6 sides",
-      "8 sides"
+      "60",
+      "61",
+      "65",
+      "63"
     ],
     "oh": [
-      "5 sides",
-      "4 sides",
-      "6 sides",
-      "8 sides"
+      "60",
+      "61",
+      "65",
+      "63"
     ],
-    "a": 0,
-    "e": "Step 1: Identify geometric properties. A triangle contains 3 sides. Step 2: Determine side count of a pentagon. Step 3: A pentagon contains 5 sides.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 3,
+    "e": "Step 1: Each term = previous x 2 + 1.\nStep 2: 31 x 2 + 1 = 63.\nStep 3: Atah, sahi vikalp '63' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
-    "p_id": "bssc_reason_122",
-    "qe": "A square paper sheet is folded once horizontally in half, and a small triangle is punched near the center crease line. What pattern shows upon unfolding?",
-    "qh": "एक वर्गाकार कागज को क्षैतिज रूप से आधा मोड़ा जाता है, और केंद्र की क्रीज रेखा के पास एक छोटा त्रिभुज छिद्रित किया जाता है। खोलने पर कौन सा पैटर्न दिखाई देगा?",
+    "p_id": "bssc_inter_reason_s4_34",
+    "qe": "Complete the analogy: 12 : 144 :: 15 : ?",
+    "qh": "सादृश्य पूरा कीजिए: 12 : 144 :: 15 : ?",
     "oe": [
-      "Two symmetrical triangles facing opposite directions",
-      "A single triangle",
-      "Four separate triangles",
-      "No modification"
+      "225",
+      "210",
+      "200",
+      "230"
     ],
     "oh": [
-      "Two symmetrical triangles facing opposite directions",
-      "A single triangle",
-      "Four separate triangles",
-      "No modification"
+      "225",
+      "210",
+      "200",
+      "230"
     ],
     "a": 0,
-    "e": "Step 1: Unfolding a single crease creates a symmetrical mirror reflection across the fold line. Step 2: The punched triangle reflects on the other half leaf. Step 3: This results in two symmetrical triangles facing opposite directions.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: 12² = 144 and 15² = 225.\nStep 2: Atah, sahi vikalp '225' hai.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
   {
-    "p_id": "bssc_reason_123",
-    "qe": "If yesterday was Tuesday, what day of the week will it be 4 days after tomorrow?",
-    "qh": "यदि बीता हुआ कल मंगलवार था, तो आने वाले कल के 4 दिन बाद सप्ताह का कौन सा दिन होगा?",
+    "p_id": "bssc_inter_reason_s4_35",
+    "qe": "Which letter is 6th to the left of the 14th letter from the right?",
+    "qh": "दाएँ से 14वें अक्षर के 6ठे स्थान पर बाईं ओर कौन-सा अक्षर है?",
     "oe": [
-      "Monday",
-      "Sunday",
-      "Saturday",
-      "Tuesday"
+      "H",
+      "G",
+      "F",
+      "E"
     ],
     "oh": [
-      "Monday",
-      "Sunday",
-      "Saturday",
-      "Tuesday"
+      "H",
+      "G",
+      "F",
+      "E"
     ],
-    "a": 0,
-    "e": "Step 1: If yesterday was Tuesday, then Today is Wednesday, and Tomorrow is Thursday. Step 2: Count 4 days after Thursday: Friday, Saturday, Sunday, Monday. Step 3: The target day is Monday.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_124",
-    "qe": "Arrange the given items in a logical meaningful sequence: 1. Root, 2. Stem, 3. Leaf, 4. Flower, 5. Fruit.",
-    "qh": "दी गई वस्तुओं को एक तार्किक सार्थक अनुक्रम में व्यवस्थित करें: 1. जड़, 2. तना, 3. पत्ती, 4. फूल, 5. फल।",
-    "oe": [
-      "1, 2, 3, 4, 5",
-      "2, 1, 3, 4, 5",
-      "1, 3, 2, 4, 5",
-      "5, 4, 3, 2, 1"
-    ],
-    "oh": [
-      "1, 2, 3, 4, 5",
-      "2, 1, 3, 4, 5",
-      "1, 3, 2, 4, 5",
-      "5, 4, 3, 2, 1"
-    ],
-    "a": 0,
-    "e": "Step 1: Trace the biological development of a plant from ground up. Step 2: It starts at the Root(1), grows into the Stem(2), bears a Leaf(3), blooms into a Flower(4), and yields Fruit(5). Step 3: The logical sequence is 1, 2, 3, 4, 5.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_125",
-    "qe": "Choose the missing term: Ink : Pen :: Blood : ?",
-    "qh": "लुप्त पद का चयन कीजिए: स्याही : पेन :: रक्त : ?",
-    "oe": [
-      "Veins",
-      "Heart",
-      "Doctor",
-      "Red"
-    ],
-    "oh": [
-      "Veins",
-      "Heart",
-      "Doctor",
-      "Red"
-    ],
-    "a": 0,
-    "e": "Step 1: Identify the relationship: Ink flows inside a pen to make it functional. Step 2: Similarly, blood flows inside conduits within the human body. Step 3: Conduits for blood circulation are veins/arteries. Hence, Veins is the correct match.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_126",
-    "qe": "If 'B' is coded as '4' and 'D' is coded as '8', how will 'JACK' be coded in terms of value sum?",
-    "qh": "यदि 'B' को '4' और 'D' को '8' कोडित किया जाता है, तो मान योग के संदर्भ में 'JACK' को कैसे कोडित किया जाएगा?",
-    "oe": [
-      "48",
-      "24",
-      "36",
-      "50"
-    ],
-    "oh": [
-      "48",
-      "24",
-      "36",
-      "50"
-    ],
-    "a": 0,
-    "e": "Step 1: Note that alphabet positional values are doubled: B(2*2=4), D(4*2=8). Step 2: Double the values for letters in 'JACK': J(10*2=20), A(1*2=2), C(3*2=6), K(11*2=22). Step 3: Sum the doubled values: $20 + 2 + 6 + 22 = 48$.",
-    "topic_tag": "reasoning.coding.mixed_coding"
-  },
-  {
-    "p_id": "bssc_reason_127",
-    "qe": "Find the odd numeric group from the following options: (2, 4), (3, 9), (4, 16), (5, 20).",
-    "qh": "निम्नलिखित विकल्पों में से विषम संख्यात्मक समूह ज्ञात कीजिए: (2, 4), (3, 9), (4, 16), (5, 20)।",
-    "oe": [
-      "(5, 20)",
-      "(2, 4)",
-      "(3, 9)",
-      "(4, 16)"
-    ],
-    "oh": [
-      "(5, 20)",
-      "(2, 4)",
-      "(3, 9)",
-      "(4, 16)"
-    ],
-    "a": 0,
-    "e": "Step 1: Check the operational link: $Col_2 = (Col_1)^2$. Step 2: $2^2=4$, $3^2=9$, $4^2=16$ match the pattern. Step 3: For the last group, $5^2 = 25 \\neq 20$. Therefore, (5, 20) is the odd group.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
-  },
-  {
-    "p_id": "bssc_reason_128",
-    "qe": "What number should replace the question mark: 2, 3, 5, 8, 12, ?",
-    "qh": "प्रश्नवाचक चिह्न के स्थान पर कौन सी संख्या आनी चाहिए: 2, 3, 5, 8, 12, ?",
-    "oe": [
-      "17",
-      "16",
-      "15",
-      "18"
-    ],
-    "oh": [
-      "17",
-      "16",
-      "15",
-      "18"
-    ],
-    "a": 0,
-    "e": "Step 1: Look at the increasing differences: $2(+1)\\rightarrow3(+2)\\rightarrow5(+3)\\rightarrow8(+4)\\rightarrow12$. Step 2: The steps follow natural numbers +1, +2, +3, +4. The next shift must be +5. Step 3: $12 + 5 = 17$.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_129",
-    "qe": "Find the missing alphabet group: AB, BC, CD, DE, ?",
-    "qh": "लुप्त अक्षर समूह ज्ञात कीजिए: AB, BC, CD, DE, ?",
-    "oe": [
-      "EF",
-      "FG",
-      "EE",
-      "EG"
-    ],
-    "oh": [
-      "EF",
-      "FG",
-      "EE",
-      "EG"
-    ],
-    "a": 0,
-    "e": "Step 1: Notice the overlapping pattern: the second character of a group becomes the first character of the next group. Step 2: The sequence tracks consecutive letter pairs. Step 3: After DE, the next group is EF.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_130",
-    "qe": "A is the father of B, but B is not his son. What is the relation of B to A?",
-    "qh": "A, B का पिता है, लेकिन B उसका पुत्र नहीं है। B का A से क्या संबंध है?",
-    "oe": [
-      "Daughter",
-      "Sister",
-      "Brother",
-      "Nephew"
-    ],
-    "oh": [
-      "Daughter",
-      "Sister",
-      "Brother",
-      "Nephew"
-    ],
-    "a": 0,
-    "e": "Step 1: A is the father of B. B must be either his son or daughter. Step 2: Given that B is not his son. Step 3: Therefore, B must be his daughter.",
-    "topic_tag": "reasoning.blood_relations.family_relationships"
-  },
-  {
-    "p_id": "bssc_reason_131",
-    "qe": "A boy walks 5 km South, turns left and walks 5 km. Which direction is he facing now?",
-    "qh": "एक लड़का 5 किमी दक्षिण की ओर चलता है, बाईं ओर मुड़ता है और 5 किमी चलता है। अब उसका मुख किस दिशा में है?",
-    "oe": [
-      "East",
-      "West",
-      "North",
-      "South"
-    ],
-    "oh": [
-      "East",
-      "West",
-      "North",
-      "South"
-    ],
-    "a": 0,
-    "e": "Step 1: Walks South. Turning left changes his heading to East. Step 2: He walks 5 km towards East. Step 3: He is currently facing East.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_132",
-    "qe": "Choose the diagram that holds for the relationship: Vehicles, Cars, Motorcycles.",
-    "qh": "उस आरेख का चयन करें जो इस संबंध के लिए मान्य है: वाहन, कार, मोटरसाइकिल।",
-    "oe": [
-      "Two distinct circles inside a larger enclosing circle",
-      "Three intersecting circles",
-      "Three concentric circles",
-      "Three separate isolated circles"
-    ],
-    "oh": [
-      "Two distinct circles inside a larger enclosing circle",
-      "Three intersecting circles",
-      "Three concentric circles",
-      "Three separate isolated circles"
-    ],
-    "a": 0,
-    "e": "Step 1: Cars and Motorcycles are completely separate categories of transport with no overlap. Step 2: However, both are subsets belonging to the class of 'Vehicles'. Step 3: This creates two separate circles inside a larger outer bounding circle.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_133",
-    "qe": "If operational layout shifts are defined such that '$+$' means '$-$', and '$-$' means '$+$', solve: $20 - 5 + 10$.",
-    "qh": "यदि संक्रियात्मक लेआउट परिवर्तनों को इस प्रकार परिभाषित किया गया है कि '$+$' का अर्थ '$-$' है, और '$-$' का अर्थ '$+$' है, तो हल करें: $20 - 5 + 10$।",
-    "oe": [
-      "15",
-      "25",
-      "35",
-      "10"
-    ],
-    "oh": [
-      "15",
-      "25",
-      "35",
-      "10"
-    ],
-    "a": 0,
-    "e": "Step 1: Swap signs according to rules: $20 + 5 - 10$. Step 2: Perform addition: $25 - 10$. Step 3: Result is 15.",
-    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
-  },
-  {
-    "p_id": "bssc_reason_134",
-    "qe": "Fill in the blank space indicator value (?):\n| 2 | 4 |\n| 8 | ? |",
-    "qh": "खाली स्थान संकेतक मान (?) भरें:\n| 2 | 4 |\n| 8 | ? |",
-    "oe": [
-      "16",
-      "12",
-      "10",
-      "14"
-    ],
-    "oh": [
-      "16",
-      "12",
-      "10",
-      "14"
-    ],
-    "a": 0,
-    "e": "Step 1: Check the geometric sequence logic: $2 \\times 2 = 4$, $4 \\times 2 = 8$. Step 2: The sequence multiplies by 2 at each step. Step 3: $8 \\times 2 = 16$.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_135",
-    "qe": "Which letter is the 5th to the right of the 10th letter from the left end in the standard English alphabet?",
-    "qh": "मानक अंग्रेजी वर्णमाला में बाएं छोर से 10वें अक्षर के दाईं ओर 5वां अक्षर कौन सा है?",
-    "oe": [
-      "O",
-      "N",
-      "P",
-      "M"
-    ],
-    "oh": [
-      "O",
-      "N",
-      "P",
-      "M"
-    ],
-    "a": 0,
-    "e": "Step 1: Position from left = $\\text{Initial Left Position} + \\text{Shift to Right}$. Step 2: Position = $10 + 5 = 15$. Step 3: The 15th letter of the alphabet is O.",
-    "topic_tag": "reasoning.ranking.position_and_order"
-  },
-  {
-    "p_id": "bssc_reason_136",
-    "qe": "In a class of 30 students, Rohan is ranked 10th from the top. What is his position rank measured from the bottom?",
-    "qh": "30 छात्रों की एक कक्षा में, रोहन का स्थान शीर्ष से 10वां है। नीचे से मापी गई उसकी स्थिति रैंक क्या है?",
-    "oe": [
-      "21st",
-      "20th",
-      "19th",
-      "22nd"
-    ],
-    "oh": [
-      "21st",
-      "20th",
-      "19th",
-      "22nd"
-    ],
-    "a": 0,
-    "e": "Step 1: Use rank mapping formula: $\\text{Rank from bottom} = \\text{Total items} - \\text{Rank from top} + 1$. Step 2: Substitute values: $30 - 10 + 1$. Step 3: $20 + 1 = 21$st.",
-    "topic_tag": "reasoning.ranking.position_and_order"
-  },
-  {
-    "p_id": "bssc_reason_137",
-    "qe": "Statements: (I) Some dogs are faithful. (II) All faithful animals are cats. Conclusions: (1) Some dogs are cats.",
-    "qh": "कथन: (I) कुछ कुत्ते वफादार हैं। (II) सभी वफादार जानवर बिल्लियाँ हैं। निष्कर्ष: (1) कुछ कुत्ते बिल्लियाँ हैं।",
-    "oe": [
-      "Conclusion (1) follows",
-      "Conclusion (1) does not follow",
-      "Data insufficient",
-      "None of these"
-    ],
-    "oh": [
-      "Conclusion (1) follows",
-      "Conclusion (1) does not follow",
-      "Data insufficient",
-      "None of these"
-    ],
-    "a": 0,
-    "e": "Step 1: Dogs circle intersects with Faithful circle. Step 2: Since all faithful animals are entirely inside Cats circle, the intersecting part of dogs must also be inside Cats. Step 3: Hence, 'Some dogs are cats' definitely follows.",
-    "topic_tag": "reasoning.syllogism.logical_conclusions"
-  },
-  {
-    "p_id": "bssc_reason_138",
-    "qe": "Four friends P, Q, R, and S are sitting on a bench facing North. P is next to Q. R is next to S. If S is sitting on the extreme left end, who is sitting next to S?",
-    "qh": "चार मित्र P, Q, R, और S उत्तर की ओर मुख करके एक बेंच पर बैठे हैं। P, Q के पास है। R, S के पास है। यदि S सुदूर बाएं छोर पर बैठा है, तो S के ठीक पास कौन बैठा है?",
-    "oe": [
-      "R",
-      "P",
-      "Q",
-      "Data insufficient"
-    ],
-    "oh": [
-      "R",
-      "P",
-      "Q",
-      "Data insufficient"
-    ],
-    "a": 0,
-    "e": "Step 1: S is at the extreme left end. Step 2: Given constraint states 'R is next to S'. Step 3: Therefore, R must be sitting immediately to the right of S.",
-    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-  },
-  {
-    "p_id": "bssc_reason_139",
-    "qe": "In a standard dice cube, what number is always on the face opposite to the face showing 5?",
-    "qh": "एक मानक पासे में, संख्या 5 वाले फलक के विपरीत फलक पर हमेशा कौन सी संख्या होती है?",
-    "oe": [
-      "2",
-      "1",
-      "6",
-      "3"
-    ],
-    "oh": [
-      "2",
-      "1",
-      "6",
-      "3"
-    ],
-    "a": 0,
-    "e": "Step 1: In any standard dice configuration, the sum of values on opposite faces is always equal to 7. Step 2: Opposite of 5 = $7 - 5$. Step 3: The result is 2.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "bssc_reason_140",
-    "qe": "What rule defines an embedded figure puzzle matching criteria?",
-    "qh": "अन्तर्निहित आकृति पहेली के मिलान मानदंडों को कौन सा नियम परिभाषित करता है?",
-    "oe": [
-      "The exact question shape must be hidden inside the option layout without distortion",
-      "The shape must expand",
-      "The line count must change",
-      "The image turns inverted"
-    ],
-    "oh": [
-      "The exact question shape must be hidden inside the option layout without distortion",
-      "The shape must expand",
-      "The line count must change",
-      "The image turns inverted"
-    ],
-    "a": 0,
-    "e": "Step 1: Embedded figures require that the target sub-shape is completely contained within the complex framework layout. Step 2: No structural distortion, resizing, or altering dimensions is valid. Step 3: Option A states this spatial matching rule.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 1,
+    "e": "Step 1: 14th from right = 13th from left = M; six left of M gives G.\nStep 2: Atah, sahi vikalp 'G' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   }
 ]

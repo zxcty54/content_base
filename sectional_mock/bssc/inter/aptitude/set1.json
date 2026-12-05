@@ -1,702 +1,702 @@
 [
   {
-    "p_id": "bssc_math_001",
-    "qe": "A shopkeeper earns a profit of 20% even after allowing a discount of 10% on the marked price of an article. Find the ratio of the cost price to the marked price.",
-    "qh": "एक दुकानदार किसी वस्तु के अंकित मूल्य पर 10% की छूट देने के बाद भी 20% का लाभ कमाता है। वस्तु के क्रय मूल्य और अंकित मूल्य का अनुपात ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_01",
+    "qe": "A shopkeeper buys an article for Rs. 400 and sells it for Rs. 460. Find his profit percentage.",
+    "qh": "एक दुकानदार एक वस्तु ₹400 में खरीदता है और ₹460 में बेचता है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
     "oe": [
-      "3:4",
-      "4:3",
-      "1:2",
-      "2:3"
+      "15%",
+      "12%",
+      "18%",
+      "20%"
     ],
     "oh": [
-      "3:4",
-      "4:3",
-      "1:2",
-      "2:3"
+      "15%",
+      "12%",
+      "18%",
+      "20%"
     ],
     "a": 0,
-    "e": "Step 1: Let MP be 100, then SP = 90. Step 2: Since profit is 20%, CP = 90 / 1.2 = 75. Step 3: Ratio of CP to MP = 75:100 = 3:4.",
+    "e": "Step 1: Profit = SP - CP = 460 - 400 = Rs. 60.\nStep 2: Profit% = (Profit / CP) x 100 = (60 / 400) x 100.\nStep 3: Profit% = 15%.",
+    "topic_tag": "maths.profit_and_loss.profit_loss_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_02",
+    "qe": "Two successive discounts of 20% and 10% are given on an article. What single discount is equivalent to these two?",
+    "qh": "किसी वस्तु पर 20% और 10% की दो क्रमिक छूटें दी जाती हैं। इन दोनों के बराबर एकल छूट क्या होगी?",
+    "oe": [
+      "30%",
+      "28%",
+      "25%",
+      "32%"
+    ],
+    "oh": [
+      "30%",
+      "28%",
+      "25%",
+      "32%"
+    ],
+    "a": 1,
+    "e": "Step 1: Let MP = Rs. 100. After 20% discount, price = 80.\nStep 2: After another 10%, price = 80 x 0.90 = 72.\nStep 3: Total discount = 100 - 72 = 28%, so the single equivalent discount is 28%.",
     "topic_tag": "maths.discount.discount_problems"
   },
   {
-    "p_id": "bssc_math_002",
-    "qe": "If the cost price of 15 pens is equal to the selling price of 12 pens, find the profit percentage.",
-    "qh": "यदि 15 पेनों का क्रय मूल्य 12 पेनों के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_03",
+    "qe": "Find the simple interest on Rs. 5,000 at 8% per annum for 3 years.",
+    "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।",
     "oe": [
-      "20%",
-      "25%",
-      "30%",
-      "16.67%"
+      "Rs. 1,000",
+      "Rs. 1,150",
+      "Rs. 1,200",
+      "Rs. 1,250"
     ],
     "oh": [
-      "20%",
-      "25%",
-      "30%",
-      "16.67%"
-    ],
-    "a": 1,
-    "e": "Step 1: CP of 15 = SP of 12 implies CP/SP = 12/15 = 4/5. Step 2: Profit = 5 - 4 = 1. Step 3: Profit % = (1/4) * 100 = 25%.",
-    "topic_tag": "maths.profit_and_loss.profit_loss_problems"
-  },
-  {
-    "p_id": "bssc_math_003",
-    "qe": "A sum of money doubles itself in 5 years at simple interest. In how many years will it become 4 times itself at the same rate?",
-    "qh": "कोई धनराशि साधारण ब्याज पर 5 वर्षों में दोगुनी हो जाती है। समान दर पर यह कितने वर्षों में स्वयं की 4 गुनी हो जाएगी?",
-    "oe": [
-      "10 years",
-      "12 years",
-      "15 years",
-      "20 years"
-    ],
-    "oh": [
-      "10 years",
-      "12 years",
-      "15 years",
-      "20 years"
+      "Rs. 1,000",
+      "Rs. 1,150",
+      "Rs. 1,200",
+      "Rs. 1,250"
     ],
     "a": 2,
-    "e": "Step 1: Formula (T2 / T1) = (N2 - 1) / (N1 - 1). Step 2: T2 / 5 = (4 - 1) / (2 - 1) = 3 / 1. Step 3: T2 = 5 * 3 = 15 years.",
+    "e": "Step 1: SI = (P x R x T) / 100.\nStep 2: SI = (5000 x 8 x 3) / 100.\nStep 3: SI = Rs. 1,200.",
     "topic_tag": "maths.simple_interest.simple_interest_problems"
   },
   {
-    "p_id": "bssc_math_004",
-    "qe": "Find the difference between compound interest and simple interest on Rs. 8,000 for 2 years at 10% per annum.",
-    "qh": "₹8,000 पर 2 वर्ष के लिए 10% प्रति वर्ष की दर से चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_04",
+    "qe": "Find the compound interest on Rs. 10,000 at 10% per annum for 2 years, compounded annually.",
+    "qh": "₹10,000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए, जब ब्याज वार्षिक संयोजित होता है।",
     "oe": [
-      "Rs. 80",
-      "Rs. 160",
-      "Rs. 40",
-      "Rs. 100"
+      "Rs. 2,000",
+      "Rs. 2,200",
+      "Rs. 2,050",
+      "Rs. 2,100"
     ],
     "oh": [
-      "Rs. 80",
-      "Rs. 160",
-      "Rs. 40",
-      "Rs. 100"
+      "Rs. 2,000",
+      "Rs. 2,200",
+      "Rs. 2,050",
+      "Rs. 2,100"
     ],
-    "a": 0,
-    "e": "Step 1: Difference for 2 years = P * (R/100)^2. Step 2: Diff = 8000 * (10/100)^2 = 8000 * 1/100. Step 3: Diff = Rs. 80.",
+    "a": 3,
+    "e": "Step 1: Amount = P(1 + R/100)^T = 10000 x (1.1)^2.\nStep 2: Amount = 10000 x 1.21 = Rs. 12,100.\nStep 3: CI = 12100 - 10000 = Rs. 2,100.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
-    "p_id": "bssc_math_005",
-    "qe": "A sum of Rs. 20,000 is invested at 20% per annum compound interest. If the interest is compounded half-yearly, what will be the interest after 1 year?",
-    "qh": "₹20,000 की राशि 20% प्रति वर्ष चक्रवृद्धि ब्याज पर निवेश की जाती है। यदि ब्याज अर्धवार्षिक रूप से संयोजित होता है, तो 1 वर्ष बाद ब्याज क्या होगा?",
+    "p_id": "bssc_inter_math_s1_05",
+    "qe": "If A : B = 3 : 4 and B : C = 6 : 7, find A : B : C.",
+    "qh": "यदि A : B = 3 : 4 और B : C = 6 : 7 है, तो A : B : C ज्ञात कीजिए।",
     "oe": [
-      "Rs. 4,000",
-      "Rs. 4,200",
-      "Rs. 4,400",
-      "Rs. 4,500"
+      "9 : 12 : 14",
+      "9 : 12 : 21",
+      "6 : 8 : 14",
+      "3 : 4 : 7"
     ],
     "oh": [
-      "Rs. 4,000",
-      "Rs. 4,200",
-      "Rs. 4,400",
-      "Rs. 4,500"
-    ],
-    "a": 2,
-    "e": "Step 1: Rate becomes 20/2 = 10% half-yearly, Time becomes 2 periods. Step 2: Amount = 20000 * (1.1)^2 = 24200. Step 3: CI = 24200 - 20000 = Rs. 4400.",
-    "topic_tag": "maths.compound_interest.compound_interest_problems"
-  },
-  {
-    "p_id": "bssc_math_006",
-    "qe": "Convert the recurring decimal $0.\\overline{45}$ into a vulgar fraction.",
-    "qh": "आवर्ती दशमलव $0.\\overline{45}$ को साधारण भिन्न में बदलिए।",
-    "oe": [
-      "5/11",
-      "9/20",
-      "45/100",
-      "4/9"
-    ],
-    "oh": [
-      "5/11",
-      "9/20",
-      "45/100",
-      "4/9"
+      "9 : 12 : 14",
+      "9 : 12 : 21",
+      "6 : 8 : 14",
+      "3 : 4 : 7"
     ],
     "a": 0,
-    "e": "Step 1: $0.\\overline{45}$ can be written as 45/99. Step 2: Simplify by dividing numerator and denominator by 9. Step 3: 45/99 = 5/11.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
-  },
-  {
-    "p_id": "bssc_math_007",
-    "qe": "Find the difference between the place value and face value of 7 in the number 57432.",
-    "qh": "संख्या 57432 में 7 के स्थानीय मान और जातीय मान के बीच का अंतर ज्ञात कीजिए।",
-    "oe": [
-      "6993",
-      "7000",
-      "6930",
-      "732"
-    ],
-    "oh": [
-      "6993",
-      "7000",
-      "6930",
-      "732"
-    ],
-    "a": 0,
-    "e": "Step 1: Place value of 7 is 7000. Step 2: Face value of 7 is 7. Step 3: Difference = 7000 - 7 = 6993.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
-  },
-  {
-    "p_id": "bssc_math_008",
-    "qe": "What is the minimum number that must be added to 4321 so that it is completely divisible by 6?",
-    "qh": "4321 में कौन सी न्यूनतम संख्या जोड़ी जानी चाहिए ताकि यह 6 से पूर्णतः विभाजित हो जाए?",
-    "oe": [
-      "1",
-      "2",
-      "5",
-      "3"
-    ],
-    "oh": [
-      "1",
-      "2",
-      "5",
-      "3"
-    ],
-    "a": 2,
-    "e": "Step 1: Divide 4321 by 6, remainder is 1. Step 2: To make it divisible, number to add = Divisor - Remainder. Step 3: 6 - 1 = 5.",
-    "topic_tag": "maths.number_system.number_system_problems"
-  },
-  {
-    "p_id": "bssc_math_009",
-    "qe": "How many prime numbers are there between 40 and 60?",
-    "qh": "40 और 60 के बीच कितनी अभाज्य संख्याएँ हैं?",
-    "oe": [
-      "4",
-      "5",
-      "6",
-      "3"
-    ],
-    "oh": [
-      "4",
-      "5",
-      "6",
-      "3"
-    ],
-    "a": 1,
-    "e": "Step 1: List numbers between 40 and 60. Step 2: Identify primes: 41, 43, 47, 53, 59. Step 3: Count is 5.",
-    "topic_tag": "maths.number_system.number_system_problems"
-  },
-  {
-    "p_id": "bssc_math_010",
-    "qe": "The average weight of 24 students in a class is 35 kg. If the weight of the teacher is included, the average increases by 400 grams. Find the weight of the teacher.",
-    "qh": "एक कक्षा में 24 छात्रों का औसत वजन 35 किग्रा है। यदि शिक्षक का वजन शामिल कर लिया जाए, तो औसत 400 ग्राम बढ़ जाता है। शिक्षक का वजन ज्ञात कीजिए।",
-    "oe": [
-      "45 kg",
-      "40 kg",
-      "55 kg",
-      "50 kg"
-    ],
-    "oh": [
-      "45 kg",
-      "40 kg",
-      "55 kg",
-      "50 kg"
-    ],
-    "a": 0,
-    "e": "Step 1: Total initial weight = 24 * 35 = 840 kg. Step 2: New total members = 25, new average = 35.4 kg. New total weight = 25 * 35.4 = 885 kg. Step 3: Teacher's weight = 885 - 840 = 45 kg.",
-    "topic_tag": "maths.average.average_problems"
-  },
-  {
-    "p_id": "bssc_math_011",
-    "qe": "In a school, the average score of 40 girls is 55 and that of 60 boys is 65. Find the combined average score of all students.",
-    "qh": "एक स्कूल में, 40 लड़कियों का औसत स्कोर 55 है और 60 लड़कों का औसत स्कोर 65 है। सभी छात्रों का संयुक्त औसत स्कोर ज्ञात कीजिए।",
-    "oe": [
-      "60",
-      "61",
-      "59",
-      "62"
-    ],
-    "oh": [
-      "60",
-      "61",
-      "59",
-      "62"
-    ],
-    "a": 1,
-    "e": "Step 1: Total score of girls = 40 * 55 = 2200. Step 2: Total score of boys = 60 * 65 = 3900. Step 3: Combined average = (2200 + 3900) / 100 = 6100 / 100 = 61.",
-    "topic_tag": "maths.average.average_problems"
-  },
-  {
-    "p_id": "bssc_math_012",
-    "qe": "What is the average of the first 5 prime numbers?",
-    "qh": "प्रथम 5 अभाज्य संख्याओं का औसत क्या है?",
-    "oe": [
-      "5.6",
-      "5.4",
-      "5.0",
-      "6.2"
-    ],
-    "oh": [
-      "5.6",
-      "5.4",
-      "5.0",
-      "6.2"
-    ],
-    "a": 0,
-    "e": "Step 1: First 5 prime numbers are 2, 3, 5, 7, 11. Step 2: Sum = 2 + 3 + 5 + 7 + 11 = 28. Step 3: Average = 28 / 5 = 5.6.",
-    "topic_tag": "maths.age.age_problems"
-  },
-  {
-    "p_id": "bssc_math_013",
-    "qe": "If the price of sugar increases by 25%, by what percentage should a household reduce its consumption so that the expenditure remains the same?",
-    "qh": "यदि चीनी की कीमत में 25% की वृद्धि होती है, तो एक परिवार को अपनी खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि व्यय समान रहे?",
-    "oe": [
-      "20%",
-      "25%",
-      "15%",
-      "16.67%"
-    ],
-    "oh": [
-      "20%",
-      "25%",
-      "15%",
-      "16.67%"
-    ],
-    "a": 0,
-    "e": "Step 1: Formula = [R / (100 + R)] * 100. Step 2: [25 / 125] * 100 = (1/5) * 100. Step 3: Reduction = 20%.",
-    "topic_tag": "maths.percentage.percentage_problems"
-  },
-  {
-    "p_id": "bssc_math_014",
-    "qe": "Income of A is 20% more than that of B. By how much percent is B's income less than that of A?",
-    "qh": "A की आय B की आय से 20% अधिक है। B की आय A की आय से कितने प्रतिशत कम है?",
-    "oe": [
-      "20%",
-      "16.67%",
-      "25%",
-      "15%"
-    ],
-    "oh": [
-      "20%",
-      "16.67%",
-      "25%",
-      "15%"
-    ],
-    "a": 1,
-    "e": "Step 1: Let B = 100, then A = 120. Step 2: B is less than A by 20. Step 3: Percentage less = (20/120) * 100 = 16.67%.",
-    "topic_tag": "maths.percentage.percentage_problems"
-  },
-  {
-    "p_id": "bssc_math_015",
-    "qe": "In an election between two candidates, the winning candidate got 60% of the total votes and won by a majority of 2400 votes. Find the total number of votes polled.",
-    "qh": "दो उम्मीदवारों के बीच एक चुनाव में, जीतने वाले उम्मीदवार को कुल वोटों का 60% मिला और वह 2400 वोटों के बहुमत से जीता। डाले गए कुल वोटों की संख्या ज्ञात कीजिए।",
-    "oe": [
-      "10,000",
-      "12,000",
-      "15,000",
-      "8,000"
-    ],
-    "oh": [
-      "10,000",
-      "12,000",
-      "15,000",
-      "8,000"
-    ],
-    "a": 1,
-    "e": "Step 1: Winner gets 60%, Loser gets 40%. Difference = 20%. Step 2: 20% of Total = 2400. Step 3: Total = 2400 * 5 = 12,000.",
-    "topic_tag": "maths.percentage.percentage_problems"
-  },
-  {
-    "p_id": "bssc_math_016",
-    "qe": "If A:B = 2:3 and B:C = 4:5, find the ratio A:B:C.",
-    "qh": "यदि A:B = 2:3 और B:C = 4:5 है, तो अनुपात A:B:C ज्ञात कीजिए।",
-    "oe": [
-      "8:12:15",
-      "2:4:5",
-      "8:12:10",
-      "6:9:15"
-    ],
-    "oh": [
-      "8:12:15",
-      "2:4:5",
-      "8:12:10",
-      "6:9:15"
-    ],
-    "a": 0,
-    "e": "Step 1: Multiply A:B by 4 -> 8:12. Step 2: Multiply B:C by 3 -> 12:15. Step 3: Combined ratio = 8:12:15.",
+    "e": "Step 1: Make the B term common. LCM of 4 and 6 is 12.\nStep 2: A : B = 9 : 12 and B : C = 12 : 14.\nStep 3: So A : B : C = 9 : 12 : 14.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
-    "p_id": "bssc_math_017",
-    "qe": "A sum of Rs. 1200 is divided among A, B, and C in the ratio 2:3:5. What is the share of B?",
-    "qh": "₹1200 की राशि को A, B और C के बीच 2:3:5 के अनुपात में विभाजित किया जाता है। B का हिस्सा क्या है?",
+    "p_id": "bssc_inter_math_s1_06",
+    "qe": "What is the average of the first 10 natural numbers?",
+    "qh": "प्रथम 10 प्राकृत संख्याओं का औसत क्या है?",
     "oe": [
-      "Rs. 240",
-      "Rs. 360",
-      "Rs. 600",
-      "Rs. 300"
+      "5",
+      "5.5",
+      "6",
+      "5.25"
     ],
     "oh": [
-      "Rs. 240",
-      "Rs. 360",
-      "Rs. 600",
-      "Rs. 300"
+      "5",
+      "5.5",
+      "6",
+      "5.25"
     ],
     "a": 1,
-    "e": "Step 1: Total parts = 2 + 3 + 5 = 10. Step 2: Value of 1 part = 1200 / 10 = 120. Step 3: B's share = 3 * 120 = Rs. 360.",
-    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+    "e": "Step 1: Sum of first n natural numbers = n(n + 1)/2 = 10 x 11 / 2 = 55.\nStep 2: Average = Sum / n = 55 / 10.\nStep 3: Average = 5.5.",
+    "topic_tag": "maths.average.average_problems"
   },
   {
-    "p_id": "bssc_math_018",
-    "qe": "X invests Rs. 50,000 for 12 months and Y invests Rs. 60,000 for 8 months in a business. Find the ratio of their profit sharing at the end of the year.",
-    "qh": "एक व्यवसाय में X, 12 महीनों के लिए ₹50,000 का निवेश करता है और Y, 8 महीनों के लिए ₹60,000 का निवेश करता है। वर्ष के अंत में उनके लाभ के हिस्से का अनुपात ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_07",
+    "qe": "A can do a piece of work in 15 days and B can do it in 10 days. Working together, in how many days will they finish it?",
+    "qh": "A एक काम 15 दिनों में और B वही काम 10 दिनों में कर सकता है। साथ मिलकर वे उसे कितने दिनों में पूरा करेंगे?",
     "oe": [
-      "5:4",
-      "4:5",
-      "1:1",
-      "5:6"
-    ],
-    "oh": [
-      "5:4",
-      "4:5",
-      "1:1",
-      "5:6"
-    ],
-    "a": 0,
-    "e": "Step 1: Profit ratio = (Capital * Time) of X : (Capital * Time) of Y. Step 2: Ratio = (50000 * 12) : (60000 * 8) = 600000 : 480000. Step 3: Simplifying gives 5:4.",
-    "topic_tag": "maths.profit_and_loss.profit_loss_problems"
-  },
-  {
-    "p_id": "bssc_math_019",
-    "qe": "A can complete a work in 12 days and B can do the same work in 18 days. If they work together, how many days will they take to complete the work?",
-    "qh": "A किसी कार्य को 12 दिनों में पूरा कर सकता है और B उसी कार्य को 18 दिनों में पूरा कर सकता है। यदि वे एक साथ कार्य करते हैं, तो कार्य पूरा करने में कितने दिन लगेंगे?",
-    "oe": [
-      "7.2 days",
+      "5 days",
+      "7 days",
       "6 days",
-      "8.5 days",
-      "7 days"
+      "7.5 days"
     ],
     "oh": [
-      "7.2 days",
+      "5 days",
+      "7 days",
       "6 days",
-      "8.5 days",
-      "7 days"
-    ],
-    "a": 0,
-    "e": "Step 1: LCM of 12 and 18 = 36 (Total Work). Efficiency of A = 3, B = 2. Step 2: Combined efficiency = 3 + 2 = 5. Step 3: Days = 36 / 5 = 7.2 days.",
-    "topic_tag": "maths.time_and_work.time_and_work_problems"
-  },
-  {
-    "p_id": "bssc_math_020",
-    "qe": "If 12 men can finish a piece of work in 20 days, in how many days can 15 men finish the same work?",
-    "qh": "यदि 12 पुरुष किसी कार्य को 20 दिनों में पूरा कर सकते हैं, तो 15 पुरुष उसी कार्य को कितने दिनों में पूरा कर सकते हैं?",
-    "oe": [
-      "16 days",
-      "15 days",
-      "18 days",
-      "14 days"
-    ],
-    "oh": [
-      "16 days",
-      "15 days",
-      "18 days",
-      "14 days"
-    ],
-    "a": 0,
-    "e": "Step 1: Use M1 * D1 = M2 * D2. Step 2: 12 * 20 = 15 * D2. Step 3: D2 = 240 / 15 = 16 days.",
-    "topic_tag": "maths.time_and_work.time_and_work_problems"
-  },
-  {
-    "p_id": "bssc_math_021",
-    "qe": "A train 150 meters long crosses a telegraph post in 9 seconds. Find the speed of the train in km/h.",
-    "qh": "150 मीटर लंबी एक ट्रेन 9 सेकंड में एक टेलीग्राफ पोस्ट को पार करती है। ट्रेन की चाल किमी/घंटा में ज्ञात कीजिए।",
-    "oe": [
-      "50 km/h",
-      "60 km/h",
-      "54 km/h",
-      "45 km/h"
-    ],
-    "oh": [
-      "50 km/h",
-      "60 km/h",
-      "54 km/h",
-      "45 km/h"
-    ],
-    "a": 1,
-    "e": "Step 1: Speed in m/s = Distance / Time = 150 / 9 = 50/3 m/s. Step 2: Convert to km/h by multiplying with 18/5. Step 3: (50/3) * (18/5) = 10 * 6 = 60 km/h.",
-    "topic_tag": "maths.train.train_speed_problems"
-  },
-  {
-    "p_id": "bssc_math_022",
-    "qe": "A man travels from point A to B at a speed of 40 km/h and returns from B to A at 60 km/h. Find his average speed for the whole journey.",
-    "qh": "एक व्यक्ति बिंदु A से B तक 40 किमी/घंटा की चाल से यात्रा करता है और B से A तक 60 किमी/घंटा की चाल से वापस आता है। पूरी यात्रा के लिए उसकी औसत चाल ज्ञात कीजिए।",
-    "oe": [
-      "48 km/h",
-      "50 km/h",
-      "45 km/h",
-      "52 km/h"
-    ],
-    "oh": [
-      "48 km/h",
-      "50 km/h",
-      "45 km/h",
-      "52 km/h"
-    ],
-    "a": 0,
-    "e": "Step 1: Average Speed = 2xy / (x + y). Step 2: Avg Speed = (2 * 40 * 60) / (40 + 60) = 4800 / 100. Step 3: Avg Speed = 48 km/h.",
-    "topic_tag": "maths.train.train_speed_problems"
-  },
-  {
-    "p_id": "bssc_math_023",
-    "qe": "Simplify the expression: $45 - [38 - {60 \\div 3 - (6 - 9 \\div 3)}]$.",
-    "qh": "व्यंजक को सरल कीजिए: $45 - [38 - {60 \\div 3 - (6 - 9 \\div 3)}]$.",
-    "oe": [
-      "24",
-      "42",
-      "20",
-      "38"
-    ],
-    "oh": [
-      "24",
-      "42",
-      "20",
-      "38"
-    ],
-    "a": 0,
-    "e": "Step 1: Inner small bracket: 6 - 3 = 3. Step 2: Curly bracket: 20 - 3 = 17. Step 3: Square bracket: 38 - 17 = 21. Final calculation: 45 - 21 = 24.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
-  },
-  {
-    "p_id": "bssc_math_024",
-    "qe": "The HCF of two numbers is 12 and their LCM is 72. If one of the numbers is 24, find the other number.",
-    "qh": "दो संख्याओं का HCF 12 है और उनका LCM 72 है। यदि उनमें से एक संख्या 24 है, तो दूसरी संख्या ज्ञात कीजिए।",
-    "oe": [
-      "36",
-      "48",
-      "18",
-      "24"
-    ],
-    "oh": [
-      "36",
-      "48",
-      "18",
-      "24"
-    ],
-    "a": 0,
-    "e": "Step 1: Product of numbers = HCF * LCM. Step 2: 24 * Second Number = 12 * 72. Step 3: Second Number = (12 * 72) / 24 = 36.",
-    "topic_tag": "maths.number_system.number_system_problems"
-  },
-  {
-    "p_id": "bssc_math_025",
-    "qe": "Find the greatest 3-digit number which is exactly divisible by 4, 6, and 8.",
-    "qh": "3 अंकों की वह सबसे बड़ी संख्या ज्ञात कीजिए जो 4, 6 और 8 से पूर्णतः विभाजित हो।",
-    "oe": [
-      "999",
-      "960",
-      "984",
-      "936"
-    ],
-    "oh": [
-      "999",
-      "960",
-      "984",
-      "936"
+      "7.5 days"
     ],
     "a": 2,
-    "e": "Step 1: LCM of 4, 6, 8 = 24. Step 2: Divide largest 3-digit number 999 by 24, remainder is 15. Step 3: Required number = 999 - 15 = 984.",
+    "e": "Step 1: Work done in one day = 1/15 + 1/10.\nStep 2: 1/15 + 1/10 = 2/30 + 3/30 = 5/30 = 1/6.\nStep 3: Together they finish the work in 6 days.",
+    "topic_tag": "maths.time_and_work.time_and_work_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_08",
+    "qe": "Pipe A can fill a tank in 12 hours and pipe B can fill it in 18 hours. If both are opened together, how long will they take to fill the tank?",
+    "qh": "पाइप A एक टंकी को 12 घंटे में और पाइप B उसे 18 घंटे में भर सकता है। दोनों साथ खोलने पर टंकी भरने में कितना समय लगेगा?",
+    "oe": [
+      "6 hours",
+      "7.5 hours",
+      "8 hours",
+      "7.2 hours"
+    ],
+    "oh": [
+      "6 hours",
+      "7.5 hours",
+      "8 hours",
+      "7.2 hours"
+    ],
+    "a": 3,
+    "e": "Step 1: Part filled in one hour = 1/12 + 1/18.\nStep 2: 1/12 + 1/18 = 3/36 + 2/36 = 5/36.\nStep 3: Time = 36/5 = 7.2 hours.",
+    "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_09",
+    "qe": "A train 180 metres long crosses a telegraph post in 12 seconds. What is its speed in km/h?",
+    "qh": "180 मीटर लंबी एक ट्रेन 12 सेकंड में एक टेलीग्राफ पोस्ट को पार करती है। उसकी गति किमी/घंटा में क्या है?",
+    "oe": [
+      "54 km/h",
+      "45 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "oh": [
+      "54 km/h",
+      "45 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "a": 0,
+    "e": "Step 1: Speed = Length / Time = 180 / 12 = 15 m/s.\nStep 2: Convert to km/h: 15 x 18/5.\nStep 3: Speed = 54 km/h.",
+    "topic_tag": "maths.train.train_speed_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_10",
+    "qe": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Find its downstream speed.",
+    "qh": "शांत जल में नाव की गति 10 किमी/घंटा और धारा की गति 2 किमी/घंटा है। उसकी धारा के अनुकूल गति ज्ञात कीजिए।",
+    "oe": [
+      "8 km/h",
+      "12 km/h",
+      "10 km/h",
+      "14 km/h"
+    ],
+    "oh": [
+      "8 km/h",
+      "12 km/h",
+      "10 km/h",
+      "14 km/h"
+    ],
+    "a": 1,
+    "e": "Step 1: Downstream speed = speed in still water + stream speed.\nStep 2: Downstream speed = 10 + 2.\nStep 3: Downstream speed = 12 km/h.",
+    "topic_tag": "maths.boats_and_streams.boat_stream_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_11",
+    "qe": "What is 15% of 240?",
+    "qh": "240 का 15% क्या है?",
+    "oe": [
+      "30",
+      "32",
+      "36",
+      "40"
+    ],
+    "oh": [
+      "30",
+      "32",
+      "36",
+      "40"
+    ],
+    "a": 2,
+    "e": "Step 1: 15% = 15/100.\nStep 2: 240 x 15/100 = 240 x 0.15.\nStep 3: Value = 36.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_12",
+    "qe": "The population of a town is 5,000. It increases by 10% in the first year and by 20% in the second year. Find the population after two years.",
+    "qh": "एक कस्बे की जनसंख्या 5,000 है। पहले वर्ष वह 10% और दूसरे वर्ष 20% बढ़ती है। दो वर्ष बाद जनसंख्या ज्ञात कीजिए।",
+    "oe": [
+      "6,000",
+      "6,400",
+      "6,500",
+      "6,600"
+    ],
+    "oh": [
+      "6,000",
+      "6,400",
+      "6,500",
+      "6,600"
+    ],
+    "a": 3,
+    "e": "Step 1: After the first year, population = 5000 x 1.10 = 5500.\nStep 2: After the second year, population = 5500 x 1.20.\nStep 3: Population = 6,600.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_13",
+    "qe": "The HCF of two numbers is 6 and their LCM is 72. If one number is 24, find the other number.",
+    "qh": "दो संख्याओं का HCF 6 और LCM 72 है। यदि एक संख्या 24 है, तो दूसरी संख्या ज्ञात कीजिए।",
+    "oe": [
+      "18",
+      "12",
+      "24",
+      "36"
+    ],
+    "oh": [
+      "18",
+      "12",
+      "24",
+      "36"
+    ],
+    "a": 0,
+    "e": "Step 1: HCF x LCM = product of the two numbers.\nStep 2: 6 x 72 = 24 x other number, so 432 = 24 x other.\nStep 3: Other number = 432 / 24 = 18.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "bssc_math_026",
-    "qe": "Two resistors of resistance $3\\ \\Omega$ and $6\\ \\Omega$ are connected in parallel. Find the equivalent resistance of the combination.",
-    "qh": "$3\\ \\Omega$ और $6\\ \\Omega$ के दो प्रतिरोधक समानांतर क्रम में जुड़े हुए हैं। संयोजन का तुल्य प्रतिरोध ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_14",
+    "qe": "What is the least number that must be added to 1234 so that the sum is exactly divisible by 9?",
+    "qh": "1234 में कौन-सी सबसे छोटी संख्या जोड़ी जाए कि योग 9 से पूर्णतः विभाज्य हो जाए?",
     "oe": [
-      "9 $\\Omega$",
-      "2 $\\Omega$",
-      "1.5 $\\Omega$",
-      "4.5 $\\Omega$"
+      "2",
+      "8",
+      "5",
+      "7"
     ],
     "oh": [
-      "9 $\\Omega$",
-      "2 $\\Omega$",
-      "1.5 $\\Omega$",
-      "4.5 $\\Omega$"
+      "2",
+      "8",
+      "5",
+      "7"
     ],
     "a": 1,
-    "e": "Step 1: Formula for parallel resistance is 1/Rp = 1/R1 + 1/R2. Step 2: 1/Rp = 1/3 + 1/6 = 3/6 = 1/2. Step 3: Rp = 2 $\\Omega$.",
-    "topic_tag": "maths.combinatorics.counting_and_arrangements"
+    "e": "Step 1: Sum of digits of 1234 = 1 + 2 + 3 + 4 = 10.\nStep 2: The next multiple of 9 after 10 is 18, so 8 more is needed.\nStep 3: 1234 + 8 = 1242, and 1 + 2 + 4 + 2 = 9, so the answer is 8.",
+    "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "bssc_math_027",
-    "qe": "A convex mirror has a focal length of 20 cm. If an object is placed at a distance of 20 cm from the mirror, find the distance of the image from the mirror.",
-    "qh": "एक उत्तल दर्पण की फोकस दूरी 20 सेमी है। यदि कोई वस्तु दर्पण से 20 सेमी की दूरी पर रखी है, तो दर्पण से प्रतिबिंब की दूरी ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_15",
+    "qe": "Find the unit digit of 7^45.",
+    "qh": "7^45 का इकाई अंक ज्ञात कीजिए।",
     "oe": [
-      "10 cm behind mirror",
-      "10 cm in front of mirror",
-      "20 cm behind mirror",
-      "Infinite"
+      "1",
+      "3",
+      "7",
+      "9"
     ],
     "oh": [
-      "10 cm behind mirror",
-      "10 cm in front of mirror",
-      "20 cm behind mirror",
-      "Infinite"
+      "1",
+      "3",
+      "7",
+      "9"
     ],
-    "a": 0,
-    "e": "Step 1: For convex mirror, f = +20 cm, u = -20 cm. Step 2: Mirror formula: 1/v + 1/u = 1/f -> 1/v - 1/20 = 1/20. Step 3: 1/v = 2/20 = 1/10 implies v = +10 cm (10 cm behind mirror).",
+    "a": 2,
+    "e": "Step 1: The unit digits of powers of 7 repeat as 7, 9, 3, 1 (cycle of 4).\nStep 2: 45 divided by 4 leaves remainder 1.\nStep 3: The first digit of the cycle is 7, so the unit digit is 7.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_16",
+    "qe": "Simplify: 12 + 6 ÷ 3 × 2 − 4.",
+    "qh": "सरल कीजिए: 12 + 6 ÷ 3 × 2 − 4.",
+    "oe": [
+      "10",
+      "14",
+      "16",
+      "12"
+    ],
+    "oh": [
+      "10",
+      "14",
+      "16",
+      "12"
+    ],
+    "a": 3,
+    "e": "Step 1: First divide: 6 ÷ 3 = 2.\nStep 2: Then multiply: 2 × 2 = 4. So the expression becomes 12 + 4 - 4.\nStep 3: 12 + 4 - 4 = 12.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "bssc_math_028",
-    "qe": "Calculate the number of moles present in 4.4 grams of Carbon Dioxide ($CO_2$). (Atomic mass: C=12, O=16)",
-    "qh": "4.4 ग्राम कार्बन डाइऑक्साइड ($CO_2$) में मौजूद मोलों की संख्या की गणना कीजिए। (परमाणु द्रव्यमान: C=12, O=16)",
+    "p_id": "bssc_inter_math_s1_17",
+    "qe": "If x + 1/x = 4, find the value of x² + 1/x².",
+    "qh": "यदि x + 1/x = 4 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
     "oe": [
-      "1.0 mole",
-      "0.1 mole",
-      "0.2 mole",
-      "0.01 mole"
+      "14",
+      "16",
+      "12",
+      "18"
     ],
     "oh": [
-      "1.0 mole",
-      "0.1 mole",
-      "0.2 mole",
-      "0.01 mole"
-    ],
-    "a": 1,
-    "e": "Step 1: Molecular mass of $CO_2$ = 12 + (16 * 2) = 44 g/mol. Step 2: Number of moles = Given mass / Molecular mass. Step 3: Moles = 4.4 / 44 = 0.1 mole.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
-  },
-  {
-    "p_id": "bssc_math_029",
-    "qe": "In a 40-liter mixture, the ratio of milk and water is 4:1. If 10 liters of water is added to the mixture, what will be the new ratio of milk and water?",
-    "qh": "40 लीटर के एक मिश्रण में दूध और पानी का अनुपात 4:1 है। यदि मिश्रण में 10 लीटर पानी और मिला दिया जाए, तो दूध और पानी का नया अनुपात क्या होगा?",
-    "oe": [
-      "2:1",
-      "1:2",
-      "3:2",
-      "4:3"
-    ],
-    "oh": [
-      "2:1",
-      "1:2",
-      "3:2",
-      "4:3"
+      "14",
+      "16",
+      "12",
+      "18"
     ],
     "a": 0,
-    "e": "Step 1: Initial milk = 32L, water = 8L. Step 2: New water = 8 + 10 = 18L. Step 3: New ratio = 32:18 = 16:9 (Wait, let's recalculate based on option A: if milk is 32, total water becomes 16, then 32:16 = 2:1. Ah, initial water was 8, to make it 16 we add 8L. Let's fix explanation or question: If 8 liters water added, ratio is 2:1).",
+    "e": "Step 1: (x + 1/x)² = x² + 1/x² + 2.\nStep 2: 4² = x² + 1/x² + 2, so 16 = x² + 1/x² + 2.\nStep 3: x² + 1/x² = 14.",
+    "topic_tag": "maths.algebra.algebraic_equations"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_18",
+    "qe": "The circumference of a circle is 44 cm. Find its area. (Take π = 22/7)",
+    "qh": "एक वृत्त की परिधि 44 सेमी है। उसका क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लीजिए)",
+    "oe": [
+      "144 cm²",
+      "154 cm²",
+      "176 cm²",
+      "132 cm²"
+    ],
+    "oh": [
+      "144 cm²",
+      "154 cm²",
+      "176 cm²",
+      "132 cm²"
+    ],
+    "a": 1,
+    "e": "Step 1: 2πr = 44, so 2 x 22/7 x r = 44 and r = 7 cm.\nStep 2: Area = πr² = 22/7 x 7 x 7.\nStep 3: Area = 154 cm².",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_19",
+    "qe": "Find the volume of a sphere of radius 3 cm.",
+    "qh": "3 सेमी त्रिज्या वाले गोले का आयतन ज्ञात कीजिए।",
+    "oe": [
+      "27π cm³",
+      "12π cm³",
+      "36π cm³",
+      "48π cm³"
+    ],
+    "oh": [
+      "27π cm³",
+      "12π cm³",
+      "36π cm³",
+      "48π cm³"
+    ],
+    "a": 2,
+    "e": "Step 1: Volume of a sphere = (4/3)πr³.\nStep 2: V = (4/3) x π x 3³ = (4/3) x 27π.\nStep 3: V = 36π cm³.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_20",
+    "qe": "A vessel contains 60 litres of a mixture in which milk and water are in the ratio 2 : 1. If 12 litres of water is added, what will be the new ratio of milk to water?",
+    "qh": "एक बर्तन में 60 लीटर मिश्रण है जिसमें दूध और पानी का अनुपात 2 : 1 है। यदि 12 लीटर पानी मिलाया जाए, तो दूध और पानी का नया अनुपात क्या होगा?",
+    "oe": [
+      "4 : 5",
+      "3 : 2",
+      "2 : 1",
+      "5 : 4"
+    ],
+    "oh": [
+      "4 : 5",
+      "3 : 2",
+      "2 : 1",
+      "5 : 4"
+    ],
+    "a": 3,
+    "e": "Step 1: Milk = 2/3 x 60 = 40 litres, water = 1/3 x 60 = 20 litres.\nStep 2: New water = 20 + 12 = 32 litres, milk remains 40 litres.\nStep 3: Ratio = 40 : 32 = 5 : 4.",
     "topic_tag": "maths.mixture.mixture_problems"
   },
   {
-    "p_id": "bssc_math_030",
-    "qe": "A dishonest dealer professes to sell his goods at cost price but uses a weight of 900 grams for a kilogram. Find his gain percentage.",
-    "qh": "एक बेईमान व्यापारी अपने माल को क्रय मूल्य पर बेचने का दावा करता है लेकिन एक किलोग्राम के स्थान पर 900 ग्राम वजन का उपयोग करता है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_21",
+    "qe": "A invests Rs. 6,000 for 12 months and B invests Rs. 8,000 for 9 months in a business. Find the ratio of their profits at the end of the year.",
+    "qh": "A किसी व्यवसाय में ₹6,000 को 12 महीनों के लिए और B ₹8,000 को 9 महीनों के लिए निवेश करता है। वर्ष के अंत में उनके लाभ का अनुपात ज्ञात कीजिए।",
     "oe": [
-      "10%",
-      "11.11%",
-      "9.09%",
-      "12.5%"
+      "1 : 1",
+      "2 : 3",
+      "3 : 2",
+      "4 : 3"
     ],
     "oh": [
-      "10%",
-      "11.11%",
-      "9.09%",
-      "12.5%"
+      "1 : 1",
+      "2 : 3",
+      "3 : 2",
+      "4 : 3"
+    ],
+    "a": 0,
+    "e": "Step 1: Profit ratio = capital x time.\nStep 2: A = 6000 x 12 = 72,000; B = 8000 x 9 = 72,000.\nStep 3: Ratio = 72,000 : 72,000 = 1 : 1.",
+    "topic_tag": "maths.partnership.partnership_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_22",
+    "qe": "A father is 3 times as old as his son. After 10 years, he will be twice as old as his son. Find the father's present age.",
+    "qh": "एक पिता अपने पुत्र से 3 गुना बड़ा है। 10 वर्ष बाद वह अपने पुत्र से दोगुना बड़ा होगा। पिता की वर्तमान आयु ज्ञात कीजिए।",
+    "oe": [
+      "25 years",
+      "30 years",
+      "35 years",
+      "40 years"
+    ],
+    "oh": [
+      "25 years",
+      "30 years",
+      "35 years",
+      "40 years"
     ],
     "a": 1,
-    "e": "Step 1: Profit = Error / (True value - Error) * 100. Step 2: Profit = [100 / 900] * 100. Step 3: Gain% = 11.11%.",
+    "e": "Step 1: Let the son's age be x, then the father's age is 3x.\nStep 2: After 10 years: 3x + 10 = 2(x + 10) = 2x + 20, so x = 10.\nStep 3: Father's age = 3x = 30 years.",
+    "topic_tag": "maths.age.age_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_23",
+    "qe": "A's income is 20% more than B's income. By what percentage is B's income less than A's?",
+    "qh": "A की आय B की आय से 20% अधिक है। B की आय A की आय से कितने प्रतिशत कम है?",
+    "oe": [
+      "20%",
+      "25%",
+      "16.67%",
+      "15%"
+    ],
+    "oh": [
+      "20%",
+      "25%",
+      "16.67%",
+      "15%"
+    ],
+    "a": 2,
+    "e": "Step 1: Let B's income be 100, then A's income = 120.\nStep 2: Difference = 20, and the base is A's income (120).\nStep 3: Required percentage = 20/120 x 100 = 16.67%.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_24",
+    "qe": "The average of 5 numbers is 18. If one number is removed, the average of the remaining 4 numbers becomes 16. Find the removed number.",
+    "qh": "5 संख्याओं का औसत 18 है। एक संख्या हटाने पर शेष 4 संख्याओं का औसत 16 हो जाता है। हटाई गई संख्या ज्ञात कीजिए।",
+    "oe": [
+      "24",
+      "28",
+      "30",
+      "26"
+    ],
+    "oh": [
+      "24",
+      "28",
+      "30",
+      "26"
+    ],
+    "a": 3,
+    "e": "Step 1: Total of 5 numbers = 5 x 18 = 90.\nStep 2: Total of remaining 4 numbers = 4 x 16 = 64.\nStep 3: Removed number = 90 - 64 = 26.",
+    "topic_tag": "maths.average.average_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_25",
+    "qe": "By selling an article for Rs. 720, a man loses 10%. At what price should he sell it to gain 5%?",
+    "qh": "एक वस्तु को ₹720 में बेचने पर एक व्यक्ति को 10% की हानि होती है। 5% लाभ कमाने के लिए उसे किस मूल्य पर बेचना चाहिए?",
+    "oe": [
+      "Rs. 840",
+      "Rs. 800",
+      "Rs. 820",
+      "Rs. 860"
+    ],
+    "oh": [
+      "Rs. 840",
+      "Rs. 800",
+      "Rs. 820",
+      "Rs. 860"
+    ],
+    "a": 0,
+    "e": "Step 1: SP = 90% of CP, so CP = 720 / 0.90 = Rs. 800.\nStep 2: For a 5% gain, SP = 800 x 1.05.\nStep 3: Required SP = Rs. 840.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
-    "p_id": "bssc_math_031",
-    "qe": "A bag contains 1 rupee, 50 paise, and 25 paise coins in the ratio 5:6:8. If the total value is Rs. 210, find the number of 50 paise coins.",
-    "qh": "एक बैग में 1 रुपये, 50 पैसे और 25 पैसे के सिक्के 5:6:8 के अनुपात में हैं। यदि कुल मूल्य ₹210 है, तो 50 पैसे के सिक्कों की संख्या ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_26",
+    "qe": "Rs. 1,200 is divided among A, B and C in the ratio 2 : 3 : 5. Find the largest share.",
+    "qh": "₹1,200 को A, B और C में 2 : 3 : 5 के अनुपात में बाँटा जाता है। सबसे बड़ा हिस्सा ज्ञात कीजिए।",
     "oe": [
-      "126",
-      "140",
-      "120",
-      "168"
+      "Rs. 240",
+      "Rs. 600",
+      "Rs. 360",
+      "Rs. 480"
     ],
     "oh": [
-      "126",
-      "140",
-      "120",
-      "168"
+      "Rs. 240",
+      "Rs. 600",
+      "Rs. 360",
+      "Rs. 480"
     ],
     "a": 1,
-    "e": "Step 1: Value ratio = 5*1 : 6*0.5 : 8*0.25 = 5 : 3 : 2. Total parts = 10. Step 2: Value of 50p coins = (3/10) * 210 = Rs. 63. Step 3: Number of 50p coins = 63 * 2 = 140.",
+    "e": "Step 1: Total parts = 2 + 3 + 5 = 10.\nStep 2: Value of one part = 1200 / 10 = Rs. 120.\nStep 3: Largest share = 5 x 120 = Rs. 600.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
-    "p_id": "bssc_math_032",
-    "qe": "If 4 men or 6 women can do a piece of work in 20 days, in how many days can 2 men and 3 women complete the same work?",
-    "qh": "यदि 4 पुरुष या 6 महिलाएँ किसी कार्य को 20 दिनों में पूरा कर सकते हैं, तो 2 पुरुष और 3 महिलाएँ मिलकर उसी कार्य को कितने दिनों में पूरा कर सकते हैं?",
+    "p_id": "bssc_inter_math_s1_27",
+    "qe": "The difference between compound interest and simple interest on Rs. 5,000 for 2 years at 10% per annum is:",
+    "qh": "₹5,000 पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर है:",
     "oe": [
-      "20 days",
-      "10 days",
-      "15 days",
-      "30 days"
+      "Rs. 25",
+      "Rs. 100",
+      "Rs. 50",
+      "Rs. 500"
     ],
     "oh": [
-      "20 days",
-      "10 days",
-      "15 days",
-      "30 days"
+      "Rs. 25",
+      "Rs. 100",
+      "Rs. 50",
+      "Rs. 500"
     ],
-    "a": 0,
-    "e": "Step 1: 4 Men = 6 Women implies 2 Men = 3 Women. Step 2: 2 Men + 3 Women = 3 Women + 3 Women = 6 Women. Step 3: Since 6 women take 20 days, the group will also take 20 days.",
-    "topic_tag": "maths.time_and_work.time_and_work_problems"
+    "a": 2,
+    "e": "Step 1: For 2 years, CI - SI = P x (R/100)².\nStep 2: CI - SI = 5000 x (10/100)² = 5000 x 0.01.\nStep 3: Difference = Rs. 50.",
+    "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
-    "p_id": "bssc_math_033",
-    "qe": "The population of a town is 10,000. It increases by 10% in the first year and by 20% in the second year. What will be the population after 2 years?",
-    "qh": "एक शहर की जनसंख्या 10,000 है। पहले वर्ष इसमें 10% और दूसरे वर्ष 20% की वृद्धि होती है। 2 वर्ष बाद जनसंख्या कितनी होगी?",
+    "p_id": "bssc_inter_math_s1_28",
+    "qe": "A car covers 120 km in 2.5 hours. Find its average speed.",
+    "qh": "एक कार 2.5 घंटे में 120 किमी की दूरी तय करती है। उसकी औसत गति ज्ञात कीजिए।",
     "oe": [
-      "13,000",
-      "13,200",
-      "12,500",
-      "14,000"
+      "40 km/h",
+      "45 km/h",
+      "50 km/h",
+      "48 km/h"
     ],
     "oh": [
-      "13,000",
-      "13,200",
-      "12,500",
-      "14,000"
+      "40 km/h",
+      "45 km/h",
+      "50 km/h",
+      "48 km/h"
     ],
-    "a": 1,
-    "e": "Step 1: Population after 1st year = 10000 * 1.1 = 11000. Step 2: Population after 2nd year = 11000 * 1.2 = 13200.",
+    "a": 3,
+    "e": "Step 1: Speed = Distance / Time.\nStep 2: Speed = 120 / 2.5 = 1200 / 25.\nStep 3: Speed = 48 km/h.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "bssc_math_034",
-    "qe": "Find the unit digit in the product $3^{65} \\times 6^{59}$.",
-    "qh": "गुणनफल $3^{65} \\times 6^{59}$ में इकाई का अंक ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_29",
+    "qe": "Find the greatest 3-digit number that is exactly divisible by 8.",
+    "qh": "8 से पूर्णतः विभाज्य सबसे बड़ी 3-अंकीय संख्या ज्ञात कीजिए।",
     "oe": [
-      "3",
-      "6",
-      "8",
-      "2"
+      "992",
+      "996",
+      "984",
+      "998"
     ],
     "oh": [
-      "3",
-      "6",
-      "8",
-      "2"
+      "992",
+      "996",
+      "984",
+      "998"
     ],
-    "a": 2,
-    "e": "Step 1: Cyclicity of 3 is 4. Remainder of 65/4 is 1, so unit digit of $3^{65}$ is $3^1 = 3$. Step 2: Unit digit of any power of 6 is always 6. Step 3: Multiply unit digits: 3 * 6 = 18. Unit digit is 8.",
+    "a": 0,
+    "e": "Step 1: The greatest 3-digit number is 999.\nStep 2: 999 divided by 8 leaves remainder 7, so subtract 7.\nStep 3: 999 - 7 = 992, which is divisible by 8.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "bssc_math_035",
-    "qe": "If $x + \\frac{1}{x} = 5$, find the value of $x^2 + \\frac{1}{x^2}$.",
-    "qh": "यदि $x + \\frac{1}{x} = 5$ है, तो $x^2 + \\frac{1}{x^2}$ का मान ज्ञात कीजिए।",
+    "p_id": "bssc_inter_math_s1_30",
+    "qe": "If 12 men can finish a work in 15 days, in how many days can 18 men finish the same work?",
+    "qh": "यदि 12 आदमी एक काम 15 दिनों में पूरा करते हैं, तो 18 आदमी वही काम कितने दिनों में पूरा करेंगे?",
     "oe": [
-      "25",
-      "23",
-      "27",
-      "20"
+      "9 days",
+      "10 days",
+      "12 days",
+      "8 days"
     ],
     "oh": [
-      "25",
-      "23",
-      "27",
-      "20"
+      "9 days",
+      "10 days",
+      "12 days",
+      "8 days"
     ],
     "a": 1,
-    "e": "Step 1: Square both sides of the given equation: $(x + 1/x)^2 = 5^2$. Step 2: $x^2 + 1/x^2 + 2 = 25$. Step 3: $x^2 + 1/x^2 = 25 - 2 = 23$.",
-    "topic_tag": "maths.arithmetic.arithmetic_problems"
+    "e": "Step 1: Men and days are inversely proportional: M1 x D1 = M2 x D2.\nStep 2: 12 x 15 = 18 x D2, so D2 = 180 / 18.\nStep 3: D2 = 10 days.",
+    "topic_tag": "maths.time_and_work.time_and_work_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_31",
+    "qe": "If 40% of a number is 96, find the number.",
+    "qh": "यदि किसी संख्या का 40% = 96 है, तो संख्या ज्ञात कीजिए।",
+    "oe": [
+      "200",
+      "220",
+      "240",
+      "260"
+    ],
+    "oh": [
+      "200",
+      "220",
+      "240",
+      "260"
+    ],
+    "a": 2,
+    "e": "Step 1: Let the number be x. Then 40% of x = 96.\nStep 2: x = 96 x 100 / 40.\nStep 3: x = 240.",
+    "topic_tag": "maths.percentage.percentage_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_32",
+    "qe": "Two numbers are in the ratio 5 : 8 and their sum is 78. Find the larger number.",
+    "qh": "दो संख्याएँ 5 : 8 के अनुपात में हैं और उनका योग 78 है। बड़ी संख्या ज्ञात कीजिए।",
+    "oe": [
+      "30",
+      "42",
+      "54",
+      "48"
+    ],
+    "oh": [
+      "30",
+      "42",
+      "54",
+      "48"
+    ],
+    "a": 3,
+    "e": "Step 1: Let the numbers be 5x and 8x. Then 5x + 8x = 78.\nStep 2: 13x = 78, so x = 6.\nStep 3: Larger number = 8x = 48.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_33",
+    "qe": "A sum of money doubles itself in 10 years at simple interest. What is the rate of interest per annum?",
+    "qh": "साधारण ब्याज पर एक धनराशि 10 वर्षों में दोगुनी हो जाती है। वार्षिक ब्याज दर क्या है?",
+    "oe": [
+      "10%",
+      "8%",
+      "12%",
+      "5%"
+    ],
+    "oh": [
+      "10%",
+      "8%",
+      "12%",
+      "5%"
+    ],
+    "a": 0,
+    "e": "Step 1: To double, the interest must equal the principal, so SI = P.\nStep 2: P = P x R x 10 / 100, so R x 10 = 100.\nStep 3: R = 10% per annum.",
+    "topic_tag": "maths.simple_interest.simple_interest_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_34",
+    "qe": "The average of three numbers is 20. If two of them are 15 and 18, find the third number.",
+    "qh": "तीन संख्याओं का औसत 20 है। यदि उनमें से दो 15 और 18 हैं, तो तीसरी संख्या ज्ञात कीजिए।",
+    "oe": [
+      "24",
+      "27",
+      "25",
+      "30"
+    ],
+    "oh": [
+      "24",
+      "27",
+      "25",
+      "30"
+    ],
+    "a": 1,
+    "e": "Step 1: Sum of three numbers = 3 x 20 = 60.\nStep 2: Sum of the two given numbers = 15 + 18 = 33.\nStep 3: Third number = 60 - 33 = 27.",
+    "topic_tag": "maths.average.average_problems"
+  },
+  {
+    "p_id": "bssc_inter_math_s1_35",
+    "qe": "A shopkeeper marks his goods 25% above the cost price and allows a discount of 10% on the marked price. Find his profit percentage.",
+    "qh": "एक दुकानदार अपनी वस्तुओं पर क्रय मूल्य से 25% अधिक मूल्य अंकित करता है और अंकित मूल्य पर 10% की छूट देता है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
+    "oe": [
+      "15%",
+      "10%",
+      "12.5%",
+      "20%"
+    ],
+    "oh": [
+      "15%",
+      "10%",
+      "12.5%",
+      "20%"
+    ],
+    "a": 2,
+    "e": "Step 1: Let CP = 100, then MP = 125.\nStep 2: SP = 125 x 0.90 = 112.5.\nStep 3: Profit% = (112.5 - 100) = 12.5%.",
+    "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   }
 ]

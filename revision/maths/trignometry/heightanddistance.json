@@ -1,0 +1,202 @@
+[
+  {
+    "p_id": "heightanddistance_1",
+    "qe": "Two ships are sailing on the same side of a lighthouse. The angles of elevation of the top of the lighthouse from them are 30° and 45°. The lighthouse is 60 m high. Find the approximate distance between the ships. (Take √3 = 1.732)",
+    "qh": "दो जहाज़ एक लाइटहाउस के उसी ओर चल रहे हैं। लाइटहाउस के शिखर से उनके उन्नयन कोण 30° और 45° हैं। लाइटहाउस की ऊँचाई 60 मीटर है। जहाज़ों के बीच की अनुमानित दूरी ज्ञात कीजिए। (√3 = 1.732 लीजिए)",
+    "oe": [
+      "45 m",
+      "44 m",
+      "41 m",
+      "39 m"
+    ],
+    "oh": [
+      "45 m",
+      "44 m",
+      "41 m",
+      "39 m"
+    ],
+    "a": 1,
+    "e": "Method 1 (Right Triangle Method):\nMaan lijiye lighthouse ki unchai $h=60$ m hai.\n45° wale jahaz ki doori:\n$\\tan45^\\circ=\\frac{60}{d_2} \\Rightarrow d_2=60$ m\n30° wale jahaz ki doori:\n$\\tan30^\\circ=\\frac{60}{d_1} \\Rightarrow d_1=60\\sqrt3 \\approx 103.92$ m\nDono ek hi taraf hain, isliye doori $=103.92-60=43.92 \\approx 44$ m.\nAtah sahi vikalp 44 m hai.\n\nMethod 2 (Shortcut):\nSame height ke liye doori $h\\cot\\theta$ hoti hai: $60(\\sqrt3-1)=60 \\times 0.732=43.92$ m.\nExam point: same side ke do points ho to doori $=h(\\cot30^\\circ-\\cot45^\\circ)$.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_2",
+    "qe": "A man observes the top of a tower at an angle of elevation of 60°. After moving 10 metres away from the tower in a straight line, the angle of elevation to the top reduces to 30°. What is the height of the tower?",
+    "qh": "एक व्यक्ति टावर के शिखर को 60° के उन्नयन कोण पर देखता है। टावर से सीधी रेखा में 10 मीटर दूर जाने पर शिखर का उन्नयन कोण घटकर 30° हो जाता है। टावर की ऊँचाई क्या है?",
+    "oe": [
+      "2√3 m",
+      "5√3 m",
+      "7√3 m",
+      "11√3 m"
+    ],
+    "oh": [
+      "2√3 m",
+      "5√3 m",
+      "7√3 m",
+      "11√3 m"
+    ],
+    "a": 1,
+    "e": "Method 1 (Two Equations):\nPrarambhik doori $d$ aur tower ki unchai $h$ maanein.\n$\\tan60^\\circ=\\frac{h}{d} \\Rightarrow h=d\\sqrt3$\n10 m door jaane par:\n$\\tan30^\\circ=\\frac{h}{d+10} \\Rightarrow h=\\frac{d+10}{\\sqrt3}$\nDono ko barabar rakhein:\n$d\\sqrt3=\\frac{d+10}{\\sqrt3} \\Rightarrow 3d=d+10 \\Rightarrow d=5$\n$h=5\\sqrt3$ m.\nAtah sahi vikalp 5√3 m hai.\n\nMethod 2 (Standard Formula):\n$h=\\frac{x}{\\cot30^\\circ-\\cot60^\\circ}=\\frac{10}{\\sqrt3-\\frac{1}{\\sqrt3}}=\\frac{10\\sqrt3}{2}=5\\sqrt3$.\nExam point: door jaane par angle ghatta hai, isliye naya base bada hota hai.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_3",
+    "qe": "A man observes the top of a tower at an angle of 30°. After walking 10 m towards it, the angle becomes 60°. Find the approximate height of the tower.",
+    "qh": "एक व्यक्ति टावर के शिखर को 30° के कोण पर देखता है। उसकी ओर 10 मीटर चलने पर कोण 60° हो जाता है। टावर की अनुमानित ऊँचाई ज्ञात कीजिए।",
+    "oe": [
+      "3.7 m",
+      "5.7 m",
+      "12.7 m",
+      "8.7 m"
+    ],
+    "oh": [
+      "3.7 m",
+      "5.7 m",
+      "12.7 m",
+      "8.7 m"
+    ],
+    "a": 3,
+    "e": "Method 1 (Two Equations):\nDoori $d$ aur unchai $h$ maanein.\n$\\tan30^\\circ=\\frac{h}{d} \\Rightarrow h=\\frac{d}{\\sqrt3}$\n10 m paas aane par base $d-10$:\n$\\tan60^\\circ=\\frac{h}{d-10} \\Rightarrow h=(d-10)\\sqrt3$\n$\\frac{d}{\\sqrt3}=(d-10)\\sqrt3 \\Rightarrow d=3d-30 \\Rightarrow d=15$\n$h=\\frac{15}{\\sqrt3}=5\\sqrt3 \\approx 8.66 \\approx 8.7$ m.\nAtah sahi vikalp 8.7 m hai.\n\nMethod 2 (Formula):\n$h=\\frac{10}{\\cot30^\\circ-\\cot60^\\circ}=\\frac{10}{\\frac{3-1}{\\sqrt3}}=5\\sqrt3$.\nExam point: paas aane par bada angle naye chhote base par banta hai.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_4",
+    "qe": "The angle of elevation of the top of a tower from two points at distances a and b from the base of the tower and in the same straight line with it are 30° and 60° respectively. If the height of the tower is h, find h in terms of b.",
+    "qh": "टावर के आधार से a और b दूरी पर स्थित तथा उसी सीधी रेखा में पड़ने वाले दो बिंदुओं से टावर के शिखर के उन्नयन कोण क्रमशः 30° और 60° हैं। यदि टावर की ऊँचाई h है, तो h को b के पदों में ज्ञात कीजिए।",
+    "oe": [
+      "h = b√2",
+      "b = h√3",
+      "h × b = √3",
+      "h = b√3"
+    ],
+    "oh": [
+      "h = b√2",
+      "b = h√3",
+      "h × b = √3",
+      "h = b√3"
+    ],
+    "a": 3,
+    "e": "Method 1 (Using the 60° Point):\n60° wale point ki base se doori $b$ hai.\n$\\tan60^\\circ=\\frac{h}{b} \\Rightarrow \\sqrt3=\\frac{h}{b} \\Rightarrow h=b\\sqrt3$.\nAtah sahi vikalp $h=b\\sqrt3$ hai.\n\nMethod 2 (Cross-check with a):\n30° wale point se $h=a/\\sqrt3$, isliye $a=3b$; tab dono equations satisfy hoti hain.\nExam point: jis point ka angle diya ho, usi ki doori ko base maanein — yahan 60° ke liye b.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_5",
+    "qe": "A man observes the top of a tower at an angle of elevation of 30°. If the distance between the man and the tower is 100 metres, find the height of the tower.",
+    "qh": "एक व्यक्ति टावर के शिखर को 30° के उन्नयन कोण पर देखता है। यदि व्यक्ति और टावर के बीच की दूरी 100 मीटर है, तो टावर की ऊँचाई ज्ञात कीजिए।",
+    "oe": [
+      "50 m",
+      "57.7 m",
+      "100 m",
+      "86.6 m"
+    ],
+    "oh": [
+      "50 m",
+      "57.7 m",
+      "100 m",
+      "86.6 m"
+    ],
+    "a": 1,
+    "e": "Method 1 (Tangent Ratio):\n$\\tan30^\\circ=\\frac{h}{100}$\n$h=100 \\times \\frac{1}{\\sqrt3}=\\frac{100}{1.732} \\approx 57.7$ m.\nAtah sahi vikalp 57.7 m hai.\n\nMethod 2 (Ratio Method):\n30° ke triangle mein side ka ratio $1:\\sqrt3:2$ hota hai; base $\\sqrt3$ units $=100$ m, isliye height $1$ unit $=57.7$ m.\nExam point: $\\tan30^\\circ=\\frac{1}{\\sqrt3}$ aur $\\tan60^\\circ=\\sqrt3$ yaad rakhein.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_6",
+    "qe": "The length of the shadow of a tower is 9 m when the sun's altitude is 30°. What is the height of the tower?",
+    "qh": "जब सूर्य की ऊँचाई 30° है, तब एक टावर की छाया की लंबाई 9 मीटर है। टावर की ऊँचाई क्या है?",
+    "oe": [
+      "4½ m",
+      "9√3 m",
+      "(9√3)/2 m",
+      "3√3 m"
+    ],
+    "oh": [
+      "4½ m",
+      "9√3 m",
+      "(9√3)/2 m",
+      "3√3 m"
+    ],
+    "a": 3,
+    "e": "Method 1 (Tangent Ratio):\nShadow base hai aur tower height:\n$\\tan30^\\circ=\\frac{h}{9} \\Rightarrow h=9 \\times \\frac{1}{\\sqrt3}=3\\sqrt3$ m.\nAtah sahi vikalp 3√3 m hai.\n\nMethod 2 (Rationalise):\n$\\frac{9}{\\sqrt3}=\\frac{9\\sqrt3}{3}=3\\sqrt3$ m.\nExam point: sun ka altitude badhne par shadow chhoti hoti hai.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_7",
+    "qe": "The angles of elevation of the top of a tower from two points on the same line are 45° and 60°. The points are 20 m apart. Find the approximate height of the tower.",
+    "qh": "एक ही सीधी रेखा में स्थित दो बिंदुओं से टावर के शिखर के उन्नयन कोण 45° और 60° हैं। बिंदुओं के बीच की दूरी 20 मीटर ہے। टावर की अनुमानित ऊँचाई ज्ञात कीजिए।",
+    "oe": [
+      "57.3 m",
+      "43.3 m",
+      "51.3 m",
+      "47.3 m"
+    ],
+    "oh": [
+      "57.3 m",
+      "43.3 m",
+      "51.3 m",
+      "47.3 m"
+    ],
+    "a": 3,
+    "e": "Method 1 (Two Equations):\nMaan lijiye 45° wale point ki doori $x$ hai, to 60° wala point $x-20$ par hoga.\n$\\tan45^\\circ=\\frac{h}{x} \\Rightarrow h=x$\n$\\tan60^\\circ=\\frac{h}{x-20} \\Rightarrow h=(x-20)\\sqrt3$\n$x=\\sqrt3 x-20\\sqrt3 \\Rightarrow x(\\sqrt3-1)=20\\sqrt3$\n$x=10(3+\\sqrt3) \\approx 47.32$ m.\nAtah sahi vikalp 47.3 m hai.\n\nMethod 2 (Formula):\n$h=\\frac{20}{\\cot45^\\circ-\\cot60^\\circ}=\\frac{20}{1-\\frac{1}{\\sqrt3}} \\approx 47.3$ m.\nExam point: jis point ka angle chhota ho wo zyada door hota hai — base bada lein.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_8",
+    "qe": "A vertical tower stands on a horizontal plane and is surmounted by a vertical flagstaff of height 6 m. At a point on the plane, the angle of elevation of the bottom of the flagstaff is 45° and that of the top of the flagstaff is 60°. Find the height of the tower.",
+    "qh": "एक ऊर्ध्वाधर टावर क्षैतिज तल पर खड़ा है और उसके ऊपर 6 मीटर ऊँचा एक ऊर्ध्वाधर ध्वजदंड है। तल पर एक बिंदु से ध्वजदंड के निचले सिरे का उन्नयन कोण 45° और ऊपरी सिरे का 60° है। टावर की ऊँचाई ज्ञात कीजिए।",
+    "oe": [
+      "4(√3 + 1) m",
+      "2(√3 + 1) m",
+      "(3/√3 + 1) m",
+      "3(√3 + 1) m"
+    ],
+    "oh": [
+      "4(√3 + 1) m",
+      "2(√3 + 1) m",
+      "(3/√3 + 1) m",
+      "3(√3 + 1) m"
+    ],
+    "a": 3,
+    "e": "Method 1 (Two Right Triangles):\nTower ki unchai $h$ aur point ki doori $d$ maanein.\nBottom (tower top) ka angle 45°:\n$\\tan45^\\circ=\\frac{h}{d} \\Rightarrow d=h$\nTop (flagstaff) ka angle 60°:\n$\\tan60^\\circ=\\frac{h+6}{d}=\\frac{h+6}{h}$\n$\\sqrt3 h=h+6 \\Rightarrow h(\\sqrt3-1)=6$\n$h=\\frac{6}{\\sqrt3-1} \\times \\frac{\\sqrt3+1}{\\sqrt3+1}=\\frac{6(\\sqrt3+1)}{2}=3(\\sqrt3+1)$ m.\nAtah sahi vikalp 3(√3 + 1) m hai.\n\nMethod 2 (Check):\n$h \\approx 3 \\times 2.732=8.196$ m aur $d=8.196$ m; $\\tan60^\\circ=\\frac{14.196}{8.196}=1.732$ ✓\nExam point: flagstaff wale questions mein neeche wale triangle se base nikaal kar upar wale mein rakhein.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_9",
+    "qe": "An observer 1.5 m tall is 28.5 m away from a tower. The angle of elevation of the top of the tower from the observer's eye is 45°. What is the height of the tower?",
+    "qh": "1.5 मीटर लंबा एक प्रेक्षक टावर से 28.5 मीटर दूर है। प्रेक्षक की आँख से टावर के शिखर का उन्नयन कोण 45° है। टावर की ऊँचाई क्या है?",
+    "oe": [
+      "15 m",
+      "20 m",
+      "25 m",
+      "30 m"
+    ],
+    "oh": [
+      "15 m",
+      "20 m",
+      "25 m",
+      "30 m"
+    ],
+    "a": 3,
+    "e": "Method 1 (Eye Level Method):\nObserver ki aankh ki height 1.5 m hai, isliye tower ka eye-level ke upar ka bhaag:\n$\\tan45^\\circ=\\frac{H}{28.5} \\Rightarrow H=28.5$ m\nTower ki kul unchai $=28.5+1.5=30$ m.\nAtah sahi vikalp 30 m hai.\n\nMethod 2 (Shortcut):\n45° par horizontal distance = vertical height, isliye $28.5+1.5=30$.\nExam point: observer ki height add karna na bhoolein.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  },
+  {
+    "p_id": "heightanddistance_10",
+    "qe": "A ladder leaning against a wall makes an angle of 30° with the ground. If the length of the ladder is 10 m, find the distance of the foot of the ladder from the wall.",
+    "qh": "दीवार से टिकी एक सीढ़ी ज़मीन के साथ 30° का कोण बनाती है। यदि सीढ़ी की लंबाई 10 मीटर है, तो सीढ़ी के तल के पैर की दीवार से दूरी ज्ञात कीजिए।",
+    "oe": [
+      "6.66 m",
+      "9.66 m",
+      "8.66 m",
+      "7.66 m"
+    ],
+    "oh": [
+      "6.66 m",
+      "9.66 m",
+      "8.66 m",
+      "7.66 m"
+    ],
+    "a": 2,
+    "e": "Method 1 (Cosine Ratio):\nGround ke saath angle 30°, hypotenuse (ladder) = 10 m.\n$\\cos30^\\circ=\\frac{\\text{base}}{10}$\nBase $=10 \\times \\frac{\\sqrt3}{2}=5\\sqrt3 \\approx 8.66$ m.\nAtah sahi vikalp 8.66 m hai.\n\nMethod 2 (30-60-90 Triangle):\nSides $1:\\sqrt3:2$; hypotenuse 10 hai, isliye base $=5\\sqrt3=8.66$ m.\nExam point: ladder ka ground se angle ho to base ke liye cos aur height ke liye sin lagayein.",
+    "topic_tag": "maths.trignometry.trigonometry_problems"
+  }
+]

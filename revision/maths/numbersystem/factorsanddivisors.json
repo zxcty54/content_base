@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "factorsanddivisors_1",
+    "qe": "How many positive integers less than 100 are coprime with 90?",
+    "qh": "90 से सह-अभाज्य ऐसे कितने धनात्मक पूर्णांक हैं जो 100 से छोटे हैं?",
+    "oe": [
+      "26",
+      "45",
+      "27",
+      "18"
+    ],
+    "oh": [
+      "26",
+      "45",
+      "27",
+      "18"
+    ],
+    "a": 0,
+    "e": "Method 1 (Euler's Totient Method):\n$90=2 \\times 3^2 \\times 5$\n$\\phi(90)=90\\left(1-\\frac12\\right)\\left(1-\\frac13\\right)\\left(1-\\frac15\\right)=90 \\times \\frac12 \\times \\frac23 \\times \\frac45 = 24$\nYaani 1 se 90 tak 24 numbers coprime hain.\n91 se 99 tak wahi numbers valid honge jo 2, 3, 5 se divisible na hon: $91$ aur $97$ — 2 numbers.\nTotal $=24+2=26$.\nAtah sahi vikalp 26 hai.\n\nMethod 2 (Inclusion-Exclusion):\n1 se 99 mein 2, 3 ya 5 se divisible numbers $=49+33+19-16-9-6+3=73$, isliye coprime $=99-73=26$.\nExam point: totient formula tab lagayein jab poore block (1 se n) ki baat ho; extra numbers alag se check karein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "factorsanddivisors_2",
+    "qe": "Find the total number of prime factors of $5^8 \\times 6^7 \\times 11^4$.",
+    "qh": "$5^8 \\times 6^7 \\times 11^4$ के कुल अभाज्य गुणनखंडों की संख्या ज्ञात कीजिए।",
+    "oe": [
+      "26",
+      "22",
+      "28",
+      "30"
+    ],
+    "oh": [
+      "26",
+      "22",
+      "28",
+      "30"
+    ],
+    "a": 0,
+    "e": "Method 1 (Prime Factorisation Method):\n$6^7=(2 \\times 3)^7=2^7 \\times 3^7$\nIsliye number $=5^8 \\times 2^7 \\times 3^7 \\times 11^4$.\nTotal prime factors (powers ka sum) $=8+7+7+4=26$.\nAtah sahi vikalp 26 hai.\n\nMethod 2 (Direct Count):\nHar prime ki power ko jodein: $5$ ki 8, $2$ ki 7, $3$ ki 7, $11$ ki 4 — total 26.\nExam point: \"total prime factors\" mein powers ka sum hota hai, distinct prime factors nahi.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "factorsanddivisors_3",
+    "qe": "M is the smallest perfect square number which is exactly divisible by 12, 15 and 18. Find the sum of the digits of the quotient obtained when M is divided by 25.",
+    "qh": "M वह सबसे छोटी पूर्ण वर्ग संख्या है जो 12, 15 और 18 से पूर्णतः विभाज्य है। M को 25 से भाग देने पर प्राप्त भागफल के अंकों का योग ज्ञात कीजिए।",
+    "oe": [
+      "9",
+      "6",
+      "8",
+      "7"
+    ],
+    "oh": [
+      "9",
+      "6",
+      "8",
+      "7"
+    ],
+    "a": 0,
+    "e": "Method 1 (LCM and Perfect Square Method):\n$12=2^2 \\times 3$, $15=3 \\times 5$, $18=2 \\times 3^2$\nLCM $=2^2 \\times 3^2 \\times 5 = 180$\nPerfect square banane ke liye har prime ki power even honi chahiye; yahan $5$ ki power $1$ hai, isliye ek aur $5$ chahiye.\n$M=180 \\times 5=900$\n$900 \\div 25 = 36$\nDigits ka sum $=3+6=9$.\nAtah sahi vikalp 9 hai.\n\nMethod 2 (Check):\n$900$ hi sabse chhota square hai jo 12, 15, 18 se divisible hai; $36$ ke digits ka sum 9.\nExam point: LCM ke prime factors ki odd powers ko even banane se smallest square milta hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "factorsanddivisors_4",
+    "qe": "Find the total number of factors of 720.",
+    "qh": "720 के कुल गुणनखंडों की संख्या ज्ञात कीजिए।",
+    "oe": [
+      "24",
+      "30",
+      "36",
+      "28"
+    ],
+    "oh": [
+      "24",
+      "30",
+      "36",
+      "28"
+    ],
+    "a": 1,
+    "e": "Method 1 (Prime Factorisation Method):\n$720=72 \\times 10=2^3 \\times 3^2 \\times 2 \\times 5=2^4 \\times 3^2 \\times 5$\nNumber of factors $=(4+1)(2+1)(1+1)=5 \\times 3 \\times 2=30$.\nAtah sahi vikalp 30 hai.\n\nMethod 2 (Factor Pairs):\nHar factor pair milakar ginein to bhi 30 factors milte hain; formula zyada tez hai.\nExam point: $N=a^p b^q c^r$ ke factors $(p+1)(q+1)(r+1)$ hote hain.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  }
+]

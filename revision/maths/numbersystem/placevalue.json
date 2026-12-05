@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "placevalue_1",
+    "qe": "A two-digit number is such that four times the sum of its digits is equal to the number formed by reversing its digits. If the difference between the digits is 3, find the original number.",
+    "qh": "एक दो-अंकीय संख्या ऐसी है कि उसके अंकों के योग का चार गुना, अंकों को उलटने पर बनी संख्या के बराबर है। यदि अंकों का अंतर 3 है, तो मूल संख्या ज्ञात कीजिए।",
+    "oe": [
+      "96",
+      "36",
+      "63",
+      "69"
+    ],
+    "oh": [
+      "96",
+      "36",
+      "63",
+      "69"
+    ],
+    "a": 2,
+    "e": "Method 1 (Digit Equation Method):\nTens digit $a$ aur units digit $b$ maanein.\nOriginal number $=10a+b$, reversed number $=10b+a$.\n$4(a+b)=10b+a$\n$4a+4b=10b+a \\Rightarrow 3a=6b \\Rightarrow a=2b$\nDigits ka difference: $a-b=3 \\Rightarrow 2b-b=3 \\Rightarrow b=3$, $a=6$.\nOriginal number $= 63$.\nCheck: $4 \\times (6+3)=36$, jo reversed number hai. ✓\nAtah sahi vikalp 63 hai.\n\nMethod 2 (Option Check):\nSirf $63$ ke liye $4 \\times 9 = 36$ milta hai aur digit difference $3$ hai.\nExam point: two-digit questions mein number ko $10a+b$ hi likhein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "placevalue_2",
+    "qe": "The sum of a two-digit number and the number formed by reversing its digits is 121, and the difference between the digits is 3. Find the original number.",
+    "qh": "एक दो-अंकीय संख्या और उसके अंकों को उलटने पर बनी संख्या का योग 121 है तथा अंकों का अंतर 3 है। मूल संख्या ज्ञात कीजिए।",
+    "oe": [
+      "74",
+      "47",
+      "85",
+      "58"
+    ],
+    "oh": [
+      "74",
+      "47",
+      "85",
+      "58"
+    ],
+    "a": 0,
+    "e": "Method 1 (Digit Equation Method):\nNumber $=10a+b$, reversed $=10b+a$.\n$(10a+b)+(10b+a)=121$\n$11(a+b)=121 \\Rightarrow a+b=11$\nDigits ka difference: $a-b=3$.\nDono equations solve karein:\n$2a=14 \\Rightarrow a=7$, $b=4$.\nOriginal number $= 74$.\nAtah sahi vikalp 74 hai.\n\nMethod 2 (Option Check):\n$74+47=121$ aur digit difference $3$ hai — condition satisfy.\nExam point: number + reversed number hamesha $11(a+b)$ hota hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "placevalue_3",
+    "qe": "The difference between a two-digit number and the number obtained by interchanging its digits is 27. What is the difference between the digits?",
+    "qh": "एक दो-अंकीय संख्या तथा उसके अंकों को परस्पर बदलने से प्राप्त संख्या का अंतर 27 है। अंकों का अंतर क्या है?",
+    "oe": [
+      "2",
+      "3",
+      "4",
+      "9"
+    ],
+    "oh": [
+      "2",
+      "3",
+      "4",
+      "9"
+    ],
+    "a": 1,
+    "e": "Method 1 (Digit Equation Method):\nNumber $=10a+b$, reversed $=10b+a$.\nDifference $=(10a+b)-(10b+a)=9(a-b)$\n$9(a-b)=27 \\Rightarrow a-b=3$\nAtah digits ka difference $3$ hai.\nAtah sahi vikalp 3 hai.\n\nMethod 2 (Direct Rule):\nDo-digit number aur uske reverse ka difference hamesha $9 \\times$ (digit difference) hota hai.\n$27 \\div 9 = 3$.\nExam point: reverse difference ka formula $9(a-b)$ yaad rakhein.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "placevalue_4",
+    "qe": "The sum of the digits of a two-digit number is 9. The number obtained by reversing the digits is 27 more than the original number. Find the original number.",
+    "qh": "एक दो-अंकीय संख्या के अंकों का योग 9 है। अंकों को उलटने पर बनी संख्या मूल संख्या से 27 अधिक है। मूल संख्या ज्ञात कीजिए।",
+    "oe": [
+      "36",
+      "63",
+      "45",
+      "54"
+    ],
+    "oh": [
+      "36",
+      "63",
+      "45",
+      "54"
+    ],
+    "a": 0,
+    "e": "Method 1 (Digit Equation Method):\nNumber $=10a+b$, given $a+b=9$.\n$(10b+a)-(10a+b)=27$\n$9(b-a)=27 \\Rightarrow b-a=3$\nAb $a+b=9$ aur $b-a=3$ solve karein:\n$2b=12 \\Rightarrow b=6$, $a=3$.\nOriginal number $= 36$.\nCheck: $63-36=27$ ✓\nAtah sahi vikalp 36 hai.\n\nMethod 2 (Option Check):\n$63$ reverse $36$ se $27$ adhik hai, isliye original number $36$ hoga.\nExam point: reverse number bada hai to units digit bada hoga — option eliminate karne mein help milti hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  }
+]

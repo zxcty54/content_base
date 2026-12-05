@@ -1,0 +1,102 @@
+[
+  {
+    "p_id": "sumofseries_1",
+    "qe": "The ratio of the sum of odd positive integers from 1 to 100 to the sum of even positive integers from 150 to 200 is:",
+    "qh": "1 से 100 तक के विषम धनात्मक पूर्णांकों के योग और 150 से 200 तक के सम धनात्मक पूर्णांकों के योग का अनुपात है:",
+    "oe": [
+      "50:91",
+      "50:81",
+      "50:101",
+      "50:71"
+    ],
+    "oh": [
+      "50:91",
+      "50:81",
+      "50:101",
+      "50:71"
+    ],
+    "a": 0,
+    "e": "Method 1 (AP Sum Method):\nOdd numbers 1, 3, …, 99: $n=50$, sum $=50^2=2500$\nEven numbers 150, 152, …, 200: $n=\\frac{200-150}{2}+1=26$\nSum $=\\frac{26}{2}(150+200)=13 \\times 350=4550$\nRatio $=2500:4550=50:91$.\nAtah sahi vikalp 50:91 hai.\n\nMethod 2 (Formula Check):\nFirst $n$ odd numbers ka sum $n^2$ hota hai; even AP ke liye $\\frac{n}{2}(a+l)$ lagayein.\nExam point: 1 se 100 tak 50 odd numbers hote hain — yahi sabse common galti hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "sumofseries_2",
+    "qe": "If $1^2+2^2+3^2+\\ldots+10^2=385$, then $3^2+6^2+9^2+\\ldots+30^2$ is equal to:",
+    "qh": "यदि $1^2+2^2+3^2+\\ldots+10^2=385$ है, तो $3^2+6^2+9^2+\\ldots+30^2$ किसके बराबर है?",
+    "oe": [
+      "2310",
+      "770",
+      "3465",
+      "1155"
+    ],
+    "oh": [
+      "2310",
+      "770",
+      "3465",
+      "1155"
+    ],
+    "a": 2,
+    "e": "Method 1 (Taking Common Factor):\n$3^2+6^2+9^2+\\ldots+30^2=(3 \\times 1)^2+(3 \\times 2)^2+\\ldots+(3 \\times 10)^2$\n$=3^2(1^2+2^2+\\ldots+10^2)=9 \\times 385=3465$.\nAtah sahi vikalp 3465 hai.\n\nMethod 2 (Formula Check):\n$\\sum_{k=1}^{10}(3k)^2=9\\sum k^2=9 \\times 385=3465$.\nExam point: series ke har term mein common factor ho to usse bahar nikaal kar square lena hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "sumofseries_3",
+    "qe": "The first and last terms of an A.P. are 18 and 48. If the sum of its terms is 396, then the number of terms will be:",
+    "qh": "एक समांतर श्रेणी का पहला पद 18 और अंतिम पद 48 है। यदि उसके पदों का योग 396 है, तो पदों की संख्या क्या होगी?",
+    "oe": [
+      "15",
+      "9",
+      "12",
+      "10"
+    ],
+    "oh": [
+      "15",
+      "9",
+      "12",
+      "10"
+    ],
+    "a": 2,
+    "e": "Method 1 (Sum Formula):\n$S_n=\\frac{n}{2}(a+l)$\n$396=\\frac{n}{2}(18+48)=\\frac{n}{2} \\times 66=33n$\n$n=\\frac{396}{33}=12$.\nAtah sahi vikalp 12 hai.\n\nMethod 2 (Check):\n12 terms ka average $=\\frac{18+48}{2}=33$, isliye sum $=12 \\times 33=396$ ✓\nExam point: jab first aur last term diye hon, $S_n=\\frac{n}{2}(a+l)$ sabse fast hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "sumofseries_4",
+    "qe": "An arithmetic progression has 54 as its first term and 72 as its last term, with a total of 10 terms. What is the sum of these 10 terms?",
+    "qh": "एक समांतर श्रेणी का पहला पद 54 और अंतिम पद 72 है तथा कुल 10 पद हैं। इन 10 पदों का योग क्या है?",
+    "oe": [
+      "631",
+      "627",
+      "632",
+      "630"
+    ],
+    "oh": [
+      "631",
+      "627",
+      "632",
+      "630"
+    ],
+    "a": 3,
+    "e": "Method 1 (Sum Formula):\n$S_{10}=\\frac{10}{2}(54+72)=5 \\times 126=630$.\nAtah sahi vikalp 630 hai.\n\nMethod 2 (Average Method):\nAP ka average $=\\frac{54+72}{2}=63$, isliye sum $=10 \\times 63=630$.\nExam point: AP mein average first aur last term ka simple average hota hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  },
+  {
+    "p_id": "sumofseries_5",
+    "qe": "The sum of the first 20 odd natural numbers is:",
+    "qh": "प्रथम 20 विषम प्राकृत संख्याओं का योग है:",
+    "oe": [
+      "400",
+      "420",
+      "380",
+      "441"
+    ],
+    "oh": [
+      "400",
+      "420",
+      "380",
+      "441"
+    ],
+    "a": 0,
+    "e": "Method 1 (Odd Number Formula):\nFirst $n$ odd numbers ka sum $=n^2$.\n$n=20 \\Rightarrow 20^2=400$.\nAtah sahi vikalp 400 hai.\n\nMethod 2 (AP Method):\nAP: 1, 3, 5, …, 39; $S=\\frac{20}{2}(1+39)=10 \\times 40=400$.\nExam point: first $n$ odd numbers ka sum $n^2$ aur first $n$ even numbers ka sum $n(n+1)$ hota hai.",
+    "topic_tag": "maths.number_system.number_system_problems"
+  }
+]

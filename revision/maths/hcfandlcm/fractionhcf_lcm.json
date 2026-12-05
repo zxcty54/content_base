@@ -1,0 +1,82 @@
+[
+  {
+    "p_id": "fractionhcf_lcm_1",
+    "qe": "Find the LCM of 4/7, 5/21 and 8/63.",
+    "qh": "4/7, 5/21 और 8/63 का LCM ज्ञात कीजिए।",
+    "oe": [
+      "40/7",
+      "1/63",
+      "40/63",
+      "1/7"
+    ],
+    "oh": [
+      "40/7",
+      "1/63",
+      "40/63",
+      "1/7"
+    ],
+    "a": 0,
+    "e": "Method 1 (Fraction LCM Formula):\n$\\text{LCM of fractions}=\\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}$\nLCM$(4,5,8)=40$\nHCF$(7,21,63)=7$\nLCM $=\\frac{40}{7}$.\nAtah sahi vikalp 40/7 hai.\n\nMethod 2 (Common Denominator Check):\n$\\frac{4}{7}=\\frac{36}{63}$, $\\frac{5}{21}=\\frac{15}{63}$, $\\frac{8}{63}$; numerators ka LCM $360$ → $\\frac{360}{63}=\\frac{40}{7}$.\nExam point: fraction ka LCM chhota bhi ho sakta hai — formula hi lagayein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "fractionhcf_lcm_2",
+    "qe": "Find the HCF of 4/7, 5/21 and 8/63.",
+    "qh": "4/7, 5/21 और 8/63 का HCF ज्ञात कीजिए।",
+    "oe": [
+      "1/63",
+      "40/7",
+      "1/7",
+      "40/63"
+    ],
+    "oh": [
+      "1/63",
+      "40/7",
+      "1/7",
+      "40/63"
+    ],
+    "a": 0,
+    "e": "Method 1 (Fraction HCF Formula):\n$\\text{HCF of fractions}=\\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}}$\nHCF$(4,5,8)=1$\nLCM$(7,21,63)=63$\nHCF $=\\frac{1}{63}$.\nAtah sahi vikalp 1/63 hai.\n\nMethod 2 (Same Denominator):\n$\\frac{36}{63}, \\frac{15}{63}, \\frac{8}{63}$; HCF$(36,15,8)=1$ → $\\frac{1}{63}$.\nExam point: HCF mein numerator ka HCF aur denominator ka LCM leta hai.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "fractionhcf_lcm_3",
+    "qe": "The LCM of 2/3, 3/4 and 4/5 is:",
+    "qh": "2/3, 3/4 और 4/5 का LCM है:",
+    "oe": [
+      "12",
+      "6",
+      "24",
+      "1/60"
+    ],
+    "oh": [
+      "12",
+      "6",
+      "24",
+      "1/60"
+    ],
+    "a": 0,
+    "e": "Method 1 (Formula):\nLCM$(2,3,4)=12$, HCF$(3,4,5)=1$\nLCM $=\\frac{12}{1}=12$.\nAtah sahi vikalp 12 hai.\n\nMethod 2 (Check):\n$\\frac{2}{3}=\\frac{40}{60}$, $\\frac{3}{4}=\\frac{45}{60}$, $\\frac{4}{5}=\\frac{48}{60}$; LCM$(40,45,48)=720$ → $\\frac{720}{60}=12$ ✓\nExam point: denominators coprime hon to HCF 1 hota hai.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  },
+  {
+    "p_id": "fractionhcf_lcm_4",
+    "qe": "The HCF of 2/3, 3/4 and 4/5 is:",
+    "qh": "2/3, 3/4 और 4/5 का HCF है:",
+    "oe": [
+      "1/60",
+      "12",
+      "1/12",
+      "1/5"
+    ],
+    "oh": [
+      "1/60",
+      "12",
+      "1/12",
+      "1/5"
+    ],
+    "a": 0,
+    "e": "Method 1 (Formula):\nHCF$(2,3,4)=1$, LCM$(3,4,5)=60$\nHCF $=\\frac{1}{60}$.\nAtah sahi vikalp 1/60 hai.\n\nMethod 2 (Common Denominator):\n$\\frac{40}{60}, \\frac{45}{60}, \\frac{48}{60}$; HCF$(40,45,48)=1$ → $\\frac{1}{60}$ ✓\nExam point: fractions ka HCF aksar bahut chhota hota hai — options se confirm karein.",
+    "topic_tag": "maths.hcf_and_lcm.hcf_and_lcm_problems"
+  }
+]
