@@ -35,6 +35,80 @@ def uniq(names, clues, n):
             if cnt>1: return cnt,None
     return cnt,sol
 
+
+import re as _re
+_VARY=[
+ (r"^What should come in place of the question mark \(\?\) in the given series\? ",
+  "Find the next term in the series: ",
+  r"^दी गई श्रेणी में प्रश्नवाचक चिह्न \(\?\) के स्थान पर क्या आएगा\? ",
+  "श्रेणी में अगला पद ज्ञात कीजिए: "),
+ (r"^What should come in place of the question mark \(\?\) in the given series based on the English alphabetical order\? ",
+  "Complete the letter series based on the English alphabet: ",
+  r"^अंग्रेज़ी वर्णमाला के क्रम पर आधारित दी गई श्रेणी में प्रश्नवाचक चिह्न \(\?\) के स्थान पर क्या आएगा\? ",
+  "अंग्रेज़ी वर्णमाला के क्रम पर आधारित श्रेणी पूरी कीजिए: "),
+ (r"^(\S+) is related to (\S+) in a certain way based on the English alphabetical order\. In the same way, (\S+) is related to which of the following\?$",
+  r"Following the same letter relation as \1 : \2, which cluster replaces \3?",
+  r"^(\S+) का (\S+) से अंग्रेज़ी वर्णमाला के क्रम पर आधारित एक निश्चित संबंध है। उसी प्रकार (\S+) का संबंध निम्नलिखित में से किससे है\?$",
+  r"अंग्रेज़ी वर्णमाला के क्रम पर \1 : \2 जैसा संबंध है। उसी तरह \3 के स्थान पर कौन-सा समूह आएगा?"),
+ (r"^In a certain code language, ('[^']*') is coded as ('[^']*') and ('[^']*') is coded as ('[^']*')\. What is the code for ('[^']*')\?$",
+  r"In a code, \1 is \2 and \3 is \4. Find the code for \5.",
+  r"^किसी कूट भाषा में ('[^']*') को ('[^']*') और ('[^']*') को ('[^']*') लिखा जाता है। ('[^']*') का कूट क्या है\?$",
+  r"एक कूट में \1 = \2 और \3 = \4 है। \5 का कूट ज्ञात कीजिए।"),
+ (r"^In a certain code language, (.*)\. How is ('[^']*') coded in the given language\?$",
+  r"In a code, \1. What is the code of \2?",
+  r"^किसी कूट भाषा में, (.*) लिखा जाता है। दी गई भाषा में ('[^']*') का कूट क्या है\?$",
+  r"एक कूट में, \1 लिखा जाता है। \2 का कूट क्या है?"),
+ (r"^If ('[^']*') is coded as (\d+) by adding the positions of its letters in the English alphabet, what is the code for ('[^']*')\?$",
+  r"The letter positions of \1 add up to \2. What is the code for \3?",
+  r"^यदि अंग्रेज़ी वर्णमाला में अक्षरों के स्थान जोड़कर ('[^']*') को (\d+) के रूप में कूटबद्ध किया जाता है, तो ('[^']*') का कूट क्या है\?$",
+  r"\1 के अक्षर-स्थानों का योग \2 है। \3 का कूट क्या होगा?"),
+ (r"^If ('A' stands for .*), what is the value of: (.*)\?$",
+  r"Given \1, evaluate: \2.",
+  r"^यदि ('A' का अर्थ .*) है, तो (.*) का मान क्या है\?$",
+  r"\1 है; \2 का मान ज्ञात कीजिए।"),
+ (r"^If (\d+) is added to each odd digit and (\d+) is subtracted from each even digit in the number (\d+), what is the new number\?$",
+  r"In the number \3, add \1 to every odd digit and subtract \2 from every even digit. What number is obtained?",
+  r"^यदि संख्या (\d+) के प्रत्येक विषम अंक में (\d+) जोड़ा जाए और प्रत्येक सम अंक से (\d+) घटाया जाए, तो नई संख्या क्या होगी\?$",
+  r"संख्या \1 में प्रत्येक विषम अंक में \2 जोड़िए और प्रत्येक सम अंक से \3 घटाइए। नई संख्या क्या होगी?"),
+ (r"^Each of the digits in the number (\d+) is arranged in descending order from left to right\. What is the difference between the new number and the number formed by arranging the same digits in ascending order\?$",
+  r"Arrange the digits of \1 in descending order, and also in ascending order. What is the difference between the two numbers?",
+  r"^संख्या (\d+) के प्रत्येक अंक को बाएँ से दाएँ अवरोही क्रम में व्यवस्थित किया जाता है। नई संख्या और उन्हीं अंकों को आरोही क्रम में रखकर बनी संख्या का अंतर क्या है\?$",
+  r"संख्या \1 के अंकों को अवरोही और आरोही क्रम में लिखिए। दोनों संख्याओं का अंतर क्या है?"),
+ (r"^Five three-digit numbers are given: ([0-9, ]+)\. If the first and second digits of each number are interchanged, which number will be the largest\?$",
+  r"Interchange the first two digits of each of these numbers: \1. Which number is the largest now?",
+  r"^पाँच तीन अंकों की संख्याएँ दी गई हैं: ([0-9, ]+)। यदि प्रत्येक संख्या के पहले और दूसरे अंक को आपस में बदल दिया जाए, तो कौन-सी संख्या सबसे बड़ी होगी\?$",
+  r"इन संख्याओं के पहले दो अंक आपस में बदलिए: \1। अब कौन-सी संख्या सबसे बड़ी है?"),
+ (r"^Three of the following four letter-clusters are alike in a certain way and one is different\. Select the odd letter-cluster: (.*)$",
+  r"In the following four letter-clusters, three share a pattern. Which one is different? \1",
+  r"^दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: (.*)$",
+  r"निम्नलिखित चार अक्षर-समूहों में से तीन एक ही पैटर्न पर हैं। कौन-सा भिन्न है? \1"),
+ (r"^Each vowel in the word (\S+) is changed to the letter immediately following it in the English alphabet\. What is the new word formed\?$",
+  r"Change every vowel of \1 to the next alphabet letter. Which new word is formed?",
+  r"^शब्द (\S+) के प्रत्येक स्वर को अंग्रेज़ी वर्णमाला में उसके ठीक बाद आने वाले अक्षर से बदल दिया जाता है। बना नया शब्द क्या है\?$",
+  r"शब्द \1 के प्रत्येक स्वर को उसके अगले अक्षर से बदलिए। नया शब्द क्या बनेगा?"),
+ (r"^If each letter in the word (\S+) is arranged in the English alphabetical order, how many letters will remain at their original positions\?$",
+  r"Arrange the letters of \1 alphabetically. How many stay in their original places?",
+  r"^यदि शब्द (\S+) के प्रत्येक अक्षर को अंग्रेज़ी वर्णमाला के क्रम में व्यवस्थित किया जाए, तो कितने अक्षर अपने मूल स्थान पर रहेंगे\?$",
+  r"शब्द \1 के अक्षरों को वर्णमाला क्रम में रखिए। कितने अक्षर अपने मूल स्थान पर रहेंगे?"),
+ (r"^(\d+) is related to (\d+) following a certain logic\. Following the same logic, (\d+) is related to which number\?$",
+  r"If \1 : \2 under a rule, then \3 : ?",
+  r"^(\d+) का (\d+) से एक निश्चित तर्क के आधार पर संबंध है। उसी तर्क से (\d+) का संबंध किस संख्या से है\?$",
+  r"यदि \1 : \2 एक नियम से है, तो \3 : ?"),
+ (r"^In a row of students, A is (\d+)th from the left and B is (\d+)th from the right\. If A and B interchange their positions, A becomes (\d+)th from the left\. How many students are there in the row\?$",
+  r"A is \1th from the left and B is \2th from the right end of a row. After they swap places, A is \3th from the left. Find the total number of students.",
+  r"^विद्यार्थियों की एक पंक्ति में A बाएँ से (\d+)th और B दाएँ से (\d+)th स्थान पर है। A और B अपना स्थान बदल लेते हैं, तो A बाएँ से (\d+)th हो जाता है। पंक्ति में कितने विद्यार्थी हैं\?$",
+  r"एक पंक्ति में A बाएँ से \1th और B दाएँ छोर से \2th स्थान पर है। स्थान बदलने पर A बाएँ से \3th हो जाता है। कुल विद्यार्थी ज्ञात कीजिए।"),
+]
+
+def _vary(Q,s):
+    if s%2==0: return Q
+    for q in Q:
+        for ep,er,hp,hr in _VARY:
+            if _re.search(ep,q['qe']): q['qe']=_re.sub(ep,er,q['qe'],count=1)
+            if _re.search(hp,q['qh']): q['qh']=_re.sub(hp,hr,q['qh'],count=1)
+    return Q
+
+
 def build_set(s):
     Q=[]
     def add(qe,qh,ans,dist,tag,steps):
@@ -481,7 +555,7 @@ def build_set(s):
         [f"Step 1: Total = A ka naya sthaan (left se) + B ka purana sthaan (right se) - 1.",
          f"Step 2: {z} + {y} - 1 = {N2}."])
 
-    return Q
+    return _vary(Q,s)
 
 KEYS=['reasoning.number_series.number_series','reasoning.alphabetical_series.letter_patterns','reasoning.odd_one_out.odd_one_out',
 'reasoning.coding.letter_coding','reasoning.coding.number_coding','reasoning.coding.mixed_coding',

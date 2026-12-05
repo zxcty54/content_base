@@ -172,24 +172,33 @@ def build_set(s):
     # 15. lens power
     f=[50,25,20,100,40][s]; P=100/f
     pf=lambda x: str(int(x)) if float(x).is_integer() else str(x)
-    add(f"The power of a convex lens of focal length {f} cm is:",
-        f"{f} सेमी फोकस दूरी वाले उत्तल लेंस की क्षमता है:",
+    lq=(f"The power of a convex lens of focal length {f} cm is:" if s%2==0
+        else f"What is the power of a convex lens whose focal length is {f} cm?")
+    lh=(f"{f} सेमी फोकस दूरी वाले उत्तल लेंस की क्षमता है:" if s%2==0
+        else f"{f} सेमी फोकस दूरी वाले उत्तल लेंस की क्षमता क्या है?")
+    add(lq, lh,
         f"{pf(P)} D",[f"{pf(P*2)} D",f"{pf(P/2)} D",f"{pf(P*3)} D"],'physics.optics.light_and_optics',
         f"P = 100/f(cm) = 100/{f} = {P} D.")
 
     # 16. electric power
     I,R=[(2,10),(3,5),(0.5,100),(4,2),(1,20)][s]; Pw=I*I*R
     fx=lambda v: str(int(round(v))) if abs(v-round(v))<1e-9 else str(round(v,2))
-    add(f"A resistor of {R} ohm carries a current of {I} A. The power consumed is:",
-        f"{R} ओम के प्रतिरोध में {I} A धारा बह रही है। व्यय शक्ति है:",
+    pq=(f"A resistor of {R} ohm carries a current of {I} A. The power consumed is:" if s%2==0
+        else f"Find the power consumed when a current of {I} A flows through a {R} ohm resistor.")
+    ph=(f"{R} ओम के प्रतिरोध में {I} A धारा बह रही है। व्यय शक्ति है:" if s%2==0
+        else f"{R} ओम के प्रतिरोध से {I} A धारा बहने पर व्यय शक्ति ज्ञात कीजिए।")
+    add(pq, ph,
         f"{fx(Pw)} W",[f"{fx(Pw+I)} W",f"{fx(Pw*2)} W",f"{fx(Pw+5)} W"],'physics.electricity.current_electricity',
         f"P = I^2 x R = {I}^2 x {R} = {Pw} W.")
 
     # 17. time period
     fr=[50,100,25,20,250][s]; T=1/fr
     fx=lambda v: str(int(round(v,6))) if abs(v-round(v))<1e-9 else str(round(v,6))
-    add(f"A sound wave has a frequency of {fr} Hz. Its time period is:",
-        f"एक ध्वनि तरंग की आवृत्ति {fr} Hz है। उसका आवर्तकाल है:",
+    tq=(f"A sound wave has a frequency of {fr} Hz. Its time period is:" if s%2==0
+        else f"Calculate the time period of a sound wave of frequency {fr} Hz.")
+    th=(f"एक ध्वनि तरंग की आवृत्ति {fr} Hz है। उसका आवर्तकाल है:" if s%2==0
+        else f"{fr} Hz आवृत्ति वाली ध्वनि तरंग का आवर्तकाल ज्ञात कीजिए।")
+    add(tq, th,
         f"{fx(T)} s",[f"{fx(T*2)} s",f"{fx(T/2)} s",f"{fx(T*3)} s"],'physics.waves.sound_and_wave_motion',
         f"T = 1/f = 1/{fr} = {T} s.")
 

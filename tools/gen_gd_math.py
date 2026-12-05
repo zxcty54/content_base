@@ -501,7 +501,9 @@ def build_set(s):
     nums,ans=[([12,15,20],60),([8,12,18],72),([10,15,25],150),([6,9,15],90),([14,21,35],210)][s]
     grp=[0,1,2,0,1][s]
     if grp==0:
-        add(f"Find the LCM of {', '.join(map(str,nums))}.",f"{', '.join(map(str,nums))} का LCM ज्ञात कीजिए।",
+        lq=("Find the LCM of " if s%2==0 else "Determine the LCM of ")
+        lh=("" if s%2==0 else "")
+        add(lq+f"{', '.join(map(str,nums))}." if s%2==0 else lq+f"{', '.join(map(str,nums))}.",f"{', '.join(map(str,nums))} का LCM ज्ञात कीजिए।" if s%2==0 else f"{', '.join(map(str,nums))} का लघुत्तम समापवर्त्य (LCM) निकालिए।",
             str(ans),dnum(ans,[30,-15,60]),'maths.hcf_and_lcm.hcf_and_lcm_problems',
             ["Step 1: Teeno sankhyaon ke abhaajya gunankhand likho.",
              f"Step 2: Sabse chhota common guna = {ans}."])

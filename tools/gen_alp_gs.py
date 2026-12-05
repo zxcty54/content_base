@@ -94,7 +94,11 @@ def build_set(s):
     # 10. electric power numeric P=I^2 R
     I,R=[(4,2.5),(3,5),(5,1),(4,2),(2,5)][s]
     Pv=I*I*R; P=int(Pv) if float(Pv).is_integer() else round(Pv,2)
-    add(f"A current of {I} A flows through a resistor of {R} ohm. What is the power dissipated?",f"{R} ओम के प्रतिरोध से {I} A धारा बहती है। व्यय हुई शक्ति क्या है?",
+    eq=(f"A current of {I} A flows through a resistor of {R} ohm. What is the power dissipated?" if s%2==0
+        else f"Find the power dissipated when {I} A flows through a {R} ohm resistor.")
+    eh=(f"{R} ओम के प्रतिरोध से {I} A धारा बहती है। व्यय हुई शक्ति क्या है?" if s%2==0
+        else f"{R} ओम के प्रतिरोध से {I} A धारा बहने पर व्यय शक्ति ज्ञात कीजिए।")
+    add(eq, eh,
         f"{P} W",[f"{P+5} W",f"{P-5} W",f"{P*2} W"],'physics.electricity.current_electricity',
         f"P = I^2 x R = {I}^2 x {R} = {P} W.")
 
@@ -119,7 +123,11 @@ def build_set(s):
     # 13. pressure numeric
     F,A=[(200,0.5),(60,0.2),(150,0.3),(90,0.9),(500,0.25)][s]
     P=int(F/A)
-    add(f"A force of {F} N acts on an area of {A} m2. What is the pressure exerted?",f"{A} m2 क्षेत्रफल पर {F} N का बल लगता है। उत्पन्न दाब क्या है?",
+    pq=(f"A force of {F} N acts on an area of {A} m2. What is the pressure exerted?" if s%2==0
+        else f"Calculate the pressure when a force of {F} N acts on an area of {A} m2.")
+    ph=(f"{A} m2 क्षेत्रफल पर {F} N का बल लगता है। उत्पन्न दाब क्या है?" if s%2==0
+        else f"{A} m2 क्षेत्रफल पर {F} N का बल लगने से उत्पन्न दाब ज्ञात कीजिए।")
+    add(pq, ph,
         f"{P} Pa",[f"{P+50} Pa",f"{P-50} Pa",f"{P*2} Pa"],'physics.mechanics.force_and_motion',
         f"Pressure = F/A = {F}/{A} = {P} Pa.")
 

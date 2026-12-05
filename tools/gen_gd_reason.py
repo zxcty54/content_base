@@ -27,6 +27,67 @@ def same_cal(y):
         if is_leap(z)==is_leap(y) and weekday(z,1,1)==weekday(y,1,1): return z
         z+=1
 
+
+import re as _re
+_GVARY=[
+ (r"^([A-Z]{2}) : ([A-Z]{2}) :: ([A-Z]{2}) : \?$",
+  r"Complete the letter pair: \1 : \2 :: \3 : ?",
+  r"^([A-Z]{2}) : ([A-Z]{2}) :: ([A-Z]{2}) : \?$",
+  r"अक्षर युग्म पूरा कीजिए: \1 : \2 :: \3 : ?"),
+ (r"^Three of the following four letter-clusters are alike in a certain way and one is different\. Select the odd letter-cluster: (.*)$",
+  r"In the following four letter-clusters, three follow one pattern. Which one is different? \1",
+  r"^दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: (.*)$",
+  r"निम्नलिखित चार अक्षर-समूहों में से तीन एक ही पैटर्न पर हैं। कौन-सा भिन्न है? \1"),
+ (r"^Find the missing number in the series: (.*)$",
+  r"Which number completes the series: \1",
+  r"^श्रेणी में गायब संख्या ज्ञात कीजिए: (.*)$",
+  r"श्रेणी पूरी करने वाली संख्या चुनिए: \1"),
+ (r"^Identify the wrong number in the following series: (.*)$",
+  r"Find the term that does not fit the series: \1",
+  r"^निम्नलिखित श्रेणी में गलत संख्या पहचानिए: (.*)$",
+  r"श्रेणी में वह पद ज्ञात कीजिए जो पैटर्न से मेल नहीं खाता: \1"),
+ (r"^In a certain code language, ('[^']*') is coded as ('[^']*')\. How will ('[^']*') be coded in the same code language\?$",
+  r"If \1 is written as \2 in a code, how would \3 be written?",
+  r"^किसी कूट भाषा में ('[^']*') को ('[^']*') लिखा जाता है। उसी कूट भाषा में ('[^']*') कैसे लिखा जाएगा\?$",
+  r"यदि किसी कूट में \1 को \2 लिखा जाता है, तो \3 कैसे लिखा जाएगा?"),
+ (r"^In a certain code language, ('[^']*') is coded as (\d+)\. How will ('[^']*') be coded in the same code language\?$",
+  r"If \1 is coded as \2, what is the code of \3?",
+  r"^किसी कूट भाषा में ('[^']*') को (\d+) लिखा जाता है। उसी कूट भाषा में ('[^']*') कैसे लिखा जाएगा\?$",
+  r"यदि \1 का कूट \2 है, तो \3 का कूट क्या होगा?"),
+ (r"^Which of the following words cannot be formed using the letters of the word ('[^']*')\? (.*)$",
+  r"From the letters of \1, which word cannot be formed? \2",
+  r"^निम्नलिखित में से कौन-सा शब्द ('[^']*') के अक्षरों का प्रयोग करके नहीं बनाया जा सकता\? (.*)$",
+  r"\1 के अक्षरों से कौन-सा शब्द नहीं बनाया जा सकता? \2"),
+ (r"^What is the angle between the hour hand and the minute hand of a clock at (\d{1,2}:\d{2})\?$",
+  r"Find the angle between the hour and minute hands at \1.",
+  r"^(\d{1,2}:\d{2}) बजे घड़ी की घंटे और मिनट की सुइयों के बीच का कोण क्या है\?$",
+  r"\1 बजे घंटे और मिनट की सुइयों के बीच का कोण ज्ञात कीजिए।"),
+ (r"^In a row of (\d+) students, A is (\d+)th from the left end\. What is his position from the right end\?$",
+  r"A is \2th from the left end in a row of \1 students. Find the position from the right end.",
+  r"^(\d+) विद्यार्थियों की एक पंक्ति में A बाएँ छोर से (\d+)th स्थान पर है। दाएँ छोर से उसका स्थान क्या है\?$",
+  r"\1 विद्यार्थियों की पंक्ति में A बाएँ छोर से \2th स्थान पर है। दाएँ छोर से स्थान ज्ञात कीजिए।"),
+ (r"^Three of the following four numbers are alike in a certain way and one is different\. Select the odd number: (.*)$",
+  r"Which number is different from the other three? \1",
+  r"^निम्नलिखित चार संख्याओं में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम संख्या चुनिए: (.*)$",
+  r"इनमें से कौन-सी संख्या बाकी तीन से भिन्न है? \1"),
+ (r"^(\d+) is related to (\d+) following a certain logic\. Following the same logic, (\d+) is related to which number\?$",
+  r"If \1 : \2 under a rule, then \3 : ?",
+  r"^(\d+) का (\d+) से एक निश्चित तर्क के आधार पर संबंध है। उसी तर्क से (\d+) का संबंध किस संख्या से है\?$",
+  r"यदि \1 : \2 एक नियम से है, तो \3 : ?"),
+ (r"^The calendar for the year (\d+) will be the same as which of the following years\? (.*)$",
+  r"Which of these years has the same calendar as \1? \2",
+  r"^वर्ष (\d+) का कैलेंडर निम्नलिखित में से किस वर्ष के समान होगा\? (.*)$",
+  r"किस वर्ष का कैलेंडर \1 के समान है? \2"),
+]
+
+def _gvary(Q,s):
+    if s%2==0: return Q
+    for q in Q:
+        for ep,er,hp,hr in _GVARY:
+            if _re.search(ep,q['qe']): q['qe']=_re.sub(ep,er,q['qe'],count=1)
+            if _re.search(hp,q['qh']): q['qh']=_re.sub(hp,hr,q['qh'],count=1)
+    return Q
+
 def build_set(s):
     Q=[]
     def add(qe,qh,ans,dist,tag,steps):
@@ -462,7 +523,7 @@ def build_set(s):
         [f"Step 1: Same calendar ke liye 1 January ka din aur leap/non-leap same hona chahiye.",
          f"Step 2: Agla aisa varsh {ny} hai."])
 
-    return Q
+    return _gvary(Q,s)
 
 KEYS=['reasoning.alphabetical_series.letter_patterns','reasoning.analogy.word_analogy','reasoning.odd_one_out.odd_one_out',
 'reasoning.number_series.number_series','reasoning.coding.letter_coding','reasoning.coding.number_coding',
