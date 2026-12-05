@@ -1,8 +1,248 @@
 [
   {
     "p_id": "rrb_groupd_reason_s4_01",
-    "qe": "What should come in place of the question mark (?) in the given series? 13, 21, 29, 37, 45, ?",
-    "qh": "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? 13, 21, 29, 37, 45, ?",
+    "qe": "Choose the number that completes the analogy: 6 : 216 :: 8 : ?",
+    "qh": "वह संख्या चुनिए जो सादृश्य पूरा करती है: 6 : 216 :: 8 : ?",
+    "oe": [
+      "502",
+      "524",
+      "64",
+      "512"
+    ],
+    "oh": [
+      "502",
+      "524",
+      "64",
+      "512"
+    ],
+    "a": 3,
+    "e": "Step 1: 6^3 = 216.\nStep 2: 8^3 = 512.\nStep 3: Atah, sahi vikalp '512' hai.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_02",
+    "qe": "Complete the letter-cluster analogy: GH : KL :: UV : ?",
+    "qh": "अक्षर-समूह का सादृश्य पूरा कीजिए: GH : KL :: UV : ?",
+    "oe": [
+      "YZ",
+      "YA",
+      "YY",
+      "ZZ"
+    ],
+    "oh": [
+      "YZ",
+      "YA",
+      "YY",
+      "ZZ"
+    ],
+    "a": 0,
+    "e": "Step 1: Dono letters 4 aage hain.\nStep 2: UV + 4 = YZ.\nStep 3: Atah, sahi vikalp 'YZ' hai.",
+    "topic_tag": "reasoning.analogy.word_analogy"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_03",
+    "qe": "Study the arrangement and answer: 9 N 3 Q 6 S 1 U 7 W 2 Y How many digits are immediately followed by a letter?",
+    "qh": "व्यवस्था का अध्ययन करें: 9 N 3 Q 6 S 1 U 7 W 2 Y\nकितने अंकों के तुरंत बाद अक्षर आता है?",
+    "oe": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "oh": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "a": 1,
+    "e": "Step 1: Har digit ke baad wala element dekhein.\nStep 2: Aise 6 sthaan hain.\nStep 3: Atah, sahi vikalp '6' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_04",
+    "qe": "Which number does not belong to the group? 11, 13, 17, 21",
+    "qh": "कौन-सी संख्या समूह में नहीं आती? 11, 13, 17, 21",
+    "oe": [
+      "11",
+      "13",
+      "21",
+      "17"
+    ],
+    "oh": [
+      "11",
+      "13",
+      "21",
+      "17"
+    ],
+    "a": 2,
+    "e": "Step 1: Baaki teen ek hi pattern (square/cube/prime) follow karte hain.\nStep 2: 21 fit nahi hota.\nStep 3: Atah, sahi vikalp '21' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_05",
+    "qe": "Complete the series: D4, F6, H8, ?",
+    "qh": "श्रेणी पूरी कीजिए: D4, F6, H8, ?",
+    "oe": [
+      "K10",
+      "J11",
+      "L10",
+      "J10"
+    ],
+    "oh": [
+      "K10",
+      "J11",
+      "L10",
+      "J10"
+    ],
+    "a": 3,
+    "e": "Step 1: Letter aur number dono +2 badh rahe hain.\nStep 2: Agla term = J10.\nStep 3: Atah, sahi vikalp 'J10' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_06",
+    "qe": "Select the related word: Book : Library :: Painting : ?",
+    "qh": "संबंधित शब्द चुनिए: Book : Library :: Painting : ?",
+    "oe": [
+      "Museum",
+      "School",
+      "Hive",
+      "Cut"
+    ],
+    "oh": [
+      "Museum",
+      "School",
+      "Hive",
+      "Cut"
+    ],
+    "a": 0,
+    "e": "Step 1: Book ka sthaan/kaam Library se juda hai.\nStep 2: Usi tarah Painting ke liye Museum sahi hai.\nStep 3: Atah, sahi vikalp 'Museum' hai.",
+    "topic_tag": "reasoning.analogy.word_analogy"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_07",
+    "qe": "In the number 67428315, 1 is added to every odd digit and 1 is subtracted from every even digit. What number is obtained?",
+    "qh": "यदि संख्या 67428315 के प्रत्येक विषम अंक में 1 जोड़ा जाए और प्रत्येक सम अंक से 1 घटाया जाए, तो नई संख्या क्या होगी?",
+    "oe": [
+      "58317462",
+      "58317426",
+      "67428315",
+      "58417326"
+    ],
+    "oh": [
+      "58317462",
+      "58317426",
+      "67428315",
+      "58417326"
+    ],
+    "a": 1,
+    "e": "Step 1: Har digit par rule lagao: odd +1, even -1.\nStep 2: 67428315 -> 58317426.\nStep 3: Atah, sahi vikalp '58317426' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_08",
+    "qe": "Count the even digits in the number 56710834.",
+    "qh": "संख्या 56710834 में कितने सम अंक हैं?",
+    "oe": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "oh": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "a": 2,
+    "e": "Step 1: Even digits: 6, 0, 8, 4.\nStep 2: Total even digits = 4.\nStep 3: Atah, sahi vikalp '4' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_09",
+    "qe": "Six persons V, W, X, Y, Z and G are sitting around a circular table, facing the centre. V sits opposite Y. W sits immediately to the left of V. X sits immediately to the right of Y. Z sits opposite W. Who sits second to the left of Z?",
+    "qh": "छह व्यक्ति V, W, X, Y, Z और G एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। V, Y के विपरीत बैठा है। W, V के ठीक बाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। Z, W के विपरीत बैठा है। Z के बाएँ दूसरे स्थान पर कौन बैठा है?",
+    "oe": [
+      "W",
+      "X",
+      "Y",
+      "V"
+    ],
+    "oh": [
+      "W",
+      "X",
+      "Y",
+      "V"
+    ],
+    "a": 3,
+    "e": "Step 1: Clues se arrangement (clockwise): V, W, X, Y, Z, G.\nStep 2: V ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'V' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_10",
+    "qe": "Six persons V, W, X, Y, Z and G are sitting around a circular table, facing the centre. V sits opposite Y. W sits immediately to the left of V. X sits immediately to the right of Y. Z sits opposite W. Who sits opposite X?",
+    "qh": "छह व्यक्ति V, W, X, Y, Z और G एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। V, Y के विपरीत बैठा है। W, V के ठीक बाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। Z, W के विपरीत बैठा है। X के विपरीत कौन बैठा है?",
+    "oe": [
+      "G",
+      "V",
+      "W",
+      "X"
+    ],
+    "oh": [
+      "G",
+      "V",
+      "W",
+      "X"
+    ],
+    "a": 0,
+    "e": "Step 1: Clues se arrangement (clockwise): V, W, X, Y, Z, G.\nStep 2: G ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'G' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_11",
+    "qe": "Seven persons V, W, X, Y, Z, G and H are sitting in a straight row facing north. W sits at the extreme left end and H at the extreme right end. V sits immediately to the right of W. X sits immediately to the right of Y. G sits immediately to the right of X. Z sits immediately to the left of H. Who sits second to the left of Z?",
+    "qh": "सात व्यक्ति V, W, X, Y, Z, G और H उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर और H सबसे दाएँ छोर पर बैठा है। V, W के ठीक दाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। G, X के ठीक दाएँ बैठा है। Z, H के ठीक बाएँ बैठा है। Z के बाएँ दूसरे स्थान पर कौन बैठा है?",
+    "oe": [
+      "V",
+      "X",
+      "W",
+      "Y"
+    ],
+    "oh": [
+      "V",
+      "X",
+      "W",
+      "Y"
+    ],
+    "a": 1,
+    "e": "Step 1: Clues se arrangement (left se right): W, V, Y, X, G, Z, H.\nStep 2: X ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'X' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_12",
+    "qe": "Seven persons V, W, X, Y, Z, G and H are sitting in a straight row facing north. W sits at the extreme left end and H at the extreme right end. V sits immediately to the right of W. X sits immediately to the right of Y. G sits immediately to the right of X. Z sits immediately to the left of H. How many persons sit between Y and H?",
+    "qh": "सात व्यक्ति V, W, X, Y, Z, G और H उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर और H सबसे दाएँ छोर पर बैठा है। V, W के ठीक दाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। G, X के ठीक दाएँ बैठा है। Z, H के ठीक बाएँ बैठा है। Y और H के बीच कितने व्यक्ति बैठे हैं?",
+    "oe": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "oh": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "a": 2,
+    "e": "Step 1: Clues se arrangement (left se right): W, V, Y, X, G, Z, H.\nStep 2: Beech me 3 vyakti baithte hain.\nStep 3: Atah, sahi vikalp '3' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "rrb_groupd_reason_s4_13",
+    "qe": "Find the next term in the series: 13, 21, 29, 37, 45, ?",
+    "qh": "श्रेणी में अगला पद ज्ञात कीजिए: 13, 21, 29, 37, 45, ?",
     "oe": [
       "51",
       "56",
@@ -20,9 +260,9 @@
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_02",
-    "qe": "What should come in place of the question mark (?) in the given series? 5, 16, 49, 148, 445, ?",
-    "qh": "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? 5, 16, 49, 148, 445, ?",
+    "p_id": "rrb_groupd_reason_s4_14",
+    "qe": "Which number will come next in the series? 5, 16, 49, 148, 445, ?",
+    "qh": "श्रेणी में अगली संख्या कौन-सी होगी? 5, 16, 49, 148, 445, ?",
     "oe": [
       "1336",
       "1781",
@@ -40,9 +280,9 @@
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_03",
-    "qe": "What should come in place of the question mark (?) in the given series? 64, 69, 68, 73, 72, ?",
-    "qh": "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? 64, 69, 68, 73, 72, ?",
+    "p_id": "rrb_groupd_reason_s4_15",
+    "qe": "Fill in the blank: 64, 69, 68, 73, 72, ?",
+    "qh": "रिक्त स्थान भरिए: 64, 69, 68, 73, 72, ?",
     "oe": [
       "82",
       "77",
@@ -60,7 +300,7 @@
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_04",
+    "p_id": "rrb_groupd_reason_s4_16",
     "qe": "Complete the series: D, G, J, M, P, ?",
     "qh": "श्रेणी पूरी कीजिए: D, G, J, M, P, ?",
     "oe": [
@@ -80,7 +320,7 @@
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_05",
+    "p_id": "rrb_groupd_reason_s4_17",
     "qe": "Complete the series: Y, V, S, P, M, ?",
     "qh": "श्रेणी पूरी कीजिए: Y, V, S, P, M, ?",
     "oe": [
@@ -100,9 +340,9 @@
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_06",
-    "qe": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd letter-cluster: ACF, FHK, KMP, NQS",
-    "qh": "दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: ACF, FHK, KMP, NQS",
+    "p_id": "rrb_groupd_reason_s4_18",
+    "qe": "In the following four letter-clusters, three share a common pattern. Which letter-cluster is different? ACF, FHK, KMP, NQS",
+    "qh": "निम्नलिखित चार अक्षर-समूहों में से तीन एक ही पैटर्न पर हैं। कौन-सा अक्षर-समूह भिन्न है? ACF, FHK, KMP, NQS",
     "oe": [
       "NQS",
       "ACF",
@@ -120,9 +360,9 @@
     "topic_tag": "reasoning.odd_one_out.odd_one_out"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_07",
-    "qe": "In a certain code language, 'STORM' is coded as 'UVQTO'. How will 'LIGHT' be coded?",
-    "qh": "किसी कूट भाषा में 'STORM' को 'UVQTO' लिखा जाता है। 'LIGHT' कैसे लिखा जाएगा?",
+    "p_id": "rrb_groupd_reason_s4_19",
+    "qe": "If 'STORM' is written as 'UVQTO' in a code, what is the code for 'LIGHT'?",
+    "qh": "यदि किसी कूट में 'STORM' को 'UVQTO' लिखा जाता है, तो 'LIGHT' का कूट क्या होगा?",
     "oe": [
       "NKIJW",
       "NKIJV",
@@ -140,9 +380,9 @@
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_08",
-    "qe": "If BOX is coded as 41 (sum of letter positions), what is the code for LAMP?",
-    "qh": "यदि BOX को 41 (अक्षर-स्थानों का योग) के रूप में कूटबद्ध किया जाता है, तो LAMP का कूट क्या है?",
+    "p_id": "rrb_groupd_reason_s4_20",
+    "qe": "The code of BOX is 41, obtained by adding the letter positions. Find the code of LAMP.",
+    "qh": "BOX का कूट 41 है, जो अक्षर-स्थानों को जोड़कर मिलता है। LAMP का कूट ज्ञात कीजिए।",
     "oe": [
       "38",
       "47",
@@ -160,7 +400,7 @@
     "topic_tag": "reasoning.coding.number_coding"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_09",
+    "p_id": "rrb_groupd_reason_s4_21",
     "qe": "If 'x' means '/' and '+' means '-', find the value of: 16 x 8 + 4",
     "qh": "यदि 'x' का अर्थ '/' और '+' का अर्थ '-' है, तो मान ज्ञात कीजिए: 16 x 8 + 4",
     "oe": [
@@ -180,7 +420,7 @@
     "topic_tag": "reasoning.coding.mixed_coding"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_10",
+    "p_id": "rrb_groupd_reason_s4_22",
     "qe": "K is the sister of L. M is the mother of L. How is K related to M?",
     "qh": "K, L की बहन है। M, L की माँ है। K का M से क्या संबंध है?",
     "oe": [
@@ -200,7 +440,7 @@
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_11",
+    "p_id": "rrb_groupd_reason_s4_23",
     "qe": "Pointing to a photo, K said, 'She is the daughter of my mother's only son.' How is the girl related to K?",
     "qh": "तस्वीर की ओर इशारा करते हुए K ने कहा, 'वह मेरी माँ के इकलौते पुत्र की बेटी है।' वह लड़की K से कैसे संबंधित है?",
     "oe": [
@@ -220,7 +460,7 @@
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_12",
+    "p_id": "rrb_groupd_reason_s4_24",
     "qe": "K's father is the only son of M. How is M related to K?",
     "qh": "K के पिता M के इकलौते पुत्र हैं। M का K से क्या संबंध है?",
     "oe": [
@@ -240,9 +480,9 @@
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_13",
-    "qe": "A man walks 7 km East, then turns left and walks 24 km. How far is he from the start?",
-    "qh": "एक व्यक्ति 7 किमी पूर्व, फिर बाएँ मुड़कर 24 किमी चलता है। वह प्रारंभ से कितनी दूर है?",
+    "p_id": "rrb_groupd_reason_s4_25",
+    "qe": "A man goes 7 km East and then turns left, covering 24 km. What is his distance from the starting point?",
+    "qh": "एक व्यक्ति 7 किमी पूर्व जाकर बाएँ मुड़ता है और 24 किमी चलता है। प्रारंभ बिंदु से उसकी दूरी क्या है?",
     "oe": [
       "27 km",
       "17 km",
@@ -260,7 +500,7 @@
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_14",
+    "p_id": "rrb_groupd_reason_s4_26",
     "qe": "A man walks 9 km West, then 12 km South, then 9 km East. How far is he from the starting point?",
     "qh": "एक व्यक्ति 9 किमी West, फिर 12 किमी South, फिर 9 किमी East चलता है। प्रारंभ से कितनी दूर है?",
     "oe": [
@@ -280,7 +520,7 @@
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_15",
+    "p_id": "rrb_groupd_reason_s4_27",
     "qe": "A man is facing West. He turns 90° clockwise and then 90° clockwise. Which direction is he facing now?",
     "qh": "एक व्यक्ति West की ओर मुख किया है। वह 90° दक्षिणावर्त और फिर 90° दक्षिणावर्त मुड़ता है। अब किस दिशा में है?",
     "oe": [
@@ -300,9 +540,9 @@
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_16",
-    "qe": "A student ranked 42th from the top and 11th from the bottom. How many students are in the class?",
-    "qh": "एक विद्यार्थी ऊपर से 42वें और नीचे से 11वें स्थान पर है। कक्षा में कुल कितने विद्यार्थी हैं?",
+    "p_id": "rrb_groupd_reason_s4_28",
+    "qe": "In a class, a student is 42th from the top and 11th from the bottom. Find the total number of students.",
+    "qh": "एक कक्षा में एक विद्यार्थी ऊपर से 42वें और नीचे से 11वें स्थान पर है। कुल विद्यार्थियों की संख्या ज्ञात कीजिए।",
     "oe": [
       "50",
       "55",
@@ -320,9 +560,9 @@
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_17",
-    "qe": "A is 15th from the left and 11th from the right in a row. How many students are in the row?",
-    "qh": "एक पंक्ति में A बाएँ से 15वें और दाएँ से 11वें स्थान पर है। पंक्ति में कितने विद्यार्थी हैं?",
+    "p_id": "rrb_groupd_reason_s4_29",
+    "qe": "In a row, A is 15th from the left end and 11th from the right end. What is the total number of students in the row?",
+    "qh": "एक पंक्ति में A बाएँ छोर से 15वें और दाएँ छोर से 11वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
     "oe": [
       "24",
       "26",
@@ -340,7 +580,7 @@
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
-    "p_id": "rrb_groupd_reason_s4_18",
+    "p_id": "rrb_groupd_reason_s4_30",
     "qe": "Statements: All cars are vehicles. All vehicles have wheels. Which conclusion definitely follows?",
     "qh": "कथन: All cars are vehicles. All vehicles have wheels. कौन-सा निष्कर्ष निश्चित रूप से निकलता है?",
     "oe": [
@@ -358,245 +598,5 @@
     "a": 0,
     "e": "Step 1: Statements ko Venn diagram se samjhein.\nStep 2: Cars vehicles ke andar aur vehicles wheels wale hain.\nStep 3: Atah, sahi vikalp 'All cars have wheels.' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_19",
-    "qe": "Select the related number: 6 : 216 :: 8 : ?",
-    "qh": "संबंधित संख्या चुनिए: 6 : 216 :: 8 : ?",
-    "oe": [
-      "502",
-      "512",
-      "524",
-      "64"
-    ],
-    "oh": [
-      "502",
-      "512",
-      "524",
-      "64"
-    ],
-    "a": 1,
-    "e": "Step 1: 6^3 = 216.\nStep 2: 8^3 = 512.\nStep 3: Atah, sahi vikalp '512' hai.",
-    "topic_tag": "reasoning.numeric_analogy.number_relationships"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_20",
-    "qe": "Select the related letter-cluster: GH : KL :: UV : ?",
-    "qh": "संबंधित अक्षर-समूह चुनिए: GH : KL :: UV : ?",
-    "oe": [
-      "YA",
-      "YY",
-      "YZ",
-      "ZZ"
-    ],
-    "oh": [
-      "YA",
-      "YY",
-      "YZ",
-      "ZZ"
-    ],
-    "a": 2,
-    "e": "Step 1: Dono letters 4 aage hain.\nStep 2: UV + 4 = YZ.\nStep 3: Atah, sahi vikalp 'YZ' hai.",
-    "topic_tag": "reasoning.analogy.word_analogy"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_21",
-    "qe": "Study the arrangement and answer: 9 N 3 Q 6 S 1 U 7 W 2 Y How many digits are immediately followed by a letter?",
-    "qh": "व्यवस्था का अध्ययन करें: 9 N 3 Q 6 S 1 U 7 W 2 Y\nकितने अंकों के तुरंत बाद अक्षर आता है?",
-    "oe": [
-      "7",
-      "5",
-      "8",
-      "6"
-    ],
-    "oh": [
-      "7",
-      "5",
-      "8",
-      "6"
-    ],
-    "a": 3,
-    "e": "Step 1: Har digit ke baad wala element dekhein.\nStep 2: Aise 6 sthaan hain.\nStep 3: Atah, sahi vikalp '6' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_22",
-    "qe": "Find the odd one out: 11, 13, 17, 21",
-    "qh": "विषम संख्या चुनिए: 11, 13, 17, 21",
-    "oe": [
-      "21",
-      "11",
-      "13",
-      "17"
-    ],
-    "oh": [
-      "21",
-      "11",
-      "13",
-      "17"
-    ],
-    "a": 0,
-    "e": "Step 1: Baaki teen ek hi pattern (square/cube/prime) follow karte hain.\nStep 2: 21 fit nahi hota.\nStep 3: Atah, sahi vikalp '21' hai.",
-    "topic_tag": "reasoning.odd_one_out.odd_one_out"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_23",
-    "qe": "Complete the series: D4, F6, H8, ?",
-    "qh": "श्रेणी पूरी कीजिए: D4, F6, H8, ?",
-    "oe": [
-      "K10",
-      "J10",
-      "J11",
-      "L10"
-    ],
-    "oh": [
-      "K10",
-      "J10",
-      "J11",
-      "L10"
-    ],
-    "a": 1,
-    "e": "Step 1: Letter aur number dono +2 badh rahe hain.\nStep 2: Agla term = J10.\nStep 3: Atah, sahi vikalp 'J10' hai.",
-    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_24",
-    "qe": "Select the related word: Book : Library :: Painting : ?",
-    "qh": "संबंधित शब्द चुनिए: Book : Library :: Painting : ?",
-    "oe": [
-      "School",
-      "Hive",
-      "Museum",
-      "Cut"
-    ],
-    "oh": [
-      "School",
-      "Hive",
-      "Museum",
-      "Cut"
-    ],
-    "a": 2,
-    "e": "Step 1: Book ka sthaan/kaam Library se juda hai.\nStep 2: Usi tarah Painting ke liye Museum sahi hai.\nStep 3: Atah, sahi vikalp 'Museum' hai.",
-    "topic_tag": "reasoning.analogy.word_analogy"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_25",
-    "qe": "If 1 is added to each odd digit and 1 is subtracted from each even digit in the number 67428315, what is the new number?",
-    "qh": "यदि संख्या 67428315 के प्रत्येक विषम अंक में 1 जोड़ा जाए और प्रत्येक सम अंक से 1 घटाया जाए, तो नई संख्या क्या होगी?",
-    "oe": [
-      "58317462",
-      "67428315",
-      "58417326",
-      "58317426"
-    ],
-    "oh": [
-      "58317462",
-      "67428315",
-      "58417326",
-      "58317426"
-    ],
-    "a": 3,
-    "e": "Step 1: Har digit par rule lagao: odd +1, even -1.\nStep 2: 67428315 -> 58317426.\nStep 3: Atah, sahi vikalp '58317426' hai.",
-    "topic_tag": "reasoning.number_series.number_series"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_26",
-    "qe": "How many even digits are there in the number 56710834?",
-    "qh": "संख्या 56710834 में कितने सम अंक हैं?",
-    "oe": [
-      "4",
-      "3",
-      "5",
-      "6"
-    ],
-    "oh": [
-      "4",
-      "3",
-      "5",
-      "6"
-    ],
-    "a": 0,
-    "e": "Step 1: Even digits: 6, 0, 8, 4.\nStep 2: Total even digits = 4.\nStep 3: Atah, sahi vikalp '4' hai.",
-    "topic_tag": "reasoning.number_series.number_series"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_27",
-    "qe": "Six persons V, W, X, Y, Z and G are sitting around a circular table, facing the centre. V sits opposite Y. W sits immediately to the left of V. X sits immediately to the right of Y. Z sits opposite W. Who sits second to the left of Z?",
-    "qh": "छह व्यक्ति V, W, X, Y, Z और G एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। V, Y के विपरीत बैठा है। W, V के ठीक बाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। Z, W के विपरीत बैठा है। Z के बाएँ दूसरे स्थान पर कौन बैठा है?",
-    "oe": [
-      "W",
-      "V",
-      "X",
-      "Y"
-    ],
-    "oh": [
-      "W",
-      "V",
-      "X",
-      "Y"
-    ],
-    "a": 1,
-    "e": "Step 1: Clues se arrangement (clockwise): V, W, X, Y, Z, G.\nStep 2: V ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'V' hai.",
-    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_28",
-    "qe": "Six persons V, W, X, Y, Z and G are sitting around a circular table, facing the centre. V sits opposite Y. W sits immediately to the left of V. X sits immediately to the right of Y. Z sits opposite W. Who sits opposite X?",
-    "qh": "छह व्यक्ति V, W, X, Y, Z और G एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। V, Y के विपरीत बैठा है। W, V के ठीक बाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। Z, W के विपरीत बैठा है। X के विपरीत कौन बैठा है?",
-    "oe": [
-      "V",
-      "W",
-      "G",
-      "X"
-    ],
-    "oh": [
-      "V",
-      "W",
-      "G",
-      "X"
-    ],
-    "a": 2,
-    "e": "Step 1: Clues se arrangement (clockwise): V, W, X, Y, Z, G.\nStep 2: G ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'G' hai.",
-    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_29",
-    "qe": "Seven persons V, W, X, Y, Z, G and H are sitting in a straight row facing north. W sits at the extreme left end and H at the extreme right end. V sits immediately to the right of W. X sits immediately to the right of Y. G sits immediately to the right of X. Z sits immediately to the left of H. Who sits second to the left of Z?",
-    "qh": "सात व्यक्ति V, W, X, Y, Z, G और H उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर और H सबसे दाएँ छोर पर बैठा है। V, W के ठीक दाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। G, X के ठीक दाएँ बैठा है। Z, H के ठीक बाएँ बैठा है। Z के बाएँ दूसरे स्थान पर कौन बैठा है?",
-    "oe": [
-      "V",
-      "W",
-      "Y",
-      "X"
-    ],
-    "oh": [
-      "V",
-      "W",
-      "Y",
-      "X"
-    ],
-    "a": 3,
-    "e": "Step 1: Clues se arrangement (left se right): W, V, Y, X, G, Z, H.\nStep 2: X ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'X' hai.",
-    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s4_30",
-    "qe": "Seven persons V, W, X, Y, Z, G and H are sitting in a straight row facing north. W sits at the extreme left end and H at the extreme right end. V sits immediately to the right of W. X sits immediately to the right of Y. G sits immediately to the right of X. Z sits immediately to the left of H. How many persons sit between Y and H?",
-    "qh": "सात व्यक्ति V, W, X, Y, Z, G और H उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर और H सबसे दाएँ छोर पर बैठा है। V, W के ठीक दाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। G, X के ठीक दाएँ बैठा है। Z, H के ठीक बाएँ बैठा है। Y और H के बीच कितने व्यक्ति बैठे हैं?",
-    "oe": [
-      "3",
-      "1",
-      "2",
-      "4"
-    ],
-    "oh": [
-      "3",
-      "1",
-      "2",
-      "4"
-    ],
-    "a": 0,
-    "e": "Step 1: Clues se arrangement (left se right): W, V, Y, X, G, Z, H.\nStep 2: Beech me 3 vyakti baithte hain.\nStep 3: Atah, sahi vikalp '3' hai.",
-    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   }
 ]

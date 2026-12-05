@@ -24,8 +24,10 @@ def build_set(s):
 
     a,d=[(5,7),(8,6),(11,9),(13,8),(17,12)][s]
     terms=[a+i*d for i in range(5)]; ans=a+5*d
-    add("What should come in place of the question mark (?) in the given series? "+", ".join(map(str,terms))+", ?",
-        "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? "+", ".join(map(str,terms))+", ?",
+    s1="What should come in place of the question mark (?) in the given series? " if s%2==0 else "Find the next term in the series: "
+    h1="दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? " if s%2==0 else "श्रेणी में अगला पद ज्ञात कीजिए: "
+    add(s1+", ".join(map(str,terms))+", ?",
+        h1+", ".join(map(str,terms))+", ?",
         str(ans),[str(ans-2),str(ans+3),str(ans-7)],'reasoning.number_series.number_series',
         [f"Step 1: Har term me {d} jud raha hai.",f"Step 2: {terms[-1]} + {d} = {ans}."])
 
@@ -33,8 +35,10 @@ def build_set(s):
     terms=[a]
     for _ in range(4): terms.append(terms[-1]*k+c)
     ans=terms[-1]*k+c
-    add("What should come in place of the question mark (?) in the given series? "+", ".join(map(str,terms))+", ?",
-        "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? "+", ".join(map(str,terms))+", ?",
+    s2="Complete the series: " if s%2==0 else "Which number will come next in the series? "
+    h2="श्रेणी पूरी कीजिए: " if s%2==0 else "श्रेणी में अगली संख्या कौन-सी होगी? "
+    add(s2+", ".join(map(str,terms))+", ?",
+        h2+", ".join(map(str,terms))+", ?",
         str(ans),[str(ans+terms[-1]),str(ans-5),str(ans+7)],'reasoning.number_series.number_series',
         [f"Step 1: Har term = pichla x {k} + {c}.",f"Step 2: {terms[-1]} x {k} + {c} = {ans}."])
 
@@ -42,8 +46,10 @@ def build_set(s):
     terms=[x]
     for i in range(4): terms.append(terms[-1]+(pa if i%2==0 else -mb))
     ans=terms[-1]+pa
-    add("What should come in place of the question mark (?) in the given series? "+", ".join(map(str,terms))+", ?",
-        "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? "+", ".join(map(str,terms))+", ?",
+    s3="Find the missing number in the series: " if s%2==0 else "Fill in the blank: "
+    h3="श्रेणी में अनुपस्थित संख्या ज्ञात कीजिए: " if s%2==0 else "रिक्त स्थान भरिए: "
+    add(s3+", ".join(map(str,terms))+", ?",
+        h3+", ".join(map(str,terms))+", ?",
         str(ans),[str(ans+pa),str(ans-mb),str(ans+2)],'reasoning.number_series.number_series',
         [f"Step 1: Series me +{pa} aur -{mb} baari-baari ho raha hai.",f"Step 2: Agla +{pa}: {terms[-1]} + {pa} = {ans}."])
 
@@ -64,8 +70,12 @@ def build_set(s):
     oddd=[(16,2,4),(18,3,3),(20,1,3),(14,3,2),(17,2,5)][s]
     clusters=[trio(*x) for x in base]+[trio(*oddd)]
     odd=clusters[-1]
-    add("Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd letter-cluster: "+", ".join(clusters),
-        "दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: "+", ".join(clusters),
+    lq=("Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd letter-cluster: "
+        if s%2==0 else "In the following four letter-clusters, three share a common pattern. Which letter-cluster is different? ")
+    lh=("दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: "
+        if s%2==0 else "निम्नलिखित चार अक्षर-समूहों में से तीन एक ही पैटर्न पर हैं। कौन-सा अक्षर-समूह भिन्न है? ")
+    add(lq+", ".join(clusters),
+        lh+", ".join(clusters),
         odd,[c for c in clusters if c!=odd],'reasoning.odd_one_out.odd_one_out',
         ["Step 1: Pehle teen me +2, phir +3 ka pattern hai.",f"Step 2: {odd} me ye pattern nahi hai."])
 
@@ -76,8 +86,11 @@ def build_set(s):
     d1=qcode[:-1]+L(A.index(qcode[-1])+2)
     d2=qcode[:-1]+L(A.index(qcode[-1]))
     d3=''.join(L(A.index(ch)) for ch in qword)
-    add(f"In a certain code language, '{word}' is coded as '{code}'. How will '{qword}' be coded?",
-        f"किसी कूट भाषा में '{word}' को '{code}' लिखा जाता है। '{qword}' कैसे लिखा जाएगा?",
+    cq=(f"In a certain code language, '{word}' is coded as '{code}'. How will '{qword}' be coded?" if s%2==0
+        else f"If '{word}' is written as '{code}' in a code, what is the code for '{qword}'?")
+    ch=(f"किसी कूट भाषा में '{word}' को '{code}' लिखा जाता है। '{qword}' कैसे लिखा जाएगा?" if s%2==0
+        else f"यदि किसी कूट में '{word}' को '{code}' लिखा जाता है, तो '{qword}' का कूट क्या होगा?")
+    add(cq, ch,
         qcode,[d1,d2,d3],'reasoning.coding.letter_coding',
         [f"Step 1: Har letter {shift} aage badha hai.",f"Step 2: {qword} me +{shift} = {qcode}."])
 
@@ -85,8 +98,11 @@ def build_set(s):
     val=sum(A.index(ch)+1 for ch in word)
     qword=['FAN','RAIN','STAR','LAMP','BIRD'][s]
     qval=sum(A.index(ch)+1 for ch in qword)
-    add(f"If {word} is coded as {val} (sum of letter positions), what is the code for {qword}?",
-        f"यदि {word} को {val} (अक्षर-स्थानों का योग) के रूप में कूटबद्ध किया जाता है, तो {qword} का कूट क्या है?",
+    nq=(f"If {word} is coded as {val} (sum of letter positions), what is the code for {qword}?" if s%2==0
+        else f"The code of {word} is {val}, obtained by adding the letter positions. Find the code of {qword}.")
+    nh=(f"यदि {word} को {val} (अक्षर-स्थानों का योग) के रूप में कूटबद्ध किया जाता है, तो {qword} का कूट क्या है?" if s%2==0
+        else f"{word} का कूट {val} है, जो अक्षर-स्थानों को जोड़कर मिलता है। {qword} का कूट ज्ञात कीजिए।")
+    add(nq, nh,
         str(qval),[str(qval-4),str(qval+5),str(qval-9)],'reasoning.coding.number_coding',
         [f"Step 1: {word} = {' + '.join(str(A.index(c)+1) for c in word)} = {val}.",f"Step 2: {qword} = {' + '.join(str(A.index(c)+1) for c in qword)} = {qval}."])
 
@@ -122,8 +138,11 @@ def build_set(s):
 
     e,nn=[(8,6),(12,5),(9,12),(7,24),(15,8)][s]
     dist=math.hypot(e,nn); ds=fnum(dist)
-    add(f"A man walks {e} km East, then turns left and walks {nn} km. How far is he from the start?",
-        f"एक व्यक्ति {e} किमी पूर्व, फिर बाएँ मुड़कर {nn} किमी चलता है। वह प्रारंभ से कितनी दूर है?",
+    dq=(f"A man walks {e} km East, then turns left and walks {nn} km. How far is he from the start?" if s%2==0
+        else f"A man goes {e} km East and then turns left, covering {nn} km. What is his distance from the starting point?")
+    dh=(f"एक व्यक्ति {e} किमी पूर्व, फिर बाएँ मुड़कर {nn} किमी चलता है। वह प्रारंभ से कितनी दूर है?" if s%2==0
+        else f"एक व्यक्ति {e} किमी पूर्व जाकर बाएँ मुड़ता है और {nn} किमी चलता है। प्रारंभ बिंदु से उसकी दूरी क्या है?")
+    add(dq, dh,
         f"{ds} km",[f"{fnum(dist+2)} km",f"{fnum(abs(nn-e))} km",f"{e+nn} km"],
         'reasoning.direction_sense.direction_and_distance',
         [f"Step 1: East {e} aur North {nn} se right triangle.",f"Step 2: sqrt({e}^2 + {nn}^2) = {ds} km."])
@@ -158,14 +177,20 @@ def build_set(s):
 
     top,bot=[(58,6),(21,7),(35,9),(42,11),(27,13)][s]
     total=top+bot-1
-    add(f"A student ranked {top}th from the top and {bot}th from the bottom. How many students are in the class?",
-        f"एक विद्यार्थी ऊपर से {top}वें और नीचे से {bot}वें स्थान पर है। कक्षा में कुल कितने विद्यार्थी हैं?",
+    rq=(f"A student ranked {top}th from the top and {bot}th from the bottom. How many students are in the class?" if s%2==0
+        else f"In a class, a student is {top}th from the top and {bot}th from the bottom. Find the total number of students.")
+    rh=(f"एक विद्यार्थी ऊपर से {top}वें और नीचे से {bot}वें स्थान पर है। कक्षा में कुल कितने विद्यार्थी हैं?" if s%2==0
+        else f"एक कक्षा में एक विद्यार्थी ऊपर से {top}वें और नीचे से {bot}वें स्थान पर है। कुल विद्यार्थियों की संख्या ज्ञात कीजिए।")
+    add(rq, rh,
         str(total),[str(total-2),str(total+3),str(top+bot)],'reasoning.ranking.position_and_order',
         ["Step 1: Total = top rank + bottom rank - 1.",f"Step 2: {top} + {bot} - 1 = {total}."])
     lft,rgt=[(7,9),(9,12),(13,9),(15,11),(8,14)][s]
     tot2=lft+rgt-1
-    add(f"A is {lft}th from the left and {rgt}th from the right in a row. How many students are in the row?",
-        f"एक पंक्ति में A बाएँ से {lft}वें और दाएँ से {rgt}वें स्थान पर है। पंक्ति में कितने विद्यार्थी हैं?",
+    kq=(f"A is {lft}th from the left and {rgt}th from the right in a row. How many students are in the row?" if s%2==0
+        else f"In a row, A is {lft}th from the left end and {rgt}th from the right end. What is the total number of students in the row?")
+    kh=(f"एक पंक्ति में A बाएँ से {lft}वें और दाएँ से {rgt}वें स्थान पर है। पंक्ति में कितने विद्यार्थी हैं?" if s%2==0
+        else f"एक पंक्ति में A बाएँ छोर से {lft}वें और दाएँ छोर से {rgt}वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?")
+    add(kq, kh,
         str(tot2),[str(tot2-1),str(tot2+1),str(tot2+2)],'reasoning.ranking.position_and_order',
         ["Step 1: Total = left + right - 1.",f"Step 2: {lft} + {rgt} - 1 = {tot2}."])
 
@@ -184,8 +209,11 @@ def build_set(s):
 
     a1,c1=[(4,64),(3,27),(5,125),(6,216),(2,8)][s]
     a2=a1+2; ans=a2**3
-    add(f"Select the related number: {a1} : {c1} :: {a2} : ?",
-        f"संबंधित संख्या चुनिए: {a1} : {c1} :: {a2} : ?",
+    aq=(f"Select the related number: {a1} : {c1} :: {a2} : ?" if s%2==0
+        else f"Choose the number that completes the analogy: {a1} : {c1} :: {a2} : ?")
+    ah=(f"संबंधित संख्या चुनिए: {a1} : {c1} :: {a2} : ?" if s%2==0
+        else f"वह संख्या चुनिए जो सादृश्य पूरा करती है: {a1} : {c1} :: {a2} : ?")
+    add(aq, ah,
         str(ans),[str(ans-10),str(ans+12),str(a2*a2)],'reasoning.numeric_analogy.number_relationships',
         [f"Step 1: {a1}^3 = {c1}.",f"Step 2: {a2}^3 = {ans}."])
 
@@ -193,8 +221,11 @@ def build_set(s):
     off=A.index(l2[0])-A.index(l1[0])
     tgt=['PQ','RS','TU','UV','WX'][s]
     ans=''.join(L(A.index(ch)+1+off) for ch in tgt)
-    add(f"Select the related letter-cluster: {l1} : {l2} :: {tgt} : ?",
-        f"संबंधित अक्षर-समूह चुनिए: {l1} : {l2} :: {tgt} : ?",
+    tq=(f"Select the related letter-cluster: {l1} : {l2} :: {tgt} : ?" if s%2==0
+        else f"Complete the letter-cluster analogy: {l1} : {l2} :: {tgt} : ?")
+    th=(f"संबंधित अक्षर-समूह चुनिए: {l1} : {l2} :: {tgt} : ?" if s%2==0
+        else f"अक्षर-समूह का सादृश्य पूरा कीजिए: {l1} : {l2} :: {tgt} : ?")
+    add(tq, th,
         ans,[ans[0]+L(A.index(ans[1])+2),ans[0]+L(A.index(ans[1])),L(A.index(ans[0])+2)+ans[1]],
         'reasoning.analogy.word_analogy',
         [f"Step 1: Dono letters {off} aage hain.",f"Step 2: {tgt} + {off} = {ans}."])
@@ -208,8 +239,10 @@ def build_set(s):
         ["Step 1: Har digit ke baad wala element dekhein.",f"Step 2: Aise {cnt} sthaan hain."])
 
     arr,odd=[([2,3,5,9],9),([4,9,16,20],20),([8,27,64,100],100),([11,13,17,21],21),([16,25,36,45],45)][s]
-    add("Find the odd one out: "+", ".join(map(str,arr)),
-        "विषम संख्या चुनिए: "+", ".join(map(str,arr)),
+    oq=("Find the odd one out: " if s%2==0 else "Which number does not belong to the group? ")
+    oh=("विषम संख्या चुनिए: " if s%2==0 else "कौन-सी संख्या समूह में नहीं आती? ")
+    add(oq+", ".join(map(str,arr)),
+        oh+", ".join(map(str,arr)),
         str(odd),[str(x) for x in arr if x!=odd],'reasoning.odd_one_out.odd_one_out',
         ["Step 1: Baaki teen ek hi pattern (square/cube/prime) follow karte hain.",f"Step 2: {odd} fit nahi hota."])
 
@@ -237,7 +270,9 @@ def build_set(s):
         ("67428315","58317426",["58317462","67428315","58417326"]),
         ("81947263","72038154",["72038145","81947263","72138154"]),
     ][s]
-    add(f"If 1 is added to each odd digit and 1 is subtracted from each even digit in the number {num}, what is the new number?",
+    dq2=(f"If 1 is added to each odd digit and 1 is subtracted from each even digit in the number {num}, what is the new number?" if s%2==0
+         else f"In the number {num}, 1 is added to every odd digit and 1 is subtracted from every even digit. What number is obtained?")
+    add(dq2,
         f"यदि संख्या {num} के प्रत्येक विषम अंक में 1 जोड़ा जाए और प्रत्येक सम अंक से 1 घटाया जाए, तो नई संख्या क्या होगी?",
         newnum,wrong,'reasoning.number_series.number_series',
         [f"Step 1: Har digit par rule lagao: odd +1, even -1.",
@@ -246,7 +281,9 @@ def build_set(s):
     # digit counting
     num2,cnt = [("74528319",3),("62849153",4),("93476208",5),("56710834",4),("81293705",3)][s]
     d2=[str(cnt-1),str(cnt+1),str(cnt+2)]
-    add(f"How many even digits are there in the number {num2}?",
+    eq2=(f"How many even digits are there in the number {num2}?" if s%2==0
+         else f"Count the even digits in the number {num2}.")
+    add(eq2,
         f"संख्या {num2} में कितने सम अंक हैं?",
         str(cnt),[x for x in d2 if x!=str(cnt)][:3],'reasoning.number_series.number_series',
         [f"Step 1: Even digits: {', '.join(ch for ch in num2 if int(ch)%2==0)}.",
@@ -383,6 +420,8 @@ os.makedirs(OUT,exist_ok=True)
 for s in range(5):
     Q=build_set(s)
     assert len(Q)==30,(s,len(Q))
+    off=(s*6)%30
+    Q=Q[off:]+Q[:off]
     seq=[(i+s)%4 for i in range(30)]
     out=[]
     for i,(item,idx) in enumerate(zip(Q,seq),1):

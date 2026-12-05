@@ -261,3 +261,20 @@ rectangle/triangle multi-step) — wo figure/hosting decide hone ke baad add hog
   volume-CSA set.
 - Distinct maths skeletons: 71 (was 44); templates shared by all five sets: 0
   (was 25); maximum repeat of any skeleton: 3.
+
+---
+
+## 11. Diversity pass (reasoning)
+
+- Reasoning order rotated per set (offsets 0, 6, 12, 18, 24).
+- The three number-series slots now use three different framings each, with an
+  alternate wording on odd-numbered sets: "What should come in place of the
+  question mark?", "Find the next term in the series", "Complete the series",
+  "Which number will come next", "Find the missing number", "Fill in the blank".
+- Single-occurrence slots that repeated identically in all five sets got a second
+  framing on odd sets: letter-cluster odd-one-out, letter coding, sum-of-letter-
+  positions coding, East-then-left direction, top/bottom rank, left/right rank,
+  related number, related letter-cluster, number odd-one-out, and the two digit-
+  manipulation questions.
+- Distinct reasoning skeletons: 107 (was 91); templates shared by all five sets:
+  0 (was 12); maximum repeat of any skeleton: 3 (was 15).
