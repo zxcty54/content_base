@@ -244,3 +244,20 @@ Difficulty match ab roughly **80–85%** (numbers/steps PYQ ke barabar, stem len
 
 Ab bacha hua ek hi bada gap hai: **maths ka top-end geometry** (coordinate geometry,
 rectangle/triangle multi-step) — wo figure/hosting decide hone ke baad add hoga.
+
+---
+
+## 10. Diversity pass (maths)
+
+- Maths question order rotated per set (offsets 0, 6, 12, 18, 24 on the 30 slots).
+- All 30 slots have a second framing on odd-numbered sets: find the number / new
+  expenditure / selling price / alternate standard trig value / total amount / CI
+  (instead of CI-SI) / A's share / difference of numbers / remaining sum / mother's
+  age / total distance / equal-time average / distance in 1 minute / downstream time
+  / one-work time / leak's per-hour fraction / circumference / cylinder CSA / other
+  number / greatest 3-digit multiple / a^2+b^2 / a^2+b^2 from a-b and ab / range /
+  new mixture total / B's share / reverse height-distance set / equivalent single
+  discount / sqrt minus cube root / smallest angle / hemisphere, cylinder, sphere
+  volume-CSA set.
+- Distinct maths skeletons: 71 (was 44); templates shared by all five sets: 0
+  (was 25); maximum repeat of any skeleton: 3.
