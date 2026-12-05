@@ -1,0 +1,145 @@
+# RRB Group D mock sets — PYQ audit
+
+**Question:** agar koi in 15 sectional sets (maths 5 + reasoning 5 + GS 5) se practice kare,
+to kya ye actual RRB Group D paper ke liye valuable hai?
+
+**Short answer:** partial. Arithmetic, basic reasoning aur GS facts ke liye useful drill hai,
+lekin ye paper ka faithful simulation nahi hai. Neeche data aur gaps diye gaye hain.
+
+---
+
+## 1. What was audited
+
+- 10 RRB Group D CBT papers, 2025–26 (27-11-2025, 03-12-2025, 30-12-2025, 08-01-2026,
+  03-08-2026 S1/S2/S3, 04-08-2026 S1, 09-08-2026 S3, 21-08-2026 S3).
+- Har paper 100 questions: **Q1–25 General Science, Q26–50 Mathematics, Q51–80 Reasoning,
+  Q81–100 General Awareness.**
+- Method: PDF text extract, section-wise stem classification + manual sampling.
+  Counts are approximate (some stems are image/figure based and do not extract cleanly).
+
+---
+
+## 2. PYQ blueprint vs our sets
+
+### Mathematics (PYQ 250 Q vs ours 150 Q)
+
+| Topic | PYQ share | Ours | Status |
+|---|---|---|---|
+| Percentage / profit-loss / discount | ~14% | 30 Q (20%) | covered, slightly heavy |
+| SI / CI | ~6% | 15 Q (10%) | covered |
+| Ratio & proportion | ~7% | 10 Q (7%) | covered |
+| Average | ~5% | 10 Q (7%) | covered |
+| Age | ~2–6% | 5 Q (3%) | covered |
+| Speed / train / boat | ~6% | 15 Q (10%) | covered |
+| Work / pipes | ~5% | 10 Q (7%) | covered |
+| Area / perimeter (2D) | ~5–8% | 20 Q (13%) | covered, but simpler |
+| Volume / solids | ~4% | included above | partially |
+| Triangle / circle / rectangle geometry | ~4–8% | few | **under-covered** |
+| Algebra | ~7–14% | 10 Q (7%) | covered |
+| Number system (HCF/LCM, divisibility) | ~5% | 15 Q (10%) | covered |
+| Height & distance / trigonometry | ~2–4% | 10 Q (7%) | covered |
+| Mixture / partnership | ~3% | 10 Q (7%) | covered |
+| **Coordinate geometry** | 1 Q in 250 | 0 | missing (rare) |
+| **Data interpretation (pie/bar)** | 2–6 Q in 250 | 0 | missing (deliberately excluded) |
+
+Difficulty gap: PYQ maths includes questions like
+*"P is any point inside rectangle ABCD, PA = 98, PB = 91, PC = 21, find PD"* and
+*"area of convex pentagon P(0,0), Q(6,0), R(8,3), S(4,7), T(0,4)"*.
+Our sets stop at standard formula-based mensuration. Real paper ke last 5–8 maths questions
+clearly harder hote hain.
+
+### Reasoning (PYQ ~292 Q vs ours 150 Q)
+
+| Topic | PYQ share | Ours | Status |
+|---|---|---|---|
+| Number / letter series | ~20% | 50 Q (33%) | covered, over-weighted |
+| Analogy (word / number / letter-cluster) | ~18% | 15 Q (10%) | **under-covered** |
+| Seating / arrangement | ~8–12% | 10 Q (7%) | covered only linear 6-person |
+| — circular seating | ~3–4% (10 Q) | 0 | **missing** |
+| — 7-person arrangement | 6 Q | 0 | **missing** |
+| Coding-decoding | ~8% | 15 Q (10%) | covered |
+| Direction sense | ~12% | 15 Q (10%) | covered |
+| Blood relations | ~4% | 15 Q (10%) | over-weighted |
+| Ranking / position | ~8% | 15 Q (10%) | covered |
+| Syllogism | ~4% | 5 Q (3%) | slightly light |
+| Odd one out | ~6% | 10 Q (7%) | covered |
+| Digit / number manipulation | present | 0 | missing |
+| Clock / calendar | 0 in sample | 0 | correctly absent |
+
+### General Science (PYQ 250 Q vs ours 150 Q)
+
+| Aspect | PYQ | Ours | Status |
+|---|---|---|---|
+| Physics : Chemistry : Biology | ~34 : 26 : 19 (+ misc) | 35 : 37 : 28 | close |
+| Statement-based ("Statement 1 / Statement 2", "which is correct") | ~10% | 10 Q (7%) | close |
+| Match-the-column | ~2% (5 Q) | 0 | **missing** |
+| "NOT / does not / cannot" type | ~11% | 10 Q (7%) | close |
+| Numerical physics (P = V²/R, v = u + gt) | ~6% | 15 Q (10%) | covered |
+| "Why / reason" conceptual | ~14% | few | **under-covered** |
+| Application ("if stamens are non-functional...") | common | some | partial |
+
+Real GS questions are NCERT-application style, not pure one-liners:
+*"When a thick glass slab is placed over printed matter, the letters appear raised. This is due to ___"*,
+*"If the stamens of a flower are non-functional, which process will NOT be done?"*,
+*"What is the main role of micelles in the cleansing action of soap?"*
+
+---
+
+## 3. Format-level verdict
+
+| Check | PYQ | Ours | Verdict |
+|---|---|---|---|
+| 30 Q per section | 25 GS / 25 maths / 30 reasoning | 30 each | reasoning matches, maths/GS +5 |
+| 4 options, single correct | yes | yes | matches |
+| Negative marking +1 / −1/3 | yes | not applicable (content only) | n/a |
+| Statement-based GS | ~10% | 7% | close |
+| Match-the-column GS | present | absent | gap |
+| Circular / 7-person puzzle | present | absent | gap |
+| Hard maths (geometry/coordinate) | present | absent | gap |
+| Figure-based questions | present | deliberately absent | by instruction |
+| General Awareness (Q81–100) | 20 Q | absent | out of scope (instructed) |
+
+---
+
+## 4. Is practice valuable?
+
+**Yes, but as sectional drilling — not as a full mock.**
+
+What these sets genuinely train:
+- Arithmetic speed: percentage, profit/loss, SI/CI, ratio, average, speed, work, pipes, mixture.
+- Reasoning basics: series, coding, blood relations, direction, ranking, linear seating.
+- GS recall: NCERT-level physics/chemistry/biology facts in exam phrasing.
+
+Where a student will be caught short if they rely on these alone:
+1. **General Awareness (20 marks)** — completely absent. Real paper me current affairs +
+   static GK aata hai (May 2025 High Court order, new digital facilities, sports awards, etc.).
+2. **Circular seating and 7-person arrangements** — PYQ sample me 10 circular aur 6 seven-person questions (roughly 1–2 per paper).
+3. **Harder maths** — coordinate geometry, rectangle/triangle geometry, multi-step
+   mensuration; our sets are one level easier at the top end.
+4. **Match-the-column and statement-pair GS** — 5–8 questions per paper ka style missing.
+5. **Digit-manipulation reasoning** — "1 is added to each odd digit..." type.
+
+Rough coverage estimate (pattern, not marks): **maths ~60–65%, reasoning ~65%,
+GS ~70%**. Overall the sets are a **6.5/10 pattern match** and slightly easier than the
+actual paper.
+
+---
+
+## 5. Priority fixes (if these sets are to be used seriously)
+
+1. Reasoning me **circular seating** aur **7-person linear** passage add karo
+   (2 questions per passage, jaise abhi 6-person hai).
+2. GS me **match-the-column** (2 per set) aur statement-pair questions 3 per set tak badhao.
+3. Maths me **multi-step geometry** (triangle altitude, rectangle/circle combined) 1–2 per set;
+   coordinate geometry optional.
+4. GA ke liye alag 20-Q section sets banao (agar scope me ho).
+5. Difficulty curve: last 5 questions of each section ko clearly harder rakho.
+
+---
+
+## 6. Caveats
+
+- Counts keyword-based hain; PDF extraction me kuch figure-based stems miss ho jaate hain.
+- PYQ questions copyrighted hain — in sets me sirf **pattern aur topic mix** follow kiya gaya
+  hai, wording original hai.
+- GA aur figure-based questions jaan-boojh kar exclude kiye gaye hain (user instruction).
