@@ -127,14 +127,16 @@ def build_set(s):
         ans,d,'maths.profit_and_loss.profit_loss_problems',
         STEP(f"{'Profit' if diff>0 else 'Loss'} = {SP} - {CP} = {abs(diff)}.",f"{kind.title()}% = ({abs(diff)} x 100)/{CP} = {fnum(round(pv,2))}%."))
 
-    # 4. two successive discounts
-    MP,D1,D2 = [(2500,20,10),(1800,25,20),(6400,15,10),(4500,30,20),(3200,12.5,20)][s]
-    SPv = MP*(1-D1/100)*(1-D2/100)
-    ans,d = make(SPv,'money')
-    add(f"The marked price of an article is Rs. {MP:,}. Two successive discounts of {fnum(D1)}% and {D2}% are given on it. Find the selling price.",
-        f"किसी वस्तु का अंकित मूल्य Rs. {MP:,} है। उस पर {fnum(D1)}% और {D2}% की दो क्रमागत छूट दी जाती है। विक्रय मूल्य ज्ञात कीजिए।",
-        ans,d,'maths.discount.discount_problems',
-        STEP(f"After first discount: {MP} x (1 - {fnum(D1)}/100).",f"After second: that value x (1 - {D2}/100) = {fnum(SPv)}."))
+    # 4. trigonometry: standard values
+    q,qh,a_,dist = [
+      ("Find the value of sin 30° + cos 60°.","sin 30° + cos 60° का मान ज्ञात कीजिए।","1",["0","1/2","2"]),
+      ("Find the value of tan 45° + cot 45°.","tan 45° + cot 45° का मान ज्ञात कीजिए।","2",["1","3","1/2"]),
+      ("Find the value of cos 0° + sin 90°.","cos 0° + sin 90° का मान ज्ञात कीजिए।","2",["0","1","1/2"]),
+      ("Find the value of tan 60° x cot 60°.","tan 60° x cot 60° का मान ज्ञात कीजिए।","1",["0","sqrt(3)","3"]),
+      ("Find the value of sin 90° - cos 0°.","sin 90° - cos 0° का मान ज्ञात कीजिए।","0",["1","1/2","2"]),
+    ][s]
+    add(q,qh,a_,dist,'maths.trigonometry.trigonometry_problems',
+        STEP("Standard trigonometric values rakhein.", f"Expression ka maan {a_} hai."))
 
     # 5. simple interest
     Pr,R,T = [(6800,15,2),(4500,8,3),(12500,12,4),(9600,7.5,2),(15000,9,3)][s]
@@ -354,14 +356,25 @@ def build_set(s):
         *make(pa,'money'),'maths.partnership.partnership_problems',
         STEP(f"Profit ratio = {ia} x {ta} : {ib} x {tb} = {A1} : {B1}.",f"A's share = {prof} x {A1}/{tot} = {fnum(pa)}."))
 
-    # 26. rate of SI
-    Pr2,Amt,T2 = [(5000,6200,4),(8000,9200,3),(12000,15600,4),(6000,6900,3),(9000,10800,4)][s]
-    si2 = Amt-Pr2
-    rate = si2*100/(Pr2*T2)
-    add(f"At what rate percent per annum of simple interest will Rs. {Pr2:,} amount to Rs. {Amt:,} in {T2} years?",
-        f"किस वार्षिक साधारण ब्याज दर से Rs. {Pr2:,} {T2} वर्ष में Rs. {Amt:,} हो जाएगा?",
-        *make(rate,'pct'),'maths.simple_interest.simple_interest_problems',
-        STEP(f"SI = {Amt} - {Pr2} = {si2}.",f"R = (SI x 100)/(P x T) = ({si2} x 100)/({Pr2} x {T2}) = {fnum(rate)}%."))
+    # 26. trigonometry: heights and distances
+    q,qh,a_,dist,st1,st2 = [
+      ("A tower stands on level ground. From a point 30 m away from its foot, the angle of elevation of its top is 45°. Find the height of the tower.",
+       "एक मीनार समतल भूमि पर खड़ी है। उसके तल से 30 m दूर एक बिंदु से मीनार के शिखर का उन्नयन कोण 45° है। मीनार की ऊँचाई ज्ञात कीजिए।",
+       "30 m",["15 m","30 sqrt(3) m","60 m"],"tan 45° = 1","Height = 30 x tan 45° = 30 m."),
+      ("A ladder 10 m long makes an angle of 30° with the ground. How high does it reach on the wall?",
+       "10 m लंबी एक सीढ़ी भूमि से 30° का कोण बनाती है। वह दीवार पर कितनी ऊँचाई तक पहुँचती है?",
+       "5 m",["10 m","5 sqrt(3) m","20 m"],"sin 30° = 1/2","Height = 10 x sin 30° = 5 m."),
+      ("When the length of the shadow of a pole is equal to its height, the angle of elevation of the Sun is:",
+       "जब किसी खंभे की छाया की लंबाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होता है?",
+       "45°",["30°","60°","90°"],"tan θ = height/shadow = 1","tan θ = 1 se θ = 45°."),
+      ("From a point 24 m away from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",
+       "एक मीनार के तल से 24 m दूर एक बिंदु से उसके शिखर का उन्नयन कोण 45° है। मीनार की ऊँचाई ज्ञात कीजिए।",
+       "24 m",["12 m","24 sqrt(3) m","48 m"],"tan 45° = 1","Height = 24 x tan 45° = 24 m."),
+      ("If the shadow of a tower is sqrt(3) times its height, then the angle of elevation of the Sun is:",
+       "यदि किसी मीनार की छाया उसकी ऊँचाई की sqrt(3) गुनी है, तो सूर्य का उन्नयन कोण कितना है?",
+       "30°",["45°","60°","15°"],"tan θ = height/shadow = 1/sqrt(3)","tan θ = 1/sqrt(3) se θ = 30°."),
+    ][s]
+    add(q,qh,a_,dist,'maths.trigonometry.trigonometry_problems',STEP(st1,st2))
 
     # 27. decimals / fractions
     if s==0: expr,val,txt = "0.36 x 0.45",0.162,"0.162"
@@ -395,18 +408,30 @@ def build_set(s):
         *make(ang,'deg'),'maths.mensuration_2d.plane_mensuration_problems',
         STEP(f"Sum of parts = {tot_}, and angle sum = 180°.",f"Largest angle = 180 x {max(a1_,a2_,a3_)}/{tot_} = {ang}°."))
 
-    # 30. election
-    V,turn,sharep = [(8000,75,60),(12000,70,55),(15000,80,65),(20000,60,45),(25000,72,50)][s]
-    votes = int(V*turn/100*sharep/100)
-    add(f"In an election, {turn}% of {V:,} voters cast their votes and {sharep}% of these voted for candidate A. How many votes did A get?",
-        f"एक चुनाव में {V:,} मतदाताओं में से {turn}% ने मतदान किया और उनमें से {sharep}% ने उम्मीदवार A को मत दिया। A को कितने मत मिले?",
-        *make(votes,'plain'),'maths.percentage.percentage_problems',
-        STEP(f"Votes polled = {V} x {turn}/100 = {int(V*turn/100)}.",f"A's votes = {int(V*turn/100)} x {sharep}/100 = {votes}."))
+    # 30. cone and sphere (no figure needed)
+    q,qh,a_,dist,st1,st2 = [
+      ("Find the total surface area of a sphere of radius 7 cm. (Take pi = 22/7)",
+       "7 cm त्रिज्या वाले गोले का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (pi = 22/7 लें)",
+       "616 cm2",["308 cm2","1232 cm2","88 cm2"],"TSA of sphere = 4 x pi x r x r","4 x (22/7) x 7 x 7 = 616 cm2."),
+      ("Find the curved surface area of a cone of radius 7 cm and slant height 10 cm. (Take pi = 22/7)",
+       "7 cm त्रिज्या और 10 cm तिर्यक ऊँचाई वाले शंकु का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (pi = 22/7 लें)",
+       "220 cm2",["440 cm2","154 cm2","110 cm2"],"CSA of cone = pi x r x l","(22/7) x 7 x 10 = 220 cm2."),
+      ("Find the volume of a cone of radius 7 cm and height 9 cm. (Take pi = 22/7)",
+       "7 cm त्रिज्या और 9 cm ऊँचाई वाले शंकु का आयतन ज्ञात कीजिए। (pi = 22/7 लें)",
+       "462 cm3",["154 cm3","1386 cm3","308 cm3"],"Volume of cone = (1/3) x pi x r x r x h","(1/3) x (22/7) x 7 x 7 x 9 = 462 cm3."),
+      ("Find the total surface area of a sphere of radius 3.5 cm. (Take pi = 22/7)",
+       "3.5 cm त्रिज्या वाले गोले का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (pi = 22/7 लें)",
+       "154 cm2",["77 cm2","308 cm2","616 cm2"],"TSA of sphere = 4 x pi x r x r","4 x (22/7) x 3.5 x 3.5 = 154 cm2."),
+      ("Find the volume of a cone of radius 14 cm and height 6 cm. (Take pi = 22/7)",
+       "14 cm त्रिज्या और 6 cm ऊँचाई वाले शंकु का आयतन ज्ञात कीजिए। (pi = 22/7 लें)",
+       "1232 cm3",["308 cm3","3696 cm3","616 cm3"],"Volume of cone = (1/3) x pi x r x r x h","(1/3) x (22/7) x 14 x 14 x 6 = 1232 cm3."),
+    ][s]
+    add(q,qh,a_,dist,'maths.mensuration_2d.plane_mensuration_problems',STEP(st1,st2))
 
     return Q
 
 KEYS = ['maths.percentage.percentage_problems','maths.profit_and_loss.profit_loss_problems',
-        'maths.discount.discount_problems','maths.simple_interest.simple_interest_problems',
+        'maths.simple_interest.simple_interest_problems','maths.trigonometry.trigonometry_problems',
         'maths.compound_interest.compound_interest_problems','maths.ratio.ratio_and_proportion_problems',
         'maths.average.average_problems','maths.age.age_problems','maths.arithmetic.arithmetic_problems',
         'maths.train.train_speed_problems','maths.boats_and_streams.boat_stream_problems',
