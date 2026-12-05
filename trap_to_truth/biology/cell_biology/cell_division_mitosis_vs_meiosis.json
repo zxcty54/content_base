@@ -1,0 +1,275 @@
+{
+  "id": "ttt_biology_cell_biology_cell_division_mitosis_vs_meiosis",
+  "widget_type": "trap_to_truth",
+  "subject": "biology",
+  "chapter_no": 1,
+  "chapter_slug": "cell_biology",
+  "chapter_title_en": "Cell Biology & Cell Division",
+  "chapter_title_hi": "कोशिका विज्ञान एवं कोशिका विभाजन",
+  "subtopic_no": 4,
+  "slug": "cell_division_mitosis_vs_meiosis",
+  "title_en": "Mitosis vs Meiosis, Crossing Over & Cell Cycle Checkpoints",
+  "title_hi": "समसूत्री (Mitosis) बनाम अर्धसूत्री (Meiosis) विभाजन एवं जीन विनिमय",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "bio.cell_biology.cell_division",
+  "trap_questions": [
+    {
+      "p_id": "ttt_bio_c4_01",
+      "qe": "During which specific phase of the Cell Cycle does DNA Replication take place before a cell divides?",
+      "qh": "कोशिका विभाजन से पहले कोशिका चक्र के किस चरण में DNA का द्विगुणन (Replication) होता है?",
+      "oe": [
+        "Metaphase",
+        "S-phase (Synthesis phase) of Interphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "oh": [
+        "मेटाफेज",
+        "अंतरावस्था की S-प्रावस्था (Synthesis phase)",
+        "एनाफेज",
+        "टीलोफेज"
+      ],
+      "a": 1,
+      "e": "Interphase mein G₁ → S (DNA doubles!) → G₂ phases aati hain.",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_02",
+      "qe": "Which process during Meiosis I mixes maternal and paternal genes so that brothers and sisters (except identical twins) never look 100% identical?",
+      "qh": "अर्धसूत्री विभाजन-I में होने वाली कौन-सी प्रक्रिया माता-पिता के जीनों को मिलाकर संतानों में आनुवंशिक विविधता उत्पन्न करती है?",
+      "oe": [
+        "Crossing Over (in Prophase I)",
+        "Cytokinesis",
+        "Plasmolysis",
+        "Binary fission"
+      ],
+      "oh": [
+        "जीन विनिमय / क्रॉसिंग ओवर (प्रोफेज-I में)",
+        "कोशिकाद्रव्य विभाजन",
+        "जीवद्रव्यकुंचन",
+        "द्विखंडन"
+      ],
+      "a": 0,
+      "e": "Homologous chromosomes apas mein segments exchange karte hain = Crossing Over!",
+      "topic_tag": "bio.cell_biology.cell_division"
+    }
+  ],
+  "truth_theory": {
+    "hook": "MITOSIS (Somatic body cells, growth/healing) 1 cell se 2 IDENTICAL Diploid (2n) cells banata hai; MEIOSIS (Gametes — Sperm/Egg) 1 cell se 4 HAPLOID (n) VARIED cells banata hai via Crossing Over!",
+    "why_students_fail": "Students Mitosis (2 daughter cells, 2n → 2n) vs Meiosis (4 daughter cells, 2n → n), Crossing Over (Meiosis I Prophase!), aur DNA replication stage (S-phase of Interphase) bhool jaate hain.",
+    "core_points": [
+      {
+        "heading": "Mitosis (Equational Division — समसूत्री)",
+        "body": "Occurs in: Somatic (body) cells for growth, tissue repair, and asexual reproduction. Divisions: 1 division → 2 genetically IDENTICAL Diploid (2n → 2n) daughter cells! NO crossing over."
+      },
+      {
+        "heading": "Meiosis (Reductional Division — अर्धसूत्री)",
+        "body": "Occurs in: Germ/Reproductive cells to form Gametes (Sperm/Ovum, Pollen/Egg). Divisions: 2 divisions (Meiosis I & II) → 4 genetically DIFFERENT Haploid (2n → n = 23 in humans!) daughter cells! Crossing Over in Prophase I creates genetic variation for evolution!"
+      },
+      {
+        "heading": "Cell Cycle Phases (I-PMAT)",
+        "body": "Interphase (~95% time): G₁ (growth) → S-Phase (DNA REPLICATION doubles!) → G₂ (prep). M-Phase: Prophase → Metaphase (chromosomes align at equator — best to count/photograph chromosomes!) → Anaphase (chromatids pull apart!) → Telophase (2 nuclei form) + Cytokinesis (cytoplasm splits)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Feature",
+        "Mitosis (समसूत्री)",
+        "Meiosis (अर्धसूत्री)"
+      ],
+      "rows": [
+        [
+          "Where it occurs",
+          "Body (Somatic) cells",
+          "Sex/Germ cells (Testes, Ovary, Anther)"
+        ],
+        [
+          "Daughter Cells",
+          "2 Identical cells",
+          "4 Non-identical cells"
+        ],
+        [
+          "Chromosome No.",
+          "Same (2n → 2n, 46 → 46)",
+          "Halved (2n → n, 46 → 23)"
+        ],
+        [
+          "Crossing Over",
+          "Absent (No variation)",
+          "Present (Prophase I → Evolution!)"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Agar Meiosis na hota, toh har generation mein Sperm (46) + Ovum (46) milkar 92, 184... chromosomes double hote chale jaate!",
+      "Uncontrolled Mitosis (cell division ka control kho jaana) hi CANCER ka root cause hai!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_bio_c4_03",
+      "qe": "How many daughter cells and chromosome sets are produced from ONE diploid (2n = 46) human cell undergoing Mitosis vs Meiosis?",
+      "qh": "मानव की एक द्विगुणित (2n = 46) कोशिका में समसूत्री (Mitosis) और अर्धसूत्री (Meiosis) से क्रमशः कितनी संतति कोशिकाएँ और गुणसूत्र बनते हैं?",
+      "oe": [
+        "1 cell and 8 cells",
+        "2 identical cells (46 chromosomes each) in Mitosis; 4 haploid cells (23 chromosomes each) in Meiosis",
+        "2 cells (23) and 4 cells (46)",
+        "4 cells (46) and 2 cells (23)"
+      ],
+      "oh": [
+        "1 और 8 कोशिकाएँ",
+        "समसूत्री में 2 कोशिकाएँ (46 गुणसूत्र प्रत्येक); अर्धसूत्री में 4 कोशिकाएँ (23 गुणसूत्र प्रत्येक)",
+        "2 कोशिकाएँ (23)",
+        "4 कोशिकाएँ और 2 कोशिकाएँ"
+      ],
+      "a": 1,
+      "e": "Mitosis = Equational (2n → 2n); Meiosis = Reductional (2n → n).",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_04",
+      "qe": "Which type of cell division heals a skin cut, grows a child taller, and replaces old blood/skin cells?",
+      "qh": "त्वचा का घाव भरने, बच्चे की लंबाई बढ़ने और पुरानी कोशिकाओं के स्थान पर नई कोशिकाएँ बनाने के लिए कौन-सा विभाजन होता है?",
+      "oe": [
+        "Meiosis",
+        "Conjugation",
+        "Budding only",
+        "Mitosis"
+      ],
+      "oh": [
+        "अर्धसूत्री विभाजन",
+        "संयुग्मन",
+        "मुकुलन",
+        "समसूत्री विभाजन (Mitosis)"
+      ],
+      "a": 3,
+      "e": "Growth aur repair ke liye exact genetic copies chahiye → Mitosis!",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_05",
+      "qe": "During which stage of Mitosis are chromosomes clearest and aligned along the cell's equatorial plate (best stage to study chromosome number/shape)?",
+      "qh": "समसूत्री विभाजन के किस चरण में गुणसूत्र सबसे स्पष्ट दिखते हैं और कोशिका के मध्य रेखा (Equator) पर पंक्तिबद्ध हो जाते हैं?",
+      "oe": [
+        "Metaphase",
+        "Telophase",
+        "Prophase",
+        "Anaphase"
+      ],
+      "oh": [
+        "मेटाफेज (Metaphase)",
+        "टीलोफेज",
+        "प्रोफेज",
+        "एनाफेज"
+      ],
+      "a": 0,
+      "e": "M for Middle / Metaphase!",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_06",
+      "qe": "What happens when normal body cells lose their built-in regulatory brakes and undergo uncontrolled, rapid Mitosis?",
+      "qh": "जब शरीर की सामान्य कोशिकाएँ अपने विभाजन का नियंत्रण खोकर अनियंत्रित और तेजी से समसूत्री विभाजन करने लगती हैं, तो कौन-सा रोग होता है?",
+      "oe": [
+        "Tuberculosis",
+        "Cancer (Malignant tumour)",
+        "Diabetes",
+        "Rickets"
+      ],
+      "oh": [
+        "तपेदिक",
+        "कैंसर (Cancer)",
+        "मधुमेह",
+        "रिकेट्स"
+      ],
+      "a": 1,
+      "e": "Uncontrolled mitosis = Tumour/Cancer.",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_07",
+      "qe": "How does Cytokinesis (cytoplasm division) differ in a Plant cell compared to an Animal cell?",
+      "qh": "कोशिका विभाजन के अंत में कोशिकाद्रव्य विभाजन (Cytokinesis) पादप कोशिका और जंतु कोशिका में किस प्रकार भिन्न होता है?",
+      "oe": [
+        "Both pinch inward",
+        "Animal cells pinch inward via a cleavage furrow; Plant cells build a new Cell Plate outward from the centre",
+        "Plant cells pinch inward",
+        "Plant cells never divide cytoplasm"
+      ],
+      "oh": [
+        "दोनों अंदर दबती हैं",
+        "जंतु कोशिका बाहर से अंदर की ओर खांच (Cleavage furrow) से बंटती है; पादप कोशिका केंद्र से बाहर की ओर 'सेल प्लेट' बनाकर बंटती है",
+        "पादप अंदर दबती है",
+        "पादप में विभाजन नहीं"
+      ],
+      "a": 1,
+      "e": "Rigid cell wall ki wajah se plant cell pinch nahi ho sakti, isliye Golgi vesicles centre mein Cell Plate banate hain!",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_08",
+      "qe": "Why is Meiosis essential for sexually reproducing organisms like humans?",
+      "qh": "लैंगिक जनन करने वाले जीवों (जैसे मनुष्य) के लिए अर्धसूत्री विभाजन (Meiosis) क्यों अनिवार्य है?",
+      "oe": [
+        "To make clones",
+        "To heal wounds",
+        "To halve chromosomes in gametes (n=23) so fertilization restores the exact diploid number (2n=46) in the offspring",
+        "To double chromosome count every generation"
+      ],
+      "oh": [
+        "क्लोन बनाने हेतु",
+        "घाव भरने हेतु",
+        "युग्मकों में गुणसूत्र आधे (23) करने हेतु ताकि निषेचन से संतान में फिर से सही 46 संख्या बनी रहे",
+        "हर पीढ़ी में गुणसूत्र दोगुने करने हेतु"
+      ],
+      "a": 2,
+      "e": "Sperm (23) + Ovum (23) → Zygote (46)!",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_09",
+      "qe": "During which stage of Mitosis do sister chromatids separate and get pulled toward opposite poles?",
+      "qh": "समसूत्री विभाजन के किस चरण में अर्धगुणसूत्र (Sister chromatids) अलग होकर विपरीत ध्रुवों की ओर खिंच जाते हैं?",
+      "oe": [
+        "Prophase",
+        "Anaphase",
+        "Metaphase",
+        "Interphase"
+      ],
+      "oh": [
+        "प्रोफेज",
+        "एनाफेज (Anaphase)",
+        "मेटाफेज",
+        "अंतरावस्था"
+      ],
+      "a": 1,
+      "e": "A for Apart / Anaphase!",
+      "topic_tag": "bio.cell_biology.cell_division"
+    },
+    {
+      "p_id": "ttt_bio_c4_10",
+      "qe": "What is the biological term for programmed, controlled self-destruction of damaged or unneeded cells (e.g., disappearance of a tadpole's tail)?",
+      "qh": "क्षतिग्रस्त या अनावश्यक कोशिकाओं के क्रमादेशित, नियंत्रित आत्म-विनाश (जैसे टैडपोल की पूँछ का गायब होना) को क्या कहते हैं?",
+      "oe": [
+        "Apoptosis (Programmed cell death)",
+        "Plasmolysis",
+        "Meiosis",
+        "Mitosis"
+      ],
+      "oh": [
+        "एपोप्टोसिस (Apoptosis — क्रमादेशित कोशिका मृत्यु)",
+        "जीवद्रव्यकुंचन",
+        "अर्धसूत्री",
+        "समसूत्री"
+      ],
+      "a": 0,
+      "e": "Normal body shaping aur cancer cells rokne mein Apoptosis vital hai.",
+      "topic_tag": "bio.cell_biology.cell_division"
+    }
+  ]
+}

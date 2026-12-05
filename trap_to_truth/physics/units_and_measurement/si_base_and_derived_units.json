@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_units_and_measurement_si_base_and_derived_units",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 1,
+  "chapter_slug": "units_and_measurement",
+  "chapter_title_en": "Units, Dimensions & Measuring Instruments",
+  "chapter_title_hi": "मात्रक, विमाएँ एवं मापक यंत्र",
+  "subtopic_no": 1,
+  "slug": "si_base_and_derived_units",
+  "title_en": "SI Base Units, Supplementary Units & Derived Units",
+  "title_hi": "SI मूल मात्रक, पूरक मात्रक एवं व्युत्पन्न मात्रक",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.measurement.units_and_instruments",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_u1_01",
+      "qe": "Which of the following is the SI base unit of thermodynamic temperature?",
+      "qh": "ऊष्मागतिकीय तापमान (Thermodynamic temperature) का SI मूल मात्रक क्या है?",
+      "oe": [
+        "Kelvin",
+        "Degree Celsius",
+        "Calorie",
+        "Degree Fahrenheit"
+      ],
+      "oh": [
+        "केल्विन (Kelvin)",
+        "डिग्री सेल्सियस",
+        "कैलोरी",
+        "डिग्री फारेनहाइट"
+      ],
+      "a": 0,
+      "e": "SI system mein 7 base units mein temperature ka standard unit Kelvin (K) hai, Celsius nahi.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_02",
+      "qe": "Which pair of physical quantities has the exact SAME SI unit and dimensional formula?",
+      "qh": "निम्नलिखित में से किस भौतिक राशि युग्म की SI इकाई और विमीय सूत्र समान होते हैं?",
+      "oe": [
+        "Speed and Acceleration",
+        "Work and Power",
+        "Impulse and Linear Momentum",
+        "Force and Pressure"
+      ],
+      "oh": [
+        "चाल और त्वरण",
+        "कार्य और शक्ति",
+        "आवेग (Impulse) और रैखिक संवेग (Momentum)",
+        "बल और दाब"
+      ],
+      "a": 2,
+      "e": "Impulse (Force × time) aur Momentum (mass × velocity) dono ki SI unit kg·m/s (ya N·s) hoti hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    }
+  ],
+  "truth_theory": {
+    "hook": "SI system mein 7 Base Units hoti hain — Kelvin temperature ki unit hai, Degree Celsius nahi; aur Candela luminous intensity ki!",
+    "why_students_fail": "Students Degree Celsius ko SI unit maan lete hain, aur Plane Angle (Radian) vs Solid Angle (Steradian) ya Pressure (Pascal) vs Force (Newton) mein galti karte hain.",
+    "core_points": [
+      {
+        "heading": "7 SI Base Quantities",
+        "body": "Length (Metre), Mass (Kilogram), Time (Second), Electric Current (Ampere), Thermodynamic Temperature (Kelvin), Amount of Substance (Mole), Luminous Intensity (Candela)."
+      },
+      {
+        "heading": "2 Supplementary Units",
+        "body": "Plane Angle = Radian (rad); Solid Angle = Steradian (sr). Ye dimensionless maan liye jaate hain par SI supplementary units hain."
+      },
+      {
+        "heading": "High-Frequency Derived Units",
+        "body": "Force = Newton (N); Work/Energy/Heat = Joule (J); Power = Watt (W); Pressure/Stress = Pascal (Pa); Frequency = Hertz (Hz); Electric Charge = Coulomb (C); Resistance = Ohm (Ω)."
+      },
+      {
+        "heading": "CGS vs SI Traps",
+        "body": "Force: SI = Newton, CGS = Dyne. Work/Energy: SI = Joule, CGS = Erg. Viscosity: Poiseuille (SI) vs Poise (CGS)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Physical Quantity",
+        "SI Unit",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Temperature",
+          "Kelvin (K)",
+          "Celsius/Fahrenheit SI unit nahi hain"
+        ],
+        [
+          "Luminous Intensity",
+          "Candela (cd)",
+          "Lumen = Luminous Flux hai, Intensity nahi"
+        ],
+        [
+          "Plane vs Solid Angle",
+          "Radian vs Steradian",
+          "Dono supplementary units hain"
+        ],
+        [
+          "Impulse vs Momentum",
+          "N·s / kg·m/s",
+          "Dono ki SI unit aur dimension SAME hoti hai"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Pressure, Stress aur Young's Modulus teeno ki SI unit Pascal (N/m²) hoti hai.",
+      "Work, Energy aur Torque ki dimension same (ML²T⁻²) hoti hai, par Torque ki unit N·m likhte hain."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_u1_03",
+      "qe": "Candela (cd) is the SI base unit of which physical quantity?",
+      "qh": "कैंडेला (Candela) किस भौतिक राशि का SI मूल मात्रक है?",
+      "oe": [
+        "Luminous intensity",
+        "Electric flux",
+        "Magnetic flux",
+        "Luminous flux"
+      ],
+      "oh": [
+        "ज्योति तीव्रता (Luminous intensity)",
+        "विद्युत फ्लक्स",
+        "चुंबकीय फ्लक्स",
+        "ज्योति फ्लक्स"
+      ],
+      "a": 0,
+      "e": "Candela luminous intensity ki SI base unit hai, jabki Lumen luminous flux ki derived unit hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_04",
+      "qe": "What is the SI supplementary unit of Solid Angle?",
+      "qh": "घन कोण (Solid Angle) का SI पूरक मात्रक क्या है?",
+      "oe": [
+        "Degree",
+        "Radian",
+        "Lux",
+        "Steradian"
+      ],
+      "oh": [
+        "डिग्री",
+        "रेडियन",
+        "लक्स",
+        "स्टेरेडियन (Steradian)"
+      ],
+      "a": 3,
+      "e": "Plane angle = Radian; Solid angle (3D cone angle) = Steradian.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_05",
+      "qe": "Which of the following is the CGS unit of Force?",
+      "qh": "बल (Force) का CGS मात्रक निम्नलिखित में से क्या है?",
+      "oe": [
+        "Dyne",
+        "Erg",
+        "Poise",
+        "Pascal"
+      ],
+      "oh": [
+        "डाइन (Dyne)",
+        "अर्ग",
+        "पॉइज़",
+        "पास्कल"
+      ],
+      "a": 0,
+      "e": "Force ki SI unit Newton aur CGS unit Dyne hai; Work ki CGS unit Erg hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_06",
+      "qe": "Hertz (Hz) is the SI unit of:",
+      "qh": "हर्ट्ज़ (Hertz) निम्नलिखित में से किसका SI मात्रक है?",
+      "oe": [
+        "Wavelength",
+        "Frequency",
+        "Time period",
+        "Amplitude"
+      ],
+      "oh": [
+        "तरंगदैर्घ्य",
+        "आवृत्ति (Frequency)",
+        "आवर्तकाल",
+        "आयाम"
+      ],
+      "a": 1,
+      "e": "Frequency = cycles per second = Hertz (s⁻¹).",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_07",
+      "qe": "Which physical quantity is measured in Pascal (Pa)?",
+      "qh": "पास्कल (Pascal) में निम्नलिखित में से क्या मापा जाता है?",
+      "oe": [
+        "Power",
+        "Momentum",
+        "Surface tension",
+        "Pressure"
+      ],
+      "oh": [
+        "शक्ति",
+        "संवेग",
+        "पृष्ठ तनाव",
+        "दाब (Pressure)"
+      ],
+      "a": 3,
+      "e": "Pressure = Force / Area = N/m² = Pascal.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_08",
+      "qe": "How many fundamental (base) quantities are there in the International System of Units (SI)?",
+      "qh": "अंतर्राष्ट्रीय मात्रक प्रणाली (SI) में कुल कितनी मूल (Base) राशियाँ होती हैं?",
+      "oe": [
+        "Seven",
+        "Five",
+        "Nine",
+        "Six"
+      ],
+      "oh": [
+        "सात (Seven)",
+        "पाँच",
+        "नौ",
+        "छह"
+      ],
+      "a": 0,
+      "e": "SI mein 7 base units + 2 supplementary units (Radian, Steradian) hoti hain.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_09",
+      "qe": "What is the SI unit of Luminous Flux?",
+      "qh": "ज्योति फ्लक्स (Luminous Flux) का SI मात्रक क्या है?",
+      "oe": [
+        "Tesla",
+        "Lumen",
+        "Weber",
+        "Candela"
+      ],
+      "oh": [
+        "टेस्ला",
+        "ल्यूमेन (Lumen)",
+        "वेबर",
+        "कैंडेला"
+      ],
+      "a": 1,
+      "e": "Luminous intensity = Candela; Luminous flux = Lumen; Illuminance = Lux.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "ttt_phy_u1_10",
+      "qe": "Which of the following is the SI unit of Magnetic Flux Density (Magnetic Field)?",
+      "qh": "चुंबकीय क्षेत्र (Magnetic Flux Density) का SI मात्रक क्या है?",
+      "oe": [
+        "Coulomb",
+        "Weber",
+        "Tesla",
+        "Henry"
+      ],
+      "oh": [
+        "कूलॉम",
+        "वेबर",
+        "टेस्ला (Tesla)",
+        "हेनरी"
+      ],
+      "a": 2,
+      "e": "Magnetic flux = Weber; Magnetic flux density/field = Tesla (Wb/m²); Inductance = Henry.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    }
+  ]
+}

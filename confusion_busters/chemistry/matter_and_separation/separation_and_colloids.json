@@ -1,0 +1,258 @@
+{
+  "id": "cb_chemistry_matter_and_separation_separation_and_colloids",
+  "widget_type": "confusion_buster",
+  "subject": "chemistry",
+  "chapter_no": 1,
+  "chapter_slug": "matter_and_separation",
+  "chapter_title_en": "Matter, Mixtures & Separation Techniques",
+  "chapter_title_hi": "पदार्थ, मिश्रण एवं पृथक्करण की विधियाँ",
+  "subtopic_no": 3,
+  "slug": "separation_and_colloids",
+  "title_en": "Simple vs Fractional Distillation & True Solution vs Colloid vs Suspension",
+  "title_hi": "साधारण बनाम प्रभाजी आसवन तथा वास्तविक विलयन बनाम कोलॉइड",
+  "pair_a_en": "Simple Distillation / True Solution",
+  "pair_a_hi": "साधारण आसवन / वास्तविक विलयन",
+  "pair_b_en": "Fractional Distillation / Colloid",
+  "pair_b_hi": "प्रभाजी आसवन / कोलॉइड",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "chemistry.matter.mixture_separation",
+  "quick_anchor": "BP gap > 25°C = Simple Distillation; BP gap < 25°C (Alcohol+Water, Crude Oil) = Fractional Distillation! Colloid filter paper se paar ho jaata hai par TYNDALL EFFECT dikhata hai!",
+  "comparison_rows": [
+    {
+      "criteria": "Boiling Point Gap",
+      "a": "Simple Distillation: Gap > 25°C (Acetone+Water)",
+      "b": "Fractional Distillation: Gap < 25°C (Alcohol+Water, Petroleum)"
+    },
+    {
+      "criteria": "Particle Size",
+      "a": "True Solution: < 1 nm (Salt water)",
+      "b": "Colloid: 1–1000 nm (Milk, Fog, Blood); Suspension: > 1000 nm"
+    },
+    {
+      "criteria": "Tyndall Effect (Light Scatter)",
+      "a": "True Solution: NO Tyndall effect",
+      "b": "Colloid & Suspension: YES, scatters beam of light"
+    },
+    {
+      "criteria": "Filter Paper Passage",
+      "a": "True Solution & Colloid: Pass through easily",
+      "b": "Suspension (Chalk/Mud): Trapped by filter paper"
+    },
+    {
+      "criteria": "Settling on Standing",
+      "a": "True Solution & Colloid: Stable (don't settle)",
+      "b": "Suspension: Unstable (settles down at bottom)"
+    }
+  ],
+  "exception_alerts": [
+    "Centrifugation (high-speed spinning) dense particles ko neeche aur light cream/plasma ko upar kar deti hai (Milk cream, Blood cells!).",
+    "Gel (Jelly, Cheese, Butter) mein Liquid solid network ke andar phansa hota hai; Foam (Shaving cream, Pumice) mein Gas hoti hai!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_chem_m3_01",
+      "qe": "Why is Fractional Distillation (with a fractionating column) needed for Ethanol + Water instead of Simple Distillation?",
+      "qh": "एथेनॉल (78°C) और पानी (100°C) के मिश्रण को अलग करने के लिए साधारण आसवन के बजाय प्रभाजी आसवन (Fractional Distillation) क्यों आवश्यक है?",
+      "oe": [
+        "Water freezes at 78°C",
+        "Ethanol is a solid",
+        "They are immiscible",
+        "Their boiling points differ by less than 25°C (78°C vs 100°C), so glass beads help condense and separate vapours repeatedly"
+      ],
+      "oh": [
+        "पानी 78°C पर जमता है",
+        "एथेनॉल ठोस है",
+        "वे अमिश्रणीय हैं",
+        "उनके क्वथनांक में अंतर 25°C से कम (22°C) है, इसलिए प्रभाजी स्तंभ बार-बार संघनन कर शुद्ध वाष्प अलग करता है"
+      ],
+      "a": 3,
+      "e": "BP difference < 25°C ke miscible liquids ke liye Fractionating Column lagta hai.",
+      "topic_tag": "chemistry.matter.mixture_separation"
+    },
+    {
+      "p_id": "cb_chem_m3_02",
+      "qe": "Which mixture passes completely through ordinary filter paper AND still shows the Tyndall Effect when a torch beam shines through it?",
+      "qh": "कौन-सा मिश्रण साधारण फिल्टर पेपर से पूरी तरह पार निकल जाता है, फिर भी टॉर्च की किरण डालने पर टिंडल प्रभाव दिखाता है?",
+      "oe": [
+        "Dilute Milk in water (Colloid)",
+        "Sand in water",
+        "Pure distilled water",
+        "Salt dissolved in water"
+      ],
+      "oh": [
+        "पानी में पतला दूध (कोलॉइड)",
+        "पानी में रेत",
+        "शुद्ध आसुत जल",
+        "पानी में नमक"
+      ],
+      "a": 0,
+      "e": "Colloids filter paper ke pores se chhote hote hain par light wavelength ke barabar hone se Tyndall scattering karte hain.",
+      "topic_tag": "chemistry.physical_chemistry.colloids"
+    },
+    {
+      "p_id": "cb_chem_m3_03",
+      "qe": "Which method is used in diagnostic pathology labs to separate blood plasma from heavier RBCs/WBCs, and in dairies to separate butter from curd?",
+      "qh": "पैथोलॉजी लैब में रक्त से प्लाज्मा व कोशिकाएँ अलग करने तथा डेयरी में दही से मक्खन निकालने में कौन-सी विधि प्रयुक्त होती है?",
+      "oe": [
+        "Separating funnel",
+        "Sublimation",
+        "Chromatography",
+        "Centrifugation"
+      ],
+      "oh": [
+        "पृथक्कारी कीप",
+        "ऊर्ध्वपातन",
+        "क्रोमैटोग्राफी",
+        "अपकेंद्रण (Centrifugation)"
+      ],
+      "a": 3,
+      "e": "Tez ghumane par denser particles bottom par aur lighter particles upar alag ho jaate hain.",
+      "topic_tag": "chemistry.matter.mixture_separation"
+    },
+    {
+      "p_id": "cb_chem_m3_04",
+      "qe": "Which colloidal pair matches 'Smoke' (Solid in Gas) and 'Shaving Cream' (Gas in Liquid) correctly?",
+      "qh": "'धुआँ' (गैस में ठोस) और 'शेविंग क्रीम' (द्रव में गैस) क्रमशः किन कोलॉइड प्रकारों के उदाहरण हैं?",
+      "oe": [
+        "Emulsion and Gel",
+        "Gel and Sol",
+        "Liquid Aerosol and Emulsion",
+        "Solid Aerosol and Foam"
+      ],
+      "oh": [
+        "पायस और जेल",
+        "जेल और सॉल",
+        "द्रव एरोसॉल",
+        "ठोस एरोसॉल और फोम (Foam)"
+      ],
+      "a": 3,
+      "e": "Gas dispersed in Liquid = Foam; Solid dispersed in Gas = Aerosol.",
+      "topic_tag": "chemistry.physical_chemistry.colloids"
+    },
+    {
+      "p_id": "cb_chem_m3_05",
+      "qe": "In a Suspension (like muddy river water), what happens if the beaker is left undisturbed for a few hours?",
+      "qh": "निलंबन (Suspension — जैसे कीचड़ वाला पानी) को कुछ घंटे बिना हिलाए छोड़ देने पर क्या होता है?",
+      "oe": [
+        "Particles float at the top only",
+        "Mud dissolves permanently",
+        "Water turns into colloid",
+        "Heavy suspended mud particles settle down at the bottom under gravity"
+      ],
+      "oh": [
+        "कण ऊपर तैरते हैं",
+        "कीचड़ घुल जाता है",
+        "कोलॉइड बन जाता है",
+        "भारी निलंबित कण गुरुत्वाकर्षण के कारण तली में बैठ जाते हैं (Unstable)"
+      ],
+      "a": 3,
+      "e": "Suspensions unstable hote hain; True solutions aur Colloids bina hile bhi stable rehte hain.",
+      "topic_tag": "chemistry.physical_chemistry.colloids"
+    },
+    {
+      "p_id": "cb_chem_m3_06",
+      "qe": "Which separation method relies on different components travelling at different speeds on filter paper due to differential adsorption/solubility?",
+      "qh": "कौन-सी पृथक्करण विधि इस सिद्धांत पर काम करती है कि मिश्रण के विभिन्न घटक विलायक में घुलनशीलता व अधिशोषण के अंतर से अलग-अलग गति से चलते हैं?",
+      "oe": [
+        "Distillation",
+        "Chromatography",
+        "Centrifugation",
+        "Decantation"
+      ],
+      "oh": [
+        "आसवन",
+        "क्रोमैटोग्राफी (Chromatography)",
+        "अपकेंद्रण",
+        "निस्तारण"
+      ],
+      "a": 1,
+      "e": "Natural pigments, ink dyes aur urine/blood mein drugs check karne mein Chromatography use hoti hai.",
+      "topic_tag": "chemistry.matter.mixture_separation"
+    },
+    {
+      "p_id": "cb_chem_m3_07",
+      "qe": "Why is 'Brownian Motion' (zig-zag random path of colloid particles) important for a colloid like Milk or Blood?",
+      "qh": "कोलॉइडी कणों की टेढ़ी-मेढ़ी यादृच्छिक गति ('ब्राउनियन गति') दूध या रक्त जैसे कोलॉइड के लिए क्यों महत्वपूर्ण है?",
+      "oe": [
+        "It destroys Tyndall effect",
+        "It turns colloid into suspension",
+        "Continuous bombardment by solvent molecules keeps colloidal particles from settling down, giving stability",
+        "It freezes the liquid"
+      ],
+      "oh": [
+        "टिंडल प्रभाव रोकती है",
+        "निलंबन बनाती है",
+        "विलायक अणुओं की निरंतर टक्कर कणों को नीचे बैठने से रोकती है और स्थिरता देती है",
+        "द्रव जमाती है"
+      ],
+      "a": 2,
+      "e": "Robert Brown ne pollen grains mein yeh random zig-zag movement dekhi thi.",
+      "topic_tag": "chemistry.physical_chemistry.colloids"
+    },
+    {
+      "p_id": "cb_chem_m3_08",
+      "qe": "Which technique purifies seawater into pure Distilled Water (used in car batteries and labs)?",
+      "qh": "समुद्री जल से शुद्ध आसुत जल (Distilled Water) प्राप्त करने के लिए किस विधि का प्रयोग होता है?",
+      "oe": [
+        "Chromatography",
+        "Simple Distillation (Boiling + Condensing steam)",
+        "Filtration",
+        "Sublimation"
+      ],
+      "oh": [
+        "क्रोमैटोग्राफी",
+        "साधारण आसवन (Simple Distillation)",
+        "छानना",
+        "ऊर्ध्वपातन"
+      ],
+      "a": 1,
+      "e": "Salt non-volatile hai aur 100°C par sirf paani steam bankar condense hota hai.",
+      "topic_tag": "chemistry.matter.mixture_separation"
+    },
+    {
+      "p_id": "cb_chem_m3_09",
+      "qe": "How do you separate liquid Oxygen (-183°C), Argon (-186°C), and Nitrogen (-196°C) from atmospheric air industrially?",
+      "qh": "वायुमंडल की हवा से औद्योगिक रूप से ऑक्सीजन, आर्गन और नाइट्रोजन को कैसे अलग किया जाता है?",
+      "oe": [
+        "Centrifugation",
+        "Liquefying air by high pressure & cooling, followed by Fractional Distillation",
+        "Magnetism",
+        "Simple filtration"
+      ],
+      "oh": [
+        "अपकेंद्रण",
+        "वायु को संपीडित व ठंडा करके द्रवित करना और फिर प्रभाजी आसवन (Fractional Distillation)",
+        "चुंबकत्व",
+        "छानना"
+      ],
+      "a": 1,
+      "e": "Liquid air ko dheere warm karne par Nitrogen (-196°C) sabse pehle boil hokar upar nikal jaati hai!",
+      "topic_tag": "chemistry.matter.mixture_separation"
+    },
+    {
+      "p_id": "cb_chem_m3_10",
+      "qe": "Which colloidal system is 'Butter' or 'Cheese' (liquid droplets trapped inside a solid dispersion medium)?",
+      "qh": "'मक्खन' या 'पनीर' (ठोस माध्यम में फंसी द्रव की बूँदें) किस प्रकार का कोलॉइड है?",
+      "oe": [
+        "Aerosol",
+        "Gel",
+        "Foam",
+        "True solution"
+      ],
+      "oh": [
+        "एरोसॉल",
+        "जेल (Gel)",
+        "फोम",
+        "वास्तविक विलयन"
+      ],
+      "a": 1,
+      "e": "Liquid in Solid = Gel (Jelly, Cheese, Hair gel).",
+      "topic_tag": "chemistry.physical_chemistry.colloids"
+    }
+  ]
+}

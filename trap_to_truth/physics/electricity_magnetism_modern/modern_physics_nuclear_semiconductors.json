@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_electricity_magnetism_modern_modern_physics_nuclear_semiconductors",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 8,
+  "chapter_slug": "electricity_magnetism_modern",
+  "chapter_title_en": "Electricity, Magnetism & Modern Physics",
+  "chapter_title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+  "subtopic_no": 4,
+  "slug": "modern_physics_nuclear_semiconductors",
+  "title_en": "Nuclear Fission vs Fusion, Reactor Parts, X-Rays & Semiconductors",
+  "title_hi": "नाभिकीय विखंडन बनाम संलयन, रिएक्टर, एक्स-रे एवं अर्धचालक",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_n1_01",
+      "qe": "In a nuclear power reactor, what is the specific difference in function between Heavy Water (D₂O) and Cadmium rods?",
+      "qh": "नाभिकीय रिएक्टर में भारी जल (D₂O) और कैडमियम छड़ों के कार्य में क्या विशेष अंतर है?",
+      "oe": [
+        "Heavy water absorbs neutrons; Cadmium slows them down",
+        "Heavy water acts as a Moderator to slow down neutrons; Cadmium rods absorb excess neutrons to control the reaction",
+        "Both act as nuclear fuel",
+        "Heavy water heats uranium; Cadmium cools it"
+      ],
+      "oh": [
+        "भारी जल न्यूट्रॉन सोखता है; कैडमियम धीमा करता है",
+        "भारी जल मंदक (Moderator) के रूप में न्यूट्रॉन धीमा करता है; कैडमियम छड़ें अतिरिक्त न्यूट्रॉन सोखकर अभिक्रिया नियंत्रित करती हैं",
+        "दोनों ईंधन हैं",
+        "भारी जल यूरेनियम गर्म करता है"
+      ],
+      "a": 1,
+      "e": "Moderator (D₂O/Graphite) = Slows neutrons; Control Rods (Cadmium/Boron) = Absorbs neutrons.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_02",
+      "qe": "For which discovery did Albert Einstein receive the 1921 Nobel Prize in Physics?",
+      "qh": "अल्बर्ट आइंस्टीन को 1921 में भौतिकी का नोबेल पुरस्कार किस खोज के लिए मिला था?",
+      "oe": [
+        "Mass-Energy Equivalence (E=mc²)",
+        "Law of the Photoelectric Effect",
+        "Theory of General Relativity",
+        "Brownian motion only"
+      ],
+      "oh": [
+        "द्रव्यमान-ऊर्जा समतुल्यता",
+        "प्रकाश-विद्युत प्रभाव (Photoelectric Effect) का नियम",
+        "सापेक्षता का सिद्धांत",
+        "केवल ब्राउनियन गति"
+      ],
+      "a": 1,
+      "e": "Bohot log Relativity tick kar dete hain, jabki Nobel citation Photoelectric Effect ke liye tha!",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Suraj aur Hydrogen Bomb mein FUSION hota hai, jabki Nuclear Power Plant aur Atom Bomb mein FISSION — aur Reactor mein Graphite/Heavy Water MODERATOR hain jabki Cadmium/Boron CONTROL RODS!",
+    "why_students_fail": "Students Moderator (Neutrons ko SLOW karta hai!) aur Control Rods (Neutrons ko ABSORB karta hai!) ko aapas mein mix kar dete hain, aur Fission vs Fusion examples bhool jaate hain.",
+    "core_points": [
+      {
+        "heading": "Fission vs Fusion (Must-Know!)",
+        "body": "Fission (विखंडन — Tootna): Heavy nucleus (U-235, Pu-239) neutron takrane par do mein tootta hai → Atom Bomb, Nuclear Power Plants (Tarapur, Kudankulam). Fusion (संलयन — Judna): Light nuclei (Hydrogen → Helium) extreme high temp par judte hain → Sun & Stars ki energy, Hydrogen Bomb (Atom bomb se zyada destructive!)."
+      },
+      {
+        "heading": "Nuclear Reactor Parts (SSC/BPSC Classic!)",
+        "body": "Fuel: U-235 / Pu-239 / Thorium-232. Moderator (Slows fast neutrons): Heavy Water (D₂O) aur Graphite! Control Rods (Absorbs excess neutrons): Cadmium ya Boron rods! Coolant (Transfers heat): Liquid Sodium, Water, CO₂."
+      },
+      {
+        "heading": "X-Rays, Photoelectric Effect & Laser",
+        "body": "X-rays (Wilhelm Rontgen, 1895 — Pehla Physics Nobel!). Photoelectric Effect (Einstein ne Photon theory se samjhaya — Physics Nobel 1921, Relativity ke liye nahi!): Solar cells & automatic doors isi par kaam karte hain. LASER = Light Amplification by Stimulated Emission of Radiation (Monochromatic & Coherent)."
+      },
+      {
+        "heading": "Semiconductors (Silicon & Germanium)",
+        "body": "Electronics/IC chips Silicon ki banti hain. Diode = One-way current valve (Rectifier!). LED = Light Emitting Diode (low power)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Component / Term",
+        "Role / Fact",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Nuclear Fission",
+          "U-235 splits → Atom Bomb & Power Plants",
+          "Chain reaction controlled in reactors"
+        ],
+        [
+          "Nuclear Fusion",
+          "H → He → Sun, Stars & Hydrogen Bomb",
+          "Needs extreme high temp (~10⁷ K)"
+        ],
+        [
+          "Moderator (D₂O / Graphite)",
+          "SLOWS DOWN fast neutrons",
+          "Absorb NAHI karta!"
+        ],
+        [
+          "Control Rods (Cadmium / Boron)",
+          "ABSORBS excess neutrons",
+          "Reaction rokne/control karne ke liye"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Einstein ko 1921 ka Nobel Prize Relativity ke liye NAHI, balki PHOTOELECTRIC EFFECT ke niyam ke liye mila tha!",
+      "Nuclear reactor mein Graphite/Heavy water neutrons ko slow karta hai; Cadmium/Boron neutrons ko absorb karta hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_n1_03",
+      "qe": "What is the ultimate source of energy produced inside the Sun, stars, and a Hydrogen Bomb?",
+      "qh": "सूर्य, तारों और हाइड्रोजन बम के अंदर उत्पन्न होने वाली ऊर्जा का मूल स्रोत क्या है?",
+      "oe": [
+        "Combustion of coal gas",
+        "Nuclear fission of uranium",
+        "Nuclear fusion of hydrogen nuclei into helium",
+        "Chemical oxidation"
+      ],
+      "oh": [
+        "गैस का दहन",
+        "यूरेनियम का विखंडन",
+        "हाइड्रोजन नाभिकों का हीलियम में नाभिकीय संलयन (Nuclear fusion)",
+        "रासायनिक ऑक्सीकरण"
+      ],
+      "a": 2,
+      "e": "Extreme heat aur pressure mein light hydrogen nuclei judkar helium banate hain aur immense energy chhodte hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_04",
+      "qe": "Which two semiconductor elements are most widely used to manufacture computer microchips and solar cells?",
+      "qh": "कंप्यूटर माइक्रोचिप्स और सौर सेल बनाने में किन दो अर्धचालक (Semiconductor) तत्वों का सर्वाधिक उपयोग होता है?",
+      "oe": [
+        "Silicon and Germanium",
+        "Copper and Silver",
+        "Carbon and Sulphur",
+        "Iron and Cobalt"
+      ],
+      "oh": [
+        "सिलिकॉन और जर्मेनियम (Silicon and Germanium)",
+        "ताँबा और चाँदी",
+        "कार्बन और सल्फर",
+        "लोहा और कोबाल्ट"
+      ],
+      "a": 0,
+      "e": "Group-14 elements Silicon aur Germanium modern electronics ke base hain (Silicon Valley!).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_05",
+      "qe": "Who discovered X-rays in 1895 and won the very first Nobel Prize in Physics?",
+      "qh": "1895 में एक्स-रे (X-rays) की खोज किसने की थी, जिन्हें भौतिकी का पहला नोबेल पुरस्कार मिला?",
+      "oe": [
+        "Marie Curie",
+        "Wilhelm Conrad Röntgen",
+        "J.J. Thomson",
+        "Henri Becquerel"
+      ],
+      "oh": [
+        "मैरी क्यूरी",
+        "विल्हेम कॉनराड रॉन्टगन (Röntgen)",
+        "जे.जे. थॉमसन",
+        "हेनरी बेकरेल"
+      ],
+      "a": 1,
+      "e": "Rontgen ne 1895 mein X-rays khoji aur 1901 mein pehla Physics Nobel jeeta.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_06",
+      "qe": "Which nuclear process takes place inside an Atom Bomb and commercial nuclear power stations?",
+      "qh": "परमाणु बम (Atom Bomb) और व्यावसायिक परमाणु बिजलीघरों में कौन-सी नाभिकीय प्रक्रिया होती है?",
+      "oe": [
+        "Electrolysis",
+        "Photosynthesis",
+        "Nuclear fusion",
+        "Nuclear fission"
+      ],
+      "oh": [
+        "विद्युत अपघटन",
+        "प्रकाश संश्लेषण",
+        "नाभिकीय संलयन",
+        "नाभिकीय विखंडन (Nuclear fission)"
+      ],
+      "a": 3,
+      "e": "Atom bomb mein UNCONTROLLED fission aur power plant mein CONTROLLED fission hota hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_07",
+      "qe": "Who first discovered natural Radioactivity in uranium salts?",
+      "qh": "यूरेनियम लवणों में प्राकृतिक रेडियोधर्मिता (Radioactivity) की खोज सर्वप्रथम किसने की थी?",
+      "oe": [
+        "Marie Curie",
+        "Otto Hahn",
+        "Henri Becquerel",
+        "Ernest Rutherford"
+      ],
+      "oh": [
+        "मैरी क्यूरी",
+        "ओटो हान",
+        "हेनरी बेकरेल (Henri Becquerel)",
+        "अर्नेस्ट रदरफोर्ड"
+      ],
+      "a": 2,
+      "e": "1896 mein Henri Becquerel ne uranium salts se nikalti invisible rays khoji; baad mein Marie & Pierre Curie ne Polonium/Radium khoja.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_08",
+      "qe": "Which component in an electronic circuit allows electric current to flow easily in ONLY ONE direction?",
+      "qh": "इलेक्ट्रॉनिक परिपथ में कौन-सा घटक विद्युत धारा को केवल एक ही दिशा में प्रवाहित होने देता है?",
+      "oe": [
+        "Resistor",
+        "Semiconductor Diode",
+        "Capacitor",
+        "Inductor"
+      ],
+      "oh": [
+        "प्रतिरोधक",
+        "अर्धचालक डायोड (Semiconductor Diode)",
+        "संधारित्र",
+        "प्रेरक"
+      ],
+      "a": 1,
+      "e": "P-N junction diode one-way valve ki tarah kaam karke AC ko DC (Rectification) banata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "ttt_phy_n1_09",
+      "qe": "Why is a Hydrogen Bomb (Thermonuclear bomb) much more destructive than an ordinary Atom Bomb?",
+      "qh": "हाइड्रोजन बम साधारण परमाणु बम की तुलना में कहीं अधिक विनाशकारी क्यों होता है?",
+      "oe": [
+        "It uses dynamite",
+        "It creates no radiation",
+        "It uses heavier uranium",
+        "It works on Nuclear Fusion, releasing much more energy per unit mass than fission"
+      ],
+      "oh": [
+        "इसमें डायनामाइट होता है",
+        "यह विकिरण नहीं छोड़ता",
+        "यह भारी यूरेनियम से बनता है",
+        "यह नाभिकीय संलयन (Fusion) पर आधारित है जो प्रति एकांक द्रव्यमान विखंडन से बहुत अधिक ऊर्जा छोड़ता है"
+      ],
+      "a": 3,
+      "e": "Hydrogen bomb ko trigger karne ke liye ek chhote fission atom bomb ki garmi use karke fusion start kiya jaata hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "ttt_phy_n1_10",
+      "qe": "Which type of light source produces a narrow, intense, monochromatic, and coherent beam of light?",
+      "qh": "कौन-सा प्रकाश स्रोत एक संकीर्ण, अत्यंत तीव्र, एकवर्णी (Monochromatic) और कला-संबद्ध (Coherent) किरण पुंज उत्पन्न करता है?",
+      "oe": [
+        "Fluorescent tube",
+        "Incandescent bulb",
+        "Candle flame",
+        "LASER"
+      ],
+      "oh": [
+        "ट्यूबलाइट",
+        "तापदीप्त बल्ब",
+        "मोमबत्ती की लौ",
+        "लेज़र (LASER)"
+      ],
+      "a": 3,
+      "e": "LASER = Light Amplification by Stimulated Emission of Radiation.",
+      "topic_tag": "physics.optics.light_and_optics"
+    }
+  ]
+}

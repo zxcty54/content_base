@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_gravitation_work_energy_satellites_escape_velocity_kepler",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 3,
+  "chapter_slug": "gravitation_work_energy",
+  "chapter_title_en": "Gravitation, Work, Energy & Power",
+  "chapter_title_hi": "गुरुत्वाकर्षण, कार्य, ऊर्जा एवं शक्ति",
+  "subtopic_no": 2,
+  "slug": "satellites_escape_velocity_kepler",
+  "title_en": "Geostationary Satellites vs Polar Satellites & Orbital vs Escape Velocity",
+  "title_hi": "भू-स्थिर उपग्रह बनाम ध्रुवीय उपग्रह तथा कक्षीय बनाम पलायन वेग",
+  "pair_a_en": "Geostationary / Orbital Velocity",
+  "pair_a_hi": "भू-स्थिर उपग्रह / कक्षीय वेग",
+  "pair_b_en": "Polar Satellite / Escape Velocity",
+  "pair_b_hi": "ध्रुवीय उपग्रह / पलायन वेग",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.mechanics.gravitation",
+  "quick_anchor": "Geostationary = 24 hr, Equatorial, ~36,000 km (TV/Communication); Polar = Low altitude, North-South (Weather/Remote Sensing). Escape velocity > Orbital velocity!",
+  "comparison_rows": [
+    {
+      "criteria": "Orbit Plane & Direction",
+      "a": "Geostationary: Equatorial plane (West → East)",
+      "b": "Polar: Passes over North & South Poles"
+    },
+    {
+      "criteria": "Altitude & Period",
+      "a": "~36,000 km height, 24-hour time period",
+      "b": "Low Earth Orbit (~500–800 km), ~90–100 min period"
+    },
+    {
+      "criteria": "Primary Applications",
+      "a": "DTH TV, Telecommunication, GPS-style relay",
+      "b": "Weather forecasting, Crop/Forest mapping, Spy/Remote sensing"
+    },
+    {
+      "criteria": "Orbital vs Escape Velocity",
+      "a": "Orbital Velocity: Speed to stay in circular orbit",
+      "b": "Escape Velocity: Higher speed (~11.2 km/s) to leave Earth forever"
+    },
+    {
+      "criteria": "Mass Dependence",
+      "a": "Both velocities are INDEPENDENT of satellite/rocket mass",
+      "b": "Depend only on planet's mass and radius"
+    }
+  ],
+  "exception_alerts": [
+    "Escape velocity Orbital velocity se √2 (lagbhag 1.414) guna zyada hoti hai!",
+    "Kepler ke 2nd Law ke mutabik planet Sun ke sabse paas (Perihelion) sabse TEZ chalta hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_g2_01",
+      "qe": "Contrast Geostationary and Polar satellites in terms of altitude and primary purpose:",
+      "qh": "ऊँचाई और मुख्य उद्देश्य के आधार पर भू-स्थिर (Geostationary) और ध्रुवीय (Polar) उपग्रहों में क्या अंतर है?",
+      "oe": [
+        "Geostationary is low orbit for weather; Polar is 36,000 km for TV",
+        "Geostationary sits at ~36,000 km (24 hr) for communication/TV; Polar orbits low over poles for weather & mapping",
+        "Both orbit at 36,000 km",
+        "Polar stays fixed over one city"
+      ],
+      "oh": [
+        "भू-स्थिर निचली कक्षा में मौसम के लिए",
+        "भू-स्थिर ~36,000 किमी पर संचार/टीवी हेतु; ध्रुवीय ध्रुवों के ऊपर कम ऊँचाई पर मौसम व मानचित्रण हेतु",
+        "दोनों 36,000 किमी",
+        "ध्रुवीय एक शहर पर स्थिर"
+      ],
+      "a": 1,
+      "e": "INSAT/GSAT geostationary hain; IRS/Cartosat polar remote sensing satellites hain.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_02",
+      "qe": "Compare Orbital Velocity and Escape Velocity for a satellite close to Earth:",
+      "qh": "पृथ्वी के निकट किसी उपग्रह के कक्षीय वेग (Orbital) और पलायन वेग (Escape) की तुलना करें:",
+      "oe": [
+        "Orbital velocity is greater than escape velocity",
+        "Escape velocity is greater (about 1.414 times orbital velocity)",
+        "Both are identical",
+        "Escape velocity depends on rocket mass"
+      ],
+      "oh": [
+        "कक्षीय वेग अधिक होता है",
+        "पलायन वेग अधिक होता है (कक्षीय वेग का लगभग √2 गुना)",
+        "दोनों बराबर",
+        "पलायन वेग रॉकेट द्रव्यमान पर निर्भर"
+      ],
+      "a": 1,
+      "e": "Orbit mein rehne ke liye kam speed aur gravity se hamesha nikal jaane ke liye √2 times speed chahiye.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_03",
+      "qe": "Compare satellite motion near Perihelion (closest to Sun) vs Aphelion (farthest from Sun) under Kepler's 2nd Law:",
+      "qh": "केपलर के द्वितीय नियम के अनुसार सूर्य के सबसे पास (उपसौर) और सबसे दूर (अपसौर) ग्रह की गति की तुलना करें:",
+      "oe": [
+        "Fastest at Perihelion and slowest at Aphelion",
+        "Same speed everywhere",
+        "Fastest at Aphelion",
+        "Stops at Aphelion"
+      ],
+      "oh": [
+        "उपसौर (Perihelion) पर सबसे तेज़ और अपसौर (Aphelion) पर सबसे धीमी",
+        "हर जगह समान",
+        "अपसौर पर सबसे तेज़",
+        "अपसौर पर रुकता है"
+      ],
+      "a": 0,
+      "e": "Equal area in equal time sweep karne ke liye Sun ke paas tez chalna zaroori hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_04",
+      "qe": "Contrast the escape velocity of a small pebble vs a giant spacecraft launched from Earth:",
+      "qh": "पृथ्वी से छोड़े जाने पर एक छोटे कंकड़ और एक विशाल अंतरिक्ष यान के पलायन वेग की तुलना करें:",
+      "oe": [
+        "Spacecraft needs much higher escape velocity",
+        "Both require the exact same escape velocity (~11.2 km/s)",
+        "Pebble needs higher velocity",
+        "Spacecraft needs zero escape velocity"
+      ],
+      "oh": [
+        "यान को अधिक पलायन वेग चाहिए",
+        "दोनों को बिल्कुल समान पलायन वेग (~11.2 km/s) चाहिए",
+        "कंकड़ को अधिक",
+        "यान को शून्य"
+      ],
+      "a": 1,
+      "e": "Escape velocity projectile ke apne mass par depend nahi karti.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_05",
+      "qe": "Why is a Geostationary satellite placed over the Equator while a Polar satellite passes over both Poles?",
+      "qh": "भू-स्थिर उपग्रह भूमध्य रेखा के ऊपर जबकि ध्रुवीय उपग्रह दोनों ध्रुवों के ऊपर क्यों घूमता है?",
+      "oe": [
+        "Equator has no gravity",
+        "Poles block radio waves",
+        "To match Earth's equatorial rotation (stay stationary over one longitude) vs scanning every strip of Earth as it rotates beneath",
+        "Equator is closer to Moon"
+      ],
+      "oh": [
+        "भूमध्य पर गुरुत्व नहीं",
+        "ध्रुव रेडियो रोकते हैं",
+        "पृथ्वी के घूर्णन से मेल खाकर एक जगह स्थिर रहने बनाम नीचे घूमती पूरी पृथ्वी को स्कैन करने के लिए",
+        "भूमध्य चंद्रमा के पास"
+      ],
+      "a": 2,
+      "e": "Geostationary ek spot par fixed rehta hai; Polar har chakkar mein dharti ka naya hissa scan karta hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_06",
+      "qe": "Contrast 'Zero Gravity' myth vs 'Free Fall' inside an orbiting Space Station:",
+      "qh": "परिक्रमा कर रहे अंतरिक्ष स्टेशन के अंदर 'शून्य गुरुत्व' के भ्रम और 'मुक्त पतन' की सच्चाई में क्या अंतर है?",
+      "oe": [
+        "Earth's gravity is still strong (~90%), and astronauts float only because they and the station fall freely together around Earth",
+        "Vacuum pushes them up",
+        "Gravity is truly zero in ISS",
+        "ISS engines cancel gravity"
+      ],
+      "oh": [
+        "पृथ्वी का गुरुत्व वहाँ भी मजबूत (~90%) होता है; यात्री स्टेशन के साथ लगातार मुक्त पतन के कारण तैरते हैं",
+        "निर्वात ऊपर धकेलता है",
+        "ISS में गुरुत्व सच में शून्य है",
+        "इंजन गुरुत्व काटते हैं"
+      ],
+      "a": 0,
+      "e": "Orbiting ka matlab hi hai dharti ki taraf girna par itni tez aage badhna ki dharti neeche se mud jaaye!",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_07",
+      "qe": "Compare why Earth holds a thick atmosphere whereas the Moon has none:",
+      "qh": "पृथ्वी पर घना वायुमंडल है जबकि चंद्रमा पर कोई वायुमंडल नहीं है — इसका मुख्य अंतर क्या है?",
+      "oe": [
+        "Sun pulls Moon's air away",
+        "Earth has trees; Moon has rocks",
+        "Moon is hotter than Earth",
+        "Earth's escape velocity is much higher than gas molecule speeds, whereas Moon's escape velocity is too low to hold gases"
+      ],
+      "oh": [
+        "सूर्य हवा खींचता है",
+        "पृथ्वी पर पेड़ हैं",
+        "चंद्रमा गर्म है",
+        "पृथ्वी का पलायन वेग गैस अणुओं की चाल से बहुत अधिक है, जबकि चंद्रमा का पलायन वेग बहुत कम है"
+      ],
+      "a": 3,
+      "e": "Low escape velocity (~2.38 km/s) par gas molecules space mein escape kar gaye.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_08",
+      "qe": "Compare Kepler's 1st Law and 3rd Law:",
+      "qh": "केपलर के प्रथम नियम और तृतीय नियम की तुलना करें:",
+      "oe": [
+        "1st is about speed; 3rd is about mass",
+        "1st describes elliptical orbit shape; 3rd relates longer orbital period to larger orbit distance (T² ∝ r³)",
+        "1st is circular; 3rd is parabolic",
+        "Both describe force"
+      ],
+      "oh": [
+        "प्रथम गति के बारे में",
+        "प्रथम दीर्घवृत्ताकार कक्षा की आकृति बताता है; तृतीय बड़ी दूरी के साथ लंबे परिक्रमण काल का संबंध (T² ∝ r³)",
+        "प्रथम वृत्ताकार",
+        "दोनों बल बताते हैं"
+      ],
+      "a": 1,
+      "e": "1st = Law of Orbits; 2nd = Law of Areas; 3rd = Law of Periods.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_09",
+      "qe": "Which comparison of orbital period of a satellite close to Earth vs a Geostationary satellite is correct?",
+      "qh": "पृथ्वी के बहुत पास घूमने वाले उपग्रह और भू-स्थिर उपग्रह के परिक्रमण काल की सही तुलना क्या है?",
+      "oe": [
+        "Near-Earth takes 24 hr; Geostationary takes 90 min",
+        "Near-Earth takes ~84–90 min; Geostationary takes 24 hours",
+        "Both take 24 hours",
+        "Near-Earth takes 365 days"
+      ],
+      "oh": [
+        "निकट वाला 24 घंटे",
+        "पृथ्वी के निकट वाला ~84-90 मिनट लेता है; भू-स्थिर 24 घंटे लेता है",
+        "दोनों 24 घंटे",
+        "निकट वाला 365 दिन"
+      ],
+      "a": 1,
+      "e": "Kepler 3rd law: paas wali orbit ka period bahut kam (~85-90 min) hota hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "cb_phy_g2_10",
+      "qe": "If a satellite is launched with speed LESS than orbital velocity vs GREATER than escape velocity, what happens respectively?",
+      "qh": "यदि किसी उपग्रह को कक्षीय वेग से कम वेग बनाम पलायन वेग से अधिक वेग से छोड़ा जाए, तो क्रमशः क्या होगा?",
+      "oe": [
+        "Escapes in both",
+        "Falls back to Earth vs Escapes Earth's gravity permanently",
+        "Orbits in both",
+        "Stops in space"
+      ],
+      "oh": [
+        "दोनों में निकल जाएगा",
+        "पृथ्वी पर वापस गिर जाएगा बनाम पृथ्वी के गुरुत्व से हमेशा के लिए बाहर निकल जाएगा",
+        "दोनों में परिक्रमा",
+        "अंतरिक्ष में रुकेगा"
+      ],
+      "a": 1,
+      "e": "Orbital velocity se kam par parabolic girav; Escape velocity se zyada par hyperbolic escape!",
+      "topic_tag": "physics.mechanics.gravitation"
+    }
+  ]
+}

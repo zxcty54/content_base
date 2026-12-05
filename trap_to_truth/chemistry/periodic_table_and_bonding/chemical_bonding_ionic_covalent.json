@@ -1,0 +1,279 @@
+{
+  "id": "ttt_chemistry_periodic_table_and_bonding_chemical_bonding_ionic_covalent",
+  "widget_type": "trap_to_truth",
+  "subject": "chemistry",
+  "chapter_no": 3,
+  "chapter_slug": "periodic_table_and_bonding",
+  "chapter_title_en": "Periodic Table & Chemical Bonding",
+  "chapter_title_hi": "आवर्त सारणी एवं रासायनिक आबंधन",
+  "subtopic_no": 3,
+  "slug": "chemical_bonding_ionic_covalent",
+  "title_en": "Ionic, Covalent, Coordinate & Hydrogen Bonding",
+  "title_hi": "आयनिक, सहसंयोजक, उप-सहसंयोजक एवं हाइड्रोजन बंध",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "chemistry.chemical_bonding.chemical_bonds",
+  "trap_questions": [
+    {
+      "p_id": "ttt_chem_b1_01",
+      "qe": "Why is Water (H₂O) a liquid at room temperature whereas Hydrogen Sulphide (H₂S), made from the same group element Sulphur, is a foul-smelling gas?",
+      "qh": "एक ही वर्ग के तत्वों से बनने के बावजूद पानी (H₂O) सामान्य ताप पर द्रव है जबकि हाइड्रोजन सल्फाइड (H₂S) एक गैस है, क्यों?",
+      "oe": [
+        "Oxygen is heavier than sulphur",
+        "Water molecules form strong intermolecular Hydrogen Bonds, whereas H₂S does not",
+        "Water has triple covalent bonds",
+        "H₂S has ionic bonds"
+      ],
+      "oh": [
+        "ऑक्सीजन सल्फर से भारी है",
+        "जल के अणुओं के बीच प्रबल अंतर-आण्विक हाइड्रोजन बंध (Hydrogen Bonding) होता है, जबकि H₂S में नहीं",
+        "पानी में त्रि-आबंध है",
+        "H₂S आयनिक है"
+      ],
+      "a": 1,
+      "e": "Oxygen ki high electronegativity ke kaaran H₂O molecules H-bonds se judkar liquid rehte hain.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_02",
+      "qe": "Solid Sodium Chloride (common salt crystal) does NOT conduct electricity, yet salt dissolved in water or melted salt conducts strongly because:",
+      "qh": "ठोस साधारण नमक (NaCl) बिजली नहीं चलाता, लेकिन पानी में घुला या पिघला हुआ नमक अच्छी तरह बिजली चलाता है, क्यों?",
+      "oe": [
+        "Water generates electrons",
+        "Covalent bonds break into protons",
+        "Salt turns metallic in water",
+        "In solid crystals ions are locked rigidly; when molten or dissolved, ions become free to move"
+      ],
+      "oh": [
+        "पानी इलेक्ट्रॉन बनाता है",
+        "प्रोटॉन टूटते हैं",
+        "नमक धातु बन जाता है",
+        "ठोस क्रिस्टल में आयन बंधे रहते हैं; पिघलने या घुलने पर Na⁺ और Cl⁻ आयन गति करने के लिए स्वतंत्र हो जाते हैं"
+      ],
+      "a": 3,
+      "e": "Ionic compounds conduct electricity via free-moving IONS in molten or aqueous state.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Water (H₂O) ka High Boiling Point, Ice ka Water par Tairna, aur DNA ke two strands ka judna — teeno HYDROGEN BONDING ki wajah se hote hain!",
+    "why_students_fail": "Students Ionic vs Covalent properties (melting point, electrical conductivity in water vs solid) aur Hydrogen bonding (F, O, N ke saath hi banti hai!) bhool jaate hain.",
+    "core_points": [
+      {
+        "heading": "Ionic (Electrovalent) Bond",
+        "body": "Electron TRANSFER (Metal → Non-metal, e.g. NaCl, MgCl₂, CaO). Properties: Crystalline solids, HIGH melting/boiling point, Soluble in water, Conduct electricity ONLY in MOLTEN or AQUEOUS state (solid state mein INSULATOR!)."
+      },
+      {
+        "heading": "Covalent Bond",
+        "body": "Electron SHARING (Non-metal + Non-metal, e.g. CH₄, CO₂, O₂, N₂, Diamond!). Properties: Low melting point mostly (Diamond exception!), Usually insoluble in water, Poor conductors of electricity (Graphite exception!). Single/Double/Triple bonds (N₂ mein Triple bond!)."
+      },
+      {
+        "heading": "Coordinate (Dative) Bond",
+        "body": "Shared electron pair SIRF EK atom deta hai (Donor → Acceptor), e.g., NH₄⁺ (Ammonium ion), H₃O⁺, Ozone (O₃), CO."
+      },
+      {
+        "heading": "Hydrogen Bonding (FON Rule!)",
+        "body": "Jab Hydrogen highly electronegative F, O, ya N se juda ho (HF, H₂O, NH₃, Alcohol). Effects: Water liquid hai jabki H₂S gas hai! Ice open cage banakar water par tairti hai! DNA double helix aur Protein folds bhi H-bond se judte hain!"
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Bond Type",
+        "Mechanism",
+        "Key Property / Example"
+      ],
+      "rows": [
+        [
+          "Ionic (NaCl)",
+          "Electron Transfer (Metal + Non-metal)",
+          "Solid mein non-conductor, Molten/Water mein CONDUCTOR"
+        ],
+        [
+          "Covalent (CH₄, N₂)",
+          "Mutual Electron Sharing",
+          "Poor conductor; Low BP mostly"
+        ],
+        [
+          "Coordinate (NH₄⁺, O₃)",
+          "One-sided pair donation",
+          "Arrow (→) se dikhate hain"
+        ],
+        [
+          "Hydrogen Bond (H₂O, HF)",
+          "H with F, O, or N",
+          "Why H₂O is liquid (H₂S is gas) & Ice floats"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ammonium Chloride (NH₄Cl) ek aisa compound hai jisme teeno bonds — Ionic, Covalent aur Coordinate — ek saath milte hain!",
+      "Nitrogen gas (N₂) mein strong Triple Covalent Bond (N≡N) hota hai — isliye hawa ki 78% N₂ room temp par unreactive rehti hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_chem_b1_03",
+      "qe": "Which chemical bond is formed by the complete TRANSFER of electrons from a Metal atom to a Non-metal atom?",
+      "qh": "किसी धातु परमाणु से अधातु परमाणु को इलेक्ट्रॉनों के पूर्ण स्थानांतरण (Transfer) से कौन-सा रासायनिक बंध बनता है?",
+      "oe": [
+        "Ionic (Electrovalent) bond",
+        "Covalent bond",
+        "Hydrogen bond",
+        "Metallic bond"
+      ],
+      "oh": [
+        "आयनिक / विद्युत-संयोजक बंध (Ionic bond)",
+        "सहसंयोजक बंध",
+        "हाइड्रोजन बंध",
+        "धात्विक बंध"
+      ],
+      "a": 0,
+      "e": "Metal loses electron (Cation +), Non-metal gains electron (Anion -) → electrostatic attraction = Ionic bond.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_04",
+      "qe": "Which single compound famously contains all three bond types: Ionic, Covalent, AND Coordinate?",
+      "qh": "किस एकल यौगिक में आयनिक, सहसंयोजक और उप-सहसंयोजक — तीनों प्रकार के रासायनिक बंध एक साथ पाए जाते हैं?",
+      "oe": [
+        "Sodium Chloride (NaCl)",
+        "Carbon Dioxide (CO₂)",
+        "Ammonium Chloride (NH₄Cl)",
+        "Methane (CH₄)"
+      ],
+      "oh": [
+        "सोडियम क्लोराइड",
+        "कार्बन डाइऑक्साइड",
+        "अमोनियम क्लोराइड (NH₄Cl)",
+        "मीथेन"
+      ],
+      "a": 2,
+      "e": "NH₄⁺ aur Cl⁻ ke beech Ionic; N-H ke beech Covalent; aur NH₃ → H⁺ ke beech Coordinate bond!",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_05",
+      "qe": "Why is Nitrogen gas (N₂, 78% of air) chemically very unreactive at room temperature?",
+      "qh": "वायुमंडल की 78% नाइट्रोजन गैस (N₂) सामान्य तापमान पर रासायनिक रूप से बहुत कम क्रियाशील क्यों होती है?",
+      "oe": [
+        "It is a noble gas",
+        "The two nitrogen atoms are joined by a very strong Triple Covalent Bond (N≡N)",
+        "It has ionic bonds",
+        "It has zero valence electrons"
+      ],
+      "oh": [
+        "यह उत्कृष्ट गैस है",
+        "दोनों नाइट्रोजन परमाणु अत्यधिक मजबूत त्रि-सहसंयोजक बंध (N≡N) से जुड़े होते हैं",
+        "इसमें आयनिक बंध है",
+        "कोई संयोजी इलेक्ट्रॉन नहीं"
+      ],
+      "a": 1,
+      "e": "Triple bond todne ke liye bahut zyada energy (lightning ya Haber high temp/pressure) lagti hai.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_06",
+      "qe": "With which three highly electronegative atoms does Hydrogen form strong Hydrogen Bonds?",
+      "qh": "हाइड्रोजन किन तीन अत्यधिक विद्युत-ऋणात्मक तत्वों के साथ जुड़ने पर प्रबल हाइड्रोजन बंध बनाता है?",
+      "oe": [
+        "Fluorine, Oxygen, Nitrogen (F, O, N)",
+        "Sodium, Potassium, Calcium",
+        "Carbon, Silicon, Sulphur",
+        "Chlorine, Bromine, Iodine"
+      ],
+      "oh": [
+        "फ्लोरीन, ऑक्सीजन, नाइट्रोजन (F, O, N)",
+        "सोडियम, पोटैशियम, कैल्शियम",
+        "कार्बन, सिलिकॉन, सल्फर",
+        "क्लोरीन, ब्रोमीन, आयोडीन"
+      ],
+      "a": 0,
+      "e": "FON rule: HF, H₂O, NH₃ (and alcohols/DNA) mein strong Hydrogen bonding hoti hai.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_07",
+      "qe": "In a Coordinate (Dative) covalent bond, the shared pair of electrons is contributed by:",
+      "qh": "उप-सहसंयोजक (Coordinate) बंध में साझे का इलेक्ट्रॉन युग्म किसके द्वारा दिया जाता है?",
+      "oe": [
+        "Equal sharing by both atoms",
+        "Only ONE of the two bonded atoms (the donor)",
+        "A third catalyst metal",
+        "Free electrons in air"
+      ],
+      "oh": [
+        "दोनों परमाणुओं द्वारा बराबर",
+        "दोनों में से केवल एक परमाणु (दाता/Donor) द्वारा",
+        "तीसरे उत्प्रेरक द्वारा",
+        "हवा के मुक्त इलेक्ट्रॉनों द्वारा"
+      ],
+      "a": 1,
+      "e": "Dono atoms share karte hain, par electron pair sirf ek donor atom deta hai.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_08",
+      "qe": "Which type of bond holds together the two complementary strands of a DNA double helix?",
+      "qh": "DNA की द्विकुंडलिनी (Double helix) के दोनों रज्जुकों को आपस में कौन-सा बंध जोड़े रखता है?",
+      "oe": [
+        "Metallic bonds",
+        "Triple covalent bonds",
+        "Ionic bonds",
+        "Hydrogen bonds"
+      ],
+      "oh": [
+        "धात्विक बंध",
+        "त्रि-सहसंयोजक बंध",
+        "आयनिक बंध",
+        "हाइड्रोजन बंध (Hydrogen bonds)"
+      ],
+      "a": 3,
+      "e": "Weak Hydrogen bonds (A=T, G≡C) DNA replication ke waqt aasani se khul aur jud sakte hain.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_09",
+      "qe": "How many covalent bonds does a single Carbon atom typically form (Tetravalency) in organic compounds like Methane (CH₄)?",
+      "qh": "मीथेन (CH₄) जैसे कार्बनिक यौगिकों में एक कार्बन परमाणु सामान्यतः कितने सहसंयोजक बंध बनाता है?",
+      "oe": [
+        "Four",
+        "Two",
+        "Six",
+        "One"
+      ],
+      "oh": [
+        "चार (Four)",
+        "दो",
+        "छह",
+        "एक"
+      ],
+      "a": 0,
+      "e": "Carbon ke outer shell mein 4 valence electrons hain — octet poora karne ke liye 4 electrons share karta hai.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    },
+    {
+      "p_id": "ttt_chem_b1_10",
+      "qe": "Which bond is responsible for the high electrical conductivity and malleability of metals like Copper and Gold?",
+      "qh": "ताँबे और सोने जैसी धातुओं की उच्च विद्युत चालकता और आघातवर्ध्यता के लिए कौन-सा बंध जिम्मेदार है?",
+      "oe": [
+        "Van der Waals force only",
+        "Metallic bond (positive ions in a sea of delocalized mobile electrons)",
+        "Hydrogen bond",
+        "Coordinate bond"
+      ],
+      "oh": [
+        "केवल वान डर वाल्स बल",
+        "धात्विक बंध (मुक्त इलेक्ट्रॉनों के समुद्र में धनायन)",
+        "हाइड्रोजन बंध",
+        "उप-सहसंयोजक बंध"
+      ],
+      "a": 1,
+      "e": "Sea of mobile electrons heat/electricity chalata hai aur layers ko bina toote slide (malleable) hone deta hai.",
+      "topic_tag": "chemistry.chemical_bonding.chemical_bonds"
+    }
+  ]
+}

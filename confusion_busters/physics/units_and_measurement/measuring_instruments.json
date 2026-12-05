@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_units_and_measurement_measuring_instruments",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 1,
+  "chapter_slug": "units_and_measurement",
+  "chapter_title_en": "Units, Dimensions & Measuring Instruments",
+  "chapter_title_hi": "मात्रक, विमाएँ एवं मापक यंत्र",
+  "subtopic_no": 3,
+  "slug": "measuring_instruments",
+  "title_en": "Hygrometer vs Hydrometer, Barometer vs Manometer & Ammeter vs Galvanometer",
+  "title_hi": "हाइग्रोमीटर बनाम हाइड्रोमीटर, बैरोमीटर बनाम मैनोमीटर एवं अमीटर बनाम गैल्वेनोमीटर",
+  "pair_a_en": "Hygrometer / Barometer / Ammeter",
+  "pair_a_hi": "हाइग्रोमीटर / बैरोमीटर / अमीटर",
+  "pair_b_en": "Hydrometer / Manometer / Galvanometer",
+  "pair_b_hi": "हाइड्रोमीटर / मैनोमीटर / गैल्वेनोमीटर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.measurement.units_and_instruments",
+  "quick_anchor": "Hygro = Humidity (Gili hawa); Hydro = Liquid Density! Baro = Open Air Pressure; Mano = Closed Vessel Gas Pressure!",
+  "comparison_rows": [
+    {
+      "criteria": "Hygrometer vs Hydrometer",
+      "a": "Hygrometer: Relative Humidity of air",
+      "b": "Hydrometer: Specific Gravity / Density of liquids"
+    },
+    {
+      "criteria": "Barometer vs Manometer",
+      "a": "Barometer: Atmospheric pressure (open air)",
+      "b": "Manometer: Gas pressure inside a closed container"
+    },
+    {
+      "criteria": "Ammeter vs Galvanometer",
+      "a": "Ammeter: Measures large current magnitude (Series)",
+      "b": "Galvanometer: Detects presence & direction of tiny current"
+    },
+    {
+      "criteria": "Altimeter vs Fathometer",
+      "a": "Altimeter: Aircraft height (altitude)",
+      "b": "Fathometer: Depth of ocean (SONAR)"
+    },
+    {
+      "criteria": "Pyrometer vs Thermometer",
+      "a": "Pyrometer: Non-contact extreme high temp (>1500°C)",
+      "b": "Mercury Thermometer: Normal contact temp (-39°C to 350°C)"
+    }
+  ],
+  "exception_alerts": [
+    "Speedometer instantaneous speed dikhata hai, jabki Odometer total distance aur Tachometer shaft ki RPM!",
+    "Bolometer heat/EM radiation aur Calorimeter heat exchanged in chemical/physical mixing mapta hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_u3_01",
+      "qe": "Which instrument measures Relative Humidity of the atmosphere (do NOT confuse with liquid density)?",
+      "qh": "वायुमंडल की सापेक्ष आर्द्रता (Relative Humidity) किस यंत्र से मापी जाती है (द्रव घनत्व से भ्रमित न हों)?",
+      "oe": [
+        "Manometer",
+        "Lactometer",
+        "Hydrometer",
+        "Hygrometer"
+      ],
+      "oh": [
+        "मैनोमीटर",
+        "लैक्टोमीटर",
+        "हाइड्रोमीटर",
+        "हाइग्रोमीटर (Hygrometer)"
+      ],
+      "a": 3,
+      "e": "Hygro = Humidity; Hydro = Liquid density.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_02",
+      "qe": "Contrast Barometer and Manometer: Manometer specifically measures:",
+      "qh": "बैरोमीटर और मैनोमीटर की तुलना करें: मैनोमीटर विशेष रूप से क्या मापता है?",
+      "oe": [
+        "Pressure of gas enclosed in a vessel or pipe",
+        "Ocean depth",
+        "Open atmospheric pressure",
+        "Wind speed"
+      ],
+      "oh": [
+        "किसी बंद पात्र या पाइप के अंदर गैस का दाब",
+        "समुद्र की गहराई",
+        "खुला वायुमंडलीय दाब",
+        "पवन गति"
+      ],
+      "a": 0,
+      "e": "Barometer = Atmosphere; Manometer = Enclosed gas pressure.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_03",
+      "qe": "Which pair matches Altimeter and Fathometer to their exact applications?",
+      "qh": "अल्टीमीटर और फैदोमीटर का उनके सही उपयोग के साथ मिलान कौन-सा है?",
+      "oe": [
+        "Altimeter = Ocean depth; Fathometer = Aircraft height",
+        "Altimeter = Aircraft altitude; Fathometer = Ocean depth",
+        "Both measure wind speed",
+        "Both measure earthquakes"
+      ],
+      "oh": [
+        "अल्टीमीटर = गहराई; फैदोमीटर = ऊँचाई",
+        "अल्टीमीटर = विमान की ऊँचाई; फैदोमीटर = समुद्र की गहराई",
+        "दोनों पवन गति",
+        "दोनों भूकंप"
+      ],
+      "a": 1,
+      "e": "Altitude = Altimeter; Fathom (sea depth) = Fathometer.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_04",
+      "qe": "Why is a Radiation Pyrometer used instead of a Mercury Thermometer for steel furnaces?",
+      "qh": "स्टील की भट्ठी का तापमान मापने के लिए पारा थर्मामीटर की जगह रेडिएशन पायरोमीटर क्यों उपयोग होता है?",
+      "oe": [
+        "Mercury is too heavy",
+        "Mercury boils around 357°C, whereas Pyrometer measures extreme furnace temperatures from a distance",
+        "Mercury reacts with air",
+        "Pyrometer measures cold only"
+      ],
+      "oh": [
+        "पारा भारी है",
+        "पारा ~357°C पर उबल जाता है जबकि पायरोमीटर दूर से ही अत्यधिक उच्च ताप माप सकता है",
+        "पारा हवा से क्रिया करता है",
+        "पायरोमीटर केवल ठंड मापता है"
+      ],
+      "a": 1,
+      "e": "Pyrometer object ke thermal radiation se door se hi 1500°C–3000°C map leta hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_05",
+      "qe": "Contrast Speedometer and Odometer on a motorcycle dashboard:",
+      "qh": "मोटरसाइकिल के डैशबोर्ड पर स्पीडोमीटर और ओडोमीटर में क्या अंतर है?",
+      "oe": [
+        "Speedometer measures distance; Odometer measures speed",
+        "Speedometer shows instantaneous speed; Odometer records total distance travelled",
+        "Both measure engine RPM",
+        "Both measure fuel pressure"
+      ],
+      "oh": [
+        "स्पीडोमीटर दूरी; ओडोमीटर चाल",
+        "स्पीडोमीटर तात्कालिक चाल दिखाता है; ओडोमीटर तय की गई कुल दूरी दर्ज करता है",
+        "दोनों इंजन RPM",
+        "दोनों ईंधन दाब"
+      ],
+      "a": 1,
+      "e": "Speed = Speedometer; Distance = Odometer; Engine RPM = Tachometer.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_06",
+      "qe": "Which electrical instrument is specifically designed to detect the presence and direction of weak currents (before converting to an Ammeter)?",
+      "qh": "कमजोर विद्युत धारा की उपस्थिति और दिशा का पता लगाने के लिए विशेष रूप से कौन-सा यंत्र बनाया जाता है?",
+      "oe": [
+        "Galvanometer",
+        "Wattmeter",
+        "Ohmmeter",
+        "Voltmeter"
+      ],
+      "oh": [
+        "गैल्वेनोमीटर (Galvanometer)",
+        "वाटमीटर",
+        "ओममीटर",
+        "वोल्टमीटर"
+      ],
+      "a": 0,
+      "e": "Galvanometer ka pointer beech (zero) par hota hai aur left/right dono taraf current direction dikhata hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_07",
+      "qe": "Which instrument measures wind speed, as distinct from a Barometer?",
+      "qh": "बैरोमीटर से अलग, पवन (हवा) की गति मापने वाला यंत्र कौन-सा है?",
+      "oe": [
+        "Chronometer",
+        "Hygrometer",
+        "Rain gauge",
+        "Anemometer"
+      ],
+      "oh": [
+        "क्रोनोमीटर",
+        "हाइग्रोमीटर",
+        "वर्षामापी",
+        "एनीमोमीटर (Anemometer)"
+      ],
+      "a": 3,
+      "e": "Anemos = Wind; Anemometer = Wind speed.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_08",
+      "qe": "Lactometer and Hydrometer both work on Archimedes' principle, but Lactometer is specially calibrated to test:",
+      "qh": "लैक्टोमीटर और हाइड्रोमीटर दोनों आर्किमिडीज सिद्धांत पर चलते हैं, लेकिन लैक्टोमीटर विशेष रूप से किसकी जाँच के लिए बनता है?",
+      "oe": [
+        "Acid concentration in battery",
+        "Purity / specific gravity of milk",
+        "Sugar in blood",
+        "Purity of petrol"
+      ],
+      "oh": [
+        "बैटरी का अम्ल",
+        "दूध की शुद्धता / आपेक्षिक घनत्व",
+        "रक्त में शर्करा",
+        "पेट्रोल की शुद्धता"
+      ],
+      "a": 1,
+      "e": "Milk mein paani milane par density ghatti hai jise Lactometer pakad leta hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_09",
+      "qe": "Which instrument measures the intensity/waves of an earthquake, distinct from a Richter scale?",
+      "qh": "भूकंपीय तरंगों को ग्राफ पर रिकॉर्ड करने वाला यंत्र कौन-सा है?",
+      "oe": [
+        "Seismograph",
+        "Bolometer",
+        "Chronometer",
+        "Sextant"
+      ],
+      "oh": [
+        "सीस्मोग्राफ (Seismograph)",
+        "बोलोमीटर",
+        "क्रोनोमीटर",
+        "सेक्सटेंट"
+      ],
+      "a": 0,
+      "e": "Seismograph wave record karta hai; Richter scale magnitude aur Mercalli scale damage intensity batata hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    },
+    {
+      "p_id": "cb_phy_u3_10",
+      "qe": "Which device is used on ships to keep ultra-accurate time for determining longitude at sea?",
+      "qh": "समुद्र में देशांतर ज्ञात करने हेतु जहाजों पर अत्यंत सटीक समय रखने के लिए किस यंत्र का उपयोग होता है?",
+      "oe": [
+        "Tachometer",
+        "Stethoscope",
+        "Chronometer",
+        "Fathometer"
+      ],
+      "oh": [
+        "टैकोमीटर",
+        "स्टेथोस्कोप",
+        "क्रोनोमीटर (Chronometer)",
+        "फैदोमीटर"
+      ],
+      "a": 2,
+      "e": "Marine Chronometer precision timekeeper hota hai.",
+      "topic_tag": "physics.measurement.units_and_instruments"
+    }
+  ]
+}

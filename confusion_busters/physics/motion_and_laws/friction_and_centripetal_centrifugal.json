@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_motion_and_laws_friction_and_centripetal_centrifugal",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 2,
+  "chapter_slug": "motion_and_laws",
+  "chapter_title_en": "Motion, Force & Newton's Laws",
+  "chapter_title_hi": "गति, बल एवं न्यूटन के नियम",
+  "subtopic_no": 4,
+  "slug": "friction_and_centripetal_centrifugal",
+  "title_en": "Centripetal Force vs Centrifugal Force & Static vs Rolling Friction",
+  "title_hi": "अभिकेंद्रीय बनाम अपकेंद्रीय बल तथा स्थैतिक बनाम लोटनिक घर्षण",
+  "pair_a_en": "Centripetal / Rolling Friction",
+  "pair_a_hi": "अभिकेंद्रीय बल / लोटनिक घर्षण",
+  "pair_b_en": "Centrifugal / Static Friction",
+  "pair_b_hi": "अपकेंद्रीय बल / स्थैतिक घर्षण",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.mechanics.force_and_motion",
+  "quick_anchor": "Centripetal = Centre ki taraf REAL force (Planetary orbit, Banking); Centrifugal = Bahar ki taraf PSEUDO force (Cream separator, Dryer). Rolling friction sabse KAM!",
+  "comparison_rows": [
+    {
+      "criteria": "Nature & Direction",
+      "a": "Centripetal: REAL inward force towards centre",
+      "b": "Centrifugal: PSEUDO (fictitious) outward effect in rotating frame"
+    },
+    {
+      "criteria": "Key Applications",
+      "a": "Banking of roads, Cyclist leaning inward, Satellite orbit",
+      "b": "Cream separator, Washing machine spin-dryer, Centrifuge"
+    },
+    {
+      "criteria": "Friction Magnitude",
+      "a": "Rolling Friction: MINIMUM (wheels, ball bearings)",
+      "b": "Static Friction: MAXIMUM (self-adjusting up to limiting friction)"
+    },
+    {
+      "criteria": "Sliding vs Rolling",
+      "a": "Rolling reduces wear, heat & effort dramatically",
+      "b": "Sliding friction > Rolling friction"
+    },
+    {
+      "criteria": "Reducing vs Increasing Friction",
+      "a": "Lubricants (oil/graphite), Ball bearings, Streamlining reduce friction",
+      "b": "Shoe spikes, Tyre treads, Chalk on gymnast hands increase friction"
+    }
+  ],
+  "exception_alerts": [
+    "Centrifugal koi alag fundamental interaction nahi hai — woh rotating frame mein inertia ka asar hai!",
+    "Streamlined shape (machhli, aeroplane, bullet train) hawa/paani ke fluid friction (drag) ko kam karne ke liye hoti hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_m4_01",
+      "qe": "Contrast Centripetal force and Centrifugal force in terms of reality and direction:",
+      "qh": "वास्तविकता और दिशा के आधार पर अभिकेंद्रीय (Centripetal) और अपकेंद्रीय (Centrifugal) बल में क्या अंतर है?",
+      "oe": [
+        "Both are real inward forces",
+        "Centripetal is a real inward force; Centrifugal is a pseudo outward effect in a rotating frame",
+        "Centripetal is outward; Centrifugal is inward",
+        "Both are pseudo forces"
+      ],
+      "oh": [
+        "दोनों वास्तविक आंतरिक बल हैं",
+        "अभिकेंद्रीय वास्तविक व केंद्र की ओर है; अपकेंद्रीय घूर्णन तंत्र में बाहर की ओर महसूस होने वाला छद्म बल है",
+        "अभिकेंद्रीय बाहर; अपकेंद्रीय अंदर",
+        "दोनों छद्म बल"
+      ],
+      "a": 1,
+      "e": "Inward real pull = Centripetal; Outward apparent fling = Centrifugal.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_02",
+      "qe": "Contrast (A) A cyclist leaning inward while taking a sharp turn vs (B) Butter separating from curd in a churning machine:",
+      "qh": "तुलना करें: (A) तेज़ मोड़ पर साइकिल सवार का अंदर की ओर झुकना, बनाम (B) मथनी/मशीन से दही से मक्खन अलग होना:",
+      "oe": [
+        "A is Centrifugal; B is Centripetal",
+        "A requires Centripetal force; B uses Centrifugal separation",
+        "Both are Rolling friction",
+        "Both are Gravity only"
+      ],
+      "oh": [
+        "A अपकेंद्रीय; B अभिकेंद्रीय",
+        "A अभिकेंद्रीय बल के लिए है; B अपकेंद्रीय पृथक्करण पर आधारित है",
+        "दोनों लोटनिक घर्षण",
+        "दोनों केवल गुरुत्व"
+      ],
+      "a": 1,
+      "e": "Andar jhukna inward centripetal force deta hai; cream/butter separation outward centrifugal effect se hota hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_03",
+      "qe": "Which comparison of Static, Sliding, and Rolling friction is ALWAYS correct for the same surfaces?",
+      "qh": "समान सतहों के लिए स्थैतिक, सर्पी और लोटनिक घर्षण की कौन-सी तुलना सदैव सही है?",
+      "oe": [
+        "Static > Sliding > Rolling",
+        "Rolling > Sliding > Static",
+        "Sliding > Static > Rolling",
+        "All three are equal"
+      ],
+      "oh": [
+        "स्थैतिक > सर्पी > लोटनिक",
+        "लोटनिक > सर्पी > स्थैतिक",
+        "सर्पी > स्थैतिक > लोटनिक",
+        "तीनों बराबर"
+      ],
+      "a": 0,
+      "e": "Static (max) > Sliding > Rolling (min).",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_04",
+      "qe": "Why is it far easier to roll a heavy gas cylinder on the floor than to drag (slide) it?",
+      "qh": "भारी गैस सिलेंडर को फर्श पर घसीटने (Sliding) की तुलना में लुढ़काना (Rolling) बहुत आसान क्यों होता है?",
+      "oe": [
+        "Gravity drops while rolling",
+        "Rolling eliminates mass",
+        "Cylinder becomes hollow",
+        "Rolling friction is much smaller than sliding friction"
+      ],
+      "oh": [
+        "लुढ़कते समय गुरुत्व घटता है",
+        "लुढ़काने से द्रव्यमान खत्म होता है",
+        "सिलेंडर खोखला हो जाता है",
+        "लोटनिक घर्षण सर्पी घर्षण से बहुत कम होता है"
+      ],
+      "a": 3,
+      "e": "Rolling mein surface contact deformation aur interlocking bahut kam hoti hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_05",
+      "qe": "Contrast Ball Bearings vs Tyre Treads in terms of Friction management:",
+      "qh": "घर्षण प्रबंधन के आधार पर बॉल बेयरिंग और टायर के खाँचों (Treads) की तुलना करें:",
+      "oe": [
+        "Both increase friction",
+        "Ball bearings REDUCE friction (sliding→rolling); Tyre treads INCREASE road grip/friction",
+        "Both reduce friction",
+        "Ball bearings increase friction; Treads reduce it"
+      ],
+      "oh": [
+        "दोनों घर्षण बढ़ाते हैं",
+        "बॉल बेयरिंग घर्षण घटाते हैं; टायर के खाँचे सड़क पर पकड़ (घर्षण) बढ़ाते हैं",
+        "दोनों घर्षण घटाते हैं",
+        "बेयरिंग बढ़ाता है, टायर घटाता है"
+      ],
+      "a": 1,
+      "e": "Machines mein friction kam chahiye (ball bearings/oil); road par safety ke liye grip zyada chahiye (treads/spikes).",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_06",
+      "qe": "What provides the necessary Centripetal force keeping the Earth and Moon in their orbits?",
+      "qh": "पृथ्वी और चंद्रमा को उनकी कक्षाओं में बनाए रखने के लिए आवश्यक अभिकेंद्रीय बल कौन प्रदान करता है?",
+      "oe": [
+        "Gravitational attraction",
+        "Magnetic force",
+        "Electrostatic force",
+        "Atmospheric pressure"
+      ],
+      "oh": [
+        "गुरुत्वाकर्षण आकर्षण (Gravitational attraction)",
+        "चुंबकीय बल",
+        "स्थिरवैद्युत बल",
+        "वायुमंडलीय दाब"
+      ],
+      "a": 0,
+      "e": "Planets aur satellites ke liye gravity hi centripetal force ka kaam karti hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_07",
+      "qe": "A laboratory Centrifuge separates heavier red blood cells from lighter liquid plasma using:",
+      "qh": "प्रयोगशाला का सेंट्रीफ्यूज भारी लाल रक्त कणिकाओं को हल्के प्लाज्मा से किस सिद्धांत पर अलग करता है?",
+      "oe": [
+        "Capillary rise",
+        "Static friction",
+        "Centrifugal sedimentation at high spin speed",
+        "Magnetic separation"
+      ],
+      "oh": [
+        "केशिका उन्नयन",
+        "स्थैतिक घर्षण",
+        "उच्च घूर्णन गति पर अपकेंद्रीय अवसादन (Centrifugal effect)",
+        "चुंबकीय पृथक्करण"
+      ],
+      "a": 2,
+      "e": "Denser particles centrifugal effect se tube ke bottom ki taraf bahar jam jaate hain.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_08",
+      "qe": "Why are athletes' running shoes fitted with spikes while ice skates have smooth polished blades?",
+      "qh": "एथलीटों के जूतों में कीलें (Spikes) जबकि आइस स्केट्स में चिकने ब्लेड क्यों होते हैं?",
+      "oe": [
+        "Spikes reduce friction; Smooth blades increase friction",
+        "Spikes increase ground friction for push; Smooth skates melt a thin water film to minimize friction",
+        "Both increase friction",
+        "Both eliminate gravity"
+      ],
+      "oh": [
+        "कीलें घर्षण घटाती हैं",
+        "कीलें दौड़ने के लिए घर्षण बढ़ाती हैं; चिकने ब्लेड बर्फ पर घर्षण न्यूनतम रखने हेतु होते हैं",
+        "दोनों घर्षण बढ़ाते हैं",
+        "दोनों गुरुत्व हटाते हैं"
+      ],
+      "a": 1,
+      "e": "Running/Kabaddi mein slip se bachne ko high friction chahiye; skating mein minimum friction.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_09",
+      "qe": "Why are bullet trains, aeroplanes, and racing cars designed with narrow pointed (streamlined) fronts?",
+      "qh": "बुलेट ट्रेन, हवाई जहाज और रेसिंग कारों का आगे का हिस्सा नुकीला और धारा-रेखित (Streamlined) क्यों बनाया जाता है?",
+      "oe": [
+        "To increase rolling friction",
+        "To minimize fluid friction (air drag) at high speeds",
+        "To create sonic boom",
+        "To increase air drag"
+      ],
+      "oh": [
+        "लोटनिक घर्षण बढ़ाने हेतु",
+        "तेज़ गति पर वायु घर्षण (Drag) को न्यूनतम करने हेतु",
+        "ध्वनि बूम बनाने हेतु",
+        "हवा का अवरोध बढ़ाने हेतु"
+      ],
+      "a": 1,
+      "e": "Fish aur birds ki natural streamlined shape ki tarah yeh air resistance kam karti hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "cb_phy_m4_10",
+      "qe": "Limiting friction refers to:",
+      "qh": "सीमांत घर्षण (Limiting friction) किसे कहते हैं?",
+      "oe": [
+        "Fluid drag only",
+        "The maximum value of static friction just before an object starts sliding",
+        "Zero friction in vacuum",
+        "Minimum rolling friction"
+      ],
+      "oh": [
+        "केवल द्रव घर्षण",
+        "किसी वस्तु के फिसलना शुरू करने से ठीक पहले का अधिकतम स्थैतिक घर्षण",
+        "निर्वात में शून्य घर्षण",
+        "न्यूनतम लोटनिक घर्षण"
+      ],
+      "a": 1,
+      "e": "Static friction lagaye gaye force ke saath badhta hai aur limiting friction par pahunchkar object chal padta hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    }
+  ]
+}

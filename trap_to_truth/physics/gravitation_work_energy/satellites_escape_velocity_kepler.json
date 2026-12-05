@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_gravitation_work_energy_satellites_escape_velocity_kepler",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 3,
+  "chapter_slug": "gravitation_work_energy",
+  "chapter_title_en": "Gravitation, Work, Energy & Power",
+  "chapter_title_hi": "गुरुत्वाकर्षण, कार्य, ऊर्जा एवं शक्ति",
+  "subtopic_no": 2,
+  "slug": "satellites_escape_velocity_kepler",
+  "title_en": "Escape Velocity, Satellites & Kepler's Laws",
+  "title_hi": "पलायन वेग, उपग्रह एवं केपलर के ग्रह गति नियम",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.mechanics.gravitation",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_g2_01",
+      "qe": "Why does the Moon have virtually NO atmosphere?",
+      "qh": "चंद्रमा पर वायुमंडल लगभग अनुपस्थित क्यों है?",
+      "oe": [
+        "Escape velocity on the Moon is lower than the average speed of gas molecules",
+        "It has no sunlight",
+        "Moon's temperature is always absolute zero",
+        "Moon has no rotation"
+      ],
+      "oh": [
+        "चंद्रमा पर पलायन वेग गैस अणुओं के औसत वेग से कम है",
+        "वहाँ सूर्य का प्रकाश नहीं है",
+        "वहाँ तापमान शून्य केल्विन है",
+        "चंद्रमा घूर्णन नहीं करता"
+      ],
+      "a": 0,
+      "e": "Kam gravity ke kaaran Moon ki escape velocity (~2.38 km/s) kam hai, isliye gas molecules space mein udd gaye.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_02",
+      "qe": "If an astronaut orbiting Earth in a satellite gently releases a spoon outside the spacecraft, the spoon will:",
+      "qh": "पृथ्वी की परिक्रमा कर रहे उपग्रह से यदि अंतरिक्ष यात्री बाहर एक चम्मच छोड़ दे, तो चम्मच:",
+      "oe": [
+        "Fly straight into deep space",
+        "Continue orbiting Earth alongside the satellite at the same speed",
+        "Stop moving in air",
+        "Fall straight down to Earth immediately"
+      ],
+      "oh": [
+        "सीधे अंतरिक्ष में उड़ जाएगा",
+        "उसी गति से उपग्रह के साथ ही पृथ्वी की परिक्रमा करता रहेगा",
+        "हवा में रुक जाएगा",
+        "तुरंत पृथ्वी पर गिर जाएगा"
+      ],
+      "a": 1,
+      "e": "Spoon mein pehle se hi satellite jitni orbital velocity hai, isliye woh saath orbit karta rahega.",
+      "topic_tag": "physics.mechanics.gravitation"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Moon par atmosphere isliye NAHI hai kyunki wahan ki Escape Velocity gas molecules ki speed se kam hai — aur Escape Velocity rocket ke mass par depend nahi karti!",
+    "why_students_fail": "Students sochte hain heavy rocket ko zyada escape velocity chahiye, aur satellite ke andar weightlessness ko 'gravity zero' samajh lete hain (jabki woh free fall hai!).",
+    "core_points": [
+      {
+        "heading": "Escape Velocity (11.2 km/s on Earth)",
+        "body": "Minimum speed jisse koi object Earth ki gravity se hamesha ke liye bahar nikal jaaye. Ye object ke MASS aur launch angle par depend nahi karti! Moon par kam (2.38 km/s) hone ke kaaran wahan hawa ruk nahi paati."
+      },
+      {
+        "heading": "Orbital Velocity & Weightlessness",
+        "body": "Astronauts ISS mein 'zero gravity' ki wajah se nahi, balki continuous FREE FALL ki wajah se tairte hain! Agar orbiting satellite se ek spoon bahar chhod dein, to woh neeche nahi girega — satellite ke saath hi orbit karta rahega!"
+      },
+      {
+        "heading": "Geostationary vs Polar Satellites",
+        "body": "Geostationary: 24-hour time period, West-to-East equatorial orbit (~36,000 km height), TV/Communication ke liye. Polar (Sun-synchronous): Poles ke upar kam height par, Weather & Remote sensing/Mapping ke liye."
+      },
+      {
+        "heading": "Kepler's 3 Laws of Planetary Motion",
+        "body": "1st Law (Orbits): Planets Sun ke chaaron taraf ELLIPTICAL orbit mein ghoomte hain. 2nd Law (Areas): Equal time mein equal area sweep (Angular momentum conservation — Sun ke paas planet TEZ chalta hai!). 3rd Law (Periods): T² ∝ r³ (door wale planet ko zyada saal lagte hain)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Concept",
+        "Fact",
+        "SSC/BPSC Trap"
+      ],
+      "rows": [
+        [
+          "Escape Velocity (Earth)",
+          "~11.2 km/s",
+          "Rocket ke Mass par depend NAHI karti"
+        ],
+        [
+          "Astronaut Weightlessness",
+          "Continuous Free Fall",
+          "Space station par Earth ki gravity 0 NAHI hoti!"
+        ],
+        [
+          "Geostationary Satellite",
+          "24 hr period, Equatorial, ~36,000 km",
+          "Communication / DTH TV"
+        ],
+        [
+          "Kepler's 2nd Law",
+          "Angular Momentum Conserved",
+          "Planet Sun ke paas TEZ aur door DHEEMA chalta hai"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Kepler ke teeno laws planetary motion ke liye hain, jabki Universal Gravitation Newton ne diya tha.",
+      "Satellite ka orbital time period satellite ke apni mass par depend nahi karta."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_g2_03",
+      "qe": "Escape velocity of a rocket launched from Earth depends on:",
+      "qh": "पृथ्वी से छोड़े गए रॉकेट का पलायन वेग (Escape velocity) किस पर निर्भर करता है?",
+      "oe": [
+        "Colour of rocket",
+        "Angle of projection",
+        "Mass of the rocket",
+        "Mass and radius of the Earth (not the rocket's mass)"
+      ],
+      "oh": [
+        "रॉकेट के रंग पर",
+        "प्रक्षेपण कोण पर",
+        "रॉकेट के द्रव्यमान पर",
+        "पृथ्वी के द्रव्यमान और त्रिज्या पर (रॉकेट के द्रव्यमान पर नहीं)"
+      ],
+      "a": 3,
+      "e": "Light ball ho ya heavy rocket, dono ke liye Earth ki escape velocity ~11.2 km/s hi hoti hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_04",
+      "qe": "What is the time period of revolution of a Geostationary satellite around the Earth?",
+      "qh": "भू-स्थिर (Geostationary) उपग्रह का पृथ्वी के चारों ओर परिक्रमण काल कितना होता है?",
+      "oe": [
+        "90 minutes",
+        "24 hours",
+        "12 hours",
+        "365 days"
+      ],
+      "oh": [
+        "90 मिनट",
+        "24 घंटे",
+        "12 घंटे",
+        "365 दिन"
+      ],
+      "a": 1,
+      "e": "Earth ke rotation ke barabar (24 hr, West to East) hone se woh aasman mein ek jagah sthir dikhta hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_05",
+      "qe": "Which type of orbit is mainly used for weather forecasting, remote sensing, and mapping satellites?",
+      "qh": "मौसम पूर्वानुमान, रिमोट सेंसिंग और मानचित्रण उपग्रहों के लिए मुख्यतः किस कक्षा का उपयोग होता है?",
+      "oe": [
+        "Retrograde deep space orbit",
+        "Polar (Low Earth) orbit",
+        "Lunar orbit",
+        "Geostationary equatorial orbit"
+      ],
+      "oh": [
+        "गहन अंतरिक्ष कक्षा",
+        "ध्रुवीय (Polar) निम्न पृथ्वी कक्षा",
+        "चंद्र कक्षा",
+        "भू-स्थिर विषुवतीय कक्षा"
+      ],
+      "a": 1,
+      "e": "Polar satellites North-South ghoomte hain aur Earth ke rotation ke saath poori dharti ko scan kar lete hain.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_06",
+      "qe": "According to Kepler's First Law, planets move around the Sun in:",
+      "qh": "केपलर के प्रथम नियम के अनुसार ग्रह सूर्य के चारों ओर किस पथ पर घूमते हैं?",
+      "oe": [
+        "Square loops",
+        "Parabolic paths",
+        "Perfect circles",
+        "Elliptical orbits with the Sun at one focus"
+      ],
+      "oh": [
+        "वर्गाकार पथ में",
+        "परवलयाकार पथ में",
+        "पूर्ण वृत्त में",
+        "दीर्घवृत्ताकार (Elliptical) कक्षा में, जिसके एक फोकस पर सूर्य होता है"
+      ],
+      "a": 3,
+      "e": "Kepler ne dikhaya ki planetary orbits circle nahi balki ellipse hoti hain.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_07",
+      "qe": "According to Kepler's Second Law (Law of Equal Areas), a planet moves FASTEST in its orbit when it is:",
+      "qh": "केपलर के द्वितीय नियम के अनुसार कोई ग्रह अपनी कक्षा में सबसे तेज़ कब चलता है?",
+      "oe": [
+        "At the equinoxes only",
+        "Farthest from the Sun (Aphelion)",
+        "Closest to the Sun (Perihelion)",
+        "Speed never changes"
+      ],
+      "oh": [
+        "केवल विषुव पर",
+        "सूर्य से सबसे दूर (अपसौर)",
+        "सूर्य के सबसे निकट (उपसौर / Perihelion)",
+        "गति कभी नहीं बदलती"
+      ],
+      "a": 2,
+      "e": "Angular momentum conserved rakhne ke liye Sun ke paas (Perihelion) planet ki speed maximum hoti hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_08",
+      "qe": "Why do astronauts inside the International Space Station experience weightlessness?",
+      "qh": "अंतर्राष्ट्रीय अंतरिक्ष स्टेशन (ISS) के अंदर अंतरिक्ष यात्री भारहीनता क्यों महसूस करते हैं?",
+      "oe": [
+        "Earth's gravity does not reach there",
+        "Both the station and astronauts are in continuous free fall around Earth",
+        "Air inside pushes them upward",
+        "Their mass becomes zero"
+      ],
+      "oh": [
+        "वहाँ पृथ्वी का गुरुत्व नहीं पहुँचता",
+        "स्टेशन और यात्री दोनों पृथ्वी के चारों ओर निरंतर मुक्त पतन (Free fall) में होते हैं",
+        "अंदर की हवा उन्हें ऊपर धकेलती है",
+        "उनका द्रव्यमान शून्य हो जाता है"
+      ],
+      "a": 1,
+      "e": "400 km upar bhi Earth ki ~90% gravity hoti hai; weightlessness free fall orbital motion ki wajah se hoti hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_09",
+      "qe": "If a planet is farther from the Sun than Earth (like Jupiter or Saturn), its orbital time period (one year) is:",
+      "qh": "यदि कोई ग्रह पृथ्वी की तुलना में सूर्य से अधिक दूर है (जैसे बृहस्पति या शनि), तो उसका परिक्रमण काल:",
+      "oe": [
+        "Equal to Earth's",
+        "Independent of distance",
+        "Shorter than Earth's",
+        "Longer than Earth's"
+      ],
+      "oh": [
+        "पृथ्वी के बराबर होगा",
+        "दूरी से स्वतंत्र होगा",
+        "पृथ्वी से कम होगा",
+        "पृथ्वी से अधिक होगा"
+      ],
+      "a": 3,
+      "e": "Kepler's 3rd Law (T² ∝ r³): jitni zyada distance, utna lamba saal.",
+      "topic_tag": "physics.mechanics.gravitation"
+    },
+    {
+      "p_id": "ttt_phy_g2_10",
+      "qe": "In which direction do geostationary satellites revolve around the Earth?",
+      "qh": "भू-स्थिर उपग्रह पृथ्वी के चारों ओर किस दिशा में परिक्रमा करते हैं?",
+      "oe": [
+        "East to West",
+        "North to South",
+        "West to East",
+        "South to North"
+      ],
+      "oh": [
+        "पूर्व से पश्चिम",
+        "उत्तर से दक्षिण",
+        "पश्चिम से पूर्व (West to East)",
+        "दक्षिण से उत्तर"
+      ],
+      "a": 2,
+      "e": "Earth West-to-East ghoomti hai, isliye geostationary satellite bhi West-to-East chalta hai.",
+      "topic_tag": "physics.mechanics.gravitation"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_electricity_magnetism_modern_static_current_ohms_law",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 8,
+  "chapter_slug": "electricity_magnetism_modern",
+  "chapter_title_en": "Electricity, Magnetism & Modern Physics",
+  "chapter_title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+  "subtopic_no": 1,
+  "slug": "static_current_ohms_law",
+  "title_en": "Series vs Parallel Circuits & Metals vs Semiconductors with Temperature",
+  "title_hi": "श्रेणी (Series) बनाम समानांतर (Parallel) परिपथ तथा धातु बनाम अर्धचालक",
+  "pair_a_en": "Series / Metal Conductor",
+  "pair_a_hi": "श्रेणी क्रम / धातु चालक",
+  "pair_b_en": "Parallel / Semiconductor",
+  "pair_b_hi": "समानांतर क्रम / अर्धचालक",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.electricity.current_electricity",
+  "quick_anchor": "Series = Same Current, Resistance ↑ (Fuse/Switch/Fairy lights); Parallel = Same Voltage, Resistance ↓ (House wiring)! Temp ↑ → Metal Resistance ↑, Semiconductor Resistance ↓!",
+  "comparison_rows": [
+    {
+      "criteria": "Current & Voltage",
+      "a": "Series: Same CURRENT flows through all components",
+      "b": "Parallel: Same VOLTAGE across each branch"
+    },
+    {
+      "criteria": "Total Resistance",
+      "a": "Series: Equivalent Resistance INCREASES (sum)",
+      "b": "Parallel: Equivalent Resistance DECREASES (below smallest)"
+    },
+    {
+      "criteria": "If One Bulb Fuses",
+      "a": "All bulbs in the series string go OFF",
+      "b": "Other parallel appliances keep working normally"
+    },
+    {
+      "criteria": "Domestic Wiring Roles",
+      "a": "Safety Fuse, MCB & On/Off Switch go in SERIES with Live wire",
+      "b": "Bulbs, Fans, Sockets go in PARALLEL"
+    },
+    {
+      "criteria": "Temperature vs Resistance",
+      "a": "Pure Metals: Temp ↑ → Resistance ↑",
+      "b": "Semiconductors (Si, Ge): Temp ↑ → Resistance ↓"
+    }
+  ],
+  "exception_alerts": [
+    "Ideal Ammeter ka resistance ZERO (series mein lagta hai) aur Ideal Voltmeter ka resistance INFINITE (parallel mein) hota hai!",
+    "Wire ko kheench kar double lamba karne par resistance badhta hai kyunki length badhti hai aur thickness ghatti hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_e1_01",
+      "qe": "Contrast Series and Parallel circuits regarding what remains identical across all connected bulbs:",
+      "qh": "श्रेणी क्रम (Series) और समानांतर क्रम (Parallel) परिपथों में सभी बल्बों के लिए क्या समान रहता है?",
+      "oe": [
+        "Series = Same Voltage; Parallel = Same Current",
+        "Series = Same Current; Parallel = Same Voltage",
+        "Both have same current",
+        "Both have same resistance"
+      ],
+      "oh": [
+        "श्रेणी = समान वोल्टेज",
+        "श्रेणी में समान धारा (Current); समानांतर में समान वोल्टेज (Voltage)",
+        "दोनों में समान धारा",
+        "दोनों में समान प्रतिरोध"
+      ],
+      "a": 1,
+      "e": "Series mein ek hi rasta hai (Same Current); Parallel mein har branch same do points ke beech hai (Same Voltage).",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_02",
+      "qe": "Compare the effect of Heating on the electrical resistance of Copper (Metal) vs Silicon (Semiconductor):",
+      "qh": "गर्म करने पर ताँबे (धातु) और सिलिकॉन (अर्धचालक) के विद्युत प्रतिरोध पर क्या विपरीत प्रभाव पड़ता है?",
+      "oe": [
+        "Both decrease",
+        "Copper resistance INCREASES; Silicon resistance DECREASES",
+        "Copper decreases; Silicon increases",
+        "Both become zero"
+      ],
+      "oh": [
+        "दोनों घटते हैं",
+        "ताँबे का प्रतिरोध बढ़ता है; सिलिकॉन का प्रतिरोध घटता है",
+        "ताँबे का घटता है",
+        "दोनों शून्य"
+      ],
+      "a": 1,
+      "e": "Metal mein thermal vibration badhne se electrons takrate hain (R ↑); Semiconductor mein naye electron-hole pairs bante hain (R ↓).",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_03",
+      "qe": "Contrast adding another resistor in Series vs adding it in Parallel on total circuit resistance:",
+      "qh": "किसी परिपथ में एक और प्रतिरोधक श्रेणी क्रम में जोड़ने बनाम समानांतर क्रम में जोड़ने पर कुल प्रतिरोध पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Decreases in both",
+        "Increases total resistance in Series; Decreases total resistance in Parallel",
+        "Increases in both",
+        "No change in parallel"
+      ],
+      "oh": [
+        "दोनों में घटता है",
+        "श्रेणी में कुल प्रतिरोध बढ़ता है; समानांतर में कुल प्रतिरोध घटता है",
+        "दोनों में बढ़ता है",
+        "समानांतर में कोई अंतर नहीं"
+      ],
+      "a": 1,
+      "e": "Series mein rasta lamba aur mushkil hota hai; Parallel mein current ko extra rasta milne se resistance ghat jaata hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_04",
+      "qe": "Compare how a House Fuse vs a House Ceiling Fan is wired in domestic electricity:",
+      "qh": "घरेलू बिजली में सुरक्षा फ्यूज और छत के पंखे की वायरिंग में क्या अंतर होता है?",
+      "oe": [
+        "Both in parallel",
+        "Fuse is in SERIES with Live wire; Fan is in PARALLEL across Live and Neutral",
+        "Fuse is in parallel with Neutral; Fan in series",
+        "Both in series with Earth"
+      ],
+      "oh": [
+        "दोनों समानांतर",
+        "फ्यूज लाइव तार के साथ श्रेणी क्रम में; पंखा लाइव और न्यूट्रल के बीच समानांतर क्रम में",
+        "फ्यूज समानांतर में",
+        "दोनों अर्थ के साथ"
+      ],
+      "a": 1,
+      "e": "Fuse overload par poori line kaatne ko series mein lagta hai; Fan independent 220V ke liye parallel mein.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_05",
+      "qe": "Contrast an Ammeter and a Voltmeter in terms of internal resistance and connection:",
+      "qh": "आंतरिक प्रतिरोध और परिपथ जुड़ाव के आधार पर अमीटर और वोल्टमीटर की तुलना करें:",
+      "oe": [
+        "Ammeter: High resistance, Parallel; Voltmeter: Low resistance, Series",
+        "Ammeter: Very LOW resistance, Series; Voltmeter: Very HIGH resistance, Parallel",
+        "Both have zero resistance",
+        "Both connect in series"
+      ],
+      "oh": [
+        "अमीटर उच्च प्रतिरोध समानांतर",
+        "अमीटर बहुत कम प्रतिरोध व श्रेणी क्रम में; वोल्टमीटर बहुत उच्च प्रतिरोध व समानांतर क्रम में",
+        "दोनों शून्य प्रतिरोध",
+        "दोनों श्रेणी में"
+      ],
+      "a": 1,
+      "e": "Ammeter current na roke isliye low resistance; Voltmeter current na kheenche isliye high resistance!",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_06",
+      "qe": "Contrast Live, Neutral, and Earth wires in a 3-pin household socket:",
+      "qh": "घरेलू 3-पिन सॉकेट में लाइव (Live), न्यूट्रल (Neutral) और अर्थ (Earth) तारों के कार्यों की तुलना करें:",
+      "oe": [
+        "Neutral gives shock always",
+        "Live brings 220V potential; Neutral completes return path (0V); Earth safely drains leakage current from metal bodies",
+        "All three carry 220V",
+        "Earth brings power; Live is safety"
+      ],
+      "oh": [
+        "न्यूट्रल हमेशा करंट",
+        "लाइव 220V लाता है; न्यूट्रल वापसी पथ है; अर्थ लीकेज करंट को जमीन में भेजकर झटके से बचाता है",
+        "तीनों 220V",
+        "अर्थ बिजली लाता है"
+      ],
+      "a": 1,
+      "e": "Green/thick top pin = Earth safety; Red/Brown = Live; Black/Blue = Neutral.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_07",
+      "qe": "Contrast a 'Good Conductor' (Copper) vs a 'Superconductor':",
+      "qh": "'अच्छे सुचालक' (ताँबा) और 'अतिचालक' (Superconductor) की तुलना करें:",
+      "oe": [
+        "Normal conductor always has some resistance & heat loss; Superconductor has ZERO electrical resistance below critical temperature",
+        "Superconductor has small resistance",
+        "Copper is a superconductor at room temp",
+        "Superconductors block current"
+      ],
+      "oh": [
+        "सामान्य चालक में कुछ प्रतिरोध व ऊष्मा हानि होती है; अतिचालक का क्रांतिक ताप के नीचे प्रतिरोध बिल्कुल शून्य होता है",
+        "अतिचालक में थोड़ा प्रतिरोध होता है",
+        "ताँबा सामान्य ताप पर अतिचालक",
+        "अतिचालक धारा रोकते हैं"
+      ],
+      "a": 0,
+      "e": "Kammerlingh Onnes ne 1911 mein Mercury par Superconductivity khoji thi (Zero resistance!).",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_08",
+      "qe": "Contrast Nichrome heating element vs Tungsten bulb filament:",
+      "qh": "हीटर के नाइक्रोम तार और बल्ब के टंगस्टन फिलामेंट के गुणों की तुलना करें:",
+      "oe": [
+        "Tungsten melts easily",
+        "Nichrome resists oxidation in open air for heating coils; Tungsten has ultra-high melting point (~3400°C) to glow white-hot in inert gas",
+        "Both are pure copper",
+        "Nichrome glows brighter than tungsten"
+      ],
+      "oh": [
+        "टंगस्टन आसानी से पिघलता है",
+        "नाइक्रोम खुली हवा में बिना जले ऊष्मा देता है; टंगस्टन अत्यधिक उच्च गलनांक से निष्क्रिय गैस में चमकता है",
+        "दोनों ताँबा",
+        "नाइक्रोम अधिक चमकता है"
+      ],
+      "a": 1,
+      "e": "Heater = Nichrome; Bulb filament = Tungsten.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_09",
+      "qe": "Compare Conductance vs Resistance of a wire:",
+      "qh": "किसी तार की चालकता (Conductance) और प्रतिरोध (Resistance) की तुलना करें:",
+      "oe": [
+        "Directly proportional",
+        "Reciprocal of each other (Higher resistance means lower conductance)",
+        "Both increase with length",
+        "Both are measured in Volt"
+      ],
+      "oh": [
+        "सीधे समानुपाती",
+        "एक-दूसरे के व्युत्क्रमानुपाती हैं (प्रतिरोध अधिक तो चालकता कम)",
+        "दोनों लंबाई से बढ़ते हैं",
+        "दोनों वोल्ट में"
+      ],
+      "a": 1,
+      "e": "Resistance = Ohm; Conductance = Mho / Siemen.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e1_10",
+      "qe": "Contrast standing under a tall tree vs sitting inside a closed metal car during lightning:",
+      "qh": "आकाशीय बिजली कड़कते समय ऊँचे पेड़ के नीचे खड़े होने और बंद धातु की कार में बैठने की तुलना करें:",
+      "oe": [
+        "Tree is safer",
+        "Tree attracts lightning and conducts through wet bark/ground; Metal car shields passengers inside via Faraday cage effect",
+        "Both are equally fatal",
+        "Car tyres attract lightning"
+      ],
+      "oh": [
+        "पेड़ अधिक सुरक्षित",
+        "पेड़ पर बिजली गिरने व करंट फैलने का खतरा रहता है; धातु की कार फैराडे केज प्रभाव से अंदर बैठे लोगों को सुरक्षित रखती है",
+        "दोनों समान खतरनाक",
+        "टायर बिजली खींचते हैं"
+      ],
+      "a": 1,
+      "e": "Hollow conductor ke andar electric field zero rehta hai!",
+      "topic_tag": "physics.electricity.electrostatics"
+    }
+  ]
+}

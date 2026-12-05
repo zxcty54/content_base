@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_waves_and_sound_sound_properties_pitch_loudness",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 6,
+  "chapter_slug": "waves_and_sound",
+  "chapter_title_en": "Waves & Sound",
+  "chapter_title_hi": "तरंगें एवं ध्वनि",
+  "subtopic_no": 2,
+  "slug": "sound_properties_pitch_loudness",
+  "title_en": "Speed of Sound, Pitch vs Loudness vs Quality",
+  "title_hi": "ध्वनि की चाल, तारत्व (Pitch), प्रबलता एवं गुणता",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.waves.sound_and_wave_motion",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_s2_01",
+      "qe": "If temperature remains constant, what happens to the speed of sound in air when atmospheric pressure is doubled?",
+      "qh": "यदि तापमान स्थिर रहे, तो वायुमंडलीय दाब दोगुना करने पर हवा में ध्वनि की चाल पर क्या प्रभाव पड़ेगा?",
+      "oe": [
+        "It remains completely unchanged",
+        "It doubles",
+        "It becomes zero",
+        "It becomes half"
+      ],
+      "oh": [
+        "बिल्कुल अपरिवर्तित रहेगी",
+        "दोगुनी हो जाएगी",
+        "शून्य हो जाएगी",
+        "आधी हो जाएगी"
+      ],
+      "a": 0,
+      "e": "Constant temperature par ideal gas mein Pressure aur Density ek hi ratio mein badhte hain, isliye sound ki speed par koi asar nahi padta!",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_02",
+      "qe": "Why is a mosquito's buzz shriller (higher pitched) than a lion's roar, even though the lion's roar is far louder?",
+      "qh": "शेर की दहाड़ बहुत तेज़ होने के बावजूद मच्छर की भिनभिनाहट अधिक तीखी (High Pitch) क्यों होती है?",
+      "oe": [
+        "Mosquito produces ultrasound only",
+        "Mosquito wing vibrations have much higher frequency than a lion's vocal cords",
+        "Lion's roar travels faster",
+        "Mosquito has greater amplitude"
+      ],
+      "oh": [
+        "मच्छर पराश्रव्य निकालता है",
+        "मच्छर के पंखों के कंपन की आवृत्ति (Frequency) शेर की दहाड़ से बहुत अधिक होती है",
+        "शेर की दहाड़ तेज़ चलती है",
+        "मच्छर का आयाम अधिक होता है"
+      ],
+      "a": 1,
+      "e": "Pitch = Frequency (teekhapan); Loudness = Amplitude (tez awaaz).",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Sound ki speed SOLIDS (Steel) mein sabse TEZ aur Gases mein sabse DHEEMI hoti hai — aur Pressure badhane se gas mein speed par KOI FARQ NAHI padta!",
+    "why_students_fail": "Students sochte hain Light ki tarah Sound bhi hawa/vacuum mein fastest chalta hai, ya Pressure badhne par sound tez hota hai, aur Pitch vs Loudness ko frequency/amplitude se ulta jod dete hain.",
+    "core_points": [
+      {
+        "heading": "Speed of Sound Medium Order",
+        "body": "Solids (Steel ~5900 m/s) > Liquids (Water ~1500 m/s) > Gases (Air ~343 m/s) > Vacuum (0!). Light iska bilkul ULTA hai (Vacuum > Air > Water > Glass)!"
+      },
+      {
+        "heading": "What Changes Speed of Sound in Air?",
+        "body": "Temperature ↑ → Speed ↑. Humidity (Nami) ↑ → Speed ↑ (barish ke din awaaz door tak jaati hai!). PRESSURE change → NO EFFECT (constant temp par)!"
+      },
+      {
+        "heading": "3 Characteristics of Sound (Must-Know!)",
+        "body": "1) Loudness (प्रबलता, Decibel): Depends on AMPLITUDE (Sher ki dahad = high amplitude, high loudness). 2) Pitch (तारत्व, Shrillness): Depends on FREQUENCY (Machhar ki bhinbhinahat / Mahila ki awaaz = high frequency, high pitch!). 3) Quality/Timbre: Depends on WAVEFORM (Guitar aur Flute ek hi note par alag sunai dete hain!)."
+      },
+      {
+        "heading": "Mach Number",
+        "body": "Speed of object / Speed of sound. Mach > 1 = Supersonic (Shock waves / Sonic boom paida karti hain, jo khidkiyan tod sakti hain!). Mach > 5 = Hypersonic."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Property",
+        "Depends On",
+        "Classic Comparison"
+      ],
+      "rows": [
+        [
+          "Speed of Sound",
+          "Solid > Liquid > Gas > Vacuum (0)",
+          "Opposite of Light!"
+        ],
+        [
+          "Pressure Effect in Air",
+          "NO EFFECT (at constant temp)",
+          "Humidity & Temp badhne par speed badhti hai"
+        ],
+        [
+          "Loudness (dB)",
+          "Amplitude",
+          "Lion's roar = High Loudness, Low Pitch"
+        ],
+        [
+          "Pitch (Shrillness)",
+          "Frequency",
+          "Mosquito buzz / Female voice = High Pitch"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Stethoscope 'Multiple Reflection of Sound' par kaam karta hai.",
+      "85 dB se upar ka shor kaanon ke liye hanikarak aur noise pollution maana jaata hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_s2_03",
+      "qe": "In which of the following media does sound travel the FASTEST?",
+      "qh": "निम्नलिखित में से किस माध्यम में ध्वनि की चाल सबसे अधिक होती है?",
+      "oe": [
+        "Dry air",
+        "Pure water",
+        "Steel rail",
+        "Vacuum"
+      ],
+      "oh": [
+        "शुष्क हवा",
+        "शुद्ध पानी",
+        "स्टील की पटरी",
+        "निर्वात"
+      ],
+      "a": 2,
+      "e": "Solids ki elasticity aur stiffness sabse zyada hoti hai, isliye Steel mein sound sabse tez (~5900 m/s) chalta hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_04",
+      "qe": "Why does sound travel slightly faster on a humid rainy day than on a dry summer day at the same temperature?",
+      "qh": "समान तापमान पर शुष्क दिन की तुलना में नमी वाले बारिश के दिन ध्वनि थोड़ी तेज़ क्यों चलती है?",
+      "oe": [
+        "Rain removes friction",
+        "Moist air is lighter (less dense) than dry air, increasing speed of sound",
+        "Water drops push sound",
+        "Humidity raises pressure"
+      ],
+      "oh": [
+        "बारिश घर्षण हटाती है",
+        "नमी वाली हवा शुष्क हवा से हल्की (कम घनी) होती है, जिससे ध्वनि की चाल बढ़ जाती है",
+        "बूँदें ध्वनि को धकेलती हैं",
+        "नमी दाब बढ़ाती है"
+      ],
+      "a": 1,
+      "e": "Water vapour (molar mass 18) N₂/O₂ (28/32) se halka hota hai, isliye humid air ki density kam aur sound speed zyada hoti hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_05",
+      "qe": "Which characteristic of sound enables us to recognize the voice of a friend over the phone or distinguish a sitar from a flute playing the same note?",
+      "qh": "ध्वनि का कौन-सा गुण हमें एक ही सुर पर सितार और बाँसुरी में अंतर करने या फोन पर मित्र की आवाज़ पहचानने में मदद करता है?",
+      "oe": [
+        "Wavelength",
+        "Quality (Timbre)",
+        "Pitch",
+        "Loudness"
+      ],
+      "oh": [
+        "तरंगदैर्घ्य",
+        "गुणता (Quality / Timbre)",
+        "तारत्व",
+        "प्रबलता"
+      ],
+      "a": 1,
+      "e": "Quality/Timbre waveform aur overtones par depend karta hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_06",
+      "qe": "Loudness of a sound wave is primarily determined by its:",
+      "qh": "ध्वनि तरंग की प्रबलता (Loudness) मुख्य रूप से किस पर निर्भर करती है?",
+      "oe": [
+        "Amplitude",
+        "Speed",
+        "Wavelength",
+        "Frequency"
+      ],
+      "oh": [
+        "आयाम (Amplitude)",
+        "चाल",
+        "तरंगदैर्घ्य",
+        "आवृत्ति"
+      ],
+      "a": 0,
+      "e": "Bada amplitude = zyada energy = tez loudness (Decibel mein maapi jaati hai).",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_07",
+      "qe": "When a fighter jet flies faster than the speed of sound (Mach > 1), it is called:",
+      "qh": "जब कोई लड़ाकू विमान ध्वनि की चाल से तेज़ (Mach > 1) उड़ता है, तो उसे क्या कहा जाता है?",
+      "oe": [
+        "Infrasonic",
+        "Ultrasonic",
+        "Subsonic",
+        "Supersonic"
+      ],
+      "oh": [
+        "इन्फ्रासोनिक",
+        "अल्ट्रासोनिक",
+        "सबसोनिक",
+        "सुपरसोनिक (Supersonic)"
+      ],
+      "a": 3,
+      "e": "Mach > 1 = Supersonic (Sonic boom shockwaves banata hai); Mach > 5 = Hypersonic.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_08",
+      "qe": "How does an increase in air temperature affect the speed of sound in air?",
+      "qh": "हवा का तापमान बढ़ने पर हवा में ध्वनि की चाल पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "It decreases",
+        "It increases",
+        "It reverses direction",
+        "It remains zero"
+      ],
+      "oh": [
+        "घटती है",
+        "बढ़ती है",
+        "दिशा उलटती है",
+        "शून्य रहती है"
+      ],
+      "a": 1,
+      "e": "Garm hawa mein molecules tez vibrate karte hain, isliye sound ki speed badh jaati hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_09",
+      "qe": "A doctor's stethoscope works on which principle of sound?",
+      "qh": "डॉक्टर का स्टेथोस्कोप ध्वनि के किस सिद्धांत पर कार्य करता है?",
+      "oe": [
+        "Refraction of sound",
+        "Multiple reflection of sound",
+        "Resonance only",
+        "Doppler effect"
+      ],
+      "oh": [
+        "ध्वनि का अपवर्तन",
+        "ध्वनि का बहु-परावर्तन (Multiple reflection)",
+        "केवल अनुनाद",
+        "डॉपलर प्रभाव"
+      ],
+      "a": 1,
+      "e": "Heart/lungs ki halki dhadkan tube ke andar baar-baar reflect hokar doctor ke kaan tak pahunchti hai.",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    },
+    {
+      "p_id": "ttt_phy_s2_10",
+      "qe": "What is the audible frequency range for a healthy human ear?",
+      "qh": "स्वस्थ मानव कान के लिए ध्वनि की श्रव्य आवृत्ति सीमा (Audible range) कितनी होती है?",
+      "oe": [
+        "0 to 20 Hz",
+        "20,000 Hz to 100,000 Hz",
+        "1 Hz to 100 Hz",
+        "20 Hz to 20,000 Hz"
+      ],
+      "oh": [
+        "0 से 20 Hz",
+        "20,000 Hz से 100,000 Hz",
+        "1 Hz से 100 Hz",
+        "20 Hz से 20,000 Hz"
+      ],
+      "a": 3,
+      "e": "20 Hz se kam = Infrasonic (Haathi, Earthquake); 20 kHz se zyada = Ultrasonic (Chamgadad/Bat, Dolphin).",
+      "topic_tag": "physics.waves.sound_and_wave_motion"
+    }
+  ]
+}

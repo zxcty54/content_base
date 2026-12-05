@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_motion_and_laws_scalar_vector_distance_displacement",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 2,
+  "chapter_slug": "motion_and_laws",
+  "chapter_title_en": "Motion, Force & Newton's Laws",
+  "chapter_title_hi": "गति, बल एवं न्यूटन के नियम",
+  "subtopic_no": 1,
+  "slug": "scalar_vector_distance_displacement",
+  "title_en": "Scalar vs Vector & Distance vs Displacement",
+  "title_hi": "अदिश बनाम सदिश तथा दूरी बनाम विस्थापन",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.motion.kinematics",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_m1_01",
+      "qe": "Electric current has both magnitude and direction in a wire, yet it is classified as a:",
+      "qh": "तार में विद्युत धारा का परिमाण और दिशा दोनों होते हैं, फिर भी इसे किस श्रेणी में रखा जाता है?",
+      "oe": [
+        "Scalar quantity",
+        "Vector quantity",
+        "Fundamental constant",
+        "Dimensionless quantity"
+      ],
+      "oh": [
+        "अदिश राशि (Scalar)",
+        "सदिश राशि",
+        "मूल स्थिरांक",
+        "विमाहीन राशि"
+      ],
+      "a": 0,
+      "e": "Electric current vector addition laws follow nahi karta, isliye ye scalar quantity hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_02",
+      "qe": "When an athlete runs along a circular track at constant speed, which statement is TRUE?",
+      "qh": "जब कोई धावक वृत्ताकार ट्रैक पर एकसमान चाल (Constant speed) से दौड़ता है, तो कौन-सा कथन सत्य है?",
+      "oe": [
+        "Velocity keeps changing continuously because direction changes",
+        "Velocity is also constant",
+        "Acceleration is zero",
+        "Displacement equals distance at all times"
+      ],
+      "oh": [
+        "दिशा बदलने के कारण वेग लगातार बदलता रहता है",
+        "वेग भी स्थिर रहता है",
+        "त्वरण शून्य होता है",
+        "विस्थापन हमेशा दूरी के बराबर होता है"
+      ],
+      "a": 0,
+      "e": "Circular motion mein har point par direction badalti hai, isliye velocity badalti hai aur motion accelerated hota hai.",
+      "topic_tag": "physics.motion.kinematics"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Electric Current mein direction aur magnitude dono hote hain, phir bhi woh SCALAR hai — aur circular round complete karne par Distance positive hoti hai par Displacement ZERO!",
+    "why_students_fail": "Students 'direction hai to Vector hoga' sochkar Current/Pressure ko Vector maan lete hain, aur Distance vs Displacement barabar samajh lete hain.",
+    "core_points": [
+      {
+        "heading": "Scalar vs Vector Rule",
+        "body": "Scalar (अदिश): Sirf magnitude (Mass, Time, Distance, Speed, Work, Energy, Power, Pressure, Electric Current!). Vector (सदिश): Magnitude + Direction + Vector addition law (Displacement, Velocity, Acceleration, Force, Momentum, Weight, Torque)."
+      },
+      {
+        "heading": "Electric Current Trap",
+        "body": "Wire mein current ki direction hoti hai par ye ordinary arithmetic se add hota hai (Vector triangle law follow nahi karta), isliye Electric Current ek SCALAR quantity hai!"
+      },
+      {
+        "heading": "Distance vs Displacement",
+        "body": "Distance = Actual path length (hamesha positive, kabhi zero/negative nahi jab motion ho). Displacement = Shortest straight line from start to end (positive, negative, ya ZERO ho sakta hai)."
+      },
+      {
+        "heading": "Speed vs Velocity",
+        "body": "Speed = Scalar (kabhi negative nahi). Velocity = Vector (direction badalne par bina speed badle bhi velocity badal jaati hai, jaise uniform circular motion!)."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Quantity",
+        "Scalar or Vector",
+        "Reason / Trap"
+      ],
+      "rows": [
+        [
+          "Electric Current & Pressure",
+          "Scalar",
+          "Vector addition law follow nahi karte"
+        ],
+        [
+          "Weight vs Mass",
+          "Weight = Vector, Mass = Scalar",
+          "Weight = mg (downward direction)"
+        ],
+        [
+          "Distance vs Displacement",
+          "Distance ≥ |Displacement|",
+          "Round trip mein Displacement = 0"
+        ],
+        [
+          "Speed vs Velocity",
+          "Speed = Scalar, Velocity = Vector",
+          "Circular motion mein velocity badalti hai"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Distance hamesha Displacement se badi ya barabar hoti hai (kabhi chhoti nahi ho sakti).",
+      "Speedometer instantaneous speed dikhata hai; Odometer distance dikhata hai."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_m1_03",
+      "qe": "Which of the following groups contains ONLY vector quantities?",
+      "qh": "निम्नलिखित में से किस समूह में केवल सदिश (Vector) राशियाँ हैं?",
+      "oe": [
+        "Mass, Time, Work",
+        "Force, Momentum, Acceleration",
+        "Pressure, Current, Speed",
+        "Energy, Power, Density"
+      ],
+      "oh": [
+        "द्रव्यमान, समय, कार्य",
+        "बल, संवेग, त्वरण",
+        "दाब, विद्युत धारा, चाल",
+        "ऊर्जा, शक्ति, घनत्व"
+      ],
+      "a": 1,
+      "e": "Force, Momentum aur Acceleration teeno mein magnitude, direction aur vector addition rule hota hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_04",
+      "qe": "What happens to the net displacement when an object returns exactly to its starting point?",
+      "qh": "जब कोई वस्तु घूमकर वापस अपने प्रारंभिक बिंदु पर लौट आती है, तो उसका कुल विस्थापन क्या होता है?",
+      "oe": [
+        "Zero",
+        "Equal to path length",
+        "Infinite",
+        "Double the distance"
+      ],
+      "oh": [
+        "शून्य (Zero)",
+        "पथ की लंबाई के बराबर",
+        "अनंत",
+        "दूरी का दोगुना"
+      ],
+      "a": 0,
+      "e": "Start aur end point ek hi hone par shortest straight distance (Displacement) zero ho jaati hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_05",
+      "qe": "Which relation between Distance and magnitude of Displacement is ALWAYS correct?",
+      "qh": "दूरी और विस्थापन के परिमाण के बीच कौन-सा संबंध हमेशा सही होता है?",
+      "oe": [
+        "Distance ≥ |Displacement|",
+        "Displacement > Distance always",
+        "Distance < Displacement",
+        "They are never equal"
+      ],
+      "oh": [
+        "दूरी ≥ |विस्थापन|",
+        "विस्थापन हमेशा दूरी से बड़ा",
+        "दूरी < विस्थापन",
+        "ये कभी बराबर नहीं होते"
+      ],
+      "a": 0,
+      "e": "Seedhi rekha (one direction) mein dono barabar hote hain, warna distance hamesha badi hoti hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_06",
+      "qe": "Which of the following is a SCALAR quantity despite involving force per unit area?",
+      "qh": "निम्नलिखित में से कौन-सी राशि एकांक क्षेत्रफल पर बल होने के बावजूद अदिश (Scalar) है?",
+      "oe": [
+        "Torque",
+        "Pressure",
+        "Momentum",
+        "Weight"
+      ],
+      "oh": [
+        "बल आघूर्ण",
+        "दाब (Pressure)",
+        "संवेग",
+        "भार"
+      ],
+      "a": 1,
+      "e": "Pressure har direction mein equally act karta hai aur iski koi fixed direction nahi hoti — Scalar hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_07",
+      "qe": "A negative acceleration is commonly known as:",
+      "qh": "ऋणात्मक त्वरण (Negative acceleration) को सामान्यतः क्या कहा जाता है?",
+      "oe": [
+        "Inertia",
+        "Impulse",
+        "Retardation (Deceleration)",
+        "Momentum"
+      ],
+      "oh": [
+        "जड़त्व",
+        "आवेग",
+        "मंदन (Retardation)",
+        "संवेग"
+      ],
+      "a": 2,
+      "e": "Jab brakes lagane par velocity ghatti hai, to acceleration negative hota hai jise Retardation kehte hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_08",
+      "qe": "Which physical quantity is represented by the slope of a Distance-Time graph?",
+      "qh": "दूरी-समय (Distance-Time) ग्राफ की ढलान (Slope) किस भौतिक राशि को दर्शाती है?",
+      "oe": [
+        "Acceleration",
+        "Force",
+        "Speed",
+        "Momentum"
+      ],
+      "oh": [
+        "त्वरण",
+        "बल",
+        "चाल (Speed)",
+        "संवेग"
+      ],
+      "a": 2,
+      "e": "Distance/Time = Speed; Velocity-Time graph ka slope Acceleration batata hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_09",
+      "qe": "The area under a Velocity-Time graph represents:",
+      "qh": "वेग-समय (Velocity-Time) ग्राफ के नीचे का क्षेत्रफल किसे दर्शाता है?",
+      "oe": [
+        "Acceleration",
+        "Jerk",
+        "Force",
+        "Displacement"
+      ],
+      "oh": [
+        "त्वरण",
+        "झटका",
+        "बल",
+        "विस्थापन (Displacement)"
+      ],
+      "a": 3,
+      "e": "Velocity × Time = Displacement.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "ttt_phy_m1_10",
+      "qe": "Work and Energy are classified as:",
+      "qh": "कार्य (Work) और ऊर्जा (Energy) किस प्रकार की राशियाँ हैं?",
+      "oe": [
+        "Vector quantities",
+        "Scalar quantities",
+        "Tensor only",
+        "Neither scalar nor vector"
+      ],
+      "oh": [
+        "सदिश राशियाँ",
+        "अदिश राशियाँ (Scalar)",
+        "केवल टेंसर",
+        "न अदिश न सदिश"
+      ],
+      "a": 1,
+      "e": "Work do vectors (Force aur Displacement) ka dot product hai, isliye result Scalar hota hai.",
+      "topic_tag": "physics.motion.kinematics"
+    }
+  ]
+}

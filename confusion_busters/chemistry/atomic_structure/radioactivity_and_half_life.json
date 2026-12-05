@@ -1,0 +1,258 @@
+{
+  "id": "cb_chemistry_atomic_structure_radioactivity_and_half_life",
+  "widget_type": "confusion_buster",
+  "subject": "chemistry",
+  "chapter_no": 2,
+  "chapter_slug": "atomic_structure",
+  "chapter_title_en": "Atomic Structure & Radioactivity",
+  "chapter_title_hi": "परमाणु संरचना एवं रेडियोधर्मिता",
+  "subtopic_no": 3,
+  "slug": "radioactivity_and_half_life",
+  "title_en": "Alpha vs Beta vs Gamma Rays & Nuclear Fission vs Fusion",
+  "title_hi": "अल्फा बनाम बीटा बनाम गामा किरणें तथा नाभिकीय विखंडन बनाम संलयन",
+  "pair_a_en": "Alpha / Beta / Nuclear Fission",
+  "pair_a_hi": "अल्फा / बीटा / नाभिकीय विखंडन",
+  "pair_b_en": "Gamma / Nuclear Fusion",
+  "pair_b_hi": "गामा / नाभिकीय संलयन",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "chemistry.nuclear_chemistry.radioactivity",
+  "quick_anchor": "Penetrating Power: Gamma > Beta > Alpha; Ionizing Power: Alpha > Beta > Gamma! Atom Bomb & Power Reactors = FISSION (split); Sun/Stars & Hydrogen Bomb = FUSION (join)!",
+  "comparison_rows": [
+    {
+      "criteria": "Nature & Charge",
+      "a": "Alpha (α): ⁴He₂ nucleus (+2); Beta (β): Fast e⁻ (-1)",
+      "b": "Gamma (γ): Pure EM Wave (0 charge, 0 mass)"
+    },
+    {
+      "criteria": "Penetrating Power",
+      "a": "Alpha: Lowest (paper stops); Beta: Medium (Al foil)",
+      "b": "Gamma: HIGHEST (thick Lead/Concrete needed)"
+    },
+    {
+      "criteria": "Ionizing Power",
+      "a": "Alpha: HIGHEST (100× Beta, 10000× Gamma)",
+      "b": "Gamma: Lowest ionizing power"
+    },
+    {
+      "criteria": "Nuclear Process",
+      "a": "Fission: Heavy nucleus (U-235) SPLITS",
+      "b": "Fusion: Light nuclei (H isotopes) JOIN into He"
+    },
+    {
+      "criteria": "Real-World Examples",
+      "a": "Fission: Nuclear power plants & Atom Bomb",
+      "b": "Fusion: Sun, Stars & Hydrogen Bomb (More energy/mass!)"
+    }
+  ],
+  "exception_alerts": [
+    "Nuclear Reactor components: Moderator (Heavy water D₂O / Graphite — neutrons slow karta hai); Control Rods (Cadmium / Boron — extra neutrons absorb karta hai!).",
+    "Gamma ray nikalne par Atom ka Z aur A bilkul NAHI badalta — sirf energy kam hoti hai!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_chem_a3_01",
+      "qe": "Arrange Alpha (α), Beta (β), and Gamma (γ) radiations in DECREASING order of Penetrating Power vs Ionizing Power:",
+      "qh": "भेदन क्षमता (Penetrating) और आयनन क्षमता (Ionizing) के घटते क्रम में अल्फा, बीटा और गामा का सही क्रम क्या है?",
+      "oe": [
+        "Penetrating: α > β > γ; Ionizing: γ > β > α",
+        "Penetrating: γ > β > α; Ionizing: α > β > γ",
+        "Both are γ > β > α",
+        "Both are α > β > γ"
+      ],
+      "oh": [
+        "भेदन: α > β > γ",
+        "भेदन क्षमता: γ > β > α; आयनन क्षमता: α > β > γ",
+        "दोनों γ > β > α",
+        "दोनों α > β > γ"
+      ],
+      "a": 1,
+      "e": "Alpha bhari aur +2 charge wali hai → sabse zyada ionization karti hai par turant ruk jaati hai; Gamma neutral wave hone se sabse deep penetrate karti hai!",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_02",
+      "qe": "Which nuclear reaction powers the Sun and Hydrogen Bomb, versus conventional Nuclear Power Reactors and Atom Bombs?",
+      "qh": "सूर्य व हाइड्रोजन बम को ऊर्जा देने वाली अभिक्रिया और परमाणु बिजलीघरों व परमाणु बम में होने वाली अभिक्रिया क्रमशः कौन-सी हैं?",
+      "oe": [
+        "Fission and Fusion",
+        "Nuclear Fusion (Sun/H-bomb) and Nuclear Fission (Power reactors/Atom bomb)",
+        "Both use Fission",
+        "Both use Fusion"
+      ],
+      "oh": [
+        "विखंडन और संलयन",
+        "नाभिकीय संलयन (सूर्य/हाइड्रोजन बम) और नाभिकीय विखंडन (बिजलीघर/परमाणु बम)",
+        "दोनों विखंडन",
+        "दोनों संलयन"
+      ],
+      "a": 1,
+      "e": "Sun = Fusion (H → He); Nuclear plants = Controlled Fission (U-235/Pu-239).",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_03",
+      "qe": "In a nuclear fission reactor, what is the specific difference between the Moderator (Heavy Water/Graphite) and Control Rods (Cadmium/Boron)?",
+      "qh": "नाभिकीय रिएक्टर में मंदक (Moderator — D₂O/ग्रेफाइट) और नियंत्रक छड़ों (Control Rods — कैडमियम/बोरॉन) के कार्यों में क्या अंतर है?",
+      "oe": [
+        "Both stop all neutrons",
+        "Moderator SLOWS DOWN fast neutrons so fission continues; Control rods ABSORB excess neutrons to regulate/stop chain reaction",
+        "Moderator absorbs neutrons; Control rods speed them up",
+        "Both act as coolant only"
+      ],
+      "oh": [
+        "दोनों न्यूट्रॉन रोकते हैं",
+        "मंदक तेज न्यूट्रॉनों की गति धीमी करता है; नियंत्रक छड़ें अतिरिक्त न्यूट्रॉनों को सोखकर श्रृंखला अभिक्रिया नियंत्रित करती हैं",
+        "मंदक न्यूट्रॉन सोखता है",
+        "दोनों शीतलक हैं"
+      ],
+      "a": 1,
+      "e": "Slow (thermal) neutrons U-235 ko behtar split karte hain (Moderator); zyada neutrons hatane ko Cadmium/Boron rods!",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_04",
+      "qe": "When a radioactive nucleus emits a GAMMA (γ) ray, how do its Atomic Number (Z) and Mass Number (A) change?",
+      "qh": "जब कोई रेडियोधर्मी नाभिक एक गामा (γ) किरण उत्सर्जित करता है, तो उसके परमाणु क्रमांक (Z) और द्रव्यमान संख्या (A) में क्या परिवर्तन होता है?",
+      "oe": [
+        "Z decreases by 2, A by 4",
+        "Neither Z nor A changes (only excess energy is released)",
+        "Z increases by 1",
+        "A decreases by 1"
+      ],
+      "oh": [
+        "Z 2 घटता है",
+        "Z और A दोनों में कोई परिवर्तन नहीं होता (केवल अतिरिक्त ऊर्जा निकलती है)",
+        "Z 1 बढ़ता है",
+        "A 1 घटता है"
+      ],
+      "a": 1,
+      "e": "Alpha emission: Z−2, A−4; Beta⁻ emission: Z+1, A same; Gamma emission: No change in Z or A!",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_05",
+      "qe": "Why are Alpha and Beta rays deflected in opposite directions by electric and magnetic fields while Gamma rays pass straight through?",
+      "qh": "विद्युत और चुंबकीय क्षेत्रों में अल्फा और बीटा किरणें विपरीत दिशाओं में क्यों मुड़ जाती हैं जबकि गामा किरणें सीधी निकल जाती हैं?",
+      "oe": [
+        "Alpha is neutral",
+        "Alpha is +ve, Beta is -ve, whereas Gamma rays are uncharged electromagnetic waves",
+        "Gamma is too heavy",
+        "Beta has no mass"
+      ],
+      "oh": [
+        "अल्फा उदासीन है",
+        "अल्फा धनावेशित, बीटा ऋणावेशित होती हैं, जबकि गामा आवेश-रहित विद्युतचुंबकीय तरंगें हैं",
+        "गामा भारी है",
+        "बीटा का द्रव्यमान शून्य है"
+      ],
+      "a": 1,
+      "e": "Opposite charges (+2 vs -1) deflect opposite ways; Gamma has 0 charge.",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_06",
+      "qe": "Who discovered the phenomenon of natural Radioactivity in Uranium salts (1896), and who coined the term 'Radioactivity' and isolated Radium?",
+      "qh": "1896 में यूरेनियम में प्राकृतिक रेडियोधर्मिता की खोज किसने की और किसने 'रेडियोधर्मिता' नाम दिया व रेडियम अलग किया?",
+      "oe": [
+        "Henri Becquerel (discovered) and Marie & Pierre Curie (coined term & isolated Radium)",
+        "Otto Hahn and Fermi",
+        "Marie Curie and Chadwick",
+        "Rutherford and Bohr"
+      ],
+      "oh": [
+        "हेनरी बेक्वेरेल (खोज) और मैरी व पियरे क्यूरी (नामकरण व रेडियम खोज)",
+        "ऑटो हान और फर्मी",
+        "मैरी क्यूरी और चैडविक",
+        "रदरफोर्ड और बोर"
+      ],
+      "a": 0,
+      "e": "Radioactivity SI unit = Becquerel (Bq); Curie (Ci) bhi non-SI unit hai.",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_07",
+      "qe": "Why can't Nuclear Fusion reactors be easily built on Earth right now, even though Fusion releases far more energy per unit mass than Fission and leaves less radioactive waste?",
+      "qh": "विखंडन की तुलना में अधिक ऊर्जा और कम कचरे के बावजूद पृथ्वी पर नाभिकीय संलयन (Fusion) बिजलीघर बनाना अत्यंत कठिन क्यों है?",
+      "oe": [
+        "Hydrogen is scarce",
+        "Fusion causes acid rain",
+        "Fusion needs Cadmium rods",
+        "Initiating fusion requires extreme temperatures (~10⁷ K) and crushing pressure to overcome repulsion between +ve nuclei"
+      ],
+      "oh": [
+        "हाइड्रोजन दुर्लभ है",
+        "अम्ल वर्षा होती है",
+        "कैडमियम छड़ चाहिए",
+        "संलयन शुरू करने के लिए धनावेशित नाभिकों का प्रतिकर्षण तोड़ने हेतु करोड़ों डिग्री तापमान व अत्यधिक दाब चाहिए"
+      ],
+      "a": 3,
+      "e": "Isliye ise Thermonuclear reaction kehte hain (ITER project plasma ko magnetic tokamak mein trap karta hai).",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_08",
+      "qe": "How does emission of ONE Alpha (α) particle alter a parent nucleus compared to ONE Beta⁻ (β) particle?",
+      "qh": "एक अल्फा (α) कण के उत्सर्जन से जनक नाभिक पर एक बीटा⁻ (β) कण की तुलना में क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Alpha increases Z by 1; Beta decreases A by 4",
+        "Alpha decreases Z by 2 and A by 4; Beta increases Z by 1 with A unchanged",
+        "Both decrease A by 4",
+        "Both keep Z same"
+      ],
+      "oh": [
+        "अल्फा से Z बढ़ता है",
+        "अल्फा से Z में 2 व A में 4 की कमी होती है; बीटा से Z में 1 की वृद्धि होती है व A अपरिवर्तित रहता है",
+        "दोनों A घटाते हैं",
+        "दोनों में Z समान"
+      ],
+      "a": 1,
+      "e": "β⁻ emission mein ek neutron proton + electron mein toot-ta hai → Z increases by 1!",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_09",
+      "qe": "Which country/scientists first achieved Controlled Nuclear Fission (1938) — and what element was split?",
+      "qh": "1938 में किस तत्व के नाभिकीय विखंडन (Nuclear Fission) की खोज ऑटो हान और फ्रिट्ज स्ट्रासमैन ने की थी?",
+      "oe": [
+        "Helium",
+        "Iron",
+        "Carbon",
+        "Uranium (bombarded by slow neutrons)"
+      ],
+      "oh": [
+        "हीलियम",
+        "लोहा",
+        "कार्बन",
+        "यूरेनियम (मंद न्यूट्रॉनों की बमबारी से)"
+      ],
+      "a": 3,
+      "e": "Otto Hahn & Fritz Strassmann ne Uranium ko neutrons se split karke Barium bante dekha!",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "cb_chem_a3_10",
+      "qe": "Why are radioactive waste materials and X-ray/Gamma rooms shielded with thick walls of LEAD?",
+      "qh": "रेडियोधर्मी कचरे और गामा/एक्स-रे कक्षों को सुरक्षा के लिए सीसे (Lead) की मोटी दीवारों से क्यों ढका जाता है?",
+      "oe": [
+        "Lead has very high atomic number and density, efficiently absorbing high-energy Gamma/X-rays",
+        "Lead is transparent",
+        "Lead turns gamma into oxygen",
+        "Lead is lighter than plastic"
+      ],
+      "oh": [
+        "सीसे का परमाणु क्रमांक और घनत्व बहुत अधिक होने से यह उच्च ऊर्जा वाली गामा/एक्स-किरणों को प्रभावी ढंग से अवशोषित कर लेता है",
+        "सीसा पारदर्शी है",
+        "सीसा ऑक्सीजन बनाता है",
+        "सीसा हल्का है"
+      ],
+      "a": 0,
+      "e": "High density + high electron cloud Gamma photons ko block karta hai; akhirkar saare natural radioactive chains stable Lead par rukte hain!",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_heat_and_thermodynamics_heat_transfer_and_thermodynamics",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 5,
+  "chapter_slug": "heat_and_thermodynamics",
+  "chapter_title_en": "Heat & Thermodynamics",
+  "chapter_title_hi": "ऊष्मा एवं ऊष्मागतिकी",
+  "subtopic_no": 3,
+  "slug": "heat_transfer_and_thermodynamics",
+  "title_en": "Conduction vs Convection vs Radiation & Black vs White Surfaces",
+  "title_hi": "चालन बनाम संवहन बनाम विकिरण तथा काली बनाम सफेद सतह",
+  "pair_a_en": "Conduction & Convection (Medium Needed)",
+  "pair_a_hi": "चालन व संवहन (माध्यम आवश्यक)",
+  "pair_b_en": "Radiation (No Medium / Vacuum)",
+  "pair_b_hi": "विकिरण (बिना माध्यम / निर्वात)",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.miscellaneous.general_physics",
+  "quick_anchor": "Conduction = Solids (particle pass heat without moving); Convection = Fluids (hot fluid rises); Radiation = Vacuum/Fastest (Sun's heat)! Black = Best absorber & emitter; White = Best reflector!",
+  "comparison_rows": [
+    {
+      "criteria": "Medium Requirement",
+      "a": "Conduction (Solids) & Convection (Fluids) REQUIRE a medium",
+      "b": "Radiation needs NO medium (travels through space vacuum)"
+    },
+    {
+      "criteria": "Particle Movement",
+      "a": "Conduction: No actual travel | Convection: Actual fluid circulation",
+      "b": "Radiation: Electromagnetic (Infrared) waves at light speed"
+    },
+    {
+      "criteria": "Classic Daily Examples",
+      "a": "Metal rod heating; Sea/Land breeze, AC at top, Freezer at top",
+      "b": "Sun warming Earth; Bonfire warmth felt sideways; Thermos silver wall"
+    },
+    {
+      "criteria": "Black/Rough vs White/Shiny",
+      "a": "White/Shiny: Good reflector, poor absorber & poor emitter",
+      "b": "Black/Rough: Best absorber & BEST emitter (Kirchhoff's Law)"
+    },
+    {
+      "criteria": "Cooking Utensil Design",
+      "a": "Copper/Aluminium bottom (Good conductor)",
+      "b": "Bakelite/Wooden handle (Insulator) & Black outer bottom (Absorbs heat)"
+    }
+  ],
+  "exception_alerts": [
+    "Room Heater ki heat hamare tak Radiation + Convection dono se aati hai, jabki Sun se Earth tak SIRF Radiation se!",
+    "Two thin blankets ek thick blanket se zyada garam hoti hain kyunki unke beech trapped AIR heat insulator hoti hai."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_h3_01",
+      "qe": "Contrast Heat Transfer from the Sun to Earth vs Heating of water inside a kettle on a stove:",
+      "qh": "सूर्य से पृथ्वी तक ऊष्मा आने और स्टोव पर केतली में पानी गर्म होने की विधियों में क्या अंतर है?",
+      "oe": [
+        "Sun = Convection; Kettle = Radiation",
+        "Sun = Radiation (no medium); Kettle water = Convection (fluid circulation)",
+        "Both are Conduction",
+        "Sun = Conduction"
+      ],
+      "oh": [
+        "सूर्य = संवहन",
+        "सूर्य से ऊष्मा विकिरण (Radiation) द्वारा आती है; केतली का पानी संवहन (Convection) द्वारा गर्म होता है",
+        "दोनों चालन",
+        "सूर्य = चालन"
+      ],
+      "a": 1,
+      "e": "Space mein vacuum hai (Radiation); kettle ke andar paani garm hokar upar aur thanda neeche aata hai (Convection).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_02",
+      "qe": "Contrast a Black matte teapot vs a Bright polished silver teapot filled with identical hot tea:",
+      "qh": "समान गर्म चाय से भरी एक काली खुरदरी केतली और एक चमकदार चाँदी की केतली की तुलना करें — कौन जल्दी ठंडी होगी?",
+      "oe": [
+        "Silver teapot cools faster",
+        "Black matte teapot cools faster (good absorbers are also good emitters)",
+        "Both cool at exact same rate",
+        "Black teapot heats tea further"
+      ],
+      "oh": [
+        "चाँदी की केतली जल्दी ठंडी होगी",
+        "काली खुरदरी केतली जल्दी ठंडी होगी (अच्छे अवशोषक अच्छे उत्सर्जक भी होते हैं)",
+        "दोनों समान दर से",
+        "काली केतली चाय और गर्म करेगी"
+      ],
+      "a": 1,
+      "e": "Kirchhoff's Law: Good absorber = Good emitter; shiny silvered surface kam radiation emit karti hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_03",
+      "qe": "Compare Conduction and Convection regarding particle motion:",
+      "qh": "कणों की गति के आधार पर चालन (Conduction) और संवहन (Convection) में क्या अंतर है?",
+      "oe": [
+        "In conduction particles travel long distances",
+        "In conduction particles vibrate in place passing heat; in convection heated fluid particles physically move and circulate",
+        "Both occur in vacuum",
+        "Convection occurs only in metals"
+      ],
+      "oh": [
+        "चालन में कण दूर जाते हैं",
+        "चालन में कण अपनी जगह कंपन कर ऊष्मा देते हैं; संवहन में गर्म द्रव/गैस के कण स्वयं ऊपर-नीचे घूमते हैं",
+        "दोनों निर्वात में",
+        "संवहन केवल धातु में"
+      ],
+      "a": 1,
+      "e": "Solid mein particles hil nahi sakte (Conduction); Liquid/Gas mein flow ho sakta hai (Convection).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_04",
+      "qe": "Contrast why a Room AC is installed near the CEILING while a Room Heater is kept near the FLOOR:",
+      "qh": "कमरे में AC छत के पास (ऊपर) और हीटर फर्श के पास (नीचे) क्यों लगाया जाता है?",
+      "oe": [
+        "AC is lighter",
+        "Cold air from AC sinks to cool the whole room; Warm air from heater rises to heat the whole room (Convection)",
+        "Heater cannot work near ceiling",
+        "Radiation pulls cold air up"
+      ],
+      "oh": [
+        "AC हल्का होता है",
+        "AC की ठंडी हवा नीचे आती है और हीटर की गर्म हवा ऊपर उठती है — दोनों से पूरे कमरे में संवहन धारा बनती है",
+        "हीटर ऊपर काम नहीं करता",
+        "विकिरण ठंडी हवा खींचता है"
+      ],
+      "a": 1,
+      "e": "Dense thandi hawa neeche, halka garm hawa upar — perfect Convection cycle!",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_05",
+      "qe": "Compare Sea Breeze (Day) vs Land Breeze (Night):",
+      "qh": "समुद्री समीर (दिन) और स्थलीय समीर (रात) की दिशा की तुलना करें:",
+      "oe": [
+        "Both blow from sea to land",
+        "Day: Sea → Land (land heats faster); Night: Land → Sea (land cools faster)",
+        "Day: Land → Sea; Night: Sea → Land",
+        "Both are caused by conduction"
+      ],
+      "oh": [
+        "दोनों समुद्र से स्थल",
+        "दिन में समुद्र → स्थल (जमीन जल्दी गर्म होती है); रात में स्थल → समुद्र (जमीन जल्दी ठंडी होती है)",
+        "दिन में स्थल → समुद्र",
+        "दोनों चालन से"
+      ],
+      "a": 1,
+      "e": "Paani ki specific heat zyada hone se samudra der se garm aur der se thanda hota hai.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_06",
+      "qe": "Contrast the Vacuum layer vs the Silvered lining inside a Thermos Flask:",
+      "qh": "थर्मस फ्लास्क के अंदर 'निर्वात परत' (Vacuum) और 'चमकदार चाँदी की परत' के कार्यों की तुलना करें:",
+      "oe": [
+        "Vacuum stops radiation; Silver stops conduction",
+        "Vacuum prevents Conduction & Convection; Silvered wall reflects Radiation",
+        "Both stop radiation only",
+        "Silver stops convection"
+      ],
+      "oh": [
+        "निर्वात विकिरण रोकता है",
+        "निर्वात चालन और संवहन रोकता है; चमकदार सतह विकिरण (Radiation) रोकती है",
+        "दोनों केवल विकिरण",
+        "चाँदी संवहन रोकती है"
+      ],
+      "a": 1,
+      "e": "Plastic/cork cap + Vacuum + Silvering = Teeno modes blocked!",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_07",
+      "qe": "Compare why a Metal bench feels much colder than a Wooden bench on the same winter morning:",
+      "qh": "सर्दियों की एक ही सुबह लोहे की बेंच लकड़ी की बेंच से कहीं अधिक ठंडी क्यों लगती है?",
+      "oe": [
+        "Metal is at a lower temperature",
+        "Both are at the same temperature, but metal is a good conductor and draws heat from your hand much faster",
+        "Wood generates heat",
+        "Metal absorbs cold"
+      ],
+      "oh": [
+        "लोहा कम तापमान पर है",
+        "दोनों समान तापमान पर हैं, पर धातु सुचालक होने से हाथ की गर्मी तेज़ी से खींच लेती है",
+        "लकड़ी ऊष्मा बनाती है",
+        "धातु ठंड सोखती है"
+      ],
+      "a": 1,
+      "e": "Feel of coldness heat transfer rate (thermal conductivity) par depend karta hai!",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_08",
+      "qe": "Contrast why White clothes are worn in summer while Dark/Woollen clothes are preferred in winter:",
+      "qh": "गर्मियों में सफेद और सर्दियों में गहरे/ऊनी कपड़े पहनने के पीछे अलग-अलग कारण क्या हैं?",
+      "oe": [
+        "White reflects incident solar radiation; Dark surfaces absorb sunlight and woollen trapped air insulates body heat",
+        "Wool produces heat chemically",
+        "Dark reflects sunlight",
+        "White absorbs more heat"
+      ],
+      "oh": [
+        "सफेद धूप परावर्तित करता है; गहरे रंग धूप सोखते हैं और ऊन में फँसी हवा शरीर की ऊष्मा रोकती है",
+        "ऊन रासायनिक ऊष्मा बनाता है",
+        "गहरा धूप परावर्तित करता है",
+        "सफेद अधिक गर्मी सोखता है"
+      ],
+      "a": 0,
+      "e": "Summer = Reflect radiation; Winter = Absorb radiation + Block conduction/convection!",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_09",
+      "qe": "Compare the 1st Law and 2nd Law of Thermodynamics:",
+      "qh": "ऊष्मागतिकी के प्रथम नियम और द्वितीय नियम की तुलना करें:",
+      "oe": [
+        "1st gives heat direction; 2nd is energy conservation",
+        "1st states Conservation of Energy; 2nd sets natural direction of heat flow (Hot → Cold) & entropy increase",
+        "Both state zero-kelvin rules",
+        "2nd allows 100% heat-to-work engine"
+      ],
+      "oh": [
+        "प्रथम दिशा बताता है",
+        "प्रथम नियम ऊर्जा संरक्षण बताता है; द्वितीय नियम ऊष्मा प्रवाह की प्राकृतिक दिशा (गर्म → ठंडा) व एन्ट्रॉपी बताता है",
+        "दोनों शून्य केल्विन",
+        "द्वितीय 100% दक्षता देता है"
+      ],
+      "a": 1,
+      "e": "2nd Law ke mutabik bina external work ke heat thande se garm ki taraf nahi beh sakti (Fridge ko bijli chahiye!).",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    },
+    {
+      "p_id": "cb_phy_h3_10",
+      "qe": "Contrast Clear Night vs Cloudy Night temperatures in winter:",
+      "qh": "सर्दियों में साफ आसमान वाली रात और बादलों वाली रात के तापमान की तुलना करें:",
+      "oe": [
+        "Clear night is warmer",
+        "Cloudy night is warmer because clouds trap/reflect Earth's outgoing infrared radiation",
+        "Both have exact same temperature",
+        "Clouds cool the Earth at night"
+      ],
+      "oh": [
+        "साफ रात अधिक गर्म",
+        "बादलों वाली रात अधिक गर्म होती है क्योंकि बादल पृथ्वी से निकलने वाले अवरक्त विकिरण को वापस लौटा देते हैं",
+        "दोनों समान",
+        "बादल रात में ठंडा करते हैं"
+      ],
+      "a": 1,
+      "e": "Badal dharti ke radiation ko space mein bhaagne se rok dete hain.",
+      "topic_tag": "physics.miscellaneous.general_physics"
+    }
+  ]
+}

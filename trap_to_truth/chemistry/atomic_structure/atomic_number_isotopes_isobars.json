@@ -1,0 +1,275 @@
+{
+  "id": "ttt_chemistry_atomic_structure_atomic_number_isotopes_isobars",
+  "widget_type": "trap_to_truth",
+  "subject": "chemistry",
+  "chapter_no": 2,
+  "chapter_slug": "atomic_structure",
+  "chapter_title_en": "Atomic Structure & Radioactivity",
+  "chapter_title_hi": "परमाणु संरचना एवं रेडियोधर्मिता",
+  "subtopic_no": 2,
+  "slug": "atomic_number_isotopes_isobars",
+  "title_en": "Atomic Number, Isotopes, Isobars, Isotones & Medical Isotopes",
+  "title_hi": "परमाणु क्रमांक, समस्थानिक (Isotopes), समभारिक (Isobars) एवं उपयोगी आइसोटोप",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons",
+  "trap_questions": [
+    {
+      "p_id": "ttt_chem_a2_01",
+      "qe": "Which radioisotope is specifically used to treat Thyroid disorders (Goitre/Thyroid cancer), and which is used for general Cancer radiation therapy?",
+      "qh": "थायरॉयड विकारों के उपचार में और सामान्य कैंसर की विकिरण चिकित्सा में क्रमशः किन रेडियो-समस्थानिकों का उपयोग होता है?",
+      "oe": [
+        "Carbon-14 and Sodium-24",
+        "Phosphorus-32 and Argon-40",
+        "Iodine-131 and Cobalt-60",
+        "Uranium-235 and Deuterium"
+      ],
+      "oh": [
+        "कार्बन-14 और सोडियम-24",
+        "फॉस्फोरस-32 और आर्गन-40",
+        "आयोडीन-131 और कोबाल्ट-60 (I-131 and Co-60)",
+        "यूरेनियम-235 और ड्यूटेरियम"
+      ],
+      "a": 2,
+      "e": "Iodine thyroid gland mein jama hota hai (I-131); Cobalt-60 high-energy gamma rays se cancer cells maarta hai.",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "ttt_chem_a2_02",
+      "qe": "Why do Isotopes of the same element (such as Chlorine-35 and Chlorine-37) show practically IDENTICAL chemical properties?",
+      "qh": "एक ही तत्व के समस्थानिकों (जैसे Cl-35 और Cl-37) के रासायनिक गुण लगभग बिल्कुल समान क्यों होते हैं?",
+      "oe": [
+        "They have equal neutrons",
+        "They have the same atomic number (proton count) and hence the exact same electron configuration",
+        "They have equal atomic mass",
+        "They are both radioactive"
+      ],
+      "oh": [
+        "उनमें न्यूट्रॉन बराबर हैं",
+        "उनकी परमाणु संख्या और इलेक्ट्रॉनिक विन्यास (Valence electrons) बिल्कुल समान होते हैं",
+        "परमाणु भार बराबर है",
+        "दोनों रेडियोधर्मी हैं"
+      ],
+      "a": 1,
+      "e": "Chemical reactions mein sirf electrons bhaag lete hain, neutrons nahi!",
+      "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons"
+    }
+  ],
+  "truth_theory": {
+    "hook": "IsoTOPE = Same PROTON (p same, chemical properties same); IsoBAR = Same MASS NUMBER (A same, jaise Argon-40 & Calcium-40); IsoTONE = Same NEUTRON (n same)!",
+    "why_students_fail": "Students Isotopes vs Isobars ke definition aur inke medical/archaeological uses (C-14, I-131, Co-60, U-235) aapas mein uljha dete hain.",
+    "core_points": [
+      {
+        "heading": "Atomic Number (Z) vs Mass Number (A)",
+        "body": "Atomic Number (Z) = Number of PROTONS (Element ki asli pehchan — chemical properties Z par depend karti hain!). Mass Number (A) = Protons + Neutrons!"
+      },
+      {
+        "heading": "Isotopes, Isobars & Isotones (P-A-N Trick!)",
+        "body": "Iso-toPes: Same Protons (Z same, A different → Same chemical properties, different physical properties! Ex: ¹H, ²H Deuterium, ³H Tritium; ¹²C, ¹⁴C). Iso-bArs: Same Mass Number A (Different Z → Different elements! Ex: ⁴⁰Ar & ⁴⁰Ca). Iso-toNes: Same Neutrons (Ex: ¹⁴C & ¹⁶O dono mein 8 neutrons!)."
+      },
+      {
+        "heading": "Must-Know Applied Isotopes (SSC/BPSC Goldmine!)",
+        "body": "Carbon-14 (C-14): Age of fossils/archaeology (Radiocarbon dating). Uranium-235: Nuclear reactor fuel & Age of Earth/Rocks! Cobalt-60 (Co-60): Cancer treatment (Gamma therapy). Iodine-131 (I-131): Thyroid gland / Goitre check & treatment. Sodium-24 (Na-24): Blood clot / circulation tracing. Phosphorus-32: Leukaemia / Bone cancer."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Term / Isotope",
+        "Key Meaning / Application",
+        "Exam Trap"
+      ],
+      "rows": [
+        [
+          "Isotopes (iso-toPe)",
+          "Same Protons (Z), diff Neutrons",
+          "Chemical properties IDENTICAL hoti hain!"
+        ],
+        [
+          "Isobars (iso-bAr)",
+          "Same Mass Number (A), diff Z",
+          "Chemical properties DIFFERENT hoti hain!"
+        ],
+        [
+          "C-14 vs U-235",
+          "C-14 = Dead organic fossils; U-235/Pb = Rocks/Earth age",
+          "Fossil mein C-14, Pahad/Earth mein Uranium!"
+        ],
+        [
+          "Co-60 vs I-131",
+          "Co-60 = Cancer; I-131 = Thyroid",
+          "Dono medical radioisotopes hain"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Hydrogen ke 3 isotopes: Protium (¹H, 0 n), Deuterium (²H, 1 n — Heavy water D₂O banata hai!), Tritium (³H, 2 n — RADIOACTIVE hai!).",
+      "Isotopes ke nuclear/physical properties (mass, density, radioactivity) alag hote hain, par valence electrons same hone se CHEMICAL properties same rehti hain!"
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_chem_a2_03",
+      "qe": "Which radioisotope is used in archaeology to determine the age of ancient wood, bones, and organic fossils?",
+      "qh": "पुरातत्व विज्ञान में प्राचीन लकड़ी, हड्डियों और जीवाश्मों की आयु ज्ञात करने के लिए किस समस्थानिक का उपयोग किया जाता है?",
+      "oe": [
+        "Uranium-238",
+        "Cobalt-60",
+        "Carbon-14 (C-14)",
+        "Iodine-131"
+      ],
+      "oh": [
+        "यूरेनियम-238",
+        "कोबाल्ट-60",
+        "कार्बन-14 (C-14)",
+        "आयोडीन-131"
+      ],
+      "a": 2,
+      "e": "Radiocarbon dating (Willard Libby) organic remains ki age batata hai; Uranium dating rocks/Earth ki age batata hai.",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "ttt_chem_a2_04",
+      "qe": "Argon (Atomic no. 18, Mass 40) and Calcium (Atomic no. 20, Mass 40) are classic examples of:",
+      "qh": "आर्गन (परमाणु क्रमांक 18, द्रव्यमान 40) और कैल्शियम (परमाणु क्रमांक 20, द्रव्यमान 40) किसका उदाहरण हैं?",
+      "oe": [
+        "Isotopes",
+        "Isotones",
+        "Isobars",
+        "Allotropes"
+      ],
+      "oh": [
+        "समस्थानिक",
+        "समन्यूट्रॉनिक",
+        "समभारिक (Isobars)",
+        "अपरूप"
+      ],
+      "a": 2,
+      "e": "Same Mass Number (40) par alag Atomic Number (18 vs 20) = Isobars.",
+      "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons"
+    },
+    {
+      "p_id": "ttt_chem_a2_05",
+      "qe": "Which of the three isotopes of Hydrogen is naturally RADIOACTIVE?",
+      "qh": "हाइड्रोजन के तीनों समस्थानिकों में से कौन-सा समस्थानिक रेडियोधर्मी (Radioactive) होता है?",
+      "oe": [
+        "Deuterium (²H)",
+        "All three are radioactive",
+        "Protium (¹H)",
+        "Tritium (³H)"
+      ],
+      "oh": [
+        "ड्यूटेरियम",
+        "तीनों रेडियोधर्मी",
+        "प्रोटियम",
+        "ट्रिटियम (Tritium ³H)"
+      ],
+      "a": 3,
+      "e": "Protium (0 n) aur Deuterium (1 n) stable hain; Tritium (2 n) radioactive beta-emitter hai.",
+      "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons"
+    },
+    {
+      "p_id": "ttt_chem_a2_06",
+      "qe": "Which isotope is used as a tracer to detect blood clots and blockages in the human circulatory system?",
+      "qh": "मानव रक्त परिसंचरण तंत्र में रक्त के थक्के या अवरोध का पता लगाने के लिए किस समस्थानिक का उपयोग होता है?",
+      "oe": [
+        "Sodium-24 (Na-24)",
+        "Uranium-235",
+        "Carbon-14",
+        "Helium-4"
+      ],
+      "oh": [
+        "सोडियम-24 (Na-24)",
+        "यूरेनियम-235",
+        "कार्बन-14",
+        "हीलियम-4"
+      ],
+      "a": 0,
+      "e": "Na-24 tracer blood flow track karta hai; Arsenic-74 brain tumour detect karne mein use hota hai.",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "ttt_chem_a2_07",
+      "qe": "Which subatomic count uniquely defines the identity and position of an element in the Modern Periodic Table?",
+      "qh": "कौन-सी संख्या आधुनिक आवर्त सारणी में किसी तत्व की वास्तविक पहचान और स्थान तय करती है?",
+      "oe": [
+        "Number of Neutrons",
+        "Number of Protons (Atomic Number Z)",
+        "Mass Number (A)",
+        "Valence shell radius"
+      ],
+      "oh": [
+        "न्यूट्रॉनों की संख्या",
+        "प्रोटॉनों की संख्या / परमाणु क्रमांक (Z)",
+        "द्रव्यमान संख्या",
+        "संयोजकता त्रिज्या"
+      ],
+      "a": 1,
+      "e": "Electrons ion banne par ghat-badh sakte hain, par Protons ki ginti (Z) hamesha fixed rehti hai.",
+      "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons"
+    },
+    {
+      "p_id": "ttt_chem_a2_08",
+      "qe": "Atoms of different elements that have the EXACT SAME number of Neutrons are called:",
+      "qh": "विभिन्न तत्वों के वे परमाणु जिनमें न्यूट्रॉनों की संख्या बिल्कुल समान होती है, क्या कहलाते हैं?",
+      "oe": [
+        "Isobars",
+        "Isomers",
+        "Isotones",
+        "Isotopes"
+      ],
+      "oh": [
+        "समभारिक",
+        "समावयवी",
+        "समन्यूट्रॉनिक (Isotones)",
+        "समस्थानिक"
+      ],
+      "a": 2,
+      "e": "IsotoNe = same Neutrons (e.g., ¹⁴C₆ has 8 neutrons, ¹⁶O₈ also has 8 neutrons!).",
+      "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons"
+    },
+    {
+      "p_id": "ttt_chem_a2_09",
+      "qe": "Which dating method is used by geologists to estimate the age of Earth and ancient rocks?",
+      "qh": "भूवैज्ञानिकों द्वारा पृथ्वी और प्राचीन चट्टानों की आयु का अनुमान लगाने के लिए किस विधि का उपयोग किया जाता है?",
+      "oe": [
+        "Iodine-131 dating",
+        "Potassium permanganate test",
+        "Uranium-Lead dating",
+        "Carbon-14 dating"
+      ],
+      "oh": [
+        "आयोडीन डेटिंग",
+        "पोटैशियम परीक्षण",
+        "यूरेनियम-लेड डेटिंग (Uranium dating)",
+        "कार्बन-14 डेटिंग"
+      ],
+      "a": 2,
+      "e": "C-14 sirf ~50,000 saal purani organic cheezon ke liye hai; Billion-year old rocks ke liye Uranium-Lead dating hoti hai.",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    },
+    {
+      "p_id": "ttt_chem_a2_10",
+      "qe": "Which isotope of Hydrogen combines with Oxygen to form 'Heavy Water' (D₂O), used as a moderator in nuclear reactors?",
+      "qh": "हाइड्रोजन का कौन-सा समस्थानिक ऑक्सीजन के साथ मिलकर 'भारी जल' (D₂O) बनाता है?",
+      "oe": [
+        "Tritium",
+        "Hydronium",
+        "Deuterium",
+        "Protium"
+      ],
+      "oh": [
+        "ट्रिटियम",
+        "हाइड्रोनियम",
+        "ड्यूटेरियम (Deuterium)",
+        "प्रोटियम"
+      ],
+      "a": 2,
+      "e": "Deuterium Oxide (D₂O) = Heavy Water (Molecular weight 20, normal H₂O = 18).",
+      "topic_tag": "chemistry.nuclear_chemistry.radioactivity"
+    }
+  ]
+}

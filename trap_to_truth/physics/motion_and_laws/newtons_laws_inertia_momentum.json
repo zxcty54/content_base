@@ -1,0 +1,279 @@
+{
+  "id": "ttt_physics_motion_and_laws_newtons_laws_inertia_momentum",
+  "widget_type": "trap_to_truth",
+  "subject": "physics",
+  "chapter_no": 2,
+  "chapter_slug": "motion_and_laws",
+  "chapter_title_en": "Motion, Force & Newton's Laws",
+  "chapter_title_hi": "गति, बल एवं न्यूटन के नियम",
+  "subtopic_no": 3,
+  "slug": "newtons_laws_inertia_momentum",
+  "title_en": "Newton's 3 Laws, Inertia, Impulse & Momentum",
+  "title_hi": "न्यूटन के तीन नियम, जड़त्व, आवेग एवं संवेग",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.mechanics.force_and_motion",
+  "trap_questions": [
+    {
+      "p_id": "ttt_phy_m3_01",
+      "qe": "Which of Newton's laws provides the quantitative measure (formula) of Force, whereas the First Law gives its qualitative definition?",
+      "qh": "न्यूटन का कौन-सा नियम बल का परिमाणात्मक माप (सूत्र) देता है, जबकि प्रथम नियम इसकी परिभाषा देता है?",
+      "oe": [
+        "Third Law",
+        "Second Law",
+        "Law of Gravitation",
+        "First Law"
+      ],
+      "oh": [
+        "तृतीय नियम",
+        "द्वितीय नियम (Second Law)",
+        "गुरुत्वाकर्षण नियम",
+        "प्रथम नियम"
+      ],
+      "a": 1,
+      "e": "1st Law inertia se force ko define karta hai; 2nd Law rate of change of momentum se F = ma deta hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_02",
+      "qe": "Action and reaction forces in Newton's Third Law are equal and opposite, yet they do NOT cancel each other out because:",
+      "qh": "न्यूटन के तृतीय नियम में क्रिया और प्रतिक्रिया बल बराबर और विपरीत होते हुए भी एक-दूसरे को नष्ट क्यों नहीं करते?",
+      "oe": [
+        "Action is always stronger than reaction",
+        "They act on two different bodies",
+        "They act at different times",
+        "Gravity cancels only one of them"
+      ],
+      "oh": [
+        "क्रिया हमेशा प्रतिक्रिया से बड़ी होती है",
+        "ये दोनों दो अलग-अलग वस्तुओं पर लगते हैं",
+        "ये अलग-अलग समय पर लगते हैं",
+        "गुरुत्व केवल एक को काटता है"
+      ],
+      "a": 1,
+      "e": "Cancel sirf tab hota jab dono forces ek hi object par lagte; action-reaction hamesha alag bodies par lagte hain.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Newton ka 1st Law force ki DEFINITION deta hai, jabki 2nd Law force ka FORMULA/MEASURE (F = ma) deta hai!",
+    "why_students_fail": "Students 1st Law aur 2nd Law ke role mein confuse hote hain, aur 3rd Law ke action-reaction ko ek hi body par maankar 'cancel' samajh lete hain.",
+    "core_points": [
+      {
+        "heading": "1st Law = Law of Inertia (Galileo)",
+        "body": "Force ki qualitative definition deta hai. Inertia sirf MASS par depend karta hai! Examples: Bus ke achanak chalne par peeche jhukna, rukne par aage girna, carpet peetne par dhool girna, ped hilane par fal girna."
+      },
+      {
+        "heading": "2nd Law = Measure of Force & Impulse",
+        "body": "Rate of change of momentum ∝ Force. Impulse = Force × Short Time. Catch lete waqt player haath peeche kheenchta hai ya high-jump par gadda bichhaya jaata hai — time badhakar impact force kam karne ke liye!"
+      },
+      {
+        "heading": "3rd Law = Action-Reaction",
+        "body": "Action aur Reaction hamesha EQUAL, OPPOSITE aur TWO DIFFERENT BODIES par lagte hain (isliye cancel nahi hote!). Examples: Rocket propulsion, Boat se koodne par boat peeche jaana, Gun recoil, Swimming."
+      },
+      {
+        "heading": "Conservation of Momentum",
+        "body": "External force zero ho to total momentum constant rehta hai. Rocket propulsion aur gun recoil dono Conservation of Linear Momentum + Newton's 3rd Law par kaam karte hain."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Law",
+        "Core Idea",
+        "Classic SSC/BPSC Example"
+      ],
+      "rows": [
+        [
+          "1st Law (Inertia)",
+          "Defines Force; Mass = measure of inertia",
+          "Carpet se dhool nikalna; Bus brake lagna"
+        ],
+        [
+          "2nd Law (F = dp/dt)",
+          "Measures Force; Impulse control",
+          "Catch lete waqt haath peeche kheenchna"
+        ],
+        [
+          "3rd Law",
+          "Equal & opposite on DIFFERENT bodies",
+          "Swimming, Boat se koodna, Gun recoil"
+        ],
+        [
+          "Momentum Conservation",
+          "Total p conserved if no external force",
+          "Rocket propulsion, Collision"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Inertia kisi moving ya resting object ka sirf MASS par depend karta hai — speed par nahi!",
+      "Rocket vacuum (space) mein bhi chal sakta hai kyunki woh khud ki exhaust gas ko peeche dhakelta hai, bahari hawa ko nahi."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_phy_m3_03",
+      "qe": "Why does a cricket fielder pull their hands backward while catching a fast-moving ball?",
+      "qh": "क्रिकेट खिलाड़ी तेज़ आती गेंद को कैच करते समय अपने हाथ पीछे की ओर क्यों खींचता है?",
+      "oe": [
+        "To increase the ball's speed",
+        "To apply Newton's first law",
+        "To decrease momentum change to zero",
+        "To increase the time of impact and thereby reduce the force on hands"
+      ],
+      "oh": [
+        "गेंद की गति बढ़ाने के लिए",
+        "प्रथम नियम लागू करने के लिए",
+        "संवेग परिवर्तन शून्य करने के लिए",
+        "संपर्क समय बढ़ाकर हाथों पर लगने वाला बल कम करने के लिए"
+      ],
+      "a": 3,
+      "e": "2nd Law ke mutabik contact time badhane se momentum change ki rate ghatti hai aur haath par chot kam lagti hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_04",
+      "qe": "Inertia of a body is directly measured by its:",
+      "qh": "किसी वस्तु का जड़त्व (Inertia) किसके द्वारा मापा जाता है?",
+      "oe": [
+        "Velocity",
+        "Volume",
+        "Surface area",
+        "Mass"
+      ],
+      "oh": [
+        "वेग",
+        "आयतन",
+        "पृष्ठीय क्षेत्रफल",
+        "द्रव्यमान (Mass)"
+      ],
+      "a": 3,
+      "e": "Jitna zyada mass hoga, uski state badalna utna hi mushkil hoga — Mass hi inertia ka measure hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_05",
+      "qe": "When a stationary bus suddenly starts moving forward, passengers fall backward due to:",
+      "qh": "रुकी हुई बस के अचानक आगे बढ़ने पर यात्री पीछे की ओर क्यों झुक जाते हैं?",
+      "oe": [
+        "Inertia of motion",
+        "Gravitational pull",
+        "Centrifugal force",
+        "Inertia of rest"
+      ],
+      "oh": [
+        "गति का जड़त्व",
+        "गुरुत्वाकर्षण",
+        "अपकेंद्रीय बल",
+        "विराम का जड़त्व (Inertia of rest)"
+      ],
+      "a": 3,
+      "e": "Pair bus ke saath aage badh jaate hain par sharir ka upari hissa inertia of rest ke kaaran wahi rukna chahta hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_06",
+      "qe": "Rocket propulsion works on the principle of:",
+      "qh": "रॉकेट का प्रक्षेपण किस सिद्धांत पर कार्य करता है?",
+      "oe": [
+        "Conservation of Linear Momentum & Newton's Third Law",
+        "Archimedes' principle",
+        "Bernoulli's principle",
+        "Pascal's law"
+      ],
+      "oh": [
+        "रैखिक संवेग संरक्षण और न्यूटन का तृतीय नियम",
+        "आर्किमिडीज सिद्धांत",
+        "बर्नौली सिद्धांत",
+        "पास्कल नियम"
+      ],
+      "a": 0,
+      "e": "Tezi se neeche nikalti gases ke barabar aur opposite reaction se rocket upar jaata hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_07",
+      "qe": "Dust particles come out when a hanging carpet is beaten with a stick because of:",
+      "qh": "डंडे से दरी (Carpet) पीटने पर धूल के कण क्यों बाहर निकल आते हैं?",
+      "oe": [
+        "Inertia of rest of the dust particles",
+        "Friction loss",
+        "Air pressure drop",
+        "Electrostatic repulsion"
+      ],
+      "oh": [
+        "धूल के कणों के विराम के जड़त्व के कारण",
+        "घर्षण हानि",
+        "वायु दाब कमी",
+        "स्थिरवैद्युत प्रतिकर्षण"
+      ],
+      "a": 0,
+      "e": "Danda lagne se carpet peeche hat jaata hai par dhool ke kan inertia of rest ke kaaran wahi rehkar neeche gir jaate hain.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_08",
+      "qe": "Which of the following is an example of Newton's Third Law of Motion?",
+      "qh": "निम्नलिखित में से कौन न्यूटन के गति के तृतीय नियम का उदाहरण है?",
+      "oe": [
+        "Fruits falling when a tree branch is shaken",
+        "A boat moving backward when a sailor jumps forward onto the shore",
+        "A passenger leaning forward when brakes are applied",
+        "A ball rolling down a hill"
+      ],
+      "oh": [
+        "पेड़ की डाल हिलाने पर फल गिरना",
+        "नाविक के किनारे कूदने पर नाव का पीछे हटना",
+        "ब्रेक लगने पर यात्री का आगे झुकना",
+        "पहाड़ी से गेंद लुढ़कना"
+      ],
+      "a": 1,
+      "e": "Sailor aage action karta hai, aur boat par peeche reaction lagta hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_09",
+      "qe": "Why are shock absorbers or springs fitted in vehicles and high-jump sand pits?",
+      "qh": "वाहनों में शॉक एब्जॉर्बर या ऊँची कूद में रेत/गद्दे का उपयोग क्यों किया जाता है?",
+      "oe": [
+        "To reduce total energy",
+        "To lengthen impact time and reduce impulsive force",
+        "To eliminate friction completely",
+        "To increase acceleration"
+      ],
+      "oh": [
+        "कुल ऊर्जा घटाने हेतु",
+        "संपर्क समय बढ़ाकर आवेगी बल (Impulsive force) कम करने हेतु",
+        "घर्षण समाप्त करने हेतु",
+        "त्वरण बढ़ाने हेतु"
+      ],
+      "a": 1,
+      "e": "Impulse = Force × Time; time badhne se instantaneous force kam ho jaata hai.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    },
+    {
+      "p_id": "ttt_phy_m3_10",
+      "qe": "Who first formulated the concept of Inertia before Newton formalized it as his First Law?",
+      "qh": "न्यूटन के प्रथम नियम से पहले जड़त्व (Inertia) की अवधारणा सर्वप्रथम किसने दी थी?",
+      "oe": [
+        "Galileo Galilei",
+        "Kepler",
+        "Archimedes",
+        "Faraday"
+      ],
+      "oh": [
+        "गैलीलियो गैलीली (Galileo)",
+        "केपलर",
+        "आर्किमिडीज",
+        "फैराडे"
+      ],
+      "a": 0,
+      "e": "Galileo ne inclined plane experiments se Law of Inertia diya tha.",
+      "topic_tag": "physics.mechanics.force_and_motion"
+    }
+  ]
+}

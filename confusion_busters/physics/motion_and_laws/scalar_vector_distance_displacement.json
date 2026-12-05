@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_motion_and_laws_scalar_vector_distance_displacement",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 2,
+  "chapter_slug": "motion_and_laws",
+  "chapter_title_en": "Motion, Force & Newton's Laws",
+  "chapter_title_hi": "गति, बल एवं न्यूटन के नियम",
+  "subtopic_no": 1,
+  "slug": "scalar_vector_distance_displacement",
+  "title_en": "Scalar vs Vector Quantities & Distance vs Displacement",
+  "title_hi": "अदिश बनाम सदिश राशियाँ तथा दूरी बनाम विस्थापन",
+  "pair_a_en": "Scalar / Distance",
+  "pair_a_hi": "अदिश / दूरी",
+  "pair_b_en": "Vector / Displacement",
+  "pair_b_hi": "सदिश / विस्थापन",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.motion.kinematics",
+  "quick_anchor": "Scalar = Sirf Magnitude (Current, Pressure, Work, Speed, Distance); Vector = Magnitude + Direction + Vector Addition (Force, Velocity, Displacement, Weight)!",
+  "comparison_rows": [
+    {
+      "criteria": "Definition",
+      "a": "Scalar: Magnitude only (ordinary arithmetic add)",
+      "b": "Vector: Magnitude + Direction + Vector law of addition"
+    },
+    {
+      "criteria": "Zero / Negative Possibility",
+      "a": "Distance & Speed (during motion): Always POSITIVE",
+      "b": "Displacement & Velocity: Can be Positive, Negative, or ZERO"
+    },
+    {
+      "criteria": "Current & Pressure Trap",
+      "a": "Electric Current & Pressure = SCALAR",
+      "b": "Force, Torque, Momentum, Impulse = VECTOR"
+    },
+    {
+      "criteria": "Mass vs Weight",
+      "a": "Mass = Scalar (Constant everywhere)",
+      "b": "Weight = Vector (mg, changes with g)"
+    },
+    {
+      "criteria": "Comparison Rule",
+      "a": "Distance ≥ |Displacement|",
+      "b": "|Displacement| ≤ Distance (equal only in straight one-way path)"
+    }
+  ],
+  "exception_alerts": [
+    "Electric Current mein direction hone ke bawajood woh SCALAR hai kyunki woh vector triangle law follow nahi karta!",
+    "Gol track par ek poora chakkar lagane par Distance positive hoti hai par Displacement ZERO!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_m1_01",
+      "qe": "Which of the following pairs correctly places one Scalar and one Vector quantity respectively?",
+      "qh": "निम्नलिखित में से कौन-सा युग्म क्रमशः एक अदिश (Scalar) और एक सदिश (Vector) राशि को सही दर्शाता है?",
+      "oe": [
+        "Electric Current and Momentum",
+        "Force and Work",
+        "Mass and Energy",
+        "Velocity and Acceleration"
+      ],
+      "oh": [
+        "विद्युत धारा (Scalar) और संवेग (Vector)",
+        "बल और कार्य",
+        "द्रव्यमान और ऊर्जा",
+        "वेग और त्वरण"
+      ],
+      "a": 0,
+      "e": "Electric Current scalar hai aur Momentum vector hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_02",
+      "qe": "How do Speed and Velocity differ when an object moves along a curved path?",
+      "qh": "वक्र पथ पर चलते समय चाल (Speed) और वेग (Velocity) में क्या अंतर होता है?",
+      "oe": [
+        "Speed can be negative, Velocity cannot",
+        "Speed depends only on path length per time, whereas Velocity changes whenever direction changes",
+        "Both are always equal",
+        "Velocity is always scalar"
+      ],
+      "oh": [
+        "चाल ऋणात्मक हो सकती है",
+        "चाल केवल पथ की लंबाई पर निर्भर करती है, जबकि दिशा बदलते ही वेग बदल जाता है",
+        "दोनों सदैव बराबर",
+        "वेग अदिश है"
+      ],
+      "a": 1,
+      "e": "Direction change hone par steady speed ke saath bhi velocity badal jaati hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_03",
+      "qe": "Can Displacement ever be larger than Distance travelled by a particle?",
+      "qh": "क्या किसी कण का विस्थापन (Displacement) उसके द्वारा तय की गई दूरी से कभी बड़ा हो सकता है?",
+      "oe": [
+        "Yes, in circular motion",
+        "No, Distance is always greater than or equal to the magnitude of Displacement",
+        "Yes, during acceleration",
+        "Only in vacuum"
+      ],
+      "oh": [
+        "हाँ, वृत्तीय गति में",
+        "नहीं, दूरी सदैव विस्थापन के परिमाण से बड़ी या बराबर होती है",
+        "हाँ, त्वरण में",
+        "केवल निर्वात में"
+      ],
+      "a": 1,
+      "e": "Straight line shortest path hota hai — isliye actual path (Distance) kabhi Displacement se chhota nahi ho sakta.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_04",
+      "qe": "Identify the pair where BOTH quantities are Vectors:",
+      "qh": "वह युग्म पहचानिए जिसमें दोनों राशियाँ सदिश (Vector) हैं:",
+      "oe": [
+        "Power and Temperature",
+        "Speed and Work",
+        "Pressure and Energy",
+        "Weight and Torque"
+      ],
+      "oh": [
+        "शक्ति और तापमान",
+        "चाल और कार्य",
+        "दाब और ऊर्जा",
+        "भार और बल आघूर्ण (Weight and Torque)"
+      ],
+      "a": 3,
+      "e": "Weight (mg downward) aur Torque (r × F) dono vector quantities hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_05",
+      "qe": "If a bus travels from Patna to Muzaffarpur and returns to Patna, which statement compares Distance and Displacement?",
+      "qh": "यदि कोई बस पटना से मुजफ्फरपुर जाकर वापस पटना लौटती है, तो दूरी और विस्थापन की सही तुलना क्या होगी?",
+      "oe": [
+        "Both are zero",
+        "Distance is twice the one-way path, while net Displacement is zero",
+        "Displacement is double Distance",
+        "Distance is negative"
+      ],
+      "oh": [
+        "दोनों शून्य",
+        "दूरी एकतरफा मार्ग की दोगुनी है, जबकि कुल विस्थापन शून्य है",
+        "विस्थापन दूरी का दोगुना",
+        "दूरी ऋणात्मक"
+      ],
+      "a": 1,
+      "e": "Initial aur final position same hone par Displacement zero ho jaata hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_06",
+      "qe": "Contrast Pressure and Force as physical quantities:",
+      "qh": "भौतिक राशियों के रूप में दाब (Pressure) और बल (Force) की तुलना करें:",
+      "oe": [
+        "Both are vectors",
+        "Force is a Vector, while Pressure is a Scalar",
+        "Pressure is a Vector, Force is a Scalar",
+        "Both are dimensionless"
+      ],
+      "oh": [
+        "दोनों सदिश हैं",
+        "बल सदिश (Vector) है, जबकि दाब अदिश (Scalar) है",
+        "दाब सदिश है",
+        "दोनों विमाहीन हैं"
+      ],
+      "a": 1,
+      "e": "Fluid ke andar ek point par pressure har disha mein barabar lagta hai — scalar quantity.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_07",
+      "qe": "Which of the following quantities can be ZERO even while an object has been continuously moving?",
+      "qh": "निरंतर गति करने के बाद भी निम्नलिखित में से कौन-सी राशि शून्य (Zero) हो सकती है?",
+      "oe": [
+        "Total distance",
+        "Average velocity (on a round trip)",
+        "Time elapsed",
+        "Mass"
+      ],
+      "oh": [
+        "कुल दूरी",
+        "औसत वेग (चक्कर पूरा करने पर)",
+        "बीता हुआ समय",
+        "द्रव्यमान"
+      ],
+      "a": 1,
+      "e": "Round trip mein net displacement zero hone se average velocity zero ho jaati hai, par average speed non-zero rehti hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_08",
+      "qe": "Contrast Mass and Weight in terms of direction:",
+      "qh": "दिशा के आधार पर द्रव्यमान (Mass) और भार (Weight) में क्या अंतर है?",
+      "oe": [
+        "Mass points downward; Weight has no direction",
+        "Mass is scalar (no direction); Weight is a vector pointing toward Earth's centre",
+        "Both are scalars",
+        "Both change on the Moon"
+      ],
+      "oh": [
+        "द्रव्यमान नीचे की ओर",
+        "द्रव्यमान अदिश है; भार एक सदिश है जो पृथ्वी के केंद्र की ओर लगता है",
+        "दोनों अदिश",
+        "दोनों चंद्रमा पर बदलते हैं"
+      ],
+      "a": 1,
+      "e": "Weight gravitational force hai (downward direction) jabki Mass matter ki quantity hai.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_09",
+      "qe": "Which group consists ONLY of Scalar quantities?",
+      "qh": "निम्नलिखित में से किस समूह में केवल अदिश (Scalar) राशियाँ हैं?",
+      "oe": [
+        "Impulse, Speed, Mass, Time",
+        "Velocity, Force, Work, Power",
+        "Acceleration, Pressure, Momentum",
+        "Work, Power, Electric Current, Energy"
+      ],
+      "oh": [
+        "आवेग, चाल, द्रव्यमान, समय",
+        "वेग, बल, कार्य, शक्ति",
+        "त्वरण, दाब, संवेग",
+        "कार्य, शक्ति, विद्युत धारा, ऊर्जा"
+      ],
+      "a": 3,
+      "e": "Work, Power, Electric Current aur Energy chaaron scalar hain.",
+      "topic_tag": "physics.motion.kinematics"
+    },
+    {
+      "p_id": "cb_phy_m1_10",
+      "qe": "Under what condition is the magnitude of Average Velocity equal to Average Speed?",
+      "qh": "किस स्थिति में औसत वेग का परिमाण औसत चाल के बिल्कुल बराबर होता है?",
+      "oe": [
+        "Motion along a straight line in a single direction without turning back",
+        "Circular motion",
+        "Projectile motion",
+        "Pendulum oscillation"
+      ],
+      "oh": [
+        "बिना मुड़े एक ही दिशा में सीधी रेखा में गति करने पर",
+        "वृत्तीय गति में",
+        "प्रक्षेप्य गति में",
+        "पेंडुलम दोलन में"
+      ],
+      "a": 0,
+      "e": "Jab bina u-turn ke seedhe chalein tab Distance == |Displacement| hota hai.",
+      "topic_tag": "physics.motion.kinematics"
+    }
+  ]
+}

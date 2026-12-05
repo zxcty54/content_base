@@ -1,0 +1,258 @@
+{
+  "id": "cb_physics_electricity_magnetism_modern_heating_fuse_ac_dc_transformer",
+  "widget_type": "confusion_buster",
+  "subject": "physics",
+  "chapter_no": 8,
+  "chapter_slug": "electricity_magnetism_modern",
+  "chapter_title_en": "Electricity, Magnetism & Modern Physics",
+  "chapter_title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+  "subtopic_no": 2,
+  "slug": "heating_fuse_ac_dc_transformer",
+  "title_en": "AC vs DC, Rectifier vs Inverter & Step-up vs Step-down Transformer",
+  "title_hi": "AC बनाम DC, रेक्टिफायर बनाम इन्वर्टर तथा स्टेप-अप बनाम स्टेप-डाउन ट्रांसफार्मर",
+  "pair_a_en": "AC / Rectifier / Step-up",
+  "pair_a_hi": "AC / रेक्टिफायर / उच्चायी ट्रांसफार्मर",
+  "pair_b_en": "DC / Inverter / Step-down",
+  "pair_b_hi": "DC / इन्वर्टर / अपचायी ट्रांसफार्मर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "physics.electromagnetism.electromagnetic_induction",
+  "quick_anchor": "AC direction & magnitude badalta hai (50 Hz in India); DC steady (0 Hz)! Rectifier = AC → DC; Inverter = DC → AC! Transformer SIRF AC par chalta hai!",
+  "comparison_rows": [
+    {
+      "criteria": "Polarity & Frequency",
+      "a": "AC: Reverses direction periodically (India: 50 Hz, 220V)",
+      "b": "DC: Flows in ONE constant direction (0 Hz, Battery/Solar)"
+    },
+    {
+      "criteria": "Long-Distance Transmission",
+      "a": "AC easily stepped up/down by Transformer (low I²R loss)",
+      "b": "DC cannot use a transformer directly"
+    },
+    {
+      "criteria": "Converter Devices",
+      "a": "Rectifier (Diode): Converts AC → DC (Phone charger)",
+      "b": "Inverter: Converts DC → AC (Home battery backup)"
+    },
+    {
+      "criteria": "Step-up vs Step-down",
+      "a": "Step-up: Increases voltage (more secondary turns) at power stations",
+      "b": "Step-down: Decreases voltage (fewer secondary turns) near homes"
+    },
+    {
+      "criteria": "Electroplating & Battery Charging",
+      "a": "AC CANNOT do electroplating or charge battery directly",
+      "b": "DC is REQUIRED for electroplating & battery charging"
+    }
+  ],
+  "exception_alerts": [
+    "Transformer AC voltage ko badalta hai par FREQUENCY (50 Hz) ko bilkul nahi badalta!",
+    "Fuse wire ka melting point LOW hota hai, jabki bulb filament aur heater coil ka HIGH!"
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_phy_e2_01",
+      "qe": "Contrast a Rectifier and an Inverter in terms of current conversion:",
+      "qh": "धारा रूपांतरण के आधार पर रेक्टिफायर (Rectifier) और इन्वर्टर (Inverter) में क्या अंतर है?",
+      "oe": [
+        "Both convert AC to DC",
+        "Rectifier converts AC → DC; Inverter converts DC → AC",
+        "Rectifier converts DC → AC; Inverter does reverse",
+        "Both step up AC voltage"
+      ],
+      "oh": [
+        "दोनों AC से DC",
+        "रेक्टिफायर AC → DC बदलता है; इन्वर्टर DC → AC बदलता है",
+        "रेक्टिफायर DC → AC",
+        "दोनों वोल्टेज बढ़ाते हैं"
+      ],
+      "a": 1,
+      "e": "Charger = Rectifier (AC socket → DC phone); Home backup = Inverter (DC battery → AC appliances).",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e2_02",
+      "qe": "Compare AC and DC regarding Electroplating and Battery Charging:",
+      "qh": "विद्युत लेपन (Electroplating) और बैटरी चार्जिंग के लिए AC और DC की उपयुक्तता की तुलना करें:",
+      "oe": [
+        "AC is required for both",
+        "ONLY DC can be used for electroplating and battery charging (AC keeps reversing polarity)",
+        "Both work equally",
+        "Neither works"
+      ],
+      "oh": [
+        "दोनों के लिए AC चाहिए",
+        "विद्युत लेपन व बैटरी चार्जिंग केवल DC से संभव है (AC दिशा पलटता रहता है)",
+        "दोनों बराबर",
+        "कोई नहीं"
+      ],
+      "a": 1,
+      "e": "Fixed anode aur cathode chahiye — isliye charger pehle AC ko DC (rectify) karta hai!",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e2_03",
+      "qe": "Contrast a Step-up Transformer and a Step-down Transformer:",
+      "qh": "उच्चायी (Step-up) और अपचायी (Step-down) ट्रांसफार्मर की तुलना करें:",
+      "oe": [
+        "Step-up lowers voltage; Step-down raises voltage",
+        "Step-up raises AC voltage (more turns in secondary coil); Step-down lowers AC voltage (fewer turns in secondary)",
+        "Step-up works on DC; Step-down on AC",
+        "Both double frequency"
+      ],
+      "oh": [
+        "उच्चायी वोल्टेज घटाता है",
+        "उच्चायी AC वोल्टेज बढ़ाता है (द्वितीयक कुंडली में अधिक फेरे); अपचायी वोल्टेज घटाता है (कम फेरे)",
+        "उच्चायी DC पर",
+        "दोनों आवृत्ति दोगुनी"
+      ],
+      "a": 1,
+      "e": "Power station par Step-up (high voltage transmission); Mohalle ke pole par Step-down (safe 220V)!",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    },
+    {
+      "p_id": "cb_phy_e2_04",
+      "qe": "Contrast how Transformer affects Voltage vs Frequency of AC supply:",
+      "qh": "AC आपूर्ति के वोल्टेज और आवृत्ति पर ट्रांसफार्मर के प्रभाव की तुलना करें:",
+      "oe": [
+        "Changes both",
+        "Changes Voltage (and inversely Current), while Frequency stays COMPLETELY UNCHANGED",
+        "Changes frequency only",
+        "Converts AC to DC"
+      ],
+      "oh": [
+        "दोनों बदलता है",
+        "वोल्टेज (और धारा) बदलता है, जबकि आवृत्ति (Frequency) बिल्कुल अपरिवर्तित रहती है",
+        "केवल आवृत्ति",
+        "AC को DC बनाता है"
+      ],
+      "a": 1,
+      "e": "50 Hz input dene par step-up ya step-down output bhi 50 Hz hi rehta hai.",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    },
+    {
+      "p_id": "cb_phy_e2_05",
+      "qe": "Compare Indian domestic AC supply vs USA domestic AC supply:",
+      "qh": "भारत और अमेरिका की मानक घरेलू AC बिजली आपूर्ति की तुलना करें:",
+      "oe": [
+        "Both are 110V, 60Hz",
+        "India uses 220 V / 50 Hz; USA uses ~110–120 V / 60 Hz",
+        "India uses 110V / 50Hz",
+        "India uses DC"
+      ],
+      "oh": [
+        "दोनों 110V, 60Hz",
+        "भारत में 220 V / 50 Hz; अमेरिका में ~110–120 V / 60 Hz",
+        "भारत में 110V",
+        "भारत में DC"
+      ],
+      "a": 1,
+      "e": "India standard = 220V, 50Hz.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e2_06",
+      "qe": "Compare the Melting Point of an Electric Fuse Wire vs a Bulb Filament:",
+      "qh": "विद्युत फ्यूज तार और बल्ब के फिलामेंट के गलनांक (Melting Point) की तुलना करें:",
+      "oe": [
+        "Both have very high melting point",
+        "Fuse wire has LOW melting point (Tin-Lead); Bulb filament has VERY HIGH melting point (Tungsten)",
+        "Fuse has high melting point; Bulb has low",
+        "Both have low melting point"
+      ],
+      "oh": [
+        "दोनों का उच्च गलनांक",
+        "फ्यूज तार का गलनांक निम्न (टिन-सीसा); बल्ब फिलामेंट का गलनांक बहुत उच्च (टंगस्टन) होता है",
+        "फ्यूज का उच्च",
+        "दोनों का निम्न"
+      ],
+      "a": 1,
+      "e": "Fuse ko jaldi pighalna hai (safety); Filament ko bina pighle glow karna hai!",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e2_07",
+      "qe": "Contrast a traditional Incandescent Bulb vs an LED bulb:",
+      "qh": "पारंपरिक पीले बल्ब (Incandescent) और आधुनिक LED बल्ब की कार्यक्षमता की तुलना करें:",
+      "oe": [
+        "Incandescent wastes less heat",
+        "Incandescent wastes ~90% energy as heat; LED converts most electrical energy into light via semiconductor electroluminescence",
+        "LED needs tungsten filament",
+        "LED uses mercury vapour"
+      ],
+      "oh": [
+        "पुराना बल्ब कम ऊष्मा बर्बाद करता है",
+        "पुराना बल्ब ~90% ऊर्जा गर्मी में बर्बाद करता है; LED अर्धचालक से कम बिजली में अधिक प्रकाश देता है",
+        "LED में टंगस्टन",
+        "LED में पारा"
+      ],
+      "a": 1,
+      "e": "LED = Light Emitting Diode (CFL ki tarah toxic mercury bhi nahi hota!).",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e2_08",
+      "qe": "Why does a Transformer work on AC but fail (and overheat) if connected to a DC battery?",
+      "qh": "ट्रांसफार्मर AC पर सही काम करता है लेकिन DC बैटरी से जोड़ने पर काम क्यों नहीं करता?",
+      "oe": [
+        "DC has too high frequency",
+        "Core rejects DC",
+        "DC reverses too fast",
+        "DC produces a steady magnetic flux with NO change, so no EMF is induced in the secondary coil"
+      ],
+      "oh": [
+        "DC की आवृत्ति अधिक",
+        "क्रोड DC रोकता है",
+        "DC बहुत तेज पलटता है",
+        "DC से स्थिर चुंबकीय फ्लक्स बनता है (बदलाव नहीं होता), इसलिए द्वितीयक कुंडली में प्रेरित EMF नहीं बनता"
+      ],
+      "a": 3,
+      "e": "Faraday induction sirf CHANGING magnetic flux par hota hai.",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    },
+    {
+      "p_id": "cb_phy_e2_09",
+      "qe": "Contrast a Fuse Wire vs an MCB (Miniature Circuit Breaker) in home protection:",
+      "qh": "घरेलू सुरक्षा में फ्यूज तार और MCB की तुलना करें:",
+      "oe": [
+        "Fuse is reusable without replacement",
+        "Fuse melts once and must be replaced; MCB trips electromagnetically/thermally and can simply be switched back ON",
+        "MCB must be melted to work",
+        "Both work only on DC"
+      ],
+      "oh": [
+        "फ्यूज बिना बदले दोबारा चलता है",
+        "फ्यूज एक बार पिघलने पर बदलना पड़ता है; MCB ट्रिप होने के बाद बस स्विच ऑन कर रीसेट हो जाती है",
+        "MCB पिघलती है",
+        "दोनों केवल DC पर"
+      ],
+      "a": 1,
+      "e": "MCB faster response aur convenient reset deta hai.",
+      "topic_tag": "physics.electricity.current_electricity"
+    },
+    {
+      "p_id": "cb_phy_e2_10",
+      "qe": "Compare High-Voltage Power Transmission vs Low-Voltage Power Transmission over hundreds of kilometres:",
+      "qh": "सैकड़ों किलोमीटर दूर बिजली भेजने के लिए उच्च वोल्टेज बनाम निम्न वोल्टेज संचरण की तुलना करें:",
+      "oe": [
+        "Low voltage loses less heat",
+        "High voltage requires much smaller current for the same power, drastically cutting I²R heat loss in cables",
+        "Both lose exact same heat",
+        "High voltage melts transformers"
+      ],
+      "oh": [
+        "कम वोल्टेज में हानि कम",
+        "उच्च वोल्टेज पर समान शक्ति के लिए कम धारा बहती है, जिससे तारों में ऊष्मा हानि बहुत कम हो जाती है",
+        "दोनों समान हानि",
+        "उच्च वोल्टेज पिघलाता है"
+      ],
+      "a": 1,
+      "e": "Isliye grid lines 132 kV / 400 kV par power bhejti hain.",
+      "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+    }
+  ]
+}
