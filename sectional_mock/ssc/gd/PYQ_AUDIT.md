@@ -10,7 +10,7 @@
 | SSC GD 2026 | 18-May-2026, Shift 3 | no (image-only) | pattern only |
 | SSC GD 2026 | 29-May-2026, Shift 1 | no (image-only) | pattern only |
 
-No question stem, option, or figure from these papers is reproduced. All 450
+No question stem, option, or figure from these papers is reproduced. All 300
 questions below are newly written to the same topic mix, difficulty and
 section order.
 
@@ -21,6 +21,7 @@ section order.
   English/Hindi (Q61–80).
 - Marking: +1, −0.25.
 - These mocks are 30-question sectional sets (5 per subject), one subject per set.
+  GA/GK section request par hata diya gaya hai; ab sirf Mathematics aur Reasoning hain.
 
 ## Delivered
 
@@ -28,8 +29,7 @@ section order.
 |---|---|---|---|
 | Elementary Mathematics | `mathematics/` | 5 | 150 |
 | General Intelligence & Reasoning | `reasoning/` | 5 | 150 |
-| General Knowledge (GK/GA) | `general_knowledge/` | 5 | 150 |
-| **Total** | | **15** | **450** |
+| **Total** | | **10** | **300** |
 
 ## Topic coverage (from the three readable papers)
 
@@ -50,24 +50,14 @@ row questions facing north; two 7-person circular questions facing the centre;
 set); syllogism; statement–assumption; marks comparison; alphabet position;
 odd number out; number analogy; word analogy; same-calendar year.
 
-**GK/GA (30 slots/set):** polity 7 (articles, rights/DPSP, Parliament, executive,
-Panchayati Raj, judiciary, one NOT-type), history 6 (ancient, medieval, modern,
-personalities, acts/Viceroys, chronology), geography 5 (rivers, mountains,
-states, climate/soil, world), economy 4 (basics, banking, budget/tax, one
-scheme question — includes a NOT-type), science 4 (physics, chemistry, biology,
-space/tech), books/authors 1, awards 1, sports 1, match-the-column 1.
-
 ## Automated checks (`/tmp/validate_gd.py`)
 
-- 15 files × 30 questions = 450; 450 unique `p_id`, 450 unique stems.
+- 10 files × 30 questions = 300; 300 unique `p_id`, 300 unique stems.
 - Schema keys exact, `oe == oh`, 4 unique options, no option equal to another.
-- Answer key per 30-question set: 8/8/7/7 or 7/7/8/8 (never one option
-  dominating); subject totals 38/38/37/37.
+- Answer key per 30-question set is balanced (no option dominates).
 - `e` starts at `Step 1:` and ends with `Atah, sahi vikalp '<answer>' hai.`
 - No `$`, `<br>`, backslash or double spaces; `cm2`/`cm3`/`sqrt()` plain text.
-- Every `topic_tag` exists in `revision/topic_tags.json` (245 tags after adding
-  `general_awareness.sports.sports_gk` and
-  `general_awareness.static_gk.books_authors_and_awards`).
+- Every `topic_tag` exists in `revision/topic_tags.json`.
 - No figure-based, mirror/water-image, paper-folding, Venn-diagram or DI
   questions; no APK assets used.
 
@@ -103,16 +93,11 @@ space/tech), books/authors 1, awards 1, sports 1, match-the-column 1.
   sets: 0 (was 27). Maximum repeat of any skeleton is 3.
 - Reasoning puzzle parties are renamed per set (five different name pools for
   row/circular/floor puzzles), so passages do not look copy-pasted.
-- Three factually weak/ambiguous GK items were replaced: the DPSP education
-  item (Article 45 overlap), the Nile/Amazon "longest river" item, and the
-  PM POSHAN "not a health scheme" item. Replacements are a DPSP NOT-type
-  (right to property), "largest continent" and "not an urban development
-  scheme (PMGSY)".
 
 ## Method notes
 
-- Generators: `tools/gen_gd_math.py`, `tools/gen_gd_reason.py`,
-  `tools/gen_gd_gk.py`; each writes `indent=2` JSON with a trailing newline.
+- Generators: `tools/gen_gd_math.py` aur `tools/gen_gd_reason.py`; dono `indent=2`
+  JSON with a trailing newline likhte hain.
 - Seating/floor puzzles are generated from a fixed valid arrangement, then
   clues are pruned until exactly one arrangement (rotation-normalised for
   circular) remains, so no puzzle is ambiguous.

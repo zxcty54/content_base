@@ -111,8 +111,9 @@ What these sets genuinely train:
 - GS recall: NCERT-level physics/chemistry/biology facts in exam phrasing.
 
 Where a student will be caught short if they rely on these alone:
-1. **General Awareness (20 marks)** — completely absent. Real paper me current affairs +
-   static GK aata hai (May 2025 High Court order, new digital facilities, sports awards, etc.).
+1. **General Awareness (20 marks)** — is bank me deliberately nahi rakha gaya (instruction).
+   Real paper me current affairs + static GK aata hai, isliye full mock ke liye GA ka alag
+   source chahiye hoga.
 2. **Circular seating and 7-person arrangements** — PYQ sample me 10 circular aur 6 seven-person questions (roughly 1–2 per paper).
 3. **Harder maths** — coordinate geometry, rectangle/triangle geometry, multi-step
    mensuration; our sets are one level easier at the top end.

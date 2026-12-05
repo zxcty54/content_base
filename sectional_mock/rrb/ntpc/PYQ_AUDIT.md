@@ -13,7 +13,7 @@ Char NTPC UG 2026 papers attach kiye gaye the. Chaaron me text extraction kaam k
 | RRB NTPC UG, 20-June-2026, Shift 1 | 100 | arithmetic and GA question styles |
 
 Kisi bhi paper ka question stem, option ya figure copy nahi kiya gaya. Neeche ke saare
-450 questions topic mix, difficulty aur language style ko dhyan me rakh kar naye likhe gaye hain.
+300 questions topic mix, difficulty aur language style ko dhyan me rakh kar naye likhe gaye hain.
 
 ## 2. Exam pattern (papers se confirmed)
 
@@ -21,6 +21,8 @@ Kisi bhi paper ka question stem, option ya figure copy nahi kiya gaya. Neeche ke
 - Section order (09-May paper se): **Mathematics Q1–30, General Awareness Q31–72,
   General Intelligence & Reasoning Q73–100**. GA aur reasoning ka count paper-wise
   thoda badalta hai (GA 40–42, reasoning 28–30), par maths har paper me 30 hai.
+- **Is sectional bank me sirf Mathematics aur Reasoning rakhe gaye hain; General
+  Awareness section request par hata diya gaya hai.**
 - Questions English aur Hindi dono me hote hain; is repo me bhi har question ke saath
   `qe`/`qh` dono hain.
 
@@ -30,12 +32,12 @@ Kisi bhi paper ka question stem, option ya figure copy nahi kiya gaya. Neeche ke
 |---|---|---|---|
 | Mathematics | `mathematics/` | 5 | 150 |
 | General Intelligence & Reasoning | `reasoning/` | 5 | 150 |
-| General Awareness | `general_awareness/` | 5 | 150 |
-| **Total** | | **15** | **450** |
+| **Total** | | **10** | **300** |
 
 Ye **subject-wise sectional sets** hain (30 questions per set), poora 100-question mock
-nahi. Full mock ke liye teeno subjects ke ek-ek set ko 30 + 30 + 40 ke order me jodna hoga.
-Har set ka recommended time 27 minutes hai (exam pace: 100 questions / 90 minutes).
+nahi. Maths + Reasoning ke ek-ek set ko 30 + 30 ke order me joda ja sakta hai; GA section
+is bank me nahi hai. Har set ka recommended time 27 minutes hai (exam pace: 100
+questions / 90 minutes).
 
 ## 4. Mathematics — topic coverage
 
@@ -66,28 +68,16 @@ successive discounts, ratio–LCM–HCF. Inhi patterns par questions bane hain.
 PYQ me 7-person row/box puzzles, letter-cluster coding aur series ka weight zyada tha;
 isliye seating, floor aur coding slots har set me rakhe gaye hain.
 
-## 6. General Awareness — topic coverage
-
-- Polity: Articles 14/21/32/44/51A, constitutional bodies aur unke Articles, first holders.
-- History: freedom movement ke events/years, slogans, culture aur dance/festival states.
-- Geography: state capitals, national parks, rivers, places, minerals.
-- Economy: currencies, headquarters, government schemes, institutions ke establishment years.
-- Science: SI units, chemical symbols, inventions, vitamins aur deficiency diseases, space missions.
-- Static GK/sports: books aur authors, awards, trophies, sportspersons, important days, defence equipment.
-
-## 7. Template variety (standing rule)
+## 6. Template variety (standing rule)
 
 Kisi bhi folder me koi ek template paanchon sets me repeat nahi hota:
 
 - Mathematics aur Reasoning me har slot ke do ya teen natural framings hain; sets ke beech
   slots rotate bhi hote hain.
-- General Awareness me har slot ke teen alag question framings hain (direct question,
-  inverse/passive framing, statement-style framing), jo `s % 3` se rotate hote hain.
 - Audit (digits aur proper nouns normalise karke): Mathematics 95 unique skeletons,
-  reasoning 105, GA 130; **shared-by-all-five = 0**; maximum repeat Maths 3, Reasoning 3,
-  GA 2.
+  Reasoning 105; **shared-by-all-five = 0**; maximum repeat dono me 3.
 
-## 8. Validation
+## 7. Validation
 
 - Har set me exactly 30 questions; `p_id` unique (`rrb_ntpc_<subject>_s<set>_<n>`).
 - Har question me 4 distinct options, `oe == oh`, `a` valid index, Hindi translation.
