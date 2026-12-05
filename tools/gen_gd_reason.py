@@ -238,7 +238,7 @@ def build_set(s):
         return cur
 
     # 16. linear 5 facing south
-    n5=['S','G','H','A','B']
+    n5=[['S','G','H','A','B'],['M','R','T','K','P'],['N','D','V','J','L'],['C','F','W','Q','Z'],['B','E','U','Y','O']][s]
     a5=[[1,4,0,3,2],[0,2,4,1,3],[4,1,3,0,2],[2,0,4,3,1],[3,1,4,2,0]][s]
     p5={n:a5[i] for i,n in enumerate(n5)}
     c5=[]
@@ -267,7 +267,7 @@ def build_set(s):
          f"Step 2: Sahi vyakti = {ans5}."])
 
     # 17-18. linear 7 north (2 questions)
-    l7=['A','B','C','D','E','F','G']
+    l7=[['A','B','C','D','E','F','G'],['P','Q','R','S','T','U','V'],['M','N','O','K','L','J','I'],['B','C','D','E','F','G','H'],['R','S','T','W','X','Y','Z']][s]
     la=[[0,5,1,3,6,2,4],[2,0,5,1,4,6,3],[1,4,0,5,2,6,3],[3,0,6,2,5,1,4],[0,4,2,6,1,5,3]][s]
     lp={n:la[i] for i,n in enumerate(l7)}
     lc=[]
@@ -295,7 +295,7 @@ def build_set(s):
          f"Step 2: Dayein chor par {order[-1]} hai."])
 
     # 19-20. circular 7 facing centre
-    c7=['A','B','C','D','E','F','G']
+    c7=[['A','B','C','D','E','F','G'],['K','L','M','N','O','P','Q'],['R','S','T','U','V','W','X'],['C','D','E','F','G','H','I'],['M','N','P','Q','R','S','T']][s]
     ca=[[0,3,5,1,6,2,4],[0,2,4,6,1,3,5],[0,4,1,5,2,6,3],[0,5,2,6,3,1,4],[0,6,4,2,1,5,3]][s]
     cp={n:ca[i] for i,n in enumerate(c7)}
     cc=[]
@@ -329,7 +329,7 @@ def build_set(s):
          f"Step 2: Sahi uttar {ans2}."])
 
     # 21. circular 7 facing outside
-    co=['P','Q','R','S','T','U','V']
+    co=[['P','Q','R','S','T','U','V'],['A','B','C','D','E','F','G'],['K','L','M','N','O','P','Q'],['R','S','T','U','V','W','X'],['C','D','E','F','G','H','I']][s]
     coa=[[0,2,4,6,1,3,5],[0,3,6,2,5,1,4],[0,4,1,5,2,6,3],[0,6,5,4,3,2,1],[0,5,3,1,6,4,2]][s]
     cop={n:coa[i] for i,n in enumerate(co)}
     occ=[]
@@ -359,7 +359,7 @@ def build_set(s):
          f"Step 2: Sahi uttar {ans3}."])
 
     # 22. floor puzzle 6
-    fnames=['A','B','C','D','E','F']
+    fnames=[['A','B','C','D','E','F'],['P','Q','R','S','T','U'],['K','L','M','N','O','W'],['V','W','X','Y','Z','G'],['D','E','F','G','H','I']][s]
     fa=[[0,2,5,1,4,3],[2,0,4,5,1,3],[1,2,3,5,0,4],[0,3,1,5,2,4],[2,3,0,4,5,1]][s]
     fp={n:fa[i] for i,n in enumerate(fnames)}
     fc=[]

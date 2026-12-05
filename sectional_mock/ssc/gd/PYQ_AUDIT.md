@@ -71,6 +71,24 @@ space/tech), books/authors 1, awards 1, sports 1, match-the-column 1.
 - No figure-based, mirror/water-image, paper-folding, Venn-diagram or DI
   questions; no APK assets used.
 
+## Diversity pass (post-audit)
+
+- Maths slot order is rotated per set (offsets 0, 6, 12, 18, 24), so Q1 is not
+  the same topic in any two sets.
+- Three high-frequency maths slots have alternate framings across sets:
+  - profit/loss: CP + loss% -> SP (even sets) vs SP + loss% -> CP (odd sets);
+  - time-work: together-time (even) vs "B alone" from A and A+B (odd);
+  - train: pole + platform (even) vs two trains crossing (odd).
+  This raises distinct maths question skeletons to 37 (from 34), with 24 shared
+  templates instead of 27.
+- Reasoning puzzle parties are renamed per set (five different name pools for
+  row/circular/floor puzzles), so passages do not look copy-pasted.
+- Three factually weak/ambiguous GK items were replaced: the DPSP education
+  item (Article 45 overlap), the Nile/Amazon "longest river" item, and the
+  PM POSHAN "not a health scheme" item. Replacements are a DPSP NOT-type
+  (right to property), "largest continent" and "not an urban development
+  scheme" (PMGSY).
+
 ## Method notes
 
 - Generators: `tools/gen_gd_math.py`, `tools/gen_gd_reason.py`,

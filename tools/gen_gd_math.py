@@ -96,11 +96,18 @@ def build_set(s):
     # 6. profit/loss
     CP,loss=[(5000,30),(4800,40),(7200,25),(3600,20),(9000,35)][s]
     SP=CP*(100-loss)//100
-    add(f"The cost price of an article is Rs. {CP:,} and the loss percentage is {loss}%. What is the selling price?",
-        f"एक वस्तु का क्रय मूल्य Rs. {CP:,} है और हानि प्रतिशत {loss}% है। विक्रय मूल्य क्या है?",
-        money(SP),dnum(SP,[200,-200,400],money),'maths.profit_and_loss.profit_loss_problems',
-        [f"Step 1: SP = CP x (100 - loss%)/100.",
-         f"Step 2: {CP:,} x {100-loss}/100 = Rs. {SP:,}."])
+    if s%2==0:
+        add(f"The cost price of an article is Rs. {CP:,} and the loss percentage is {loss}%. What is the selling price?",
+            f"एक वस्तु का क्रय मूल्य Rs. {CP:,} है और हानि प्रतिशत {loss}% है। विक्रय मूल्य क्या है?",
+            money(SP),dnum(SP,[200,-200,400],money),'maths.profit_and_loss.profit_loss_problems',
+            [f"Step 1: SP = CP x (100 - loss%)/100.",
+             f"Step 2: {CP:,} x {100-loss}/100 = Rs. {SP:,}."])
+    else:
+        add(f"The selling price of an article is Rs. {SP:,} and the loss percentage is {loss}%. What is the cost price?",
+            f"एक वस्तु का विक्रय मूल्य Rs. {SP:,} है और हानि प्रतिशत {loss}% है। क्रय मूल्य क्या है?",
+            money(CP),dnum(CP,[500,-500,1000],money),'maths.profit_and_loss.profit_loss_problems',
+            [f"Step 1: CP = SP x 100/(100 - loss%).",
+             f"Step 2: {SP:,} x 100/{100-loss} = Rs. {CP:,}."])
 
     # 7. profit percent from SP:CP
     a,b=[(5,4),(7,5),(9,8),(11,10),(6,5)][s]
@@ -195,11 +202,18 @@ def build_set(s):
     a,b=[(12,24),(18,36),(20,30),(15,60),(16,48)][s]
     t=Fraction(a*b,a+b)
     assert t.denominator==1
-    add(f"A alone can complete a work in {a} days and B alone can complete it in {b} days. Working together, in how many days will they complete the work?",
-        f"A अकेले एक काम {a} दिन में और B अकेले {b} दिन में पूरा कर सकता है। साथ मिलकर वे काम कितने दिन में पूरा करेंगे?",
-        f"{int(t)} days",dnum(int(t),[2,-2,4],lambda v:f"{v} days"),'maths.time_and_work.time_and_work_problems',
-        [f"Step 1: Ek din ka kaam = 1/{a} + 1/{b}.",
-         f"Step 2: Samay = {a}x{b}/({a}+{b}) = {int(t)} din."])
+    if s%2==0:
+        add(f"A alone can complete a work in {a} days and B alone can complete it in {b} days. Working together, in how many days will they complete the work?",
+            f"A अकेले एक काम {a} दिन में और B अकेले {b} दिन में पूरा कर सकता है। साथ मिलकर वे काम कितने दिन में पूरा करेंगे?",
+            f"{int(t)} days",dnum(int(t),[2,-2,4],lambda v:f"{v} days"),'maths.time_and_work.time_and_work_problems',
+            [f"Step 1: Ek din ka kaam = 1/{a} + 1/{b}.",
+             f"Step 2: Samay = {a}x{b}/({a}+{b}) = {int(t)} din."])
+    else:
+        add(f"A and B together can complete a work in {int(t)} days, while A alone can complete it in {a} days. In how many days can B alone complete the work?",
+            f"A और B मिलकर एक काम {int(t)} दिन में पूरा कर सकते हैं, जबकि A अकेले उसे {a} दिन में पूरा कर सकता है। B अकेले वह काम कितने दिन में पूरा करेगा?",
+            f"{b} days",dnum(b,[3,-3,6],lambda v:f"{v} days"),'maths.time_and_work.time_and_work_problems',
+            [f"Step 1: 1/{int(t)} - 1/{a} = 1/{b}.",
+             f"Step 2: B akela {b} din me kaam karega."])
 
     # 17. more persons
     p1,d1,p2=[(18,45,12),(12,30,6),(20,36,4),(15,40,5),(24,50,6)][s]
@@ -225,11 +239,21 @@ def build_set(s):
     t1,t2,plat=[(20,40,400),(15,35,400),(10,30,500),(12,30,360),(18,42,480)][s]
     # L = v*t1 ; L+plat = v*t2 -> v = plat/(t2-t1)
     v=plat//(t2-t1); L=v*t1; kmh=v*18//5
-    add(f"A train crosses a standing pole in {t1} seconds and a platform {plat} m long in {t2} seconds. What is the speed of the train?",
-        f"एक ट्रेन खड़े खंभे को {t1} सेकंड में और {plat} मीटर लंबे प्लेटफॉर्म को {t2} सेकंड में पार करती है। ट्रेन की चाल क्या है?",
-        f"{kmh} km/h",dnum(kmh,[9,-9,18],lambda v:f"{v} km/h"),'maths.train.train_speed_problems',
-        [f"Step 1: Platform ki extra doori {plat} m, extra samay {t2-t1} s => speed = {v} m/s.",
-         f"Step 2: {v} x 18/5 = {kmh} km/h."])
+    if s%2==0:
+        add(f"A train crosses a standing pole in {t1} seconds and a platform {plat} m long in {t2} seconds. What is the speed of the train?",
+            f"एक ट्रेन खड़े खंभे को {t1} सेकंड में और {plat} मीटर लंबे प्लेटफॉर्म को {t2} सेकंड में पार करती है। ट्रेन की चाल क्या है?",
+            f"{kmh} km/h",dnum(kmh,[9,-9,18],lambda v:f"{v} km/h"),'maths.train.train_speed_problems',
+            [f"Step 1: Platform ki extra doori {plat} m, extra samay {t2-t1} s => speed = {v} m/s.",
+             f"Step 2: {v} x 18/5 = {kmh} km/h."])
+    else:
+        L1,L2,v1,v2=[(0,0,0,0),(120,180,54,36),(0,0,0,0),(140,160,50,22),(0,0,0,0)][s]
+        rel=(v1+v2)*5//18
+        sec=(L1+L2)//rel
+        add(f"Two trains of lengths {L1} m and {L2} m are running towards each other at {v1} km/h and {v2} km/h respectively. How long will they take to cross each other?",
+            f"{L1} मीटर और {L2} मीटर लंबी दो ट्रेनें क्रमशः {v1} किमी/घंटा और {v2} किमी/घंटा की चाल से एक-दूसरे की ओर चल रही हैं। वे एक-दूसरे को पार करने में कितना समय लेंगी?",
+            f"{sec} seconds",dnum(sec,[2,-2,4],lambda v:f"{v} seconds"),'maths.train.train_speed_problems',
+            [f"Step 1: Saapeksh chaal = ({v1} + {v2}) x 5/18 = {rel} m/s.",
+             f"Step 2: Samay = ({L1} + {L2})/{rel} = {sec} seconds."])
 
     # 20. boats
     D,u,dn=[(48,4,3),(60,6,4),(72,6,4),(40,5,4),(90,9,6)][s]
@@ -339,6 +363,8 @@ os.makedirs(OUT,exist_ok=True)
 for s in range(5):
     Q=build_set(s)
     assert len(Q)==30,(s,len(Q))
+    off=(s*6)%30
+    Q=Q[off:]+Q[:off]
     seq=[(i+s)%4 for i in range(30)]
     out=[]
     for i,(item,idx) in enumerate(zip(Q,seq),1):
