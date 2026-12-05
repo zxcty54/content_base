@@ -54,16 +54,6 @@ def build_set(s):
         str(ans),[str(ans+pa),str(ans-mb),str(ans+2)],'reasoning.number_series.number_series',
         [f"Step 1: Series me +{pa} aur -{mb} baari-baari ho raha hai.",f"Step 2: Agla +{pa}: {terms[-1]} + {pa} = {ans}."])
 
-    st,dd=[(3,4),(5,3),(2,5),(7,2),(4,6)][s]
-    terms=[st]; diffs=[]; cur=st; diff=dd
-    for _ in range(4):
-        cur+=diff; terms.append(cur); diffs.append(diff); diff+=2
-    ans=terms[-1]+diff
-    add("What should come in place of the question mark (?) in the given series? "+", ".join(map(str,terms))+", ?",
-        "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? "+", ".join(map(str,terms))+", ?",
-        str(ans),[str(ans-2),str(ans+3),str(ans-6)],'reasoning.number_series.number_series',
-        [f"Step 1: Differences {', '.join(map(str,diffs))} hain, jo 2-2 badh rahi hain.",f"Step 2: Agla difference {diff}: {terms[-1]} + {diff} = {ans}."])
-
     st_i,sk=[(1,2),(2,3),(3,2),(4,3),(5,4)][s]
     letters=[L(st_i+i*sk) for i in range(5)]; ans=L(st_i+5*sk)
     add("Complete the series: "+", ".join(letters)+", ?","श्रेणी पूरी कीजिए: "+", ".join(letters)+", ?",
@@ -252,77 +242,124 @@ def build_set(s):
         'reasoning.analogy.word_analogy',
         [f"Step 1: {w1} ka sthaan/kaam {w2} se juda hai.",f"Step 2: Usi tarah {w3} ke liye {w4} sahi hai."])
 
-    pos,nth=[(10,4),(12,5),(9,3),(15,6),(8,2)][s]
-    ans=L(pos+nth)
-    add(f"Which letter is {ordn(nth)} to the right of the {ordn(pos)} letter from the left in the English alphabet?",
-        f"अंग्रेज़ी वर्णमाला में बाएँ से {pos}वें अक्षर के {nth}वें स्थान पर दाईं ओर कौन-सा अक्षर है?",
-        ans,pick(list(A),ans),'reasoning.alphabetical_series.letter_patterns',
-        [f"Step 1: {pos}th letter = {L(pos)}.",f"Step 2: {nth} aage = {ans}."])
-
-
     import itertools
 
-    # One seating passage, two questions (exam style)
-    data = [
-        (['A','B','C','D','E','F'], [2,0,4,1,5,3],
-         "C sits at the extreme left end and D at the extreme right end. A sits immediately to the right of C. B sits immediately to the right of E. F sits between B and D.",
-         "C सबसे बाएँ छोर पर और D सबसे दाएँ छोर पर बैठा है। A, C के ठीक दाएँ बैठा है। B, E के ठीक दाएँ बैठा है। F, B और D के बीच बैठा है।",
-         "Who sits third to the left of F?", "F के बाएँ तीसरे स्थान पर कौन बैठा है?", "A",
-         "How many persons sit between A and D?", "A और D के बीच कितने व्यक्ति बैठे हैं?", "3"),
-        (['P','Q','R','S','T','U'], [0,1,4,2,3,5],
-         "P sits at the extreme left end and U at the extreme right end. R sits second to the right of Q. S sits immediately to the right of R. T is not adjacent to P.",
-         "P सबसे बाएँ छोर पर और U सबसे दाएँ छोर पर बैठा है। R, Q के दूसरे स्थान पर दाएँ बैठा है। S, R के ठीक दाएँ बैठा है। T, P के बगल में नहीं बैठा है।",
-         "Who sits second to the right of Q?", "Q के दाएँ दूसरे स्थान पर कौन बैठा है?", "R",
-         "How many persons sit between R and U?", "R और U के बीच कितने व्यक्ति बैठे हैं?", "1"),
-        (['K','L','M','N','O','P'], [2,0,4,1,5,3],
-         "M sits at the extreme left end and N at the extreme right end. K sits immediately to the right of M. L sits immediately to the right of O. P sits between L and N.",
-         "M सबसे बाएँ छोर पर और N सबसे दाएँ छोर पर बैठा है। K, M के ठीक दाएँ बैठा है। L, O के ठीक दाएँ बैठा है। P, L और N के बीच बैठा है।",
-         "Who sits third from the left end?", "बाएँ छोर से तीसरे स्थान पर कौन बैठा है?", "O",
-         "How many persons sit between K and N?", "K और N के बीच कितने व्यक्ति बैठे हैं?", "3"),
-        (['V','W','X','Y','Z','G'], [0,2,1,3,4,5],
-         "V sits at the extreme left end and G at the extreme right end. W sits immediately to the right of X. Z sits immediately to the left of G. Y sits between W and Z.",
-         "V सबसे बाएँ छोर पर और G सबसे दाएँ छोर पर बैठा है। W, X के ठीक दाएँ बैठा है। Z, G के ठीक बाएँ बैठा है। Y, W और Z के बीच बैठा है।",
-         "Who sits third from the right end?", "दाएँ छोर से तीसरे स्थान पर कौन बैठा है?", "Y",
-         "How many persons sit between X and G?", "X और G के बीच कितने व्यक्ति बैठे हैं?", "3"),
-        (['D','E','F','G','H','I'], [1,0,4,2,3,5],
-         "E sits at the extreme left end and I at the extreme right end. F sits second to the right of D. G sits immediately to the right of F. H sits between D and F.",
-         "E सबसे बाएँ छोर पर और I सबसे दाएँ छोर पर बैठा है। F, D के दूसरे स्थान पर दाएँ बैठा है। G, F के ठीक दाएँ बैठा है। H, D और F के बीच बैठा है।",
-         "Who sits second to the left of G?", "G के बाएँ दूसरे स्थान पर कौन बैठा है?", "H",
-         "How many persons sit between D and I?", "D और I के बीच कितने व्यक्ति बैठे हैं?", "3"),
+    # ---------- Circular seating (6 persons, facing the centre) ----------
+    circ = [
+        (['A','B','C','D','E','F'], [0,1,2,3,4,5],
+         "A sits opposite D. B sits immediately to the left of A. C sits immediately to the right of D. E sits second to the right of A.",
+         "A, D के विपरीत बैठा है। B, A के ठीक बाएँ बैठा है। C, D के ठीक दाएँ बैठा है। E, A के दाएँ दूसरे स्थान पर बैठा है।",
+         "Who sits second to the left of D?", "D के बाएँ दूसरे स्थान पर कौन बैठा है?", "F",
+         "Who sits opposite B?", "B के विपरीत कौन बैठा है?", "E"),
+        (['P','Q','R','S','T','U'], [0,5,2,3,4,1],
+         "P sits opposite S. Q sits immediately to the right of P. R sits second to the left of P. T sits immediately to the left of S.",
+         "P, S के विपरीत बैठा है। Q, P के ठीक दाएँ बैठा है। R, P के बाएँ दूसरे स्थान पर बैठा है। T, S के ठीक बाएँ बैठा है।",
+         "Who sits second to the right of P?", "P के दाएँ दूसरे स्थान पर कौन बैठा है?", "T",
+         "Who sits opposite R?", "R के विपरीत कौन बैठा है?", "Q"),
+        (['K','L','M','N','O','P'], [0,4,2,3,1,5],
+         "K sits opposite N. L sits second to the right of K. M sits immediately to the right of N. O sits immediately to the left of K.",
+         "K, N के विपरीत बैठा है। L, K के दाएँ दूसरे स्थान पर बैठा है। M, N के ठीक दाएँ बैठा है। O, K के ठीक बाएँ बैठा है।",
+         "Who sits third to the left of L?", "L के बाएँ तीसरे स्थान पर कौन बैठा है?", "O",
+         "Who sits opposite M?", "M के विपरीत कौन बैठा है?", "P"),
+        (['V','W','X','Y','Z','G'], [0,1,2,3,4,5],
+         "V sits opposite Y. W sits immediately to the left of V. X sits immediately to the right of Y. Z sits opposite W.",
+         "V, Y के विपरीत बैठा है। W, V के ठीक बाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। Z, W के विपरीत बैठा है।",
+         "Who sits second to the left of Z?", "Z के बाएँ दूसरे स्थान पर कौन बैठा है?", "V",
+         "Who sits opposite X?", "X के विपरीत कौन बैठा है?", "G"),
+        (['D','E','F','G','H','I'], [0,1,2,3,4,5],
+         "D sits opposite G. E sits immediately to the left of D. F sits second to the left of D. H sits opposite E.",
+         "D, G के विपरीत बैठा है। E, D के ठीक बाएँ बैठा है। F, D के बाएँ दूसरे स्थान पर बैठा है। H, E के विपरीत बैठा है।",
+         "Who sits second to the right of H?", "H के दाएँ दूसरे स्थान पर कौन बैठा है?", "F",
+         "Who sits opposite E?", "E के विपरीत कौन बैठा है?", "H"),
     ]
-    names, arr, cl_en, cl_hi, q1en, q1hi, a1, q2en, q2hi, a2 = data[s]
+    cn, carr, ccl_en, ccl_hi, cq1en, cq1hi, ca1, cq2en, cq2hi, ca2 = circ[s]
 
-    # verify uniqueness of the arrangement against the clues via full search
-    def solve():
-        sols=[]
+    def csolve():
+        out=[]
         for p in itertools.permutations(range(6)):
-            idx={n:p.index(i) for i,n in enumerate(names)}
+            if p[0]!=0: continue
+            i={n:p.index(k) for k,n in enumerate(cn)}
             if s==0:
-                ok = idx['C']==0 and idx['D']==5 and idx['A']==idx['C']+1 and idx['B']==idx['E']+1 and idx['B']<idx['F']<idx['D']
+                ok=(i['A']-i['D'])%6==3 and i['B']==(i['A']+1)%6 and i['C']==(i['D']-1)%6 and i['E']==(i['A']-2)%6
             elif s==1:
-                ok = idx['P']==0 and idx['U']==5 and idx['R']==idx['Q']+2 and idx['S']==idx['R']+1 and abs(idx['T']-idx['P'])!=1
+                ok=(i['P']-i['S'])%6==3 and i['Q']==(i['P']-1)%6 and i['R']==(i['P']+2)%6 and i['T']==(i['S']+1)%6
             elif s==2:
-                ok = idx['M']==0 and idx['N']==5 and idx['K']==idx['M']+1 and idx['L']==idx['O']+1 and idx['L']<idx['P']<idx['N']
+                ok=(i['K']-i['N'])%6==3 and i['L']==(i['K']-2)%6 and i['M']==(i['N']-1)%6 and i['O']==(i['K']+1)%6
             elif s==3:
-                ok = idx['V']==0 and idx['G']==5 and idx['W']==idx['X']+1 and idx['Z']==idx['G']-1 and idx['W']<idx['Y']<idx['Z']
+                ok=(i['V']-i['Y'])%6==3 and i['W']==(i['V']+1)%6 and i['X']==(i['Y']-1)%6 and i['Z']==(i['W']-3)%6
             else:
-                ok = idx['E']==0 and idx['I']==5 and idx['F']==idx['D']+2 and idx['G']==idx['F']+1 and idx['D']<idx['H']<idx['F']
-            if ok: sols.append(p)
-        return sols
+                ok=(i['D']-i['G'])%6==3 and i['E']==(i['D']+1)%6 and i['F']==(i['D']+2)%6 and i['H']==(i['E']-3)%6
+            if ok: out.append(p)
+        return out
 
-    sols=solve()
-    assert len(sols)==1 and list(sols[0])==arr, (s, sols)
+    csols=csolve()
+    assert len(csols)==1 and list(csols[0])==carr, (s, csols)
 
-    passage_en=f"Six persons {', '.join(names[:-1])} and {names[-1]} are sitting in a straight row facing north. {cl_en}"
-    passage_hi=f"छह व्यक्ति {', '.join(names[:-1])} और {names[-1]} उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। {cl_hi}"
-    arr_txt=', '.join(names[i] for i in arr)
-    step=f"Step 1: Clues se arrangement (left se right): {arr_txt}."
-    add(passage_en+' '+q1en, passage_hi+' '+q1hi, a1,
-        [n for n in names if n!=a1][:3], 'reasoning.puzzles.arrangement_puzzles',
-        [step, f"Step 2: {a1} ka sthaan sawaal ke anusaar sahi hai."])
-    add(passage_en+' '+q2en, passage_hi+' '+q2hi, a2,
-        [x for x in ['1','2','3','4'] if x!=a2][:3], 'reasoning.puzzles.arrangement_puzzles',
-        [step, f"Step 2: Beech me {a2} vyakti baithte hain."])
+    cpass_en=f"Six persons {', '.join(cn[:-1])} and {cn[-1]} are sitting around a circular table, facing the centre. {ccl_en}"
+    cpass_hi=f"छह व्यक्ति {', '.join(cn[:-1])} और {cn[-1]} एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। {ccl_hi}"
+    cstep=f"Step 1: Clues se arrangement (clockwise): {', '.join(cn[i] for i in carr)}."
+    add(cpass_en+' '+cq1en, cpass_hi+' '+cq1hi, ca1, [n for n in cn if n!=ca1][:3],
+        'reasoning.puzzles.arrangement_puzzles', [cstep, f"Step 2: {ca1} ka sthaan sawaal ke anusaar sahi hai."])
+    add(cpass_en+' '+cq2en, cpass_hi+' '+cq2hi, ca2, [n for n in cn if n!=ca2][:3],
+        'reasoning.puzzles.arrangement_puzzles', [cstep, f"Step 2: {ca2} ka sthaan sawaal ke anusaar sahi hai."])
+
+    # ---------- Linear seating (7 persons, facing north) ----------
+    lin = [
+        (['A','B','C','D','E','F','G'], [2,0,4,1,5,3,6],
+         "C sits at the extreme left end and G at the extreme right end. A sits immediately to the right of C. B sits immediately to the right of E. D sits immediately to the left of G. F sits between B and D.",
+         "C सबसे बाएँ छोर पर और G सबसे दाएँ छोर पर बैठा है। A, C के ठीक दाएँ बैठा है। B, E के ठीक दाएँ बैठा है। D, G के ठीक बाएँ बैठा है। F, B और D के बीच बैठा है।",
+         "Who sits third to the left of D?", "D के बाएँ तीसरे स्थान पर कौन बैठा है?", "E",
+         "How many persons sit between A and F?", "A और F के बीच कितने व्यक्ति बैठे हैं?", "2"),
+        (['P','Q','R','S','T','U','V'], [0,5,1,2,4,3,6],
+         "P sits at the extreme left end and V at the extreme right end. Q sits second to the right of P. R sits immediately to the right of Q. U sits immediately to the right of P. T sits immediately to the left of S.",
+         "P सबसे बाएँ छोर पर और V सबसे दाएँ छोर पर बैठा है। Q, P के दूसरे स्थान पर दाएँ बैठा है। R, Q के ठीक दाएँ बैठा है। U, P के ठीक दाएँ बैठा है। T, S के ठीक बाएँ बैठा है।",
+         "Who sits second to the right of U?", "U के दाएँ दूसरे स्थान पर कौन बैठा है?", "R",
+         "How many persons sit between Q and V?", "Q और V के बीच कितने व्यक्ति बैठे हैं?", "3"),
+        (['K','L','M','N','O','P','Q'], [2,0,4,1,5,3,6],
+         "M sits at the extreme left end and Q at the extreme right end. K sits immediately to the right of M. L sits immediately to the right of O. P sits immediately to the right of L. N sits immediately to the left of Q.",
+         "M सबसे बाएँ छोर पर और Q सबसे दाएँ छोर पर बैठा है। K, M के ठीक दाएँ बैठा है। L, O के ठीक दाएँ बैठा है। P, L के ठीक दाएँ बैठा है। N, Q के ठीक बाएँ बैठा है।",
+         "Who sits fourth from the right end?", "दाएँ छोर से चौथे स्थान पर कौन बैठा है?", "L",
+         "How many persons sit between K and P?", "K और P के बीच कितने व्यक्ति बैठे हैं?", "2"),
+        (['V','W','X','Y','Z','G','H'], [1,0,3,2,5,4,6],
+         "W sits at the extreme left end and H at the extreme right end. V sits immediately to the right of W. X sits immediately to the right of Y. G sits immediately to the right of X. Z sits immediately to the left of H.",
+         "W सबसे बाएँ छोर पर और H सबसे दाएँ छोर पर बैठा है। V, W के ठीक दाएँ बैठा है। X, Y के ठीक दाएँ बैठा है। G, X के ठीक दाएँ बैठा है। Z, H के ठीक बाएँ बैठा है।",
+         "Who sits second to the left of Z?", "Z के बाएँ दूसरे स्थान पर कौन बैठा है?", "X",
+         "How many persons sit between Y and H?", "Y और H के बीच कितने व्यक्ति बैठे हैं?", "3"),
+        (['D','E','F','G','H','I','J'], [2,0,4,1,5,3,6],
+         "F sits at the extreme left end and J at the extreme right end. D sits immediately to the right of F. E sits immediately to the right of H. I sits immediately to the right of E. G sits immediately to the left of J.",
+         "F सबसे बाएँ छोर पर और J सबसे दाएँ छोर पर बैठा है। D, F के ठीक दाएँ बैठा है। E, H के ठीक दाएँ बैठा है। I, E के ठीक दाएँ बैठा है। G, J के ठीक बाएँ बैठा है।",
+         "Who sits immediately to the right of H?", "H के ठीक दाएँ कौन बैठा है?", "E",
+         "How many persons sit between D and G?", "D और G के बीच कितने व्यक्ति बैठे हैं?", "3"),
+    ]
+    ln, larr, lcl_en, lcl_hi, lq1en, lq1hi, la1, lq2en, lq2hi, la2 = lin[s]
+
+    def lsolve():
+        out=[]
+        for p in itertools.permutations(range(7)):
+            i={n:p.index(k) for k,n in enumerate(ln)}
+            if s==0:
+                ok=i['C']==0 and i['G']==6 and i['A']==i['C']+1 and i['B']==i['E']+1 and i['D']==i['G']-1 and i['B']<i['F']<i['D']
+            elif s==1:
+                ok=i['P']==0 and i['V']==6 and i['Q']==i['P']+2 and i['R']==i['Q']+1 and i['U']==i['P']+1 and i['T']==i['S']-1
+            elif s==2:
+                ok=i['M']==0 and i['Q']==6 and i['K']==i['M']+1 and i['L']==i['O']+1 and i['P']==i['L']+1 and i['N']==i['Q']-1
+            elif s==3:
+                ok=i['W']==0 and i['H']==6 and i['V']==i['W']+1 and i['X']==i['Y']+1 and i['G']==i['X']+1 and i['Z']==i['H']-1
+            else:
+                ok=i['F']==0 and i['J']==6 and i['D']==i['F']+1 and i['E']==i['H']+1 and i['I']==i['E']+1 and i['G']==i['J']-1
+            if ok: out.append(p)
+        return out
+
+    lsols=lsolve()
+    assert len(lsols)==1 and list(lsols[0])==larr, (s, lsols)
+
+    lpass_en=f"Seven persons {', '.join(ln[:-1])} and {ln[-1]} are sitting in a straight row facing north. {lcl_en}"
+    lpass_hi=f"सात व्यक्ति {', '.join(ln[:-1])} और {ln[-1]} उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। {lcl_hi}"
+    lstep=f"Step 1: Clues se arrangement (left se right): {', '.join(ln[i] for i in larr)}."
+    add(lpass_en+' '+lq1en, lpass_hi+' '+lq1hi, la1, [n for n in ln if n!=la1][:3],
+        'reasoning.puzzles.arrangement_puzzles', [lstep, f"Step 2: {la1} ka sthaan sawaal ke anusaar sahi hai."])
+    add(lpass_en+' '+lq2en, lpass_hi+' '+lq2hi, la2, [x for x in ['1','2','3','4'] if x!=la2][:3],
+        'reasoning.puzzles.arrangement_puzzles', [lstep, f"Step 2: Beech me {la2} vyakti baithte hain."])
 
     return Q
 

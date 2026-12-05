@@ -179,9 +179,10 @@ def build_set(s):
 
     # 16. electric power
     I,R=[(2,10),(3,5),(0.5,100),(4,2),(1,20)][s]; Pw=I*I*R
+    fx=lambda v: str(int(round(v))) if abs(v-round(v))<1e-9 else str(round(v,2))
     add(f"A resistor of {R} ohm carries a current of {I} A. The power consumed is:",
         f"{R} ओम के प्रतिरोध में {I} A धारा बह रही है। व्यय शक्ति है:",
-        f"{Pw} W",[f"{Pw+I} W",f"{Pw*2} W",f"{Pw+5} W"],'physics.electricity.current_electricity',
+        f"{fx(Pw)} W",[f"{fx(Pw+I)} W",f"{fx(Pw*2)} W",f"{fx(Pw+5)} W"],'physics.electricity.current_electricity',
         f"P = I^2 x R = {I}^2 x {R} = {Pw} W.")
 
     # 17. time period
@@ -200,30 +201,40 @@ def build_set(s):
             ("The slope of a speed-time graph gives:","चाल-समय ग्राफ का ढाल देता है:","Acceleration",["Acceleration","Speed","Distance","Velocity"])][s]
     add(q,qh,a,[x for x in opts if x!=a],'physics.motion.kinematics', f"Graph ke axes ke hisaab se {a} milta hai.")
 
-    # 19. energy
-    q,qh,a,opts=[("The energy possessed by a body due to its motion is called:","गति के कारण वस्तु में निहित ऊर्जा कहलाती है:",
-              "Kinetic energy",["Kinetic energy","Potential energy","Chemical energy","Sound energy"]),
-            ("The energy stored in a stretched rubber band is:","खींचे हुए रबर बैंड में संचित ऊर्जा है:",
-              "Potential energy",["Potential energy","Kinetic energy","Heat energy","Light energy"]),
-            ("The SI unit of work is:","कार्य का SI मात्रक है:","Joule",["Joule","Newton","Watt","Pascal"]),
-            ("Mechanical energy is the sum of:","यांत्रिक ऊर्जा किन का योग है:","Kinetic and potential energy",
-              ["Kinetic and potential energy","Only kinetic energy","Only potential energy","Heat and light energy"]),
-            ("A raised object possesses:","ऊँचाई पर रखी वस्तु में होती है:","Potential energy",
-              ["Potential energy","Kinetic energy","Chemical energy","Electrical energy"])][s]
-    add(q,qh,a,[x for x in opts if x!=a],'physics.mechanics.work_energy_power', f"Definition ke anusaar {a}.")
+    # 19. conceptual 'why' questions
+    q,qh,a,opts=[("Why do letters appear raised when a thick glass slab is placed over printed matter?",
+                  "मोटी काँच की पट्टी छपे हुए अक्षरों पर रखने से अक्षर ऊँचे क्यों दिखाई देते हैं?",
+                  "Due to refraction of light",["Due to refraction of light","Due to reflection of light","Due to dispersion of light","Due to scattering of light"]),
+                 ("Why does a pencil partly dipped in water appear bent at the surface?",
+                  "पानी में आंशिक रूप से डुबोई गई पेंसिल सतह पर मुड़ी हुई क्यों दिखाई देती है?",
+                  "Due to refraction of light",["Due to refraction of light","Due to reflection of light","Due to absorption of light","Due to dispersion of light"]),
+                 ("Why does a swimmer feel lighter inside water?",
+                  "तैराक पानी के अंदर स्वयं को हल्का क्यों अनुभव करता है?",
+                  "Due to the buoyant force of water",["Due to the buoyant force of water","Due to the viscosity of water","Due to surface tension of water","Due to the low temperature of water"]),
+                 ("Why does the sky appear blue during the day?",
+                  "दिन में आकाश नीला क्यों दिखाई देता है?",
+                  "Due to scattering of sunlight",["Due to scattering of sunlight","Due to reflection of sunlight","Due to refraction of sunlight","Due to absorption of sunlight"]),
+                 ("Why does a coin at the bottom of a bowl appear raised when water is poured into it?",
+                  "कटोरे में पानी डालने पर तली का सिक्का ऊपर उठा हुआ क्यों दिखाई देता है?",
+                  "Due to refraction of light",["Due to refraction of light","Due to reflection of light","Due to total internal reflection","Due to diffraction of light"])][s]
+    add(q,qh,a,[x for x in opts if x!=a],'physics.optics.light_and_optics',
+        f"Prakashik parighatna ka karan: {a}.")
 
-    # 20. gravitation
-    q,qh,a,opts=[("The value of acceleration due to gravity on the Earth's surface is about:","पृथ्वी की सतह पर गुरुत्वीय त्वरण का मान लगभग है:",
-              "9.8 m/s2",["6.4 m/s2","8.9 m/s2","9.8 m/s2","10.8 m/s2"]),
-            ("The weight of an object on the Moon is about what fraction of its weight on Earth?","चंद्रमा पर वस्तु का भार पृथ्वी के भार का लगभग कितना भाग होता है?",
-              "One-sixth",["One-half","One-third","One-fourth","One-sixth"]),
-            ("The escape velocity from the Earth is:","पृथ्वी से पलायन वेग है:",
-              "11.2 km/s",["7.9 km/s","9.8 km/s","11.2 km/s","15.2 km/s"]),
-            ("The SI unit of the universal gravitational constant G is:","गुरुत्वाकर्षण नियतांक G का SI मात्रक है:",
-              "N m2/kg2",["N kg2/m2","N m2/kg2","m/s2","N/m"]),
-            ("According to Newton's law of gravitation, the force is proportional to:","न्यूटन के गुरुत्वाकर्षण नियम में बल समानुपाती है:",
-              "1/r2",["r2","1/r","1/r2","r"])][s]
-    add(q,qh,a,[x for x in opts if x!=a],'physics.mechanics.gravitation', f"Standard gravitation fact: {a}.")
+    # 20. statement based (gravitation)
+    st,qh_st,a=[("1. The value of g is maximum at the poles. 2. The weight of a body is zero at the centre of the Earth.",
+                  "1. g का मान ध्रुवों पर अधिकतम होता है। 2. पृथ्वी के केंद्र पर वस्तु का भार शून्य होता है।","Both 1 and 2"),
+                ("1. The escape velocity from the Earth is about 11.2 km/s. 2. The gravitational pull of the Moon is about one-sixth of that of the Earth.",
+                  "1. पृथ्वी से पलायन वेग लगभग 11.2 km/s है। 2. चंद्रमा का गुरुत्वाकर्षण पृथ्वी का लगभग छठा भाग है।","Both 1 and 2"),
+                ("1. The mass of a body changes with location. 2. Weight is measured in newton.",
+                  "1. वस्तु का द्रव्यमान स्थान के साथ बदलता है। 2. भार न्यूटन में मापा जाता है।","2 only"),
+                ("1. The acceleration due to gravity is independent of the mass of the falling body. 2. All bodies fall with the same acceleration in vacuum.",
+                  "1. गुरुत्वीय त्वरण गिरने वाली वस्तु के द्रव्यमान पर निर्भर नहीं करता। 2. निर्वात में सभी वस्तुएँ समान त्वरण से गिरती हैं।","Both 1 and 2"),
+                ("1. The value of G is greater on the Moon than on the Earth. 2. G is a universal constant.",
+                  "1. चंद्रमा पर G का मान पृथ्वी से अधिक है। 2. G एक सार्वत्रिक नियतांक है।","2 only")][s]
+    add(f"Consider the following statements: {st} Which of the statements is/are correct?",
+        f"निम्नलिखित कथनों पर विचार कीजिए: {qh_st} कौन-सा/से कथन सही है/हैं?",
+        a,["1 only","2 only","Both 1 and 2","Neither 1 nor 2"],
+        'physics.mechanics.gravitation', f"Kathon ka aakalan karne par sahi vikalp '{a}' nikalta hai.")
 
     # 21. cell division
     q,qh,a,opts=[("Gametes are formed by:","युग्मक किस विभाजन से बनते हैं?","Meiosis",["Meiosis","Mitosis","Binary fission","Budding"]),
@@ -233,18 +244,26 @@ def build_set(s):
             ("Repair of tissues in the human body takes place by:","मानव शरीर में ऊतकों की मरम्मत किससे होती है?","Mitosis",["Mitosis","Meiosis","Binary fission","Budding"])][s]
     add(q,qh,a,[x for x in opts if x!=a],'bio.cell_biology.cell_division', f"Division type ke hisaab se {a}.")
 
-    # 22. tissue function
-    q,qh,a,opts=[("Which of the following is the correct function of xylem?","निम्नलिखित में से जाइलम का सही कार्य कौन-सा है?",
-                  "Transport of water",["Transport of water","Transport of food","Photosynthesis","Protection of body surface"]),
-                 ("Which of the following is the correct function of phloem?","निम्नलिखित में से फ्लोएम का सही कार्य कौन-सा है?",
-                  "Transport of food",["Transport of water","Transport of food","Photosynthesis","Storage of water"]),
-                 ("Which of the following is the correct function of parenchyma?","निम्नलिखित में से पैरेन्काइमा का सही कार्य कौन-सा है?",
-                  "Photosynthesis",["Transport of water","Protection of body surface","Photosynthesis","Support and mechanical strength"]),
-                 ("Which of the following is the correct function of epithelial tissue?","निम्नलिखित में से उपकला ऊतक का सही कार्य कौन-सा है?",
-                  "Protection of body surface",["Transport of water","Photosynthesis","Movement of body parts","Protection of body surface"]),
-                 ("Which of the following is the correct function of cardiac muscle?","निम्नलिखित में से हृदय पेशी का सही कार्य कौन-सा है?",
-                  "Involuntary movement of heart",["Voluntary movement of arms","Transport of blood","Movement of food in alimentary canal","Involuntary movement of heart"])][s]
-    add(q,qh,a,[x for x in opts if x!=a],'bio.botany.plant_transport', f"{a} is tissue ka sahi function hai.")
+    # 22. match the column
+    q,qh,a,opts=[
+      ("Match List I with List II: A. Xylem; B. Phloem; C. Parenchyma; D. Epithelial tissue. 1. Transport of food; 2. Protection of body surface; 3. Transport of water; 4. Photosynthesis.",
+       "सूची I को सूची II से सुमेलित कीजिए: A. जाइलम; B. फ्लोएम; C. पैरेन्काइमा; D. उपकला ऊतक। 1. भोजन का परिवहन; 2. शरीर की सतह की रक्षा; 3. जल का परिवहन; 4. प्रकाश संश्लेषण।",
+       "A-3, B-1, C-4, D-2",["A-3, B-1, C-4, D-2","A-1, B-3, C-4, D-2","A-3, B-4, C-1, D-2","A-2, B-1, C-4, D-3"]),
+      ("Match List I with List II: A. Skeletal muscle; B. Cardiac muscle; C. Nervous tissue; D. Connective tissue. 1. Involuntary movement of heart; 2. Voluntary movement of body; 3. Binding and support; 4. Transmission of impulses.",
+       "सूची I को सूची II से सुमेलित कीजिए: A. कंकाल पेशी; B. हृदय पेशी; C. तंत्रिका ऊतक; D. संयोजी ऊतक। 1. हृदय की अनैच्छिक गति; 2. शरीर की ऐच्छिक गति; 3. बंधन और सहारा; 4. आवेगों का संचरण।",
+       "A-2, B-1, C-4, D-3",["A-2, B-1, C-4, D-3","A-1, B-2, C-4, D-3","A-2, B-4, C-1, D-3","A-3, B-1, C-4, D-2"]),
+      ("Match List I with List II: A. Thyroid; B. Pancreas; C. Adrenal; D. Pituitary. 1. Insulin; 2. Thyroxine; 3. Growth hormone; 4. Adrenaline.",
+       "सूची I को सूची II से सुमेलित कीजिए: A. थायरॉइड; B. अग्न्याशय; C. अधिवृक्क; D. पीयूष। 1. इंसुलिन; 2. थायरॉक्सिन; 3. वृद्धि हार्मोन; 4. एड्रेनालिन।",
+       "A-2, B-1, C-4, D-3",["A-2, B-1, C-4, D-3","A-1, B-2, C-4, D-3","A-2, B-4, C-1, D-3","A-4, B-1, C-2, D-3"]),
+      ("Match List I with List II: A. Vitamin A; B. Vitamin C; C. Vitamin D; D. Vitamin K. 1. Blood clotting; 2. Night vision; 3. Bone health; 4. Collagen formation.",
+       "सूची I को सूची II से सुमेलित कीजिए: A. विटामिन A; B. विटामिन C; C. विटामिन D; D. विटामिन K। 1. रक्त थक्का; 2. रतौंधी से बचाव; 3. हड्डियों का स्वास्थ्य; 4. कोलेजन निर्माण।",
+       "A-2, B-4, C-3, D-1",["A-2, B-4, C-3, D-1","A-4, B-2, C-3, D-1","A-2, B-3, C-4, D-1","A-2, B-4, C-1, D-3"]),
+      ("Match List I with List II: A. Hydrochloric acid; B. Sulphuric acid; C. Nitric acid; D. Acetic acid. 1. Vinegar; 2. Stomach; 3. Lead-acid battery; 4. Fertilisers and explosives.",
+       "सूची I को सूची II से सुमेलित कीजिए: A. हाइड्रोक्लोरिक अम्ल; B. सल्फ्यूरिक अम्ल; C. नाइट्रिक अम्ल; D. एसिटिक अम्ल। 1. सिरका; 2. पेट; 3. लेड-एसिड बैटरी; 4. उर्वरक और विस्फोटक।",
+       "A-2, B-3, C-4, D-1",["A-2, B-3, C-4, D-1","A-3, B-2, C-4, D-1","A-2, B-4, C-3, D-1","A-1, B-3, C-4, D-2"]),
+    ][s]
+    tag='bio.botany.plant_transport' if s==0 else ('bio.human_physiology.nervous_system' if s==1 else ('bio.human_physiology.endocrine_system' if s==2 else ('bio.health_and_disease.health_concepts' if s==3 else 'chemistry.acids_bases.acids_bases_salts')))
+    add(q,qh,a,[x for x in opts if x!=a],tag,f"Sahi sanyojan {a} hai; baaki vikalp galat mel hain.")
 
     # 23. blood
     q,qh,a,opts=[("The universal donor blood group is:","सर्वदाता रक्त समूह है:","O negative",["O negative","O positive","AB positive","A positive"]),

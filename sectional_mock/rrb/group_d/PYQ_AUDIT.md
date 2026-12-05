@@ -54,9 +54,9 @@ clearly harder hote hain.
 |---|---|---|---|
 | Number / letter series | ~20% | 50 Q (33%) | covered, over-weighted |
 | Analogy (word / number / letter-cluster) | ~18% | 15 Q (10%) | **under-covered** |
-| Seating / arrangement | ~8–12% | 10 Q (7%) | covered only linear 6-person |
-| — circular seating | ~3–4% (10 Q) | 0 | **missing** |
-| — 7-person arrangement | 6 Q | 0 | **missing** |
+| Seating / arrangement | ~8–12% | 20 Q (13%) | covered |
+| — circular seating | ~3–4% (10 Q) | 10 Q | **added** |
+| — 7-person arrangement | 6 Q | 10 Q | **added** |
 | Coding-decoding | ~8% | 15 Q (10%) | covered |
 | Direction sense | ~12% | 15 Q (10%) | covered |
 | Blood relations | ~4% | 15 Q (10%) | over-weighted |
@@ -72,10 +72,10 @@ clearly harder hote hain.
 |---|---|---|---|
 | Physics : Chemistry : Biology | ~34 : 26 : 19 (+ misc) | 35 : 37 : 28 | close |
 | Statement-based ("Statement 1 / Statement 2", "which is correct") | ~10% | 10 Q (7%) | close |
-| Match-the-column | ~2% (5 Q) | 0 | **missing** |
+| Match-the-column | ~2% (5 Q) | 5 Q (3%) | **added** |
 | "NOT / does not / cannot" type | ~11% | 10 Q (7%) | close |
 | Numerical physics (P = V²/R, v = u + gt) | ~6% | 15 Q (10%) | covered |
-| "Why / reason" conceptual | ~14% | few | **under-covered** |
+| "Why / reason" conceptual | ~14% | 5 Q (3%) | improved, still light |
 | Application ("if stamens are non-functional...") | common | some | partial |
 
 Real GS questions are NCERT-application style, not pure one-liners:
@@ -119,8 +119,8 @@ Where a student will be caught short if they rely on these alone:
 4. **Match-the-column and statement-pair GS** — 5–8 questions per paper ka style missing.
 5. **Digit-manipulation reasoning** — "1 is added to each odd digit..." type.
 
-Rough coverage estimate (pattern, not marks): **maths ~60–65%, reasoning ~65%,
-GS ~70%**. Overall the sets are a **6.5/10 pattern match** and slightly easier than the
+Rough coverage estimate (pattern, not marks): **maths ~60–65%, reasoning ~70–75%,
+GS ~70–75%**. Overall the sets are a **7/10 pattern match** and slightly easier than the
 actual paper.
 
 ---
@@ -143,3 +143,18 @@ actual paper.
 - PYQ questions copyrighted hain — in sets me sirf **pattern aur topic mix** follow kiya gaya
   hai, wording original hai.
 - GA aur figure-based questions jaan-boojh kar exclude kiye gaye hain (user instruction).
+
+---
+
+## 7. Post-audit fixes (applied after this audit)
+
+- **Reasoning:** circular seating (6 persons, facing centre) + 7-person linear passage
+  added; har passage par 2 questions. Ab har set me 4 seating questions hain (~13%),
+  jo PYQ ke 8–12% ke andar hai. Iske liye ek number-series slot aur alphabet-position
+  slot hataye gaye.
+- **GS:** match-the-column (5 sets, tissue/muscle/hormone/vitamin/acid pairs),
+  statement-based gravitation (5 sets), aur conceptual "why" questions (refraction,
+  buoyancy, scattering) add kiye gaye.
+- Ab GS format mix: statement 10%, match 3%, why 3%, NOT ~3% — statement aur match PYQ
+  ke barabar, NOT-type abhi bhi kam hai.
+- GA jaan-boojh kar alag section ke roop me chhoda gaya hai (sab exams ke liye common).
