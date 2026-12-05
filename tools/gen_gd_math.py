@@ -27,6 +27,13 @@ def dnum(ans, offs, fmt=fnum):
         k+=1
     return out[:3]
 
+def pick(pool,correct,k=3):
+    out=[]
+    for x in pool:
+        if x!=correct and x not in out: out.append(x)
+    assert len(out)>=k,(pool,correct)
+    return out[:k]
+
 def build_set(s):
     Q=[]
     def add(qe,qh,ans,dist,tag,steps):
@@ -67,22 +74,64 @@ def build_set(s):
     opts=[[['8/15','21/40','14/27','4/7'],['5/9','7/12','3/5','9/16'],
            ['11/16','13/20','7/10','15/22'],['6/11','9/17','5/8','13/21'],
            ['17/25','11/16','13/19','19/28']][s]][0]
-    ans=max(opts,key=lambda x: Fraction(int(x.split('/')[0]),int(x.split('/')[1])))
-    add(f"Which of the following fractions is the greatest? {', '.join(opts)}",
-        f"निम्नलिखित में से कौन-सी भिन्न सबसे बड़ी है? {', '.join(opts)}",
-        ans,[x for x in opts if x!=ans][:3],'maths.arithmetic.arithmetic_problems',
-        ["Step 1: Har bhinn ka dashamlav maan nikalo.",
-         f"Step 2: Sabse bada maan {ans} ka hai."])
+    grp=[0,1,2,0,1][s]
+    fv=lambda x: Fraction(int(x.split('/')[0]),int(x.split('/')[1]))
+    if grp==0:
+        ans=max(opts,key=fv)
+        add(f"Which of the following fractions is the greatest? {', '.join(opts)}",
+            f"निम्नलिखित में से कौन-सी भिन्न सबसे बड़ी है? {', '.join(opts)}",
+            ans,[x for x in opts if x!=ans][:3],'maths.arithmetic.arithmetic_problems',
+            ["Step 1: Har bhinn ka dashamlav maan nikalo.",
+             f"Step 2: Sabse bada maan {ans} ka hai."])
+    elif grp==1:
+        ans=min(opts,key=fv)
+        add(f"Which of the following fractions is the smallest? {', '.join(opts)}",
+            f"निम्नलिखित में से कौन-सी भिन्न सबसे छोटी है? {', '.join(opts)}",
+            ans,[x for x in opts if x!=ans][:3],'maths.arithmetic.arithmetic_problems',
+            ["Step 1: Har bhinn ka dashamlav maan nikalo.",
+             f"Step 2: Sabse chhota maan {ans} ka hai."])
+    else:
+        asc=sorted(opts,key=fv)
+        ans=' < '.join(asc)
+        pool=[]
+        for k in range(3):
+            t=asc[:]
+            t[k],t[k+1]=t[k+1],t[k]
+            pool.append(' < '.join(t))
+        add(f"Arrange the following fractions in ascending order: {', '.join(opts)}",
+            f"निम्नलिखित भिन्नों को आरोही क्रम में व्यवस्थित कीजिए: {', '.join(opts)}",
+            ans,pick(pool,ans),'maths.arithmetic.arithmetic_problems',
+            ["Step 1: Har bhinn ka dashamlav maan nikalo.",
+             f"Step 2: Arohi kram = {ans}."])
 
     # 4. square roots
     vals=[(90.25,6.25,2.25,0.25),(72.25,12.25,4.00,0.64),(56.25,9.00,1.44,0.36),(110.25,16.00,6.25,0.81),(42.25,4.00,2.56,0.16)][s]
-    tot=math.sqrt(vals[0])+math.sqrt(vals[1])-math.sqrt(vals[2])+math.sqrt(vals[3])
-    ans=fnum(round(tot,2))
-    add("Simplify: sqrt({}) + sqrt({}) - sqrt({}) + sqrt({}) = ?".format(*[fnum(v) for v in vals]),
-        "सरल कीजिए: sqrt({}) + sqrt({}) - sqrt({}) + sqrt({}) = ?".format(*[fnum(v) for v in vals]),
-        ans,[fnum(round(tot+1,2)),fnum(round(tot-1,2)),fnum(round(tot+2,2))],'maths.arithmetic.arithmetic_problems',
-        ["Step 1: Har perfect square ka vargmul nikalo.",
-         f"Step 2: Yog-phal = {ans}."])
+    grp=[0,1,2,0,1][s]
+    roots=[math.sqrt(v) for v in vals]
+    if grp==0:
+        tot=roots[0]+roots[1]-roots[2]+roots[3]
+        ans=fnum(round(tot,2))
+        add("Simplify: sqrt({}) + sqrt({}) - sqrt({}) + sqrt({}) = ?".format(*[fnum(v) for v in vals]),
+            "सरल कीजिए: sqrt({}) + sqrt({}) - sqrt({}) + sqrt({}) = ?".format(*[fnum(v) for v in vals]),
+            ans,[fnum(round(tot+1,2)),fnum(round(tot-1,2)),fnum(round(tot+2,2))],'maths.arithmetic.arithmetic_problems',
+            ["Step 1: Har perfect square ka vargmul nikalo.",
+             f"Step 2: Yog-phal = {ans}."])
+    elif grp==1:
+        tot=roots[1]+roots[2]
+        ans=fnum(round(tot,2))
+        add(f"Simplify: sqrt({fnum(vals[1])}) + sqrt({fnum(vals[2])}) = ?",
+            f"सरल कीजिए: sqrt({fnum(vals[1])}) + sqrt({fnum(vals[2])}) = ?",
+            ans,[fnum(round(tot+1,2)),fnum(round(tot-1,2)),fnum(round(tot+2,2))],'maths.arithmetic.arithmetic_problems',
+            ["Step 1: Dono perfect squares ka vargmul nikalo.",
+             f"Step 2: {fnum(roots[1])} + {fnum(roots[2])} = {ans}."])
+    else:
+        tot=roots[0]-roots[1]+roots[3]
+        ans=fnum(round(tot,2))
+        add(f"Simplify: sqrt({fnum(vals[0])}) - sqrt({fnum(vals[1])}) + sqrt({fnum(vals[3])}) = ?",
+            f"सरल कीजिए: sqrt({fnum(vals[0])}) - sqrt({fnum(vals[1])}) + sqrt({fnum(vals[3])}) = ?",
+            ans,[fnum(round(tot+1,2)),fnum(round(tot-1,2)),fnum(round(tot+2,2))],'maths.arithmetic.arithmetic_problems',
+            ["Step 1: Har perfect square ka vargmul nikalo.",
+             f"Step 2: {fnum(roots[0])} - {fnum(roots[1])} + {fnum(roots[3])} = {ans}."])
 
     # 5. percentage
     p,total=[(40,500),(30,420),(25,640),(45,800),(60,250)][s]
@@ -179,11 +228,28 @@ def build_set(s):
     mp,sp=[(120,90),(150,80),(140,75),(125,80),(160,70)][s]
     prof=mp*sp/100-100
     ans=fnum(round(prof,2))+'%'
-    add(f"The marked price of an article is {mp}% of its cost price. Its selling price is {sp}% of the marked price. What is the profit percentage?",
-        f"एक वस्तु का अंकित मूल्य उसके क्रय मूल्य का {mp}% है। विक्रय मूल्य अंकित मूल्य का {sp}% है। लाभ प्रतिशत क्या है?",
-        ans,dnum(round(prof,2),[5,-5,10],lambda v:fnum(v)+'%'),'maths.profit_and_loss.profit_loss_problems',
-        [f"Step 1: Let CP = 100; MP = {mp}; SP = {mp} x {sp}/100 = {fnum(mp*sp/100)}.",
-         f"Step 2: Profit% = {fnum(mp*sp/100)} - 100 = {ans}."])
+    grp=[0,1,2,0,1][s]
+    if grp==0:
+        add(f"The marked price of an article is {mp}% of its cost price. Its selling price is {sp}% of the marked price. What is the profit percentage?",
+            f"एक वस्तु का अंकित मूल्य उसके क्रय मूल्य का {mp}% है। विक्रय मूल्य अंकित मूल्य का {sp}% है। लाभ प्रतिशत क्या है?",
+            ans,dnum(round(prof,2),[5,-5,10],lambda v:fnum(v)+'%'),'maths.profit_and_loss.profit_loss_problems',
+            [f"Step 1: Let CP = 100; MP = {mp}; SP = {mp} x {sp}/100 = {fnum(mp*sp/100)}.",
+             f"Step 2: Profit% = {fnum(mp*sp/100)} - 100 = {ans}."])
+    elif grp==1:
+        spv=Fraction(mp*sp,100)
+        rr=Fraction(spv,100)
+        ans=f"{rr.numerator}:{rr.denominator}"
+        add(f"The marked price of an article is {mp}% of its cost price and its selling price is {sp}% of the marked price. What is the ratio of the selling price to the cost price?",
+            f"एक वस्तु का अंकित मूल्य क्रय मूल्य का {mp}% है और विक्रय मूल्य अंकित मूल्य का {sp}% है। विक्रय मूल्य और क्रय मूल्य का अनुपात क्या है?",
+            ans,[f"{rr.denominator}:{rr.numerator}",f"{mp}:100","100:"+str(sp)],'maths.profit_and_loss.profit_loss_problems',
+            [f"Step 1: CP = 100, MP = {mp}, SP = {fnum(float(spv))}.",
+             f"Step 2: SP : CP = {ans}."])
+    else:
+        add(f"The marked price of an article is {mp}% of its cost price. By what percent is the marked price above the cost price?",
+            f"एक वस्तु का अंकित मूल्य उसके क्रय मूल्य का {mp}% है। अंकित मूल्य क्रय मूल्य से कितने प्रतिशत अधिक है?",
+            f"{mp-100}%",dnum(mp-100,[5,-5,10],lambda v:f"{v}%"),'maths.profit_and_loss.profit_loss_problems',
+            [f"Step 1: CP = 100, MP = {mp}.",
+             f"Step 2: MP - CP = {mp-100}, isliye {mp-100}% adhik."])
 
     # 11. ratio division
     ratio,S=[([1,3,5,4],52),([2,3,4,5],70),([3,4,5,6],90),([1,2,4,5],60),([2,5,3,6],80)][s]
@@ -212,21 +278,58 @@ def build_set(s):
     a,b,p,q=[(4,3,5,2),(5,2,3,1),(3,4,7,3),(6,5,4,2),(2,7,5,3)][s]
     num=b*(p+q); den=a*(p-q); g=math.gcd(num,den)
     ans=f"{num//g}:{den//g}"
-    add(f"If ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, then what is the value of x : y?",
-        f"यदि ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, तो x : y का मान क्या है?",
-        ans,[x for x in ['7:4','4:5','10:3','5:2','14:1','3:4','5:4','2:3'] if x!=ans][:3],'maths.ratio.ratio_and_proportion_problems',
-        [f"Step 1: {q}({a}x + {b}y) = {p}({a}x - {b}y).",
-         f"Step 2: Hissa badalne par x : y = {ans}."])
+    grp=[0,1,2,0,1][s]
+    if grp==0:
+        add(f"If ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, then what is the value of x : y?",
+            f"यदि ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, तो x : y का मान क्या है?",
+            ans,[x for x in ['7:4','4:5','10:3','5:2','14:1','3:4','5:4','2:3'] if x!=ans][:3],'maths.ratio.ratio_and_proportion_problems',
+            [f"Step 1: {q}({a}x + {b}y) = {p}({a}x - {b}y).",
+             f"Step 2: Hissa badalne par x : y = {ans}."])
+    elif grp==1:
+        ansf=f"{num//g}/{den//g}"
+        add(f"If ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, then what is the value of x/y?",
+            f"यदि ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, तो x/y का मान क्या है?",
+            ansf,[f"{den//g}/{num//g}",f"{p}/{q}",f"{q}/{p}"],'maths.ratio.ratio_and_proportion_problems',
+            [f"Step 1: {q}({a}x + {b}y) = {p}({a}x - {b}y).",
+             f"Step 2: x/y = {ansf}."])
+    else:
+        m_,n_=[(0,0),(0,0),(7,3),(0,0),(0,0)][s]
+        aa,bb=m_+n_,m_-n_; gg=math.gcd(aa,bb)
+        ans2=f"{aa//gg}:{bb//gg}"
+        add(f"If (x + y) : (x - y) = {m_} : {n_}, then what is the value of x : y?",
+            f"यदि (x + y) : (x - y) = {m_} : {n_}, तो x : y का मान क्या है?",
+            ans2,[x for x in ['5:2','3:1','4:3','7:2','2:1'] if x!=ans2][:3],'maths.ratio.ratio_and_proportion_problems',
+            [f"Step 1: {n_}(x + y) = {m_}(x - y).",
+             f"Step 2: Hissa badalne par x : y = {ans2}."])
 
     # 13. proportion
     a0,a1,a2=[(3,40,12),(5,36,10),(2,45,8),(7,40,14),(4,60,9)][s]
-    assert (a1*a2)%20==0,(s,a1,a2)
-    x=a1*a2//20-a0
-    add(f"If (x + {a0}) : {a1} :: {a2} : 20, then what is the value of x?",
-        f"यदि (x + {a0}) : {a1} :: {a2} : 20, तो x का मान क्या है?",
-        str(x),dnum(x,[2,-2,4]),'maths.ratio.ratio_and_proportion_problems',
-        [f"Step 1: (x + {a0}) x 20 = {a1} x {a2}.",
-         f"Step 2: x + {a0} = {a1*a2//20}; x = {x}."])
+    grp=[0,1,2,0,1][s]
+    if grp==0:
+        assert (a1*a2)%20==0,(s,a1,a2)
+        x=a1*a2//20-a0
+        add(f"If (x + {a0}) : {a1} :: {a2} : 20, then what is the value of x?",
+            f"यदि (x + {a0}) : {a1} :: {a2} : 20, तो x का मान क्या है?",
+            str(x),dnum(x,[2,-2,4]),'maths.ratio.ratio_and_proportion_problems',
+            [f"Step 1: (x + {a0}) x 20 = {a1} x {a2}.",
+             f"Step 2: x + {a0} = {a1*a2//20}; x = {x}."])
+    elif grp==1:
+        assert (a1*a2)%20==0
+        x=a1*a2//20+a0
+        add(f"If (x - {a0}) : {a1} :: {a2} : 20, then what is the value of x?",
+            f"यदि (x - {a0}) : {a1} :: {a2} : 20, तो x का मान क्या है?",
+            str(x),dnum(x,[2,-2,4]),'maths.ratio.ratio_and_proportion_problems',
+            [f"Step 1: (x - {a0}) x 20 = {a1} x {a2}.",
+             f"Step 2: x - {a0} = {a1*a2//20}; x = {x}."])
+    else:
+        p_,q_,r_=[(0,0,0),(0,0,0),(8,12,15),(0,0,0),(0,0,0)][s]
+        x=p_*r_//q_
+        assert x*q_==p_*r_
+        add(f"If {p_} : {q_} :: x : {r_}, then what is the value of x?",
+            f"यदि {p_} : {q_} :: x : {r_}, तो x का मान क्या है?",
+            str(x),dnum(x,[2,-2,4]),'maths.ratio.ratio_and_proportion_problems',
+            [f"Step 1: {p_} x {r_} = {q_} x x.",
+             f"Step 2: x = {p_} x {r_}/{q_} = {x}."])
 
     # 14. average / excluded number
     n,avg,new=[(8,45,42),(10,52,50),(12,38,36),(6,64,60),(9,47,45)][s]
@@ -249,14 +352,34 @@ def build_set(s):
 
     # 15. average speed three equal distances
     sp=[(10,30,60),(15,30,10),(12,24,8),(20,30,60),(5,15,30)][s]
-    av=3/(sum(Fraction(1,v) for v in sp))
-    assert av.denominator==1,(s,sp,av)
-    av=int(av)
-    add(f"A car travels three equal distances at the speeds of {sp[0]} km/h, {sp[1]} km/h and {sp[2]} km/h respectively. What is its average speed for the whole journey?",
-        f"एक कार तीन समान दूरियाँ क्रमशः {sp[0]} किमी/घंटा, {sp[1]} किमी/घंटा और {sp[2]} किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल क्या है?",
-        f"{av} km/h",dnum(av,[5,-5,10],lambda v:f"{v} km/h"),'maths.average.average_problems',
-        ["Step 1: Barabar doori ho to average = 3/(1/v1 + 1/v2 + 1/v3).",
-         f"Step 2: Average = {av} km/h."])
+    grp=[0,1,2,0,1][s]
+    if grp==0:
+        av=3/(sum(Fraction(1,v) for v in sp))
+        assert av.denominator==1,(s,sp,av)
+        av=int(av)
+        add(f"A car travels three equal distances at the speeds of {sp[0]} km/h, {sp[1]} km/h and {sp[2]} km/h respectively. What is its average speed for the whole journey?",
+            f"एक कार तीन समान दूरियाँ क्रमशः {sp[0]} किमी/घंटा, {sp[1]} किमी/घंटा और {sp[2]} किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल क्या है?",
+            f"{av} km/h",dnum(av,[5,-5,10],lambda v:f"{v} km/h"),'maths.average.average_problems',
+            ["Step 1: Barabar doori ho to average = 3/(1/v1 + 1/v2 + 1/v3).",
+             f"Step 2: Average = {av} km/h."])
+    elif grp==1:
+        u_,v_=[(0,0),(15,30),(0,0),(0,0),(5,15)][s]
+        val2=2*u_*v_/(u_+v_)
+        val=fnum(round(val2,2))
+        add(f"A car covers two equal distances at the speeds of {u_} km/h and {v_} km/h respectively. What is its average speed for the whole journey?",
+            f"एक कार दो समान दूरियाँ क्रमशः {u_} किमी/घंटा और {v_} किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल क्या है?",
+            f"{val} km/h",[fnum(round(val2+2,2))+' km/h',fnum(round(val2-2,2))+' km/h',fnum(round(val2+5,2))+' km/h'],'maths.average.average_problems',
+            ["Step 1: Do barabar doori par average = 2uv/(u+v).",
+             f"Step 2: 2 x {u_} x {v_}/({u_}+{v_}) = {val} km/h."])
+    else:
+        d1_,s1_,d2_,s2_=[(0,0,0,0),(0,0,0,0),(120,40,180,60),(0,0,0,0),(0,0,0,0)][s]
+        t1_,t2_=d1_//s1_,d2_//s2_
+        av3=(d1_+d2_)//(t1_+t2_)
+        add(f"A car travels {d1_} km at {s1_} km/h and then {d2_} km at {s2_} km/h. What is its average speed for the whole journey?",
+            f"एक कार {d1_} किमी की दूरी {s1_} किमी/घंटा की चाल से और फिर {d2_} किमी की दूरी {s2_} किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल क्या है?",
+            f"{av3} km/h",dnum(av3,[5,-5,10],lambda v:f"{v} km/h"),'maths.average.average_problems',
+            [f"Step 1: Samay = {d1_}/{s1_} + {d2_}/{s2_} = {t1_+t2_} ghante.",
+             f"Step 2: Average = {d1_+d2_}/{t1_+t2_} = {av3} km/h."])
 
     # 16. work together
     a,b=[(12,24),(18,36),(20,30),(15,60),(16,48)][s]
@@ -376,10 +499,24 @@ def build_set(s):
 
     # 22. LCM of numbers
     nums,ans=[([12,15,20],60),([8,12,18],72),([10,15,25],150),([6,9,15],90),([14,21,35],210)][s]
-    add(f"Find the LCM of {', '.join(map(str,nums))}.",f"{', '.join(map(str,nums))} का LCM ज्ञात कीजिए।",
-        str(ans),dnum(ans,[30,-15,60]),'maths.hcf_and_lcm.hcf_and_lcm_problems',
-        ["Step 1: Teeno sankhyaon ke abhaajya gunankhand likho.",
-         f"Step 2: Sabse chhota common guna = {ans}."])
+    grp=[0,1,2,0,1][s]
+    if grp==0:
+        add(f"Find the LCM of {', '.join(map(str,nums))}.",f"{', '.join(map(str,nums))} का LCM ज्ञात कीजिए।",
+            str(ans),dnum(ans,[30,-15,60]),'maths.hcf_and_lcm.hcf_and_lcm_problems',
+            ["Step 1: Teeno sankhyaon ke abhaajya gunankhand likho.",
+             f"Step 2: Sabse chhota common guna = {ans}."])
+    elif grp==1:
+        hh=math.gcd(math.gcd(nums[0],nums[1]),nums[2])
+        add(f"Find the HCF of {', '.join(map(str,nums))}.",f"{', '.join(map(str,nums))} का HCF ज्ञात कीजिए।",
+            str(hh),dnum(hh,[1,2,3]),'maths.hcf_and_lcm.hcf_and_lcm_problems',
+            ["Step 1: Teeno sankhyaon ke common abhaajya gunankhand likho.",
+             f"Step 2: Sabse bada common guna = {hh}."])
+    else:
+        add(f"Find the smallest number which is exactly divisible by {', '.join(map(str,nums))}.",
+            f"वह सबसे छोटी संख्या ज्ञात कीजिए जो {', '.join(map(str,nums))} से पूरी तरह विभाजित हो।",
+            str(ans),dnum(ans,[30,-15,60]),'maths.hcf_and_lcm.hcf_and_lcm_problems',
+            [f"Step 1: Aisa number teeno ka LCM hota hai.",
+             f"Step 2: LCM = {ans}."])
 
     # 23. square
     a,kind=[(12,'perimeter'),(15,'area'),(9,'perimeter'),(11,'area'),(14,'perimeter')][s]
@@ -401,12 +538,30 @@ def build_set(s):
 
     # 24. rhombus
     per,diag=[(68,16),(52,24),(40,12),(100,14),(68,30)][s]
-    side=per//4; other=2*math.isqrt(side*side-(diag//2)**2); area=diag*other//2
-    add(f"The perimeter of a rhombus is {per} cm and one of its diagonals is {diag} cm. Find the area of the rhombus.",
-        f"एक समचतुर्भुज का परिमाप {per} सेमी है और उसका एक विकर्ण {diag} सेमी है। समचतुर्भुज का क्षेत्रफल ज्ञात कीजिए।",
-        f"{area} cm2",dnum(area,[20,-20,40],lambda v:f"{v} cm2"),'maths.mensuration_2d.plane_mensuration_problems',
-        [f"Step 1: Side = {per}/4 = {side}; doosra aadha vikarn = sqrt({side}^2 - {diag//2}^2) = {other//2}.",
-         f"Step 2: Area = 1/2 x {diag} x {other} = {area} cm2."])
+    grp=[0,1,2,0,1][s]
+    if grp==0:
+        side=per//4; other=2*math.isqrt(side*side-(diag//2)**2); area=diag*other//2
+        add(f"The perimeter of a rhombus is {per} cm and one of its diagonals is {diag} cm. Find the area of the rhombus.",
+            f"एक समचतुर्भुज का परिमाप {per} सेमी है और उसका एक विकर्ण {diag} सेमी है। समचतुर्भुज का क्षेत्रफल ज्ञात कीजिए।",
+            f"{area} cm2",dnum(area,[20,-20,40],lambda v:f"{v} cm2"),'maths.mensuration_2d.plane_mensuration_problems',
+            [f"Step 1: Side = {per}/4 = {side}; doosra aadha vikarn = sqrt({side}^2 - {diag//2}^2) = {other//2}.",
+             f"Step 2: Area = 1/2 x {diag} x {other} = {area} cm2."])
+    elif grp==1:
+        d1_,d2_=[(0,0),(24,10),(0,0),(0,0),(30,16)][s]
+        area2=d1_*d2_//2
+        add(f"The diagonals of a rhombus are {d1_} cm and {d2_} cm. Find its area.",
+            f"एक समचतुर्भुज के विकर्ण {d1_} सेमी और {d2_} सेमी हैं। उसका क्षेत्रफल ज्ञात कीजिए।",
+            f"{area2} cm2",dnum(area2,[20,-20,40],lambda v:f"{v} cm2"),'maths.mensuration_2d.plane_mensuration_problems',
+            [f"Step 1: Area = 1/2 x d1 x d2.",
+             f"Step 2: 1/2 x {d1_} x {d2_} = {area2} cm2."])
+    else:
+        sd,dg=[(0,0),(0,0),(10,12),(0,0),(0,0)][s]
+        oth=2*math.isqrt(sd*sd-(dg//2)**2); ar3=dg*oth//2
+        add(f"The side of a rhombus is {sd} cm and one of its diagonals is {dg} cm. Find the area of the rhombus.",
+            f"एक समचतुर्भुज की भुजा {sd} सेमी और एक विकर्ण {dg} सेमी है। समचतुर्भुज का क्षेत्रफल ज्ञात कीजिए।",
+            f"{ar3} cm2",dnum(ar3,[20,-20,40],lambda v:f"{v} cm2"),'maths.mensuration_2d.plane_mensuration_problems',
+            [f"Step 1: Doosra aadha vikarn = sqrt({sd}^2 - {dg//2}^2) = {oth//2}.",
+             f"Step 2: Area = 1/2 x {dg} x {oth} = {ar3} cm2."])
 
     # 25. circle area
     r=[7,14,21,28,3.5][s]

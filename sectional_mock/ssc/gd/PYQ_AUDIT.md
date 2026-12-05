@@ -92,8 +92,15 @@ space/tech), books/authors 1, awards 1, sports 1, match-the-column 1.
   - series: 1+2+...+n vs sum of first n odd numbers;
   - SI: find interest vs find rate; CI: find CI vs find amount;
   - ages: multiple-age equation vs ratio-age equation.
-- Distinct maths question skeletons: 54 (was 34); templates shared by all five
-  sets: 8 (was 27). Maximum repeat of any skeleton is 5 (one per set).
+- Eight remaining slots got a third framing so no question skeleton appears in
+  all five sets: fraction comparison (greatest / smallest / ascending order),
+  square-root simplification (four-term / two-term / three-term), markup chain
+  (profit% / SP:CP ratio / markup above CP), ratio equation (x:y / x/y /
+  (x+y):(x-y)), proportion (x+a, x-a, a:b::x:c), average speed (three equal /
+  two equal / unequal distances), LCM (LCM / HCF / smallest divisible number)
+  and rhombus (perimeter + diagonal / two diagonals / side + diagonal).
+- Distinct maths question skeletons: 70 (was 34); templates shared by all five
+  sets: 0 (was 27). Maximum repeat of any skeleton is 3.
 - Reasoning puzzle parties are renamed per set (five different name pools for
   row/circular/floor puzzles), so passages do not look copy-pasted.
 - Three factually weak/ambiguous GK items were replaced: the DPSP education
