@@ -158,3 +158,45 @@ actual paper.
 - Ab GS format mix: statement 10%, match 3%, why 3%, NOT ~3% — statement aur match PYQ
   ke barabar, NOT-type abhi bhi kam hai.
 - GA jaan-boojh kar alag section ke roop me chhoda gaya hai (sab exams ke liye common).
+
+---
+
+## 8. Arithmetic-level audit (maths, excluding geometry/trig/DI)
+
+**Sample:** 185 PYQ arithmetic questions (10 papers, Q26–50 minus geometry/trig/DI)
+vs 120 arithmetic questions from our 5 maths sets.
+
+| Measure | PYQ arithmetic | Our arithmetic |
+|---|---|---|
+| Average words per stem | 33.3 | 20.8 |
+| Stems with 30+ words | 52% | 12% |
+| Average numbers per stem | 4.2 | 3.4 |
+| Typical solving steps | 2–3 | 1–2 |
+| Discount / marked-price questions | ~6% of maths | **0** |
+| Instalment-based SI/CI | present | 0 |
+
+**Topic coverage:** percentage, profit-loss, SI/CI, ratio, average, age, speed/train/boat,
+work/pipes, mixture, partnership, number system, algebra — sab covered. **Discount poori
+tarah missing hai** (trigonometry add karte waqt successive-discount slot hata diya tha).
+
+**Difficulty examples (PYQ):**
+- "Income ₹70,000, saves 26%. Income +32% and expenditure +45%; savings will ___"
+- "Borrowed ₹15 lakh at 7% SI for 5 years; equal monthly instalment = ?"
+- "Upstream 4 h, downstream 2.5 h, stream 3 km/h; boat speed in still water = ?"
+- "Krish 2 days/wardrobe, Moksh 4 days; together 114 wardrobes in how many days?"
+- "Least number to add to 517 so it is divisible by 15, 25 and 8."
+
+**Our typical stems:**
+- "A shopkeeper buys for Rs. 3,600 and sells for Rs. 3,240. Find loss %."
+- "Rs. 3,600 divided in ratio 7 : 5. Find B's share."
+- "Train 275 m at 99 km/h; time to cross a pole?"
+
+**Verdict:** topic match ~85%, **difficulty match ~60–65%**. Hamare arithmetic questions
+zyadatar single-formula hain; PYQ me 2–3 step aur multi-condition questions aate hain.
+Basic speed ke liye practice theek hai, lekin paper ke arithmetic section ka top-end
+is level se upar hai.
+
+**Fix (agar level match karna hai):** har set me 6–8 arithmetic questions ko 2–3 step
+banao — successive discount, marked price se profit, income/expenditure/savings,
+SI amount se monthly instalment, time-difference se boat speed, scaled work,
+3-divisor divisibility, mixture replacement.
