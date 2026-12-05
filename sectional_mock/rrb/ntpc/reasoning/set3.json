@@ -1,0 +1,602 @@
+[
+  {
+    "p_id": "rrb_ntpc_reason_s3_01",
+    "qe": "Five friends sit in a row facing north in the order C, D, E, A, B from left to right. Who sits immediately to the right of D?",
+    "qh": "पाँच मित्र उत्तर की ओर मुँह करके बाएँ से दाएँ C, D, E, A, B के क्रम में बैठे हैं। D के ठीक दाएँ कौन बैठा है?",
+    "oe": [
+      "C",
+      "A",
+      "E",
+      "B"
+    ],
+    "oh": [
+      "C",
+      "A",
+      "E",
+      "B"
+    ],
+    "a": 2,
+    "e": "Step 1: Row me D ke baad ka vyakti dekhein.\nStep 2: Uttar E hai.\nStep 3: Atah, sahi vikalp 'E' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_02",
+    "qe": "Statements: No pen is a pencil. Some pencils are erasers. Conclusion: Which of the following definitely follows?",
+    "qh": "कथन: No pen is a pencil. Some pencils are erasers. निष्कर्ष: निम्नलिखित में से कौन-सा निश्चित रूप से निकलता है?",
+    "oe": [
+      "All erasers are pens.",
+      "No eraser is a pencil.",
+      "Some pens are erasers.",
+      "Some erasers are not pens."
+    ],
+    "oh": [
+      "All erasers are pens.",
+      "No eraser is a pencil.",
+      "Some pens are erasers.",
+      "Some erasers are not pens."
+    ],
+    "a": 3,
+    "e": "Step 1: Statements ka Venn diagram banayein.\nStep 2: Sirf 'Some erasers are not pens.' nishchit roop se sach hai.\nStep 3: Atah, sahi vikalp 'Some erasers are not pens.' hai.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_03",
+    "qe": "A standard die has numbers 1 to 6, and opposite faces always add up to 7. If 1 is on the top face, what is on the bottom face?",
+    "qh": "एक मानक पासे पर 1 से 6 तक संख्याएँ हैं और विपरीत फलकों का योग सदैव 7 होता है। यदि ऊपरी फलक पर 1 है, तो निचले फलक पर क्या होगा?",
+    "oe": [
+      "6",
+      "1",
+      "2",
+      "3"
+    ],
+    "oh": [
+      "6",
+      "1",
+      "2",
+      "3"
+    ],
+    "a": 0,
+    "e": "Step 1: Opposite faces ka yog 7 hai.\nStep 2: 7 - 1 = 6.\nStep 3: Atah, sahi vikalp '6' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_04",
+    "qe": "What is the angle between the hour hand and the minute hand at 6:00?",
+    "qh": "6:00 बजे घंटे की सुई और मिनट की सुई के बीच कितना कोण होता है?",
+    "oe": [
+      "195 degrees",
+      "180 degrees",
+      "165 degrees",
+      "210 degrees"
+    ],
+    "oh": [
+      "195 degrees",
+      "180 degrees",
+      "165 degrees",
+      "210 degrees"
+    ],
+    "a": 1,
+    "e": "Step 1: Angle = |30H - 5.5M|.\nStep 2: 6:00 ke liye angle = 180 degrees.\nStep 3: Atah, sahi vikalp '180 degrees' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_05",
+    "qe": "If today is Sunday, what day will it be after 63 days?",
+    "qh": "यदि आज Sunday है, तो 63 दिन बाद कौन-सा दिन होगा?",
+    "oe": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "oh": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "a": 2,
+    "e": "Step 1: 63 ko 7 se divide karein: shesh 0.\nStep 2: Sunday se 0 din aage = Wednesday.\nStep 3: Atah, sahi vikalp 'Wednesday' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_06",
+    "qe": "Which letter is 4th to the right of the 6th letter from the left in the English alphabet?",
+    "qh": "अंग्रेज़ी वर्णमाला में बाएँ से 6वें अक्षर के 4वें स्थान दाईं ओर कौन-सा अक्षर है?",
+    "oe": [
+      "A",
+      "B",
+      "C",
+      "J"
+    ],
+    "oh": [
+      "A",
+      "B",
+      "C",
+      "J"
+    ],
+    "a": 3,
+    "e": "Step 1: Sthaan = 6 + 4 = 10.\nStep 2: 10va akshar J hai.\nStep 3: Atah, sahi vikalp 'J' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_07",
+    "qe": "If '+' means 'x', '-' means '/', 'x' means '-' and '/' means '+', find the value of: 10 - 5 + 3",
+    "qh": "यदि '+' का अर्थ 'x', '-' का अर्थ '/', 'x' का अर्थ '-' और '/' का अर्थ '+' है, तो मान ज्ञात कीजिए: 10 - 5 + 3",
+    "oe": [
+      "6",
+      "8",
+      "4",
+      "12"
+    ],
+    "oh": [
+      "6",
+      "8",
+      "4",
+      "12"
+    ],
+    "a": 0,
+    "e": "Step 1: Chinhon ko badalkar likhein.\nStep 2: Mulya = 6.\nStep 3: Atah, sahi vikalp '6' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_08",
+    "qe": "Find the missing number in the grid: 4  2  2; 9  3  3; 16  4  ?",
+    "qh": "ग्रिड में अनुपस्थित संख्या ज्ञात कीजिए: 4  2  2; 9  3  3; 16  4  ?",
+    "oe": [
+      "6",
+      "4",
+      "2",
+      "9"
+    ],
+    "oh": [
+      "6",
+      "4",
+      "2",
+      "9"
+    ],
+    "a": 1,
+    "e": "Step 1: Pratyek row me pehli do sankhyaon se teesri banti hai.\nStep 2: Uttar 4 hai.\nStep 3: Atah, sahi vikalp '4' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_09",
+    "qe": "Select the word that is different from the other three: Delhi, Mumbai, Chennai, Nepal",
+    "qh": "उन तीन से भिन्न शब्द चुनिए: Delhi, Mumbai, Chennai, Nepal",
+    "oe": [
+      "Delhi",
+      "Mumbai",
+      "Nepal",
+      "Chennai"
+    ],
+    "oh": [
+      "Delhi",
+      "Mumbai",
+      "Nepal",
+      "Chennai"
+    ],
+    "a": 2,
+    "e": "Step 1: Teen shabd ek hi shreni ke hain.\nStep 2: Nepal bhinn shreni ka hai.\nStep 3: Atah, sahi vikalp 'Nepal' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_10",
+    "qe": "Which of the following words comes first in dictionary order? Blue, Black, Brown, Blush",
+    "qh": "निम्नलिखित में से कौन-सा शब्द शब्दकोश के क्रम में पहले आता है? Blue, Black, Brown, Blush",
+    "oe": [
+      "Blue",
+      "Brown",
+      "Blush",
+      "Black"
+    ],
+    "oh": [
+      "Blue",
+      "Brown",
+      "Blush",
+      "Black"
+    ],
+    "a": 3,
+    "e": "Step 1: Shabdon ko varnamala kram me lagayein.\nStep 2: Pehla shabd Black hai.\nStep 3: Atah, sahi vikalp 'Black' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_11",
+    "qe": "How many times does the letter 'S' appear in the word SUCCESS?",
+    "qh": "शब्द SUCCESS में अक्षर 'S' कितनी बार आता है?",
+    "oe": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "oh": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "a": 0,
+    "e": "Step 1: SUCCESS ke pratyek akshar ko ginein.\nStep 2: 'S' 3 baar aata hai.\nStep 3: Atah, sahi vikalp '3' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_12",
+    "qe": "A cube of side 5 cm is painted on all faces and then cut into smaller cubes of side 1 cm. How many small cubes have exactly two faces painted?",
+    "qh": "5 सेमी भुजा वाले घन को सभी फलकों पर रंगकर 1 सेमी भुजा वाले छोटे घनों में काटा जाता है। कितने छोटे घनों के ठीक दो फलक रंगे होंगे?",
+    "oe": [
+      "48",
+      "36",
+      "24",
+      "8"
+    ],
+    "oh": [
+      "48",
+      "36",
+      "24",
+      "8"
+    ],
+    "a": 1,
+    "e": "Step 1: Do phalak range hue cubes kinaron par hote hain.\nStep 2: 12 x (5 - 2) = 36.\nStep 3: Atah, sahi vikalp '36' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_13",
+    "qe": "Six friends sit around a circular table facing the centre in the clockwise order C, D, E, F, A, B. Who sits directly opposite C?",
+    "qh": "छह मित्र एक गोल मेज़ के चारों ओर केंद्र की ओर मुँह करके C, D, E, F, A, B क्रम में (घड़ी की दिशा में) बैठे हैं। C के ठीक विपरीत कौन बैठा है?",
+    "oe": [
+      "C",
+      "D",
+      "F",
+      "E"
+    ],
+    "oh": [
+      "C",
+      "D",
+      "F",
+      "E"
+    ],
+    "a": 2,
+    "e": "Step 1: Chhah logon me opposite sthaan 3 sthaan door hota hai.\nStep 2: C ke 3 sthaan baad F hai.\nStep 3: Atah, sahi vikalp 'F' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_14",
+    "qe": "If the letters of the word SILVER are arranged in alphabetical order, which letter comes third?",
+    "qh": "यदि शब्द SILVER के अक्षरों को वर्णमाला क्रम में लगाया जाए, तो तीसरा अक्षर कौन-सा होगा?",
+    "oe": [
+      "A",
+      "B",
+      "C",
+      "L"
+    ],
+    "oh": [
+      "A",
+      "B",
+      "C",
+      "L"
+    ],
+    "a": 3,
+    "e": "Step 1: SILVER ke aksharon ko alphabetical kram me likhein.\nStep 2: Teesra akshar L hai.\nStep 3: Atah, sahi vikalp 'L' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_15",
+    "qe": "Statements: X < Y and Y <= Z. Which conclusion is definitely true?",
+    "qh": "कथन: X < Y and Y <= Z। कौन-सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "oe": [
+      "X < Z",
+      "X > Z",
+      "X = Z",
+      "Z < X"
+    ],
+    "oh": [
+      "X < Z",
+      "X > Z",
+      "X = Z",
+      "Z < X"
+    ],
+    "a": 0,
+    "e": "Step 1: Dono sambandhon ko jodein.\nStep 2: X < Z nishchit roop se sach hai.\nStep 3: Atah, sahi vikalp 'X < Z' hai.",
+    "topic_tag": "reasoning.inequality.coded_inequalities"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_16",
+    "qe": "In a row of 35 students, A is 10th from the left. B is 4 places to the right of A. What is B's rank from the right?",
+    "qh": "35 विद्यार्थियों की पंक्ति में A बाएँ से 10वें स्थान पर है। B, A के 4 स्थान दाईं ओर है। दाएँ से B का स्थान क्या है?",
+    "oe": [
+      "24th",
+      "22th",
+      "20th",
+      "10th"
+    ],
+    "oh": [
+      "24th",
+      "22th",
+      "20th",
+      "10th"
+    ],
+    "a": 1,
+    "e": "Step 1: B ka sthaan baayein se = 10 + 4 = 14.\nStep 2: Daayein se rank = 35 - 14 + 1 = 22.\nStep 3: Atah, sahi vikalp '22th' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_17",
+    "qe": "Find the next term of the series: Z1,X4,V9,T16, ?",
+    "qh": "श्रेणी का अगला पद ज्ञात कीजिए: Z1,X4,V9,T16, ?",
+    "oe": [
+      "J25",
+      "I24",
+      "R25",
+      "H25"
+    ],
+    "oh": [
+      "J25",
+      "I24",
+      "R25",
+      "H25"
+    ],
+    "a": 2,
+    "e": "Step 1: Akshar aur sankhya ka alag pattern dekhein.\nStep 2: Agla pad R25 hai.\nStep 3: Atah, sahi vikalp 'R25' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_18",
+    "qe": "A is shorter than B. C is taller than B. D is shorter than A. E is shorter than D. Who is the tallest?",
+    "qh": "A is shorter than B. C is taller than B. D is shorter than A. E is shorter than D. सबसे लंबा कौन है?",
+    "oe": [
+      "B",
+      "A",
+      "D",
+      "C"
+    ],
+    "oh": [
+      "B",
+      "A",
+      "D",
+      "C"
+    ],
+    "a": 3,
+    "e": "Step 1: Sabhi vyaktiyon ka lambai kram banayein.\nStep 2: Sabse lamba C hai.\nStep 3: Atah, sahi vikalp 'C' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_19",
+    "qe": "Find the next term of the series: 9, 15, 21, 27, 33, ?",
+    "qh": "श्रेणी का अगला पद ज्ञात कीजिए: 9, 15, 21, 27, 33, ?",
+    "oe": [
+      "39",
+      "37",
+      "42",
+      "33"
+    ],
+    "oh": [
+      "39",
+      "37",
+      "42",
+      "33"
+    ],
+    "a": 0,
+    "e": "Step 1: Har pad me 6 ka antar hai.\nStep 2: 33 + 6 = 39.\nStep 3: Atah, sahi vikalp '39' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_20",
+    "qe": "Complete the series: 5, 10, 20, 40, ?",
+    "qh": "श्रेणी पूरी कीजिए: 5, 10, 20, 40, ?",
+    "oe": [
+      "78",
+      "80",
+      "82",
+      "40"
+    ],
+    "oh": [
+      "78",
+      "80",
+      "82",
+      "40"
+    ],
+    "a": 1,
+    "e": "Step 1: Har pad pichle pad ka 2 guna hai.\nStep 2: 40 x 2 = 80.\nStep 3: Atah, sahi vikalp '80' hai.",
+    "topic_tag": "reasoning.number_series.number_series"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_21",
+    "qe": "Complete the letter series: D, F, H, J, L, ?",
+    "qh": "अक्षर श्रेणी पूरी कीजिए: D, F, H, J, L, ?",
+    "oe": [
+      "A",
+      "B",
+      "N",
+      "C"
+    ],
+    "oh": [
+      "A",
+      "B",
+      "N",
+      "C"
+    ],
+    "a": 2,
+    "e": "Step 1: Har akshar 2 sthaan aage hai.\nStep 2: L + 2 = N.\nStep 3: Atah, sahi vikalp 'N' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_22",
+    "qe": "Find the next letter in the series: T, R, P, N, L, ?",
+    "qh": "श्रेणी में अगला अक्षर ज्ञात कीजिए: T, R, P, N, L, ?",
+    "oe": [
+      "A",
+      "B",
+      "C",
+      "J"
+    ],
+    "oh": [
+      "A",
+      "B",
+      "C",
+      "J"
+    ],
+    "a": 3,
+    "e": "Step 1: Har baar 2 akshar peeche.\nStep 2: L - 2 = J.\nStep 3: Atah, sahi vikalp 'J' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_23",
+    "qe": "If 5 : 13, then 7 : ?",
+    "qh": "यदि 5 : 13 है, तो 7 : ?",
+    "oe": [
+      "17",
+      "18",
+      "16",
+      "19"
+    ],
+    "oh": [
+      "17",
+      "18",
+      "16",
+      "19"
+    ],
+    "a": 0,
+    "e": "Step 1: Pattern = number x 2 + 3.\nStep 2: 7 x 2 + 3 = 17.\nStep 3: Atah, sahi vikalp '17' hai.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_24",
+    "qe": "CD : FG :: IJ : ?",
+    "qh": "CD : FG :: IJ : ?",
+    "oe": [
+      "JK",
+      "LM",
+      "KL",
+      "OP"
+    ],
+    "oh": [
+      "JK",
+      "LM",
+      "KL",
+      "OP"
+    ],
+    "a": 1,
+    "e": "Step 1: Pehle jode ke dono akshar 3 sthaan aage hain.\nStep 2: Isliye uttar LM hai.\nStep 3: Atah, sahi vikalp 'LM' hai.",
+    "topic_tag": "reasoning.letter_pairing.alphabetical_pairs"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_25",
+    "qe": "Which number does not belong to the group? 4, 9, 16, 25, 30",
+    "qh": "कौन-सी संख्या समूह से संबंधित नहीं है? 4, 9, 16, 25, 30",
+    "oe": [
+      "4",
+      "9",
+      "30",
+      "16"
+    ],
+    "oh": [
+      "4",
+      "9",
+      "30",
+      "16"
+    ],
+    "a": 2,
+    "e": "Step 1: Baaki sabhi sankhyaon me saman gun hai.\nStep 2: 30 is niyam ko nahi follow karta.\nStep 3: Atah, sahi vikalp '30' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_26",
+    "qe": "In a certain code, BOOK is written as CPPL. How is TREE written in that code?",
+    "qh": "किसी कूट भाषा में BOOK को CPPL लिखा जाता है। उस कूट में TREE कैसे लिखा जाएगा?",
+    "oe": [
+      "VTGG",
+      "TREE",
+      "WUHH",
+      "USFF"
+    ],
+    "oh": [
+      "VTGG",
+      "TREE",
+      "WUHH",
+      "USFF"
+    ],
+    "a": 3,
+    "e": "Step 1: Har akshar 1 sthaan aage badha hai.\nStep 2: TREE ka code USFF hai.\nStep 3: Atah, sahi vikalp 'USFF' hai.",
+    "topic_tag": "reasoning.coding.letter_coding"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_27",
+    "qe": "If 3 is coded as 21, then 8 is coded as:",
+    "qh": "यदि 3 का कूट 21 है, तो 8 का कूट क्या होगा?",
+    "oe": [
+      "56",
+      "63",
+      "49",
+      "15"
+    ],
+    "oh": [
+      "56",
+      "63",
+      "49",
+      "15"
+    ],
+    "a": 0,
+    "e": "Step 1: Sankhya ko 7 se guna kiya gaya hai.\nStep 2: 8 x 7 = 56.\nStep 3: Atah, sahi vikalp '56' hai.",
+    "topic_tag": "reasoning.coding.number_coding"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_28",
+    "qe": "X is Y's sister and Y is Z's father. How is X related to Z?",
+    "qh": "X is Y's sister and Y is Z's father. How is X related to Z?",
+    "oe": [
+      "mother",
+      "aunt",
+      "sister",
+      "grandmother"
+    ],
+    "oh": [
+      "mother",
+      "aunt",
+      "sister",
+      "grandmother"
+    ],
+    "a": 1,
+    "e": "Step 1: Rishton ka vriksh banayein.\nStep 2: Is sambandh me aunt sahi hai.\nStep 3: Atah, sahi vikalp 'aunt' hai.",
+    "topic_tag": "reasoning.blood_relations.family_relationships"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_29",
+    "qe": "A man walks 6 km east, then 8 km north. How far is he from his starting point?",
+    "qh": "एक व्यक्ति 6 km east, then 8 km north चलता है। वह अपने प्रारंभिक स्थान से कितनी दूर है?",
+    "oe": [
+      "12 km",
+      "8 km",
+      "10 km",
+      "15 km"
+    ],
+    "oh": [
+      "12 km",
+      "8 km",
+      "10 km",
+      "15 km"
+    ],
+    "a": 2,
+    "e": "Step 1: Dono dishaayein lambavat hain, isliye Pythagoras lagayein.\nStep 2: sqrt(100) = 10 km.\nStep 3: Atah, sahi vikalp '10 km' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance"
+  },
+  {
+    "p_id": "rrb_ntpc_reason_s3_30",
+    "qe": "In a class of 35 students, A is ranked 9th from the top. What is A's rank from the bottom?",
+    "qh": "35 विद्यार्थियों की कक्षा में A ऊपर से 9वें स्थान पर है। नीचे से A का स्थान क्या है?",
+    "oe": [
+      "29th",
+      "25th",
+      "9th",
+      "27th"
+    ],
+    "oh": [
+      "29th",
+      "25th",
+      "9th",
+      "27th"
+    ],
+    "a": 3,
+    "e": "Step 1: Rank from bottom = Total - Rank from top + 1.\nStep 2: = 35 - 9 + 1 = 27.\nStep 3: Atah, sahi vikalp '27th' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order"
+  }
+]
