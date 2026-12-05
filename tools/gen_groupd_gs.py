@@ -281,21 +281,33 @@ def build_set(s):
             ("The voice box is the:","वाक्-यंत्र है:","Larynx",["Larynx","Trachea","Alveoli","Pharynx"])][s]
     add(q,qh,a,[x for x in opts if x!=a],'bio.human_physiology.respiratory_system', f"Respiratory system me {a} ka yahi kaam hai.")
 
-    # 25. digestion
-    q,qh,a,opts=[("Bile is secreted by the:","पित्त स्रावित करता है:","Liver",["Liver","Pancreas","Stomach","Small intestine"]),
-            ("Insulin is secreted by the:","इंसुलिन स्रावित करता है:","Pancreas",["Pancreas","Liver","Kidney","Stomach"]),
-            ("Bile is stored in the:","पित्त का संग्रह कहाँ होता है?","Gall bladder",["Gall bladder","Liver","Pancreas","Stomach"]),
-            ("Pepsin is secreted in the:","पेप्सिन कहाँ स्रावित होता है?","Stomach",["Stomach","Mouth","Small intestine","Large intestine"]),
-            ("Most of the nutrients from digested food are absorbed in the:","पचे भोजन के अधिकांश पोषक तत्व कहाँ अवशोषित होते हैं?","Small intestine",["Small intestine","Stomach","Large intestine","Oesophagus"])][s]
-    add(q,qh,a,[x for x in opts if x!=a],'bio.human_physiology.digestive_system', f"Digestive system me {a} ka yahi kaam hai.")
+    # 25. digestion (NOT type)
+    q,qh,a,opts=[("Which of the following is NOT an organ of the human digestive system?","निम्नलिखित में से कौन-सा मानव पाचन तंत्र का अंग नहीं है?",
+                  "Kidney",["Liver","Pancreas","Kidney","Stomach"]),
+                 ("Which of the following is NOT an enzyme?","निम्नलिखित में से कौन-सा एंजाइम नहीं है?",
+                  "Bile",["Amylase","Pepsin","Trypsin","Bile"]),
+                 ("Which of the following is NOT secreted by the pancreas?","निम्नलिखित में से कौन-सा अग्न्याशय से स्रावित नहीं होता?",
+                  "Bile",["Insulin","Trypsin","Bile","Lipase"]),
+                 ("Which of the following is NOT a part of the small intestine?","निम्नलिखित में से कौन-सा छोटी आंत का भाग नहीं है?",
+                  "Colon",["Duodenum","Jejunum","Ileum","Colon"]),
+                 ("Which of the following is NOT a function of the liver?","निम्नलिखित में से कौन-सा यकृत का कार्य नहीं है?",
+                  "Secretion of insulin",["Production of bile","Detoxification of harmful substances","Storage of glycogen","Secretion of insulin"])][s]
+    add(q,qh,a,[x for x in opts if x!=a],'bio.human_physiology.digestive_system',
+        f"Is question me NOT wala vikalp {a} hai.")
 
-    # 26. plant reproduction
-    q,qh,a,opts=[("Pollination is the transfer of pollen from:","परागण में पराग कहाँ से कहाँ जाता है?","Anther to stigma",["Anther to stigma","Stigma to anther","Ovary to stigma","Anther to ovary"]),
-            ("Fusion of male and female gametes is called:","नर और मादा युग्मकों के संलयन को कहते हैं:","Fertilisation",["Fertilisation","Pollination","Germination","Transpiration"]),
-            ("Pollen is produced in the:","पराग कहाँ उत्पन्न होता है?","Stamen",["Stamen","Pistil","Ovary","Sepal"]),
-            ("The ovary of a flower develops into a:","फूल का अंडाशय विकसित होता है:","Fruit",["Fruit","Seed","Flower","Leaf"]),
-            ("Seeds of dandelion are dispersed by:","डंडेलियन के बीज किसके द्वारा फैलते हैं?","Wind",["Wind","Water","Animals","Gravity"])][s]
-    add(q,qh,a,[x for x in opts if x!=a],'bio.botany.plant_reproduction', f"Plant reproduction ka concept: {a}.")
+    # 26. plant reproduction (NOT type)
+    q,qh,a,opts=[("Which of the following is NOT a method of vegetative propagation?","निम्नलिखित में से कौन-सी कायिक प्रवर्धन की विधि नहीं है?",
+                  "Pollination",["Cutting","Layering","Grafting","Pollination"]),
+                 ("Which of the following is NOT a part of a flower?","निम्नलिखित में से कौन-सा फूल का भाग नहीं है?",
+                  "Leaf",["Stamen","Pistil","Sepal","Leaf"]),
+                 ("Which of the following is NOT an agent of seed dispersal?","निम्नलिखित में से कौन-सा बीज प्रकीर्णन का कारक नहीं है?",
+                  "Sunlight",["Wind","Water","Animals","Sunlight"]),
+                 ("Which of the following statements about pollination is NOT correct?","परागण के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+                  "It is the fusion of male and female gametes.",["It is the transfer of pollen from anther to stigma.","It can occur through wind or insects.","It is followed by fertilisation.","It is the fusion of male and female gametes."]),
+                 ("Which of the following is NOT a seed?","निम्नलिखित में से कौन-सा बीज नहीं है?",
+                  "Potato",["Wheat","Maize","Pea","Potato"])][s]
+    add(q,qh,a,[x for x in opts if x!=a],'bio.botany.plant_reproduction',
+        f"Is question me NOT wala vikalp {a} hai.")
 
     # 27. statement based (agriculture)
     st,qh_st,a=[("1. Rice is a kharif crop. 2. Wheat is a rabi crop.",
@@ -333,16 +345,16 @@ def build_set(s):
     # 29. sublimation (NOT type)
     q,qh,a,opts=[("Which of the following does NOT undergo sublimation?","निम्नलिखित में से कौन ऊर्ध्वपातन नहीं दर्शाता?",
                   "Sodium chloride",["Camphor","Naphthalene","Iodine","Sodium chloride"]),
-                 ("Which of the following substances does not show sublimation?","निम्नलिखित में से कौन-सा पदार्थ ऊर्ध्वपातन नहीं दर्शाता?",
-                  "Sand",["Camphor","Ammonium chloride","Iodine","Sand"]),
-                 ("Which of the following does NOT sublime on heating?","गर्म करने पर निम्नलिखित में से कौन ऊर्ध्वपातित नहीं होता?",
+                 ("Which of the following does NOT sublime on heating?","निम्नलिखित में से कौन गर्म करने पर ऊर्ध्वपातित नहीं होता?",
                   "Copper sulphate",["Naphthalene","Camphor","Copper sulphate","Iodine"]),
-                 ("Dry ice is the solid form of:","शुष्क बर्फ किसकी ठोस अवस्था है?",
-                  "Carbon dioxide",["Carbon dioxide","Oxygen","Nitrogen","Sulphur dioxide"]),
-                 ("Which of the following changes directly from solid to gas?","निम्नलिखित में से कौन ठोस से सीधे गैस में बदलता है?",
-                  "Camphor",["Camphor","Sugar","Sand","Glass"])][s]
+                 ("Which of the following is NOT a sublimating substance?","निम्नलिखित में से कौन ऊर्ध्वपातन पदार्थ नहीं है?",
+                  "Sand",["Camphor","Ammonium chloride","Sand","Iodine"]),
+                 ("Which of the following does NOT change directly from solid to gas?","निम्नलिखित में से कौन ठोस से सीधे गैस में नहीं बदलता?",
+                  "Sugar",["Camphor","Naphthalene","Iodine","Sugar"]),
+                 ("Which of the following is NOT related to sublimation?","निम्नलिखित में से कौन ऊर्ध्वपातन से संबंधित नहीं है?",
+                  "Melting of wax",["Camphor changing into vapour","Dry ice changing into gas","Naphthalene changing into vapour","Melting of wax"])][s]
     add(q,qh,a,[x for x in opts if x!=a],'chemistry.matter.states_and_mixtures',
-        f"Sublimation me solid seedha gas banta hai; is question ka sahi answer {a} hai.")
+        f"Sublimation me solid seedha gas banta hai; is question ka NOT-answer {a} hai.")
 
     # 30. concentration (NOT type + application)
     q,qh,a,opts=[("Which of the following is NOT a measure of concentration of a solution?",

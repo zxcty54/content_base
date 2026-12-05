@@ -38,13 +38,6 @@ def build_set(s):
         str(ans),[str(ans+terms[-1]),str(ans-5),str(ans+7)],'reasoning.number_series.number_series',
         [f"Step 1: Har term = pichla x {k} + {c}.",f"Step 2: {terms[-1]} x {k} + {c} = {ans}."])
 
-    n0=[2,3,4,5,6][s]
-    terms=[n*n+1 for n in range(n0,n0+5)]; ans=(n0+5)**2+1
-    add("What should come in place of the question mark (?) in the given series? "+", ".join(map(str,terms))+", ?",
-        "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? "+", ".join(map(str,terms))+", ?",
-        str(ans),[str(ans-2),str(ans+4),str(ans-6)],'reasoning.number_series.number_series',
-        [f"Step 1: Terms n^2+1 ke roop me hain, n = {n0} se shuru.",f"Step 2: Agla = {n0+5}^2 + 1 = {ans}."])
-
     x,pa,mb=[(100,6,2),(80,9,3),(150,12,4),(64,5,1),(200,15,5)][s]
     terms=[x]
     for i in range(4): terms.append(terms[-1]+(pa if i%2==0 else -mb))
@@ -169,12 +162,6 @@ def build_set(s):
         f"एक विद्यार्थी ऊपर से {top}वें और नीचे से {bot}वें स्थान पर है। कक्षा में कुल कितने विद्यार्थी हैं?",
         str(total),[str(total-2),str(total+3),str(top+bot)],'reasoning.ranking.position_and_order',
         ["Step 1: Total = top rank + bottom rank - 1.",f"Step 2: {top} + {bot} - 1 = {total}."])
-    tot,pos=[(40,12),(60,27),(45,18),(55,20),(50,15)][s]
-    ansr=tot-pos+1
-    add(f"In a row of {tot} students, A is {pos}th from the left. What is his position from the right?",
-        f"{tot} विद्यार्थियों की पंक्ति में A बाएँ से {pos}वें स्थान पर है। दाएँ से उसका स्थान क्या है?",
-        ordn(ansr),[ordn(ansr-2),ordn(ansr+3),ordn(pos)],'reasoning.ranking.position_and_order',
-        ["Step 1: Right = Total - Left + 1.",f"Step 2: {tot} - {pos} + 1 = {ansr}."])
     lft,rgt=[(7,9),(9,12),(13,9),(15,11),(8,14)][s]
     tot2=lft+rgt-1
     add(f"A is {lft}th from the left and {rgt}th from the right in a row. How many students are in the row?",
@@ -241,6 +228,29 @@ def build_set(s):
         w4,pick(["School","Hive","Cut","Museum","Desert","Office","Garden"],w4),
         'reasoning.analogy.word_analogy',
         [f"Step 1: {w1} ka sthaan/kaam {w2} se juda hai.",f"Step 2: Usi tarah {w3} ke liye {w4} sahi hai."])
+
+    # digit manipulation: odd/even transformation
+    num,newnum,wrong = [
+        ("24583671","13674582",["13674528","24683782","13563471"]),
+        ("38146259","47235160",["47235169","48146259","36235160"]),
+        ("52719438","61820347",["61820374","52719438","61710347"]),
+        ("67428315","58317426",["58317462","67428315","58417326"]),
+        ("81947263","72038154",["72038145","81947263","72138154"]),
+    ][s]
+    add(f"If 1 is added to each odd digit and 1 is subtracted from each even digit in the number {num}, what is the new number?",
+        f"यदि संख्या {num} के प्रत्येक विषम अंक में 1 जोड़ा जाए और प्रत्येक सम अंक से 1 घटाया जाए, तो नई संख्या क्या होगी?",
+        newnum,wrong,'reasoning.number_series.number_series',
+        [f"Step 1: Har digit par rule lagao: odd +1, even -1.",
+         f"Step 2: {num} -> {newnum}."])
+
+    # digit counting
+    num2,cnt = [("74528319",3),("62849153",4),("93476208",5),("56710834",4),("81293705",3)][s]
+    d2=[str(cnt-1),str(cnt+1),str(cnt+2)]
+    add(f"How many even digits are there in the number {num2}?",
+        f"संख्या {num2} में कितने सम अंक हैं?",
+        str(cnt),[x for x in d2 if x!=str(cnt)][:3],'reasoning.number_series.number_series',
+        [f"Step 1: Even digits: {', '.join(ch for ch in num2 if int(ch)%2==0)}.",
+         f"Step 2: Total even digits = {cnt}."])
 
     import itertools
 

@@ -228,3 +228,19 @@ After upgrade (120 arithmetic questions):
 | Discount questions | ~6% | 0 | 10 Q (8%) |
 
 Difficulty match ab roughly **80–85%** (numbers/steps PYQ ke barabar, stem length thodi kam).
+
+---
+
+## 9. Final gap fixes (applied)
+
+- **GS NOT-type questions:** digestion, plant reproduction aur sublimation slots ko NOT-format
+  me convert kiya + concentration slot ka NOT question — total **16/150 (10.7%)**, PYQ ke
+  ~11% ke barabar. Examples: "Which is NOT an enzyme?", "Which is NOT a method of vegetative
+  propagation?", "Which does NOT sublime on heating?"
+- **Reasoning digit manipulation:** 2 questions per set add kiye —
+  "1 is added to each odd digit and 1 is subtracted from each even digit..." aur
+  "How many even digits are there in the number...?" Iske liye ek number-series aur ek
+  ranking slot hataye (overall series share ab ~20%, PYQ ke barabar).
+
+Ab bacha hua ek hi bada gap hai: **maths ka top-end geometry** (coordinate geometry,
+rectangle/triangle multi-step) — wo figure/hosting decide hone ke baad add hoga.
