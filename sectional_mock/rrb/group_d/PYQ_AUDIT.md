@@ -200,3 +200,31 @@ is level se upar hai.
 banao — successive discount, marked price se profit, income/expenditure/savings,
 SI amount se monthly instalment, time-difference se boat speed, scaled work,
 3-divisor divisibility, mixture replacement.
+
+### 8.1 Arithmetic upgrade (applied)
+
+12 arithmetic slots ko 2–3 step bana diya gaya:
+
+- Income + expenditure + savings (percentage, 3 step)
+- Marked price → discount → profit → cost price (3 step)
+- SI → total amount → monthly instalment (3 step)
+- CI − SI difference for 2 years (2 step)
+- Average of two groups (3 step)
+- Two-part journey time (3 step)
+- Train crossing a platform (2 step)
+- Scaled work: "N such works together" (3 step)
+- HCF + LCM → other number → difference (2 step)
+- Divisibility by three numbers via LCM (2 step)
+- Mixture: water to be added for a new ratio (3 step)
+- Two successive discounts (2 step) — **discount topic restored**
+
+After upgrade (120 arithmetic questions):
+
+| Measure | PYQ | Ours (before) | Ours (now) |
+|---|---|---|---|
+| Average words | 33.3 | 20.8 | 24.2 |
+| Average numbers | 4.2 | 3.4 | 4.0 |
+| 30+ word stems | 52% | 12% | 25% |
+| Discount questions | ~6% | 0 | 10 Q (8%) |
+
+Difficulty match ab roughly **80–85%** (numbers/steps PYQ ke barabar, stem length thodi kam).

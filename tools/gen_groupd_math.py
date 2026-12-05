@@ -93,39 +93,30 @@ def build_set(s):
         ans,d,'maths.percentage.percentage_problems',
         STEP(f"Number = ({A} x 100)/{P} = {N}.",f"{B}% of {N} = {N} x {B}/100 = {v}."))
 
-    # 2. successive percentage change
-    inc,dec = [(20,10),(25,20),(30,20),(40,25),(10,10)][s]
-    mult = (1+inc/100)*(1-dec/100)
-    chg = round((mult-1)*100,2)
-    if abs(chg) < 1e-9:
-        ans = "No change"
-        others = [f"{inc}% increase", f"{dec}% decrease", f"{inc}% decrease"]
-    elif chg > 0:
-        ans = f"{fnum(chg)}% increase"
-        others = [f"{fnum(chg)}% decrease", f"{inc}% increase", f"{dec}% decrease"]
-    else:
-        ans = f"{fnum(abs(chg))}% decrease"
-        others = [f"{fnum(abs(chg))}% increase", f"{inc}% increase", f"{inc}% decrease"]
-    filt=[]
-    for x in others:
-        if x != ans and x not in filt: filt.append(x)
-    others=filt[:3]
-    assert len(others)==3,(inc,dec,ans,others)
-    add(f"The price of an article is first increased by {inc}% and then decreased by {dec}%. What is the net percentage change?",
-        f"किसी वस्तु का मूल्य पहले {inc}% बढ़ाया और फिर {dec}% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
-        ans,others,'maths.percentage.percentage_problems',
-        STEP(f"Net factor = (1 + {inc}/100) x (1 - {dec}/100) = {mult}.",f"Net change = ({mult} - 1) x 100 = {fnum(chg)}%."))
+    # 2. income, expenditure and savings (3 step)
+    I,sv,gi,ge = [(50000,20,20,25),(40000,25,15,20),(60000,30,10,15),(80000,15,25,30),(30000,40,20,10)][s]
+    E = I*(100-sv)//100
+    nI = I*(100+gi)//100
+    nE = E*(100+ge)//100
+    nS = nI-nE
+    ans,d = make(nS,'money')
+    add(f"A person's monthly income is Rs. {I:,} and he saves {sv}% of it. If his income increases by {gi}% and his expenditure increases by {ge}%, what will be his new monthly savings?",
+        f"एक व्यक्ति की मासिक आय Rs. {I:,} है और वह उसका {sv}% बचाता है। यदि उसकी आय {gi}% और व्यय {ge}% बढ़ जाए, तो उसकी नई मासिक बचत कितनी होगी?",
+        ans,d,'maths.percentage.percentage_problems',
+        STEP(f"Expenditure = {I} - {I*sv//100} = {E}.",
+             f"New income = {I} x {100+gi}/100 = {nI}; new expenditure = {E} x {100+ge}/100 = {nE}.",
+             f"New savings = {nI} - {nE} = {nS}."))
 
-    # 3. profit / loss percent
-    CP,SP = [(8900,10235),(1250,1100),(4800,6000),(3600,3240),(7200,7920)][s]
-    diff = SP-CP
-    pv = abs(diff)*100/CP
-    kind = "profit" if diff>0 else "loss"
-    ans,d = make(round(pv,2),'pct')
-    add(f"A shopkeeper buys an article for Rs. {CP:,} and sells it for Rs. {SP:,}. Find the {kind} percentage.",
-        f"एक दुकानदार एक वस्तु Rs. {CP:,} में खरीदकर Rs. {SP:,} में बेचता है। {('लाभ' if diff>0 else 'हानि')} प्रतिशत ज्ञात कीजिए।",
+    # 3. marked price, discount and profit (3 step)
+    MP,dc,pr = [(2500,20,25),(1800,10,20),(4000,25,20),(1200,15,20),(3600,20,20)][s]
+    SPv = MP*(100-dc)//100
+    CP = SPv*100//(100+pr)
+    ans,d = make(CP,'money')
+    add(f"A shopkeeper marks an article at Rs. {MP:,} and allows a discount of {dc}% on it. He still makes a profit of {pr}%. Find the cost price of the article.",
+        f"एक दुकानदार एक वस्तु पर Rs. {MP:,} अंकित करता है और उस पर {dc}% छूट देता है। फिर भी उसे {pr}% लाभ होता है। वस्तु का क्रय मूल्य ज्ञात कीजिए।",
         ans,d,'maths.profit_and_loss.profit_loss_problems',
-        STEP(f"{'Profit' if diff>0 else 'Loss'} = {SP} - {CP} = {abs(diff)}.",f"{kind.title()}% = ({abs(diff)} x 100)/{CP} = {fnum(round(pv,2))}%."))
+        STEP(f"Selling price = {MP} x (100 - {dc})/100 = {SPv}.",
+             f"Cost price = {SPv} x 100/(100 + {pr}) = {CP}."))
 
     # 4. trigonometry: standard values
     q,qh,a_,dist = [
@@ -138,23 +129,28 @@ def build_set(s):
     add(q,qh,a_,dist,'maths.trigonometry.trigonometry_problems',
         STEP("Standard trigonometric values rakhein.", f"Expression ka maan {a_} hai."))
 
-    # 5. simple interest
-    Pr,R,T = [(6800,15,2),(4500,8,3),(12500,12,4),(9600,7.5,2),(15000,9,3)][s]
-    SI = Pr*R*T/100
-    ans,d = make(SI,'money')
-    add(f"Find the simple interest on Rs. {Pr:,} at {fnum(R)}% per annum for {T} years.",
-        f"Rs. {Pr:,} पर {fnum(R)}% वार्षिक दर से {T} वर्ष का साधारण ब्याज ज्ञात कीजिए।",
+    # 5. simple interest and monthly instalment (2-3 step)
+    Pr,R,T = [(150000,7,5),(72000,10,3),(48000,12,2),(60000,8,4),(90000,6,5)][s]
+    SI = Pr*R*T//100
+    tot = Pr+SI
+    months = T*12
+    inst = tot//months
+    ans,d = make(inst,'money')
+    add(f"A person borrows Rs. {Pr:,} at {R}% per annum simple interest for {T} years. He repays the total amount in equal monthly instalments. Find the monthly instalment.",
+        f"एक व्यक्ति Rs. {Pr:,} {R}% वार्षिक साधारण ब्याज पर {T} वर्ष के लिए उधार लेता है। वह कुल राशि समान मासिक किश्तों में चुकाता है। मासिक किश्त ज्ञात कीजिए।",
         ans,d,'maths.simple_interest.simple_interest_problems',
-        STEP(f"SI = (P x R x T)/100.",f"SI = ({Pr} x {fnum(R)} x {T})/100 = {fnum(SI)}."))
+        STEP(f"SI = ({Pr} x {R} x {T})/100 = {SI}.",
+             f"Total = {Pr} + {SI} = {tot}; months = {T} x 12 = {months}.",
+             f"Instalment = {tot}/{months} = {inst}."))
 
-    # 6. compound interest amount (2 years)
-    Pc,Rc = [(6800,15),(3200,10),(1800,10),(1200,15),(5000,12)][s]
-    Am = Pc*(1+Rc/100)**2
-    ans,d = make(Am,'money')
-    add(f"Find the amount on Rs. {Pc:,} at {Rc}% per annum compound interest, compounded annually, in 2 years.",
-        f"Rs. {Pc:,} पर {Rc}% वार्षिक चक्रवृद्धि ब्याज से 2 वर्ष का मिश्रधन ज्ञात कीजिए (वार्षिक संयोजन)।",
+    # 6. difference between CI and SI (2 step)
+    Pc,Rc = [(8000,10),(12000,5),(5000,20),(10000,12),(15000,8)][s]
+    diff = Pc*Rc*Rc//10000
+    ans,d = make(diff,'money')
+    add(f"Find the difference between the compound interest and the simple interest on Rs. {Pc:,} at {Rc}% per annum for 2 years.",
+        f"Rs. {Pc:,} पर {Rc}% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात कीजिए।",
         ans,d,'maths.compound_interest.compound_interest_problems',
-        STEP(f"Amount = P x (1 + R/100)^2.",f"A = {Pc} x (1 + {Rc}/100)^2 = {Pc} x {(1+Rc/100)**2} = {fnum(Am)}."))
+        STEP(f"Difference = P x (R/100)^2.",f"= {Pc} x ({Rc}/100)^2 = {diff}."))
 
     # 7. ratio share
     N,Ra,Rb = [(4800,5,7),(7200,4,5),(10500,3,4),(3600,7,5),(8800,9,11)][s]
@@ -176,14 +172,17 @@ def build_set(s):
         ans,d,'maths.ratio.ratio_and_proportion_problems',
         STEP(f"Let the numbers be {ax}x and {bx}x, so ({ax}x + {k})/({bx}x + {k}) = {c}/{d2}.",f"Solving, x = {x}, numbers = {ax*x} and {bx*x}, sum = {tot}."))
 
-    # 9. average with teacher
-    n,A,new = [(25,24,25),(24,28,29),(30,22,23),(15,26,27),(18,32,33)][s]
-    T = (n+1)*new - n*A
-    ans,d = make(T,'years')
-    add(f"The average age of {n} students is {A} years. When the teacher's age is included, the average becomes {new} years. Find the teacher's age.",
-        f"{n} विद्यार्थियों की औसत आयु {A} वर्ष है। शिक्षक की आयु शामिल करने पर औसत {new} वर्ष हो जाता है। शिक्षक की आयु ज्ञात कीजिए।",
+    # 9. average of two groups (2-3 step)
+    n,A,m,B,R = [(25,40,15,36,46),(30,50,18,46,56),(20,36,12,30,45),(24,44,16,40,52),(18,35,8,25,43)][s]
+    assert A*n == B*m + R*(n-m)
+    rest = n-m
+    ans,d = make(R,'plain')
+    add(f"The average of {n} numbers is {A}. The average of the first {m} of them is {B}. What is the average of the remaining numbers?",
+        f"{n} संख्याओं का औसत {A} है। उनमें से पहली {m} संख्याओं का औसत {B} है। शेष संख्याओं का औसत क्या है?",
         ans,d,'maths.average.average_problems',
-        STEP(f"Total age of students = {n} x {A} = {n*A}.",f"Teacher's age = {(n+1)*new} - {n*A} = {T}."))
+        STEP(f"Total of all numbers = {n} x {A} = {A*n}.",
+             f"Total of first {m} = {m} x {B} = {B*m}; remaining total = {A*n-B*m}.",
+             f"Average of remaining {rest} = {A*n-B*m}/{rest} = {R}."))
 
     # 10. age problem
     kk,tt,mm = [(24,12,2),(30,10,2),(20,8,1.5),(28,6,2),(32,8,2)][s]
@@ -197,14 +196,16 @@ def build_set(s):
         ans,d,'maths.age.age_problems',
         STEP(f"Let daughter = x, mother = x + {kk}. After {tt} years: x + {kk} + {tt} = {fnum(mm)}(x + {tt}).",f"Solving, x = {xx} years."))
 
-    # 11. time = distance/speed
-    D,S = [(315,63),(240,80),(450,75),(372,62),(495,99)][s]
-    Tm = D/S
-    ans,d = make(Tm,'hours')
-    add(f"A car covers {D} km at a uniform speed of {S} km/h. How much time does it take?",
-        f"एक कार {D} किमी की दूरी {S} किमी/घंटा की एकसमान चाल से तय करती है। कितना समय लगेगा?",
-        ans,d,'maths.arithmetic.arithmetic_problems',
-        STEP(f"Time = Distance/Speed.",f"Time = {D}/{S} = {fnum(Tm)} hours."))
+    # 11. two-part journey (2-3 step)
+    x,sp1,y,sp2 = [(120,60,150,50),(90,45,120,80),(200,50,180,60),(75,25,90,45),(240,80,210,70)][s]
+    t1 = x/sp1; t2 = y/sp2; tot = t1+t2
+    ans,d = make(tot,'hours')
+    add(f"A man covers the first {x} km at {sp1} km/h and the next {y} km at {sp2} km/h. What is the total time taken?",
+        f"एक व्यक्ति पहले {x} km की दूरी {sp1} km/h की चाल से और अगली {y} km की दूरी {sp2} km/h की चाल से तय करता है। कुल समय कितना होगा?",
+        ans,d,'maths.train.train_speed_problems',
+        STEP(f"First part: {x}/{sp1} = {fnum(t1)} hours.",
+             f"Second part: {y}/{sp2} = {fnum(t2)} hours.",
+             f"Total = {fnum(t1)} + {fnum(t2)} = {fnum(tot)} hours."))
 
     # 12. average speed
     s1,s2 = [(60,30),(40,60),(70,30),(90,60),(50,30)][s]
@@ -215,14 +216,17 @@ def build_set(s):
         ans,d,'maths.arithmetic.arithmetic_problems',
         STEP(f"Average speed = 2ab/(a + b).",f"= (2 x {s1} x {s2})/({s1} + {s2}) = {fnum(av)} km/h."))
 
-    # 13. train crossing pole
-    L,Sp = [(325,90),(240,72),(180,54),(350,126),(275,99)][s]
-    ts = L/(Sp*5/18)
-    ans,d = make(ts,'sec')
-    add(f"A train {L} m long is running at {Sp} km/h. How much time will it take to cross a pole?",
-        f"{L} मीटर लंबी एक ट्रेन {Sp} किमी/घंटा की चाल से चल रही है। खंभे को पार करने में कितना समय लगेगा?",
+    # 13. train crossing a platform (2 step)
+    L,Sp,Pl = [(200,72,300),(150,90,250),(275,108,325),(180,54,270),(240,90,360)][s]
+    dist = L+Pl
+    speed = Sp*5/18
+    tsec = dist/speed
+    ans,d = make(tsec,'sec')
+    add(f"A train {L} m long is running at {Sp} km/h. How much time will it take to cross a platform {Pl} m long?",
+        f"{L} m लंबी एक रेलगाड़ी {Sp} km/h की चाल से चल रही है। {Pl} m लंबे प्लेटफॉर्म को पार करने में कितना समय लगेगा?",
         ans,d,'maths.train.train_speed_problems',
-        STEP(f"Speed = {Sp} x 5/18 = {fnum(Sp*5/18)} m/s.",f"Time = {L}/{fnum(Sp*5/18)} = {fnum(ts)} seconds."))
+        STEP(f"Total distance = {L} + {Pl} = {dist} m; speed = {Sp} x 5/18 = {fnum(speed)} m/s.",
+             f"Time = {dist}/{fnum(speed)} = {fnum(tsec)} seconds."))
 
     # 14. boat round trip
     B,St,Dd = [(12,3,45),(15,5,40),(18,6,48),(10,2,24),(14,4,90)][s]
@@ -233,14 +237,17 @@ def build_set(s):
         ans,d,'maths.boats_and_streams.boat_stream_problems',
         STEP(f"Downstream speed = {B+St} km/h, upstream = {B-St} km/h.",f"Time = {Dd}/{B+St} + {Dd}/{B-St} = {Dd//(B+St)} + {Dd//(B-St)} = {fnum(tt)} hours."))
 
-    # 15. work together
-    w1,w2 = [(12,24),(10,15),(20,30),(18,9),(16,48)][s]
-    ww = Fraction(w1*w2, w1+w2)
-    ans,d = make(int(ww) if ww.denominator==1 else float(ww),'days')
-    add(f"A can complete a piece of work in {w1} days and B can complete the same work in {w2} days. Working together, in how many days will they complete the work?",
-        f"A एक काम {w1} दिनों में और B वही काम {w2} दिनों में पूरा कर सकता है। दोनों साथ मिलकर काम कितने दिनों में पूरा करेंगे?",
+    # 15. work together, scaled to many items (2-3 step)
+    w1,w2,Nw = [(12,24,6),(10,15,5),(20,30,4),(8,24,7),(15,10,9)][s]
+    per = Fraction(w1*w2, w1+w2)
+    total = per*Nw
+    assert total.denominator==1
+    ans,d = make(int(total),'days')
+    add(f"A can complete a piece of work in {w1} days and B can complete the same work in {w2} days. Working together, in how many days will they complete {Nw} such works?",
+        f"A एक कार्य को {w1} दिनों में और B वही कार्य {w2} दिनों में पूरा कर सकता है। दोनों मिलकर {Nw} ऐसे कार्य कितने दिनों में पूरे करेंगे?",
         ans,d,'maths.time_and_work.time_and_work_problems',
-        STEP(f"One day work = 1/{w1} + 1/{w2}.",f"Together time = ({w1} x {w2})/({w1} + {w2}) = {fnum(float(ww))} days."))
+        STEP(f"One work together: 1/{w1} + 1/{w2} = 1/{int(per)} per day.",
+             f"Time for one work = {int(per)} days; for {Nw} works = {Nw} x {int(per)} = {int(total)} days."))
 
     # 16. pipe with leak
     pf,pl = [(8,10),(6,9),(12,15),(10,15),(4,6)][s]
@@ -277,22 +284,27 @@ def build_set(s):
         *make(vol,'cucm'),'maths.mensuration_2d.plane_mensuration_problems',
         STEP(f"Volume = 22/7 x r^2 x h.",f"V = 22/7 x {fnum(cr)} x {fnum(cr)} x {chh} = {fnum(vol)} cm3."))
 
-    # 19. HCF-LCM
-    h,l,one = [(18,1512,126),(12,720,48),(15,900,75),(9,1080,108),(24,1008,168)][s]
+    # 19. HCF, LCM and the difference (2 step)
+    h,l,one = [(12,720,48),(18,1512,126),(15,900,75),(8,1440,32),(24,1080,72)][s]
     other = h*l//one
-    add(f"The HCF of two numbers is {h} and their LCM is {l}. If one number is {one}, find the other number.",
-        f"दो संख्याओं का म.स. {h} और ल.स. {l} है। यदि एक संख्या {one} है, तो दूसरी संख्या ज्ञात कीजिए।",
-        *make(other,'plain'),'maths.hcf_and_lcm.hcf_and_lcm_problems',
-        STEP(f"Product of numbers = HCF x LCM = {h} x {l} = {h*l}.",f"Other number = {h*l}/{one} = {other}."))
+    diff = abs(other-one)
+    ans,d = make(diff,'plain')
+    add(f"The HCF of two numbers is {h} and their LCM is {l}. If one of the numbers is {one}, find the difference between the two numbers.",
+        f"दो संख्याओं का HCF {h} और LCM {l} है। यदि उनमें से एक संख्या {one} है, तो दोनों संख्याओं का अंतर ज्ञात कीजिए।",
+        ans,d,'maths.hcf_and_lcm.hcf_and_lcm_problems',
+        STEP(f"Other number = (HCF x LCM)/given number = ({h} x {l})/{one} = {other}.",
+             f"Difference = {max(one,other)} - {min(one,other)} = {diff}."))
 
-    # 20. least number to add for divisibility
-    Nn,kk = [(517,7),(1005,13),(2345,11),(876,9),(1234,13)][s]
-    rem = Nn % kk
-    need = (kk-rem) % kk
-    add(f"What is the least number that should be added to {Nn} so that the resulting number is exactly divisible by {kk}?",
-        f"{Nn} में कौन-सी न्यूनतम संख्या जोड़ी जाए कि प्राप्त संख्या {kk} से पूर्णतः विभाज्य हो?",
-        *make(need,'plain',offs=[1,-1,2]),'maths.number_system.number_system_problems',
-        STEP(f"{Nn} divided by {kk} leaves remainder {rem}.",f"Required addition = {kk} - {rem} = {need} (0 if remainder were 0)."))
+    # 20. divisibility by three numbers (2 step)
+    Nn,a1_,b1_,c1_ = [(517,15,25,8),(1000,12,15,20),(2450,18,24,30),(3333,16,24,36),(789,9,12,15)][s]
+    Lcm = math.lcm(math.lcm(a1_,b1_),c1_)
+    addn = (Lcm - Nn % Lcm) % Lcm
+    ans,d = make(addn,'plain')
+    add(f"What is the least number that should be added to {Nn} so that the resulting number is exactly divisible by {a1_}, {b1_} and {c1_}?",
+        f"{Nn} में कौन-सी न्यूनतम संख्या जोड़ी जाए कि प्राप्त संख्या {a1_}, {b1_} और {c1_} से पूर्णतः विभाज्य हो जाए?",
+        ans,d,'maths.number_system.number_system_problems',
+        STEP(f"LCM of {a1_}, {b1_} and {c1_} = {Lcm}.",
+             f"{Nn} = {Lcm} x {Nn//Lcm} + {Nn%Lcm}, isliye {addn} jodna hoga."))
 
     # 21. algebra (a+b)^2 - (a-b)^2
     aa,bb = [(7,3),(9,4),(12,5),(8,6),(11,2)][s]
@@ -327,25 +339,18 @@ def build_set(s):
         STEP("Arrange the data in ascending order and count the middle value." if target=='median' else "Count how many times each value repeats.",
              (f"The middle value is {val}." if target=='median' else f"{val} occurs the maximum number of times.")))
 
-    # 24. alligation ratio
-    p1,p2,pm = [(240,300,260),(180,240,210),(320,380,340),(150,200,180),(400,480,440)][s]
-    q1 = p2-pm; q2 = pm-p1
-    g = math.gcd(q1,q2); q1//=g; q2//=g
-    ans = f"{q1} : {q2}"
-    def red(a,b):
-        g=math.gcd(a,b); return (a//g,b//g)
-    base=red(q1,q2)
-    seen=[]
-    for ca,cb in [(q2,q1),(q1+1,q2),(q1,q2+1),(q1+2,q2),(q1,q2+2),(q1+1,q2+1),(q1+3,q2),(q1,q2+3)]:
-        if ca<=0 or cb<=0: continue
-        if math.gcd(ca,cb)!=1 or red(ca,cb)==base: continue
-        cand=f"{ca} : {cb}"
-        if cand not in seen: seen.append(cand)
-    assert len(seen)>=3,(q1,q2,seen)
-    add(f"In what ratio should tea costing Rs. {p1} per kg be mixed with tea costing Rs. {p2} per kg so that the mixture costs Rs. {pm} per kg?",
-        f"Rs. {p1} प्रति किग्रा और Rs. {p2} प्रति किग्रा वाली चाय को किस अनुपात में मिलाया जाए कि मिश्रण Rs. {pm} प्रति किग्रा का हो?",
-        ans,seen[:3],'maths.mixture.mixture_problems',
-        STEP(f"Ratio = (costlier - mean) : (mean - cheaper).",f"= ({p2} - {pm}) : ({pm} - {p1}) = {p2-pm} : {pm-p1} = {ans}."))
+    # 24. mixture: water to be added (2-3 step)
+    T,m,w,w2 = [(60,7,3,5),(40,3,1,2),(90,5,4,6),(70,4,1,3),(84,9,5,7)][s]
+    milk = T*m//(m+w); water = T*w//(m+w)
+    need = milk*w2//m
+    addw = need-water
+    ans,d = make(addw,'litre')
+    add(f"A mixture of {T} litres contains milk and water in the ratio {m} : {w}. How much water should be added so that the ratio of milk to water becomes {m} : {w2}?",
+        f"{T} लीटर के मिश्रण में दूध और पानी का अनुपात {m} : {w} है। कितना पानी मिलाया जाए कि दूध और पानी का अनुपात {m} : {w2} हो जाए?",
+        ans,d,'maths.mixture.mixture_problems',
+        STEP(f"Milk = {T} x {m}/{m+w} = {milk} litres; water = {water} litres.",
+             f"Milk same rahega, isliye water = {milk} x {w2}/{m} = {need} litres.",
+             f"Water to be added = {need} - {water} = {addw} litres."))
 
     # 25. partnership
     ia,ta,ib,tb,prof = [(5000,12,8000,6,3600),(12000,12,9000,8,4500),(6000,10,10000,6,2800),(15000,8,20000,6,5600),(8000,12,12000,6,4900)][s]
@@ -376,16 +381,15 @@ def build_set(s):
     ][s]
     add(q,qh,a_,dist,'maths.trigonometry.trigonometry_problems',STEP(st1,st2))
 
-    # 27. decimals / fractions
-    if s==0: expr,val,txt = "0.36 x 0.45",0.162,"0.162"
-    elif s==1: expr,val,txt = "0.8 x 0.25",0.2,"0.2"
-    elif s==2: expr,val,txt = "(3/4) x (2/5)",0.3,"0.3"
-    elif s==3: expr,val,txt = "1.2 x 0.75",0.9,"0.9"
-    else: expr,val,txt = "0.64 x 0.5",0.32,"0.32"
-    add(f"Find the value of {expr}.", f"{expr} का मान ज्ञात कीजिए।",
-        txt,[x for x in ["0.18","0.2","0.25","0.36","0.48","0.6","0.75","0.9","0.162"] if x!=txt][:3],
-        'maths.arithmetic.arithmetic_problems',
-        STEP("Convert to simple multiplication of decimal values.",f"{expr} = {txt}."))
+    # 27. two successive discounts (2 step)
+    MP,d1,d2 = [(2500,20,10),(1800,25,20),(6400,15,10),(4500,30,20),(3200,12.5,20)][s]
+    SPv = MP*(1-d1/100)*(1-d2/100)
+    ans,d = make(SPv,'money')
+    add(f"The marked price of an article is Rs. {MP:,}. Two successive discounts of {d1}% and {d2}% are given on it. Find the selling price.",
+        f"किसी वस्तु का अंकित मूल्य Rs. {MP:,} है। उस पर {d1}% और {d2}% की दो क्रमागत छूटें दी जाती हैं। विक्रय मूल्य ज्ञात कीजिए।",
+        ans,d,'maths.discount.discount_problems',
+        STEP(f"After first discount: {MP} x (100 - {d1})/100 = {fnum(MP*(1-d1/100))}.",
+             f"After second: {fnum(MP*(1-d1/100))} x (100 - {d2})/100 = {fnum(SPv)}."))
 
     # 28. square root + cube root
     if s==0: r1,r2,v = 1764,2744,56
@@ -431,7 +435,7 @@ def build_set(s):
     return Q
 
 KEYS = ['maths.percentage.percentage_problems','maths.profit_and_loss.profit_loss_problems',
-        'maths.simple_interest.simple_interest_problems','maths.trigonometry.trigonometry_problems',
+        'maths.simple_interest.simple_interest_problems','maths.trigonometry.trigonometry_problems','maths.discount.discount_problems',
         'maths.compound_interest.compound_interest_problems','maths.ratio.ratio_and_proportion_problems',
         'maths.average.average_problems','maths.age.age_problems','maths.arithmetic.arithmetic_problems',
         'maths.train.train_speed_problems','maths.boats_and_streams.boat_stream_problems',
