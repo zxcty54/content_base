@@ -260,18 +260,31 @@ def build_set(s):
         [f"Step 1: {pos}th letter = {L(pos)}.",f"Step 2: {nth} aage = {ans}."])
 
 
-    arr2,odd2=[(["Apple","Banana","Carrot","Mango"],"Carrot"),(["Rose","Lotus","Lily","Mango"],"Mango"),(["Copper","Iron","Silver","Plastic"],"Plastic"),(["Cricket","Hockey","Football","Chess"],"Chess"),(["Kolkata","Mumbai","Delhi","Nepal"],"Nepal")][s]
-    add("Find the odd one out: "+", ".join(arr2),
-        "विषम चुनिए: "+", ".join(arr2),
-        odd2,[x for x in arr2 if x!=odd2],'reasoning.odd_one_out.odd_one_out',
-        ["Step 1: Baaki teen ek hi shreni (fruit/vegetable/metal/game/city) ke hain.",f"Step 2: {odd2} is shreni me nahi aata."])
+    import itertools
+    names=[['A','B','C','D','E'],['P','Q','R','S','T'],['K','L','M','N','O'],['V','W','X','Y','Z'],['D','E','F','G','H']][s]
+    n0_,n1_,n2_,n3_,n4_=names
 
-    n0=[1,2,3,4,5][s]
-    terms=[n**3 for n in range(n0,n0+5)]; ans=(n0+5)**3
-    add("What should come in place of the question mark (?) in the given series? "+", ".join(map(str,terms))+", ?",
-        "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? "+", ".join(map(str,terms))+", ?",
-        str(ans),[str(ans-10),str(ans+12),str(ans+terms[-1])],'reasoning.number_series.number_series',
-        [f"Step 1: Terms n^3 hain, n = {n0} se.",f"Step 2: Agla = {n0+5}^3 = {ans}."])
+    def puzzle(arr, clues, qen, qhi, ans):
+        sols=[p for p in itertools.permutations(range(5)) if all(c(p) for c in clues)]
+        assert sols==[tuple(arr)],(s,arr,sols)
+        add(qen,qhi,ans,[x for x in names if x!=ans][:3],'reasoning.puzzles.arrangement_puzzles',
+            [f"Step 1: Clues se final arrangement (left se right): {', '.join(names[i] for i in arr)}.",
+             f"Step 2: Is arrangement me {ans} ka sthaan sawaal ke anusaar sahi hai."])
+
+    arr1=[4,2,0,1,3]
+    clues1=[lambda p: p[0]==4, lambda p: p.index(2)==p.index(4)+1,
+            lambda p: p.index(0)==p.index(2)+1, lambda p: p.index(1)==p.index(0)+1]
+    puzzle(arr1, clues1,
+        f"Five people {', '.join(names)} sit in a row facing north. {n4_} sits at the extreme left. {n2_} sits immediately to the right of {n4_}. {n0_} sits immediately to the right of {n2_}. {n1_} sits immediately to the right of {n0_}. Who sits in the middle?",
+        f"पाँच व्यक्ति {', '.join(names)} उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। {n4_} सबसे बाएँ छोर पर बैठा है। {n2_} {n4_} के ठीक दाएँ बैठा है। {n0_} {n2_} के ठीक दाएँ बैठा है। {n1_} {n0_} के ठीक दाएँ बैठा है। बीच में कौन बैठा है?",
+        n0_)
+
+    arr2=[0,1,2,3,4]
+    clues2=[lambda p: p[0]==0, lambda p: p[4]==4, lambda p: p[2]==2, lambda p: p.index(3)==p.index(2)+1]
+    puzzle(arr2, clues2,
+        f"Five people {', '.join(names)} sit in a row facing north. {n0_} sits at the extreme left and {n4_} sits at the extreme right. {n2_} sits exactly in the middle. {n3_} sits immediately to the right of {n2_}. Who sits second from the left?",
+        f"पाँच व्यक्ति {', '.join(names)} उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। {n0_} सबसे बाएँ और {n4_} सबसे दाएँ छोर पर बैठा है। {n2_} ठीक बीच में बैठा है। {n3_} {n2_} के ठीक दाएँ बैठा है। बाएँ से दूसरे स्थान पर कौन बैठा है?",
+        n1_)
 
     return Q
 
@@ -279,7 +292,7 @@ KEYS=['reasoning.number_series.number_series','reasoning.alphabetical_series.let
 'reasoning.coding.letter_coding','reasoning.coding.number_coding','reasoning.coding.mixed_coding',
 'reasoning.blood_relations.family_relationships','reasoning.direction_sense.direction_and_distance',
 'reasoning.ranking.position_and_order','reasoning.syllogism.logical_conclusions','reasoning.numeric_analogy.number_relationships',
-'reasoning.analogy.word_analogy','reasoning.logical_reasoning.general_problems']
+'reasoning.analogy.word_analogy','reasoning.logical_reasoning.general_problems','reasoning.puzzles.arrangement_puzzles']
 
 os.makedirs(OUT,exist_ok=True)
 for s in range(5):
