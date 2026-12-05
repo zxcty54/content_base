@@ -93,3 +93,21 @@ Do naye tags registry me add kiye: `maths.mensuration_3d.solid_mensuration_probl
 - Har question me 4 distinct options; key spread 7–8 per option per set.
 - Sabhi tags valid; koi LaTeX, `<br>` ya double space nahi.
 - Puzzle solutions brute-force unique (circular 7 rotation ke saath, linear/floor/day absolute).
+
+## Diversity pass (maths)
+
+- Maths question order is rotated per set (offsets 0, 6, 12, 18, 24).
+- All 30 maths slots now have a second framing on odd-numbered sets, e.g.
+  SI -> amount vs SI; CI amount vs CI; MP-discount-profit vs SP; A's share vs
+  B's share; father's age vs son's age; smaller vs larger number; concentrate
+  needed vs final quantity; fill time vs fraction filled in 1 hour; days left
+  vs fraction left; crossing time vs distance in 1 minute; equal time vs equal
+  distance average; still-water vs stream speed; winner's votes vs valid votes;
+  profit% vs total SP; equivalent discount vs SP after two discounts; cone CSA
+  vs volume; painting cost vs curved area; cone volume vs cylinder volume;
+  chord length vs distance from centre; rhombus perimeter vs area; polygon area
+  vs difference; x vs angle AEF; difference of squares vs sum; y^2-x^2 vs
+  x^2+y^2; sin+cos vs cos-sin; distance vs height; min vs max (A+B); median vs
+  median class.
+- Distinct maths skeletons: 67 (was 38); templates shared by all five sets:
+  0 (was 28); maximum repeat of any skeleton: 3.
