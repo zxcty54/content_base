@@ -43,7 +43,7 @@ def build_set(s):
          f"Step 2: Agla term = {ans}."])
 
     # 2. letter cluster analogy
-    sh,pair=[(2,('UV','ST')),(-3,('HK','EH')),(4,('MX','QT')),(-2,('PL','NJ')),(3,('DG','GJ'))][s]
+    sh,pair=[(2,('UV','ST')),(3,('HK','EH')),(-4,('AE','EI')),(2,('PL','NJ')),(-3,('DG','GJ'))][s]
     w1,w2=pair
     q1=['AB','KL','RS','WX','EF'][s]
     q2=''.join(L(AL.index(c)+1-sh) for c in q1)
@@ -59,6 +59,7 @@ def build_set(s):
     good=[tri(1,pat[0],pat[1]),tri(7,pat[0],pat[1]),tri(13,pat[0],pat[1])]
     bad=tri(19,pat[0]+1,pat[1])
     clusters=good+[bad]; oddc=bad
+    random.Random(3+s).shuffle(clusters)
     add("Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd letter-cluster: "+", ".join(clusters),
         "दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: "+", ".join(clusters),
         oddc,[c for c in clusters if c!=oddc],'reasoning.odd_one_out.odd_one_out',
@@ -76,15 +77,19 @@ def build_set(s):
 
     # 5. wrong number in series
     base,dd,corrupt=[(3,4,6),(7,6,-6),(5,7,6),(2,5,-6),(11,3,6)][s]
+    ci=[3,4,2,3,4][s]
     seq=[base+i*dd for i in range(6)]
-    right=seq[5]
+    right=seq[ci]
+    for delta in (corrupt,5,-5,7,-7,9,-9):
+        if right+delta not in seq:
+            corrupt=delta; break
     wrongval=right+corrupt
-    seq[5]=wrongval
+    seq[ci]=wrongval
     add("Identify the wrong number in the following series: "+", ".join(map(str,seq)),
         "निम्नलिखित श्रेणी में गलत संख्या पहचानिए: "+", ".join(map(str,seq)),
         str(wrongval),pick([str(x) for x in seq],str(wrongval)),'reasoning.number_series.number_series',
         [f"Step 1: Series {base} se shuru, har baar {dd} badh rahi hai.",
-         f"Step 2: Sahi 6th term {right} hona chahiye tha, isliye {wrongval} galat hai."])
+         f"Step 2: {ci+1}va term {right} hona chahiye tha, isliye {wrongval} galat hai."])
 
     # 6. letter-number series
     st=[2,3,4,5,6][s]
@@ -148,6 +153,7 @@ def build_set(s):
                    ('CATASTROPHE',['TEACH','STAR','CHASE','CREDIT'],'CREDIT'),
                    ('CONGRATULATIONS',['GROAN','CAUTION','ACTION','GRAND'],'GRAND'),
                    ('EQUALIZATION',['ZONE','LION','QUITE','LAZY'],'LAZY')][s]
+    random.Random(10+s).shuffle(opts)
     add(f"Which of the following words cannot be formed using the letters of the word '{base}'? {', '.join(opts)}",
         f"निम्नलिखित में से कौन-सा शब्द '{base}' के अक्षरों का प्रयोग करके नहीं बनाया जा सकता? {', '.join(opts)}",
         ans,[x for x in opts if x!=ans][:3],'reasoning.alphabetical_series.letter_patterns',
@@ -423,6 +429,7 @@ def build_set(s):
     # 27. odd number out
     sets,ans=[([121,144,169,180],'180'),([64,125,216,243],'243'),([81,100,121,150],'150'),
               ([25,36,49,60],'60'),([8,27,64,100],'100')][s]
+    random.Random(27+s).shuffle(sets)
     add(f"Three of the following four numbers are alike in a certain way and one is different. Select the odd number: {', '.join(map(str,sets))}",
         f"निम्नलिखित चार संख्याओं में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम संख्या चुनिए: {', '.join(map(str,sets))}",
         ans,[str(x) for x in sets if str(x)!=ans],'reasoning.odd_one_out.odd_one_out',
