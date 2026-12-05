@@ -1,0 +1,359 @@
+import json, os, re, math
+from decimal import Decimal
+from fractions import Fraction
+
+OUT='sectional_mock/ssc/gd/mathematics'
+
+def fnum(v):
+    if isinstance(v,float):
+        if abs(v-round(v))<1e-9: return str(int(round(v)))
+        s=f"{v:.4f}".rstrip('0').rstrip('.')
+        return s
+    return str(v)
+
+def money(v): return "Rs. {:,}".format(int(round(v)))
+
+def dnum(ans, offs, fmt=fnum):
+    out=[]
+    for o in offs:
+        v=ans+o
+        if v>0 and v!=ans:
+            s=fmt(v)
+            if s!=fmt(ans) and s not in out: out.append(s)
+    k=2
+    while len(out)<3:
+        s=fmt(ans+k)
+        if s!=fmt(ans) and s not in out: out.append(s)
+        k+=1
+    return out[:3]
+
+def build_set(s):
+    Q=[]
+    def add(qe,qh,ans,dist,tag,steps):
+        Q.append(dict(qe=qe,qh=qh,ans=ans,dist=list(dist),tag=tag,steps=steps))
+
+    # 1. BODMAS simplification
+    expr=['84 + 39 - 47 + (28 + 16) x 2 - 63','96 - 38 + 14 x 3 - 72 / 6 + (9 of 4)',
+          '72 + 58 - 46 + (33 + 19) x 2 - 81','63 - 27 + 15 x 2 - 48 / 8 + (12 of 3)',
+          '91 + 46 - 68 + (24 + 37) x 2 - 57'][s]
+    e=expr.replace(' x ','*').replace(' / ','//').replace(' of ','*')
+    val=eval(e)
+    assert isinstance(val,int) or float(val).is_integer()
+    val=int(val)
+    add(f"Simplify: {expr} = ?",f"सरल कीजिए: {expr} = ?",str(val),dnum(val,[4,-4,8]),
+        'maths.arithmetic.arithmetic_problems',
+        ["Step 1: BODMAS ke anusaar pehle bracket, phir x aur /, phir + aur -.",
+         f"Step 2: {expr} = {val}."])
+
+    # 2. decimals
+    exprs=['0.5 x 0.3 + 0.9 - 0.55','420 + 42.005 + 4.2005 + 0.42005','1.2 x 0.4 + 2.75 - 0.35',
+           '0.8 x 0.25 + 1.6 - 0.45','0.625 / 0.00625'][s]
+    expr=exprs
+    if '/' in expr:
+        a,b=[Decimal(x.strip()) for x in expr.split('/')]
+        vald=a/b
+    else:
+        e=expr.replace(' x ','*')
+        vald=Decimal(str(eval(e)))
+    vald=vald.normalize()
+    val=format(vald,'f')
+    add(f"Simplify: {expr} = ?",f"सरल कीजिए: {expr} = ?",val,
+        [x for x in ['0.5','0.55','0.65','10','100','1000','2.88','2.78','1.35','1.45','466.62555','466.62055'] if x!=val][:3],
+        'maths.arithmetic.arithmetic_problems',
+        ["Step 1: Dashamlav ke sthaan gin kar sawdhaani se jod-ghatao karo.",
+         f"Step 2: Uttar = {val}."])
+
+    # 3. fraction comparison
+    opts=[[['8/15','21/40','14/27','4/7'],['5/9','7/12','3/5','9/16'],
+           ['11/16','13/20','7/10','15/22'],['6/11','9/17','5/8','13/21'],
+           ['17/25','11/16','13/19','19/28']][s]][0]
+    ans=max(opts,key=lambda x: Fraction(int(x.split('/')[0]),int(x.split('/')[1])))
+    add(f"Which of the following fractions is the greatest? {', '.join(opts)}",
+        f"निम्नलिखित में से कौन-सी भिन्न सबसे बड़ी है? {', '.join(opts)}",
+        ans,[x for x in opts if x!=ans][:3],'maths.arithmetic.arithmetic_problems',
+        ["Step 1: Har bhinn ka dashamlav maan nikalo.",
+         f"Step 2: Sabse bada maan {ans} ka hai."])
+
+    # 4. square roots
+    vals=[(90.25,6.25,2.25,0.25),(72.25,12.25,4.00,0.64),(56.25,9.00,1.44,0.36),(110.25,16.00,6.25,0.81),(42.25,4.00,2.56,0.16)][s]
+    tot=math.sqrt(vals[0])+math.sqrt(vals[1])-math.sqrt(vals[2])+math.sqrt(vals[3])
+    ans=fnum(round(tot,2))
+    add("Simplify: sqrt({}) + sqrt({}) - sqrt({}) + sqrt({}) = ?".format(*[fnum(v) for v in vals]),
+        "सरल कीजिए: sqrt({}) + sqrt({}) - sqrt({}) + sqrt({}) = ?".format(*[fnum(v) for v in vals]),
+        ans,[fnum(round(tot+1,2)),fnum(round(tot-1,2)),fnum(round(tot+2,2))],'maths.arithmetic.arithmetic_problems',
+        ["Step 1: Har perfect square ka vargmul nikalo.",
+         f"Step 2: Yog-phal = {ans}."])
+
+    # 5. percentage
+    p,total=[(40,500),(30,420),(25,640),(45,800),(60,250)][s]
+    left=total*(100-p)//100
+    add(f"{p}% of {total} eggs are rotten. How many eggs are NOT rotten?",
+        f"{total} अंडों में से {p}% सड़े हुए हैं। कितने अंडे सड़े नहीं हैं?",
+        str(left),dnum(left,[10,-10,20]),'maths.percentage.percentage_problems',
+        [f"Step 1: Sade ande = {p}% of {total} = {total*p//100}.",
+         f"Step 2: Bache ande = {total} - {total*p//100} = {left}."])
+
+    # 6. profit/loss
+    CP,loss=[(5000,30),(4800,40),(7200,25),(3600,20),(9000,35)][s]
+    SP=CP*(100-loss)//100
+    add(f"The cost price of an article is Rs. {CP:,} and the loss percentage is {loss}%. What is the selling price?",
+        f"एक वस्तु का क्रय मूल्य Rs. {CP:,} है और हानि प्रतिशत {loss}% है। विक्रय मूल्य क्या है?",
+        money(SP),dnum(SP,[200,-200,400],money),'maths.profit_and_loss.profit_loss_problems',
+        [f"Step 1: SP = CP x (100 - loss%)/100.",
+         f"Step 2: {CP:,} x {100-loss}/100 = Rs. {SP:,}."])
+
+    # 7. profit percent from SP:CP
+    a,b=[(5,4),(7,5),(9,8),(11,10),(6,5)][s]
+    pr=round((a-b)*100/b,2)
+    ans=fnum(pr)+'%'
+    add(f"The ratio of the selling price of an article to its cost price is {a} : {b}. What is the profit percentage?",
+        f"किसी वस्तु के विक्रय मूल्य और क्रय मूल्य का अनुपात {a} : {b} है। लाभ प्रतिशत क्या है?",
+        ans,[fnum(pr+5)+'%',fnum(pr-5)+'%',fnum(pr+10)+'%'],'maths.profit_and_loss.profit_loss_problems',
+        [f"Step 1: Let SP = {a}x, CP = {b}x.",
+         f"Step 2: Profit% = ({a}-{b})/{b} x 100 = {ans}."])
+
+    # 8. discount
+    MP,d=[(9000,40),(7500,20),(6400,25),(12000,15),(4800,30)][s]
+    SP=MP*(100-d)//100
+    add(f"The marked price of an article is Rs. {MP:,}. A discount of {d}% is given on it. What is the selling price?",
+        f"एक वस्तु का अंकित मूल्य Rs. {MP:,} है। उस पर {d}% की छूट दी जाती है। विक्रय मूल्य क्या है?",
+        money(SP),dnum(SP,[200,-200,500],money),'maths.discount.discount_problems',
+        [f"Step 1: SP = MP x (100 - discount%)/100.",
+         f"Step 2: {MP:,} x {100-d}/100 = Rs. {SP:,}."])
+
+    # 9. successive discounts
+    d1,d2=[(25,20),(50,30),(10,20),(25,12),(30,20)][s]
+    eq=d1+d2-d1*d2/100
+    add(f"Two successive discounts of {d1}% and {d2}% are given on an article. What is the net discount?",
+        f"किसी वस्तु पर {d1}% और {d2}% की दो क्रमिक छूटें दी जाती हैं। कुल छूट क्या है?",
+        fnum(eq)+'%',dnum(eq,[3,-3,6],lambda v:fnum(v)+'%'),'maths.discount.discount_problems',
+        [f"Step 1: Net discount = {d1} + {d2} - {d1}x{d2}/100.",
+         f"Step 2: = {fnum(eq)}%."])
+
+    # 10. MP as % of CP, SP as % of MP
+    mp,sp=[(120,90),(150,80),(140,75),(125,80),(160,70)][s]
+    prof=mp*sp/100-100
+    ans=fnum(round(prof,2))+'%'
+    add(f"The marked price of an article is {mp}% of its cost price. Its selling price is {sp}% of the marked price. What is the profit percentage?",
+        f"एक वस्तु का अंकित मूल्य उसके क्रय मूल्य का {mp}% है। विक्रय मूल्य अंकित मूल्य का {sp}% है। लाभ प्रतिशत क्या है?",
+        ans,dnum(round(prof,2),[5,-5,10],lambda v:fnum(v)+'%'),'maths.profit_and_loss.profit_loss_problems',
+        [f"Step 1: Let CP = 100; MP = {mp}; SP = {mp} x {sp}/100 = {fnum(mp*sp/100)}.",
+         f"Step 2: Profit% = {fnum(mp*sp/100)} - 100 = {ans}."])
+
+    # 11. ratio division
+    ratio,S=[([1,3,5,4],52),([2,3,4,5],70),([3,4,5,6],90),([1,2,4,5],60),([2,5,3,6],80)][s]
+    tot=sum(ratio); x=S//tot
+    parts=[r*x for r in ratio]
+    diff=max(parts)-min(parts)
+    add(f"Four numbers are in the ratio {':'.join(map(str,ratio))}. Their sum is {S}. What is the difference between the largest and the smallest number?",
+        f"चार संख्याएँ {':'.join(map(str,ratio))} के अनुपात में हैं। उनका योग {S} है। सबसे बड़ी और सबसे छोटी संख्या का अंतर क्या है?",
+        str(diff),dnum(diff,[2,-2,4]),'maths.ratio.ratio_and_proportion_problems',
+        [f"Step 1: Total parts = {tot}, ek part = {S}/{tot} = {x}.",
+         f"Step 2: Sabse badi - sabse chhoti = {max(parts)} - {min(parts)} = {diff}."])
+
+    # 12. ratio equation
+    a,b,p,q=[(4,3,5,2),(5,2,3,1),(3,4,7,3),(6,5,4,2),(2,7,5,3)][s]
+    num=b*(p+q); den=a*(p-q); g=math.gcd(num,den)
+    ans=f"{num//g}:{den//g}"
+    add(f"If ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, then what is the value of x : y?",
+        f"यदि ({a}x + {b}y) : ({a}x - {b}y) = {p} : {q}, तो x : y का मान क्या है?",
+        ans,[x for x in ['7:4','4:5','10:3','5:2','14:1','3:4','5:4','2:3'] if x!=ans][:3],'maths.ratio.ratio_and_proportion_problems',
+        [f"Step 1: {q}({a}x + {b}y) = {p}({a}x - {b}y).",
+         f"Step 2: Hissa badalne par x : y = {ans}."])
+
+    # 13. proportion
+    a0,a1,a2=[(3,40,12),(5,36,10),(2,45,8),(7,40,14),(4,60,9)][s]
+    assert (a1*a2)%20==0,(s,a1,a2)
+    x=a1*a2//20-a0
+    add(f"If (x + {a0}) : {a1} :: {a2} : 20, then what is the value of x?",
+        f"यदि (x + {a0}) : {a1} :: {a2} : 20, तो x का मान क्या है?",
+        str(x),dnum(x,[2,-2,4]),'maths.ratio.ratio_and_proportion_problems',
+        [f"Step 1: (x + {a0}) x 20 = {a1} x {a2}.",
+         f"Step 2: x + {a0} = {a1*a2//20}; x = {x}."])
+
+    # 14. average / excluded number
+    n,avg,new=[(8,45,42),(10,52,50),(12,38,36),(6,64,60),(9,47,45)][s]
+    excl=n*avg-(n-1)*new
+    add(f"The average of {n} numbers is {avg}. When one number is excluded, the average of the remaining numbers becomes {new}. What is the excluded number?",
+        f"{n} संख्याओं का औसत {avg} है। एक संख्या हटाने पर शेष संख्याओं का औसत {new} हो जाता है। हटाई गई संख्या क्या है?",
+        str(excl),dnum(excl,[5,-5,10]),'maths.average.average_problems',
+        [f"Step 1: Kul yog = {n} x {avg} = {n*avg}.",
+         f"Step 2: Hataayi sankhya = {n*avg} - {(n-1)*new} = {excl}."])
+
+    # 15. average speed three equal distances
+    sp=[(10,30,60),(15,30,10),(12,24,8),(20,30,60),(5,15,30)][s]
+    av=3/(sum(Fraction(1,v) for v in sp))
+    assert av.denominator==1,(s,sp,av)
+    av=int(av)
+    add(f"A car travels three equal distances at the speeds of {sp[0]} km/h, {sp[1]} km/h and {sp[2]} km/h respectively. What is its average speed for the whole journey?",
+        f"एक कार तीन समान दूरियाँ क्रमशः {sp[0]} किमी/घंटा, {sp[1]} किमी/घंटा और {sp[2]} किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल क्या है?",
+        f"{av} km/h",dnum(av,[5,-5,10],lambda v:f"{v} km/h"),'maths.average.average_problems',
+        ["Step 1: Barabar doori ho to average = 3/(1/v1 + 1/v2 + 1/v3).",
+         f"Step 2: Average = {av} km/h."])
+
+    # 16. work together
+    a,b=[(12,24),(18,36),(20,30),(15,60),(16,48)][s]
+    t=Fraction(a*b,a+b)
+    assert t.denominator==1
+    add(f"A alone can complete a work in {a} days and B alone can complete it in {b} days. Working together, in how many days will they complete the work?",
+        f"A अकेले एक काम {a} दिन में और B अकेले {b} दिन में पूरा कर सकता है। साथ मिलकर वे काम कितने दिन में पूरा करेंगे?",
+        f"{int(t)} days",dnum(int(t),[2,-2,4],lambda v:f"{v} days"),'maths.time_and_work.time_and_work_problems',
+        [f"Step 1: Ek din ka kaam = 1/{a} + 1/{b}.",
+         f"Step 2: Samay = {a}x{b}/({a}+{b}) = {int(t)} din."])
+
+    # 17. more persons
+    p1,d1,p2=[(18,45,12),(12,30,6),(20,36,4),(15,40,5),(24,50,6)][s]
+    t=p1*d1//(p1+p2)
+    add(f"{p1} persons can complete a work in {d1} days. If {p2} more persons join them from the beginning, in how many days will the work be completed?",
+        f"{p1} व्यक्ति एक काम {d1} दिन में पूरा कर सकते हैं। यदि शुरू से ही {p2} व्यक्ति और उनके साथ जुड़ जाएँ, तो काम कितने दिन में पूरा होगा?",
+        f"{t} days",dnum(t,[3,-3,6],lambda v:f"{v} days"),'maths.time_and_work.time_and_work_problems',
+        [f"Step 1: Kul kaam = {p1} x {d1} = {p1*d1} person-days.",
+         f"Step 2: Samay = {p1*d1}/{p1+p2} = {t} din."])
+
+    # 18. pipes with drain
+    a,b,c=[(12,18,9),(8,24,12),(12,6,5),(30,20,15),(24,12,9)][s]
+    net=Fraction(1,a)+Fraction(1,b)-Fraction(1,c)
+    t=1/net
+    assert t.denominator==1
+    add(f"Two pipes can fill a tank in {a} hours and {b} hours respectively, while a third pipe can empty the full tank in {c} hours. If all three pipes are opened together when the tank is empty, in how many hours will the tank be filled?",
+        f"दो पाइप एक टंकी को क्रमशः {a} घंटे और {b} घंटे में भर सकते हैं, जबकि तीसरा पाइप भरी टंकी को {c} घंटे में खाली कर सकता है। खाली टंकी में तीनों पाइप एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+        f"{int(t)} hours",dnum(int(t),[4,-4,8],lambda v:f"{v} hours"),'maths.pipes_and_cisterns.pipes_and_cisterns_problems',
+        [f"Step 1: Ek ghante ka net kaam = 1/{a} + 1/{b} - 1/{c}.",
+         f"Step 2: Samay = {int(t)} ghante."])
+
+    # 19. train pole + platform
+    t1,t2,plat=[(20,40,400),(15,35,400),(10,30,500),(12,30,360),(18,42,480)][s]
+    # L = v*t1 ; L+plat = v*t2 -> v = plat/(t2-t1)
+    v=plat//(t2-t1); L=v*t1; kmh=v*18//5
+    add(f"A train crosses a standing pole in {t1} seconds and a platform {plat} m long in {t2} seconds. What is the speed of the train?",
+        f"एक ट्रेन खड़े खंभे को {t1} सेकंड में और {plat} मीटर लंबे प्लेटफॉर्म को {t2} सेकंड में पार करती है। ट्रेन की चाल क्या है?",
+        f"{kmh} km/h",dnum(kmh,[9,-9,18],lambda v:f"{v} km/h"),'maths.train.train_speed_problems',
+        [f"Step 1: Platform ki extra doori {plat} m, extra samay {t2-t1} s => speed = {v} m/s.",
+         f"Step 2: {v} x 18/5 = {kmh} km/h."])
+
+    # 20. boats
+    D,u,dn=[(48,4,3),(60,6,4),(72,6,4),(40,5,4),(90,9,6)][s]
+    up=D/u; down=D/dn; stream=(down-up)/2
+    add(f"A boat covers {D} km upstream in {u} hours and the same distance downstream in {dn} hours. What is the speed of the stream?",
+        f"एक नाव {D} किमी धारा के विपरीत {u} घंटे में और वही दूरी धारा के साथ {dn} घंटे में तय करती है। धारा की चाल क्या है?",
+        f"{fnum(stream)} km/h",dnum(stream,[1,-1,2],lambda v:f"{fnum(v)} km/h"),'maths.boats_and_streams.boat_stream_problems',
+        [f"Step 1: Upstream = {fnum(up)}, downstream = {fnum(down)} km/h.",
+         f"Step 2: Stream = ({fnum(down)} - {fnum(up)})/2 = {fnum(stream)} km/h."])
+
+    # 21. LCM/HCF relation (which can be HCF)
+    lcm,opts,ans=[(84,['12','16','18','24'],'12'),(72,['16','20','24','28'],'24'),(90,['18','20','25','35'],'18'),
+                  (120,['25','30','36','45'],'30'),(150,['20','25','35','45'],'25')][s]
+    add(f"The LCM of two numbers is {lcm}. Which of the following can be their HCF? {', '.join(opts)}",
+        f"दो संख्याओं का LCM {lcm} है। निम्नलिखित में से कौन उनका HCF हो सकता है? {', '.join(opts)}",
+        ans,[x for x in opts if x!=ans][:3],'maths.hcf_and_lcm.hcf_and_lcm_problems',
+        [f"Step 1: HCF hamesha LCM ko poori tarah divide karta hai.",
+         f"Step 2: {lcm} sirf {ans} se divide hota hai, isliye HCF = {ans}."])
+
+    # 22. LCM of numbers
+    nums,ans=[([12,15,20],60),([8,12,18],72),([10,15,25],150),([6,9,15],90),([14,21,35],210)][s]
+    add(f"Find the LCM of {', '.join(map(str,nums))}.",f"{', '.join(map(str,nums))} का LCM ज्ञात कीजिए।",
+        str(ans),dnum(ans,[30,-15,60]),'maths.hcf_and_lcm.hcf_and_lcm_problems',
+        ["Step 1: Teeno sankhyaon ke abhaajya gunankhand likho.",
+         f"Step 2: Sabse chhota common guna = {ans}."])
+
+    # 23. square
+    a,kind=[(12,'perimeter'),(15,'area'),(9,'perimeter'),(11,'area'),(14,'perimeter')][s]
+    ans=4*a if kind=='perimeter' else a*a
+    add(f"The side of a square is {a} cm. What is its {kind}?",f"एक वर्ग की भुजा {a} सेमी है। उसका {('परिमाप' if kind=='perimeter' else 'क्षेत्रफल')} क्या है?",
+        f"{ans} {'cm' if kind=='perimeter' else 'cm2'}",dnum(ans,[4,-4,8],lambda v:f"{v} {'cm' if kind=='perimeter' else 'cm2'}"),
+        'maths.mensuration_2d.plane_mensuration_problems',
+        [f"Step 1: Square ka {'parimap = 4 x side' if kind=='perimeter' else 'kshetrafal = side^2'}.",
+         f"Step 2: Uttar = {ans}."])
+
+    # 24. rhombus
+    per,diag=[(68,16),(52,24),(40,12),(100,14),(68,30)][s]
+    side=per//4; other=2*math.isqrt(side*side-(diag//2)**2); area=diag*other//2
+    add(f"The perimeter of a rhombus is {per} cm and one of its diagonals is {diag} cm. Find the area of the rhombus.",
+        f"एक समचतुर्भुज का परिमाप {per} सेमी है और उसका एक विकर्ण {diag} सेमी है। समचतुर्भुज का क्षेत्रफल ज्ञात कीजिए।",
+        f"{area} cm2",dnum(area,[20,-20,40],lambda v:f"{v} cm2"),'maths.mensuration_2d.plane_mensuration_problems',
+        [f"Step 1: Side = {per}/4 = {side}; doosra aadha vikarn = sqrt({side}^2 - {diag//2}^2) = {other//2}.",
+         f"Step 2: Area = 1/2 x {diag} x {other} = {area} cm2."])
+
+    # 25. circle area
+    r=[7,14,21,28,3.5][s]
+    area=22/7*r*r
+    ans=fnum(area)+' cm2'
+    add(f"Find the area of a circle of radius {fnum(r)} cm. (Take pi = 22/7)",
+        f"{fnum(r)} सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए। (pi = 22/7 लें)",
+        ans,[fnum(area*2)+' cm2',fnum(area/2)+' cm2',fnum(area+77)+' cm2'],'maths.mensuration_2d.plane_mensuration_problems',
+        [f"Step 1: Area = 22/7 x r^2.",f"Step 2: 22/7 x {fnum(r)}^2 = {ans}."])
+
+    # 26. cube volume
+    a=[6,8,5,9,12][s]
+    vol=a**3; sa=6*a*a
+    add(f"Find the volume of a cube whose side is {a} cm.",f"उस घन का आयतन ज्ञात कीजिए जिसकी भुजा {a} सेमी है।",
+        f"{vol} cm3",dnum(vol,[a*a,-a*a,2*a*a],lambda v:f"{v} cm3"),'maths.mensuration_3d.solid_mensuration_problems',
+        [f"Step 1: Volume = side^3.",f"Step 2: {a}^3 = {vol} cm3."])
+
+    # 27. sum of series
+    n=[30,40,25,50,36][s]
+    tot=n*(n+1)//2
+    add(f"What is the value of 1 + 2 + 3 + ... + {n}?",f"1 + 2 + 3 + ... + {n} का मान क्या है?",
+        str(tot),dnum(tot,[10,-10,25]),'maths.number_system.number_system_problems',
+        [f"Step 1: Yog = n(n+1)/2.",f"Step 2: {n} x {n+1}/2 = {tot}."])
+
+    # 28. simple interest
+    P,r,t=[(5000,8,3),(7200,5,4),(8400,10,2),(9600,12,3),(12500,8,2)][s]
+    si=P*r*t//100
+    add(f"Find the simple interest on Rs. {P:,} at {r}% per annum for {t} years.",
+        f"Rs. {P:,} पर {r}% वार्षिक दर से {t} वर्ष का साधारण ब्याज ज्ञात कीजिए।",
+        money(si),dnum(si,[100,-100,200],money),'maths.simple_interest.simple_interest_problems',
+        [f"Step 1: SI = P x R x T / 100.",
+         f"Step 2: {P:,} x {r} x {t}/100 = Rs. {si:,}."])
+
+    # 29. compound interest
+    P,r=[(10000,10),(8000,5),(15000,10),(12000,20),(25000,4)][s]
+    ci=int(P*((1+r/100)**2))-P
+    add(f"Find the compound interest on Rs. {P:,} at {r}% per annum for 2 years.",
+        f"Rs. {P:,} पर {r}% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+        money(ci),dnum(ci,[100,-100,200],money),'maths.compound_interest.compound_interest_problems',
+        [f"Step 1: A = P(1 + r/100)^2.",
+         f"Step 2: CI = A - P = Rs. {ci:,}."])
+
+    # 30. ages
+    ratio,after,mult=[(3,10,2),(4,10,3),(5,12,2),(4,12,2),(6,10,4)][s]
+    # father = ratio*son; after `after` yrs: ratio*son+after = mult*(son+after)
+    son=after*(mult-1)//(ratio-mult); dad=ratio*son
+    add(f"A father is {ratio} times as old as his son. After {after} years, he will be {mult} times as old as his son. What is the son's present age?",
+        f"एक पिता अपने बेटे की {ratio} गुना आयु का है। {after} वर्ष बाद वह अपने बेटे की {mult} गुना आयु का होगा। बेटे की वर्तमान आयु क्या है?",
+        f"{son} years",dnum(son,[2,-2,4],lambda v:f"{v} years"),'maths.age.age_problems',
+        [f"Step 1: Son = x, father = {ratio}x; {ratio}x + {after} = {mult}(x + {after}).",
+         f"Step 2: x = {son} years."])
+
+    return Q
+
+KEYS=['maths.arithmetic.arithmetic_problems','maths.percentage.percentage_problems','maths.profit_and_loss.profit_loss_problems',
+'maths.discount.discount_problems','maths.ratio.ratio_and_proportion_problems','maths.average.average_problems',
+'maths.time_and_work.time_and_work_problems','maths.pipes_and_cisterns.pipes_and_cisterns_problems',
+'maths.train.train_speed_problems','maths.boats_and_streams.boat_stream_problems','maths.hcf_and_lcm.hcf_and_lcm_problems',
+'maths.mensuration_2d.plane_mensuration_problems','maths.mensuration_3d.solid_mensuration_problems',
+'maths.number_system.number_system_problems','maths.simple_interest.simple_interest_problems',
+'maths.compound_interest.compound_interest_problems','maths.age.age_problems']
+
+os.makedirs(OUT,exist_ok=True)
+for s in range(5):
+    Q=build_set(s)
+    assert len(Q)==30,(s,len(Q))
+    seq=[(i+s)%4 for i in range(30)]
+    out=[]
+    for i,(item,idx) in enumerate(zip(Q,seq),1):
+        dist=[]
+        for x in item['dist']:
+            if x!=item['ans'] and x not in dist: dist.append(x)
+        assert len(dist)>=3,(s,i,item['dist'])
+        opts=[]; it=iter(dist)
+        for j in range(4):
+            opts.append(item['ans'] if j==idx else next(it))
+        assert len(set(opts))==4,(s,i,opts)
+        assert item['tag'] in KEYS,(s,i,item['tag'])
+        steps=[re.sub(r'^Step \d+: ','',t) for t in item['steps']]+[f"Atah, sahi vikalp '{item['ans']}' hai."]
+        e='\n'.join(f"Step {k}: {t}" for k,t in enumerate(steps,1))
+        out.append(dict(p_id=f"ssc_gd_math_s{s+1}_{i:02d}",qe=item['qe'],qh=item['qh'],oe=opts,oh=opts,a=idx,e=e,topic_tag=item['tag']))
+    p=f"{OUT}/set{s+1}.json"
+    json.dump(out,open(p,'w'),ensure_ascii=False,indent=2); open(p,'a').write('\n')
+    print(p,len(out))
