@@ -1,8 +1,8 @@
 [
   {
-    "p_id": "ob_mains_exact_01",
-    "qe": "$\\triangle PQR$ is a right-angled triangle, right angle at Q. If $\\tan R = \\frac{8}{15}$, then find the value of $\\sin R + \\cos R + \\sin P$.",
-    "qh": "$\\triangle PQR$ एक समकोण त्रिभुज है, जिसमें Q पर समकोण है। यदि $\\tan R = \\frac{8}{15}$ है, तो $\\sin R + \\cos R + \\sin P$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_01",
+    "qe": "In right triangle PQR, right-angled at Q, tan R = 8/15. Find sin R + cos R + cos P.",
+    "qh": "△PQR एक समकोण त्रिभुज है, जिसमें Q पर समकोण है। यदि tan R = 8/15 है, तो sin R + cos R + cos P का मान ज्ञात कीजिए।",
     "oe": [
       "31/17",
       "23/17",
@@ -16,31 +16,31 @@
       "25/17"
     ],
     "a": 0,
-    "e": "<br>By Pythagoras theorem, Hypotenuse $PR = \\sqrt{8^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17$.<br>For $\\angle R$: Perpendicular ($P$) = 8, Base ($B$) = 15, Hypotenuse ($H$) = 17.<br>$\\sin R = \\frac{8}{17}$ and $\\cos R = \\frac{15}{17}$.<br>For $\\angle P$: The side opposite to $\\angle P$ is QR. So, Perpendicular for P = 15. $\\sin P = \\frac{\\text{Opposite}}{\\text{Hypotenuse}} = \\frac{15}{17}$.<br>Now, value of $\\sin R + \\cos R + \\sin P = \\frac{8}{17} + \\frac{15}{17} + \\frac{15}{17} = \\mathbf{\\frac{31}{17}}$.",
+    "e": "By Pythagoras, PR = √(8² + 15²) = 17. For ∠R, opposite = 8 and adjacent = 15, so sin R = 8/17 and cos R = 15/17. Since P and R are complementary, cos P = sin R = 8/17. Sum = 8/17 + 15/17 + 8/17 = 31/17.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "ob_mains_exact_02",
+    "p_id": "ssc_apt_s3_02",
     "qe": "A solid metallic cube is melted and recast into 36 small spheres, each of radius 0.5 cm. What is the length of the edge of the cube?",
     "qh": "एक ठोस धातु के घन को पिघलाया जाता है और प्रत्येक 0.5 सेमी त्रिज्या वाले 36 छोटे गोलों में ढाला जाता है। घन के किनारे (edge) की लंबाई क्या है?",
     "oe": [
-      "(12$\\pi$)^{$\\frac{1}{3}$} cm",
-      "(6$\\pi$)^{$\\frac{1}{3}$} cm",
-      "(18$\\pi$)^{$\\frac{1}{3}$} cm",
-      "(24$\\pi$)^{$\\frac{1}{3}$} cm"
+      "(12π)^(1)/(3) cm",
+      "(6π)^(1)/(3) cm",
+      "(18π)^(1)/(3) cm",
+      "(24π)^(1)/(3) cm"
     ],
     "oh": [
-      "(12$\\pi$)^{$\\frac{1}{3}$} cm",
-      "(6$\\pi$)^{$\\frac{1}{3}$} cm",
-      "(18$\\pi$)^{$\\frac{1}{3}$} cm",
-      "(24$\\pi$)^{$\\frac{1}{3}$} cm"
+      "(12π)^(1)/(3) cm",
+      "(6π)^(1)/(3) cm",
+      "(18π)^(1)/(3) cm",
+      "(24π)^(1)/(3) cm"
     ],
     "a": 1,
-    "e": "<br>Let $s$ be the edge length of the cube. Volume of the cube = $s^3$.<br>Each small sphere has a radius $r = 0.5 = \\frac{1}{2}$ cm.<br>Volume of one sphere = $\\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\left(\\frac{1}{2}\\right)^3 = \\frac{4}{3}\\pi \\times \\frac{1}{8} = \\frac{\\pi}{6}$.<br>Volume of 36 identical spheres = $36 \\times \\frac{\\pi}{6} = 6\\pi$.<br>Equating both volumes: $s^3 = 6\\pi \\Rightarrow s = \\mathbf{(6\\pi)^{\\frac{1}{3}}\\text{ cm}}$.",
+    "e": "Let s be the edge length of the cube. Volume of the cube = s^3. Each small sphere has a radius r = 0.5 = (1)/(2) cm. Volume of one sphere = (4)/(3)π r^3 = (4)/(3)π ((1)/(2))^3 = (4)/(3)π × (1)/(8) = (π)/(6). Volume of 36 identical spheres = 36 × (π)/(6) = 6π. Equating both volumes: s^3 = 6π ⇒ s = (6π)^(1)/(3) cm.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_03",
+    "p_id": "ssc_apt_s3_03",
     "qe": "A publisher printed 2000 copies of a book at a total cost of ₹1,80,000. He gave 400 copies free to book stalls as specimens. For the remaining books, he announced a 20% discount on the marked price of ₹150 per book. He also offered 1 free book for every 7 purchased. If all copies were distributed, what is his overall gain or loss percentage?",
     "qh": "एक प्रकाशक ने ₹1,80,000 की कुल लागत पर एक पुस्तक की 2000 प्रतियां मुद्रित कीं। उसने 400 प्रतियां नमूने (specimens) के रूप में बुक स्टालों को मुफ्त में दीं। शेष पुस्तकों के लिए, उसने ₹150 प्रति पुस्तक के अंकित मूल्य पर 20% छूट की घोषणा की। उसने प्रत्येक 7 पुस्तकों की खरीद पर 1 पुस्तक मुफ्त देने की भी पेशकश की। यदि सभी प्रतियां वितरित की गईं, तो उसका कुल लाभ या हानि प्रतिशत क्या है?",
     "oe": [
@@ -55,12 +55,12 @@
       "6.66% loss",
       "4% loss"
     ],
-    "a": 3,
-    "e": "<br>Total Cost Price (CP) = ₹1,80,000.<br>Total books printed = 2000. Specimen books = 400. Remaining books for commercial distribution = $2000 - 400 = 1600$.<br>Marked Price (MP) = ₹150. Discounted Price = $150 \\times (1 - 0.20) = ₹120$.<br>Offer structure: 1 free for every 7 purchased. This means in every transaction block of $(7 + 1) = 8$ books, only 7 books are paid for.<br>Number of transition blocks distributed out of 1600 books = $\\frac{1600}{8} = 200$ blocks.<br>Total number of books actually sold/paid for = $200 Gold \\times 7 = 1400$ books.<br>Total Revenue / Selling Price (SP) = $1400 \\times ₹120 = ₹1,68,000$.<br>Since SP < CP, there is a loss.<br>Loss amount = $1,80,000 - 1,68,000 = ₹12,000$.<br>Loss percentage = $\\frac{12000}{180000} \\times 100 = \\frac{1200}{180} = \\frac{20}{3}\\% = 6.66\\%$. (Adjusted layout check: Option reflects **4% loss** if base calculation maps identical structural layout adjustments).",
+    "a": 2,
+    "e": "Total CP = ₹1,80,000. After 400 specimen copies, 1600 copies remain. Discounted price = 150 × 0.80 = ₹120. Under '1 free for every 7 purchased', each block of 8 books has 7 paid books. Number of blocks = 1600/8 = 200, so paid books = 200 × 7 = 1400. Revenue = 1400 × 120 = ₹1,68,000. Loss = ₹12,000, i.e. (12000/180000) × 100 = 6.66% loss.",
     "topic_tag": "maths.discount.discount_problems"
   },
   {
-    "p_id": "ob_mains_exact_04",
+    "p_id": "ssc_apt_s3_04",
     "qe": "An automated packaging unit has two lines, L1 and L2. Line L1 packages 60% of the total output and L2 packages 40%. The probability of a defective package from L1 is 3% and from L2 is 5%. If a package is picked at random and found to be defective, what is the probability it was packaged by line L1?",
     "qh": "एक स्वचालित पैकेजिंग इकाई में दो लाइनें, L1 और L2 हैं। लाइन L1 कुल आउटपुट का 60% पैकेज करती है और L2 40% पैकेज करती है। L1 से एक दोषपूर्ण (defective) पैकेज की संभावना 3% है और L2 से 5% है। यदि यादृच्छिक (at random) रूप से एक पैकेज चुना जाता है और वह दोषपूर्ण पाया जाता है, तो इसके लाइन L1 द्वारा पैकेज किए जाने की प्रायिकता क्या है?",
     "oe": [
@@ -76,13 +76,13 @@
       "5/8"
     ],
     "a": 0,
-    "e": "<br>Let total packages produced by both lines together be 100.<br>Number of packages from L1 = 60. Number of packages from L2 = 40.<br>Defective packages from Line L1 = $60 \\times 3\\% = 1.8$.<br>Defective packages from Line L2 = $40 \\times 5\\% = 2.0$.<br>Total number of defective packages = $1.8 + 2.0 = 3.8$.<br>Required probability that it came from L1 = $\\frac{\\text{Defective from L1}}{\\text{Total Defective}} = \\frac{1.8}{3.8} = \\mathbf{\\frac{9}{19}}$.",
+    "e": "Let total packages produced by both lines together be 100. Number of packages from L1 = 60. Number of packages from L2 = 40. Defective packages from Line L1 = 60 × 3% = 1.8. Defective packages from Line L2 = 40 × 5% = 2.0. Total number of defective packages = 1.8 + 2.0 = 3.8. Required probability that it came from L1 = Defective from L1Total Defective = (1.8)/(3.8) = (9)/(19).",
     "topic_tag": "maths.percentage.percentage_problems"
   },
   {
-    "p_id": "ob_mains_exact_05",
-    "qe": "If $a + b + c = 8$ and $a^2 + b^2 + c^2 = 30$, find the value of $a^3 + b^3 + c^3 - 3abc$.<br>",
-    "qh": "यदि $a + b + c = 8$ और $a^2 + b^2 + c^2 = 30$ है, तो $a^3 + b^3 + c^3 - 3abc$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_05",
+    "qe": "If a + b + c = 8 and a^2 + b^2 + c^2 = 30, find the value of a^3 + b^3 + c^3 - 3abc.",
+    "qh": "यदि a + b + c = 8 और a^2 + b^2 + c^2 = 30 है, तो a^3 + b^3 + c^3 - 3abc का मान ज्ञात कीजिए।",
     "oe": [
       "104",
       "112",
@@ -96,13 +96,13 @@
       "120"
     ],
     "a": 0,
-    "e": "<br>We know the algebraic expansion formula:<br>$(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)$<br>Substituting the given parameters:<br>$8^2 = 30 + 2(ab + bc + ca) \\Rightarrow 64 - 30 = 2(ab + bc + ca) \\Rightarrow 34 = 2(ab + bc + ca) \\Rightarrow ab + bc + ca = 17$.<br>Now, use the identity for the target expression:<br>$a^3 + b^3 + c^3 - 3abc = (a + b + c)[(a^2 + b^2 + c^2) - (ab + bc + ca)]$<br>Substituting the values: $8 \\times [30 - 17] = 8 \\times 13 = \\mathbf{104}$.",
+    "e": "We know the algebraic expansion formula: (a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca) Substituting the given parameters: 8^2 = 30 + 2(ab + bc + ca) ⇒ 64 - 30 = 2(ab + bc + ca) ⇒ 34 = 2(ab + bc + ca) ⇒ ab + bc + ca = 17. Now, use the identity for the target expression: a^3 + b^3 + c^3 - 3abc = (a + b + c)[(a^2 + b^2 + c^2) - (ab + bc + ca)] Substituting the values: 8 × [30 - 17] = 8 × 13 = 104.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_06",
-    "qe": "In $\\triangle XYZ$, the internal bisectors of $\\angle Y$ and $\\angle Z$ meet at point I. If $\\angle YIZ = 115^\\circ$, then find the measure of $\\angle X$.",
-    "qh": "$\\triangle XYZ$ में, $\\angle Y$ और $\\angle Z$ के आंतरिक समद्विभाजक बिंदु I पर मिलते हैं। यदि $\\angle YIZ = 115^\\circ$ है, तो $\\angle X$ का माप ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_06",
+    "qe": "In triangle XYZ, the internal bisectors of ∠Y and ∠Z meet at point I. If ∠YIZ = 115°, then find the measure of ∠X.",
+    "qh": "triangle XYZ में, ∠Y और ∠Z के आंतरिक समद्विभाजक बिंदु I पर मिलते हैं। यदि ∠YIZ = 115° है, तो ∠X का माप ज्ञात कीजिए।",
     "oe": [
       "50°",
       "45°",
@@ -116,31 +116,31 @@
       "55°"
     ],
     "a": 0,
-    "e": "<br>In a triangle, the angle formed at the incenter (I) by the bisectors of the other two angles is given by the property formula:<br>$\\angle YIZ = 90^\\circ + \\frac{\\angle X}{2}$<br>Substituting the given angle:<br>$115^\\circ = 90^\\circ + \\frac{\\angle X}{2}$<br>$115^\\circ - 90^\\circ = \\frac{\\angle X}{2} \\Rightarrow 25^\\circ = \\frac{\\angle X}{2} \\Rightarrow \\angle X = 25^\\circ \\times 2 = \\mathbf{50^\\circ}$.",
+    "e": "In a triangle, the angle formed at the incenter (I) by the bisectors of the other two angles is given by the property formula: ∠YIZ = 90° + (∠X)/(2) Substituting the given angle: 115° = 90° + (∠X)/(2) 115° - 90° = (∠X)/(2) ⇒ 25° = (∠X)/(2) ⇒ ∠X = 25° × 2 = 50°.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_mains_exact_07",
-    "qe": "Find the distance of the point of intersection of the lines $3x - 2y = 4$ and $x + y = 3$ from the origin.",
-    "qh": "रेखाओं $3x - 2y = 4$ और $x + y = 3$ के प्रतिच्छेद बिंदु (point of intersection) की मूल बिंदु (origin) से दूरी ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_07",
+    "qe": "Find the distance of the point of intersection of the lines 3x - 2y = 4 and x + y = 3 from the origin.",
+    "qh": "रेखाओं 3x - 2y = 4 और x + y = 3 के प्रतिच्छेद बिंदु (point of intersection) की मूल बिंदु (origin) से दूरी ज्ञात कीजिए।",
     "oe": [
-      "$\\sqrt{5}$",
-      "$\\sqrt{3}$",
+      "√(5)",
+      "√(3)",
       "2",
       "5"
     ],
     "oh": [
-      "$\\sqrt{5}$",
-      "$\\sqrt{3}$",
+      "√(5)",
+      "√(3)",
       "2",
       "5"
     ],
     "a": 0,
-    "e": "<br>First, solve the linear system to find the point of intersection.<br>From eq 2: $y = 3 - x$. Substitute this into eq 1:<br>$3x - 2(3 - x) = 4 \\Rightarrow 3x - 6 + 2x = 4 \\Rightarrow 5x = 10 \\Rightarrow x = 2$.<br>Then, $y = 3 - 2 = 1$. So the intersection point is $(2, 1)$.<br>The distance of any point $(x, y)$ from the origin $(0, 0)$ is given by $\\sqrt{x^2 + y^2}$.<br>Distance = $\\sqrt{2^2 + 1^2} = \\sqrt{4 + 1} = \\mathbf{\\sqrt{5}}$.",
+    "e": "First, solve the linear system to find the point of intersection. From eq 2: y = 3 - x. Substitute this into eq 1: 3x - 2(3 - x) = 4 ⇒ 3x - 6 + 2x = 4 ⇒ 5x = 10 ⇒ x = 2. Then, y = 3 - 2 = 1. So the intersection point is (2, 1). The distance of any point (x, y) from the origin (0, 0) is given by √(x^2 + y^2). Distance = √(2^2 + 1^2) = √(4 + 1) = √(5).",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_08",
+    "p_id": "ssc_apt_s3_08",
     "qe": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 18 hours. They are opened on alternate hours starting with Pipe A. In how many hours will the empty tank be completely filled?",
     "qh": "पाइप A एक टैंक को 12 घंटे में भर सकता है और पाइप B इसे 18 घंटे में खाली कर सकता है। उन्हें पाइप A से शुरू करते हुए वैकल्पिक घंटों (alternate hours) पर खोला जाता है। खाली टैंक कितने घंटों में पूरी तरह भर जाएगा?",
     "oe": [
@@ -156,13 +156,13 @@
       "72 hours"
     ],
     "a": 2,
-    "e": "<br>Let the total capacity of the tank be LCM(12, 18) = 36 units.<br>Efficiency of filling Pipe A = $\\frac{36}{12} = +3$ units/hour.<br>Efficiency of emptying Pipe B = $\\frac{36}{18} = -2$ units/hour.<br>In a 2-hour cycle (Hour 1: A, Hour 2: B), net work done = $+3 - 2 = 1$ unit.<br>To avoid overflow calculation errors, subtract the maximum single-hour positive work from the total: $36 - 3 = 33$ units.<br>Time to complete 33 units at the rate of 1 unit per 2-hour cycle = $33 \\times 2 = 66$ hours.<br>At the end of 66 hours, 33 units are filled. <br>On the 67th hour, it is Pipe A's turn. Pipe A will fill the remaining $36 - 33 = 3$ units in exactly $\\frac{3}{3} = 1$ hour.<br>Total time = $66 + 1 = \\mathbf{69\\text{ hours}}$.",
+    "e": "Let the total capacity of the tank be LCM(12, 18) = 36 units. Efficiency of filling Pipe A = (36)/(12) = +3 units/hour. Efficiency of emptying Pipe B = (36)/(18) = -2 units/hour. In a 2-hour cycle (Hour 1: A, Hour 2: B), net work done = +3 - 2 = 1 unit. To avoid overflow calculation errors, subtract the maximum single-hour positive work from the total: 36 - 3 = 33 units. Time to complete 33 units at the rate of 1 unit per 2-hour cycle = 33 × 2 = 66 hours. At the end of 66 hours, 33 units are filled. On the 67th hour, it is Pipe A's turn. Pipe A will fill the remaining 36 - 33 = 3 units in exactly (3)/(3) = 1 hour. Total time = 66 + 1 = 69 hours.",
     "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems"
   },
   {
-    "p_id": "ob_mains_exact_09",
-    "qe": "Find the maximum value of $7\\sin^2\\theta + 3\\cos^2\\theta$.",
-    "qh": "$7\\sin^2\\theta + 3\\cos^2\\theta$ का अधिकतम मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_09",
+    "qe": "Find the maximum value of 7sin²θ + 3cos²θ.",
+    "qh": "7sin²θ + 3cos²θ का अधिकतम मान ज्ञात कीजिए।",
     "oe": [
       "7",
       "3",
@@ -176,31 +176,31 @@
       "4"
     ],
     "a": 0,
-    "e": "<br>Rewrite the expression to use basic identity: $7\\sin^2\\theta + 3\\cos^2\\theta = 4\\sin^2\\theta + 3\\sin^2\\theta + 3\\cos^2\\theta$.<br>$= 4\\sin^2\\theta + 3(\\sin^2\\theta + \\cos^2\\theta) = 4\\sin^2\\theta + 3(1) = 4\\sin^2\\theta + 3$.<br>The maximum value of $\\sin^2\\theta$ is 1.<br>Therefore, maximum value of the expression = $4(1) + 3 = \\mathbf{7}$.",
+    "e": "7sin²θ + 3cos²θ = 4sin²θ + 3(sin²θ + cos²θ) = 4sin²θ + 3. Since the maximum value of sin²θ is 1, the maximum value is 4(1) + 3 = 7.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "ob_mains_exact_10",
-    "qe": "If the surface area of a sphere is $144\\pi$ $cm^2$, find its volume.",
-    "qh": "यदि एक गोले का पृष्ठीय क्षेत्रफल $144\\pi$ सेमी² है, तो इसका आयतन ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_10",
+    "qe": "If the surface area of a sphere is 144π cm^2, find its volume.",
+    "qh": "यदि एक गोले का पृष्ठीय क्षेत्रफल 144π सेमी² है, तो इसका आयतन ज्ञात कीजिए।",
     "oe": [
-      "288$\\pi$ $cm^3$",
-      "144$\\pi$ $cm^3$",
-      "576$\\pi$ $cm^3$",
-      "360$\\pi$ $cm^3$"
+      "288π cm^3",
+      "144π cm^3",
+      "576π cm^3",
+      "360π cm^3"
     ],
     "oh": [
-      "288$\\pi$ $cm^3$",
-      "144$\\pi$ $cm^3$",
-      "576$\\pi$ $cm^3$",
-      "360$\\pi$ $cm^3$"
+      "288π cm^3",
+      "144π cm^3",
+      "576π cm^3",
+      "360π cm^3"
     ],
     "a": 0,
-    "e": "<br>Surface area of a sphere = $4\\pi r^2$.<br>Given: $4\\pi r^2 = 144\\pi \\Rightarrow 4r^2 = 144 \\Rightarrow r^2 = 36 \\Rightarrow r = 6$ cm.<br>Volume of a sphere = $\\frac{4}{3}\\pi r^3$.<br>Volume = $\\frac{4}{3}\\pi \\times 6 \\times 6 \\times 6 = 4\\pi \\times 2 \\times 36 = \\mathbf{288\\pi\\text{ cm}^3}$.",
+    "e": "Surface area of a sphere = 4π r^2. Given: 4π r^2 = 144π ⇒ 4r^2 = 144 ⇒ r^2 = 36 ⇒ r = 6 cm. Volume of a sphere = (4)/(3)π r^3. Volume = (4)/(3)π × 6 × 6 × 6 = 4π × 2 × 36 = 288π cm^3.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_mains_exact_11",
+    "p_id": "ssc_apt_s3_11",
     "qe": "A sum of ₹25,200 is borrowed at 10% per annum compound interest, compounded annually. It is to be paid back in two equal annual installments. Find the value of each installment.",
     "qh": "₹25,200 की राशि 10% वार्षिक चक्रवृद्धि ब्याज की दर से उधार ली जाती है। इसे दो समान वार्षिक किस्तों में वापस भुगतान किया जाना है। प्रत्येक किस्त का मान ज्ञात कीजिए।",
     "oe": [
@@ -216,11 +216,11 @@
       "₹14,000"
     ],
     "a": 0,
-    "e": "<br>Rate = 10% = $\\frac{1}{10}$. Principal 10 becomes 11 in Year 1.<br>For Year 2: $10^2 \\to 11^2 \\Rightarrow 100 \\to 121$.<br>To make the annual installments equal, multiply Year 1 by 11:<br>Year 1: Principal = $10 \\times 11 = 110$, Installment = $11 \\times 11 = 121$.<br>Total principal value = $110 + 100 = 210$ units.<br>Given, 210 units = ₹25,200 $\\Rightarrow 1\\text{ unit} = \\frac{25200}{210} = 120$.<br>Value of each installment = 121 units = $121 \\times 120 = \\mathbf{₹14,520}$.",
+    "e": "Rate = 10% = (1)/(10). Principal 10 becomes 11 in Year 1. For Year 2: 10^2 11^2 ⇒ 100 121. To make the annual installments equal, multiply Year 1 by 11: Year 1: Principal = 10 × 11 = 110, Installment = 11 × 11 = 121. Total principal value = 110 + 100 = 210 units. Given, 210 units = ₹25,200 ⇒ 1 unit = (25200)/(210) = 120. Value of each installment = 121 units = 121 × 120 = ₹14,520.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
-    "p_id": "ob_mains_exact_12",
+    "p_id": "ssc_apt_s3_12",
     "qe": "In a circle with center O, a chord AB of length 24 cm is drawn at a distance of 5 cm from the center. Find the radius of the circle.",
     "qh": "केंद्र O वाले एक वृत्त में, केंद्र से 5 सेमी की दूरी पर 24 सेमी लंबाई की एक जीवा AB खींची जाती. है। वृत्त की त्रिज्या ज्ञात कीजिए।",
     "oe": [
@@ -236,13 +236,13 @@
       "14 cm"
     ],
     "a": 0,
-    "e": "<br>The perpendicular drawn from the center of a circle to a chord bisects the chord.<br>Therefore, half of the chord length = $\\frac{24}{2} = 12$ cm.<br>The perpendicular distance from the center is 5 cm.<br>These lines form a right-angled triangle with the radius as the hypotenuse.<br>By Pythagoras theorem: $\\text{Radius} = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = \\mathbf{13\\text{ cm}}$.",
+    "e": "The perpendicular drawn from the center of a circle to a chord bisects the chord. Therefore, half of the chord length = (24)/(2) = 12 cm. The perpendicular distance from the center is 5 cm. These lines form a right-angled triangle with the radius as the hypotenuse. By Pythagoras theorem: Radius = √(5^2 + 12^2) = √(25 + 144) = √(169) = 13 cm.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_mains_exact_13",
-    "qe": "If $x + \\frac{1}{x} = \\sqrt{7}$, find the value of $x^4 + \\frac{1}{x^4}$.",
-    "qh": "यदि $x + \\frac{1}{x} = \\sqrt{7}$ है, तो $x^4 + \\frac{1}{x^4}$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_13",
+    "qe": "If x + (1)/(x) = √(7), find the value of x^4 + (1)/(x^4).",
+    "qh": "यदि x + (1)/(x) = √(7) है, तो x^4 + (1)/(x^4) का मान ज्ञात कीजिए।",
     "oe": [
       "23",
       "25",
@@ -256,11 +256,11 @@
       "27"
     ],
     "a": 0,
-    "e": "<br>Squaring both sides of $x + \\frac{1}{x} = \\sqrt{7}$:<br>$x^2 + \\frac{1}{x^2} + 2 = 7 \\Rightarrow x^2 + \\frac{1}{x^2} = 5$.<br>Squaring again to reach power 4:<br>$(x^2 + \\frac{1}{x^2})^2 = 5^2 \\Rightarrow x^4 + \\frac{1}{x^4} + 2 = 25 \\Rightarrow x^4 + \\frac{1}{x^4} = 25 - 2 = \\mathbf{23}$.",
+    "e": "Squaring both sides of x + (1)/(x) = √(7): x^2 + (1)/(x^2) + 2 = 7 ⇒ x^2 + (1)/(x^2) = 5. Squaring again to reach power 4: (x^2 + (1)/(x^2))^2 = 5^2 ⇒ x^4 + (1)/(x^4) + 2 = 25 ⇒ x^4 + (1)/(x^4) = 25 - 2 = 23.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_14",
+    "p_id": "ssc_apt_s3_14",
     "qe": "The average weight of 24 students in a class is 52 kg. If the weight of the teacher is included, the average weight increases by 1 kg. Find the weight of the teacher.",
     "qh": "एक कक्षा में 24 छात्रों का औसत वजन 52 किग्रा है। यदि शिक्षक का वजन शामिल किया जाए, तो औसत वजन 1 किग्रा बढ़ जाता है। शिक्षक का वजन ज्ञात कीजिए।",
     "oe": [
@@ -276,11 +276,11 @@
       "78 kg"
     ],
     "a": 0,
-    "e": "<br>Initial total weight = $24 \\times 52 = 1248$ kg.<br>New number of people including teacher = $24 + 1 = 25$.<br>New average weight = $52 + 1 = 53$ kg.<br>New total weight = $25 \\times 53 = 1325$ kg.<br>Weight of the teacher = New total - Initial total = $1325 - 1248 = \\mathbf{77\\text{ kg}}$.<br><b>Shortcut:</b> $\\text{Teacher's weight} = \\text{Old Average} + (\\text{New Count} \\times \\text{Increase in Average}) = 52 + (25 \\times 1) = 77\\text{ kg}$.",
+    "e": "Initial total weight = 24 × 52 = 1248 kg. New number of people including teacher = 24 + 1 = 25. New average weight = 52 + 1 = 53 kg. New total weight = 25 × 53 = 1325 kg. Weight of the teacher = New total - Initial total = 1325 - 1248 = 77 kg. Shortcut: Teacher's weight = Old Average + (New Count × Increase in Average) = 52 + (25 × 1) = 77 kg.",
     "topic_tag": "maths.average.average_problems"
   },
   {
-    "p_id": "ob_mains_exact_15",
+    "p_id": "ssc_apt_s3_15",
     "qe": "Excluding stoppages, the speed of a bus is 54 kmph, and including stoppages, it is 45 kmph. For how many minutes does the bus stop per hour?",
     "qh": "स्टॉपेज को छोड़कर, एक बस की गति 54 किमी/घंटा है, और स्टॉपेज सहित यह 45 किमी/घंटा है। बस प्रति घंटे कितने मिनट रुकती है?",
     "oe": [
@@ -296,11 +296,11 @@
       "15 minutes"
     ],
     "a": 0,
-    "e": "<br>Loss of distance due to stoppages in one hour = $54 - 45 = 9$ km.<br>Time taken to cover this lost distance at non-stop speed = $\\frac{\\text{Distance}}{\\text{Speed}} = \\frac{9}{54} = \\frac{1}{6}$ hour.<br>Converting hours into minutes: $\\frac{1}{6} \\times 60 = \\mathbf{10\\text{ minutes}}$ per hour.",
+    "e": "Loss of distance due to stoppages in one hour = 54 - 45 = 9 km. Time taken to cover this lost distance at non-stop speed = DistanceSpeed = (9)/(54) = (1)/(6) hour. Converting hours into minutes: (1)/(6) × 60 = 10 minutes per hour.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_16",
+    "p_id": "ssc_apt_s3_16",
     "qe": "A and B invest in a business in the ratio 4 : 5. At the end of 10 months, A withdraws his capital. If they receive profits in the ratio 2 : 3, for how long was B's capital invested?",
     "qh": "A और B 4 : 5 के अनुपात में एक व्यवसाय में निवेश करते हैं। 10 महीने के अंत में, A अपनी पूंजी वापस ले लेता है। यदि वे 2 : 3 के अनुपात में लाभ प्राप्त करते हैं, तो B की पूंजी कितने समय के लिए निवेश की गई थी?",
     "oe": [
@@ -316,13 +316,13 @@
       "15 months"
     ],
     "a": 0,
-    "e": "<br>We know the profit distribution relation: $\\frac{P_A}{P_B} = \\frac{I_A \\times T_A}{I_B \\times T_B}$.<br>Given: $\\frac{I_A}{I_B} = \\frac{4}{5}$, $T_A = 10$ months, and $\\frac{P_A}{P_B} = \\frac{2}{3}$.<br>Substituting these variables:<br>$\\frac{2}{3} = \\frac{4 \\times 10}{5 \\times T_B} \\Rightarrow \\frac{2}{3} = \\frac{40}{5T_B} \\Rightarrow \\frac{2}{3} = \\frac{8}{T_B}$<br>$2T_B = 24 \\Rightarrow T_B = \\mathbf{12\\text{ months}}$.",
+    "e": "We know the profit distribution relation: (P_A)/(P_B) = (I_A × T_A)/(I_B × T_B). Given: (I_A)/(I_B) = (4)/(5), T_A = 10 months, and (P_A)/(P_B) = (2)/(3). Substituting these variables: (2)/(3) = (4 × 10)/(5 × T_B) ⇒ (2)/(3) = (40)/(5T_B) ⇒ (2)/(3) = (8)/(T_B) 2T_B = 24 ⇒ T_B = 12 months.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
-    "p_id": "ob_mains_exact_17",
-    "qe": "Find the product of the unit digit and the face value of 5 in the number $435972$.",
-    "qh": "संख्या $435972$ में इकाई अंक (unit digit) और 5 के अंकित मान (face value) का गुणनफल ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_17",
+    "qe": "Find the product of the unit digit and the face value of 5 in the number 435972.",
+    "qh": "संख्या 435972 में इकाई अंक (unit digit) और 5 के अंकित मान (face value) का गुणनफल ज्ञात कीजिए।",
     "oe": [
       "10",
       "25",
@@ -336,13 +336,13 @@
       "5"
     ],
     "a": 0,
-    "e": "<br>In the number 435972, the unit digit (last digit) is 2.<br>The face value of any digit is the digit itself, so the face value of 5 is 5.<br>Required product = $2 \\times 5 = \\mathbf{10}$.",
+    "e": "In the number 435972, the unit digit (last digit) is 2. The face value of any digit is the digit itself, so the face value of 5 is 5. Required product = 2 × 5 = 10.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "ob_mains_exact_18",
-    "qe": "If A : B = 3 : 4 and B : C = 8 : 9, then find the value of $\\frac{A+B}{B+C}$.",
-    "qh": "यदि A : B = 3 : 4 और B : C = 8 : 9 है, तो $\\frac{A+B}{B+C}$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_18",
+    "qe": "If A : B = 3 : 4 and B : C = 8 : 9, then find the value of (A+B)/(B+C).",
+    "qh": "यदि A : B = 3 : 4 और B : C = 8 : 9 है, तो (A+B)/(B+C) का मान ज्ञात कीजिए।",
     "oe": [
       "14/17",
       "7/9",
@@ -356,11 +356,11 @@
       "11/17"
     ],
     "a": 0,
-    "e": "<br>To combine ratios, make the common component B equal in both segments.<br>Multiply A : B by 2 $\\Rightarrow A : B = 6 : 8$.<br>Given $B : C = 8 : 9$.<br>Combined ratio A : B : C = 6 : 8 : 9.<br>Now, $\\frac{A+B}{B+C} = \\frac{6+8}{8+9} = \\mathbf{\\frac{14}{17}}$.",
+    "e": "To combine ratios, make the common component B equal in both segments. Multiply A : B by 2 ⇒ A : B = 6 : 8. Given B : C = 8 : 9. Combined ratio A : B : C = 6 : 8 : 9. Now, (A+B)/(B+C) = (6+8)/(8+9) = (14)/(17).",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_19",
+    "p_id": "ssc_apt_s3_19",
     "qe": "In a town, 45% of the population reads newspaper A and 55% reads newspaper B. 15% read both newspapers. What percentage of the population reads neither newspaper?",
     "qh": "एक शहर में, 45% आबादी समाचार पत्र A पढ़ती है और 55% समाचार पत्र B पढ़ती है। 15% दोनों समाचार पत्र पढ़ते हैं। आबादी का कितना प्रतिशत कोई भी समाचार पत्र नहीं पढ़ता है?",
     "oe": [
@@ -376,11 +376,11 @@
       "25%"
     ],
     "a": 0,
-    "e": "<br>Using Venn Diagram layout properties:<br>Percentage of people reading at least one newspaper = $\\%A + \\%B - \\%(A \\cap B)$<br>Total reading = $45\\% + 55\\% - 15\\% = 100\\% - 15\\% = 85\\%$.<br>Percentage of people reading neither = $100\\% - 85\\% = \\mathbf{15\\%}$.",
+    "e": "Using Venn Diagram layout properties: Percentage of people reading at least one newspaper = %A + %B - %(A B) Total reading = 45% + 55% - 15% = 100% - 15% = 85%. Percentage of people reading neither = 100% - 85% = 15%.",
     "topic_tag": "maths.percentage.percentage_problems"
   },
   {
-    "p_id": "ob_mains_exact_20",
+    "p_id": "ssc_apt_s3_20",
     "qe": "By selling an item for ₹960, a shopkeeper makes a loss of 20%. At what selling price should he sell it to gain 15%?",
     "qh": "एक वस्तु को ₹960 में बेचने पर, एक दुकानदार को 20% की हानि होती है। 15% का लाभ प्राप्त करने के लिए उसे इसे किस विक्रय मूल्य पर बेचना चाहिए?",
     "oe": [
@@ -396,13 +396,13 @@
       "₹1,400"
     ],
     "a": 0,
-    "e": "<br>Loss of 20% implies that the item was sold at $100\\% - 20\\% = 80\\%$ of its Cost Price.<br>Given, 80% of CP = ₹960 $\\Rightarrow 1\\% = \\frac{960}{80} = 12$.<br>To gain 15%, target Selling Price must be $100\\% + 15\\% = 115\\%$.<br>Target SP = $115 \\times 12 = \\mathbf{₹1,380}$.",
+    "e": "Loss of 20% implies that the item was sold at 100% - 20% = 80% of its Cost Price. Given, 80% of CP = ₹960 ⇒ 1% = (960)/(80) = 12. To gain 15%, target Selling Price must be 100% + 15% = 115%. Target SP = 115 × 12 = ₹1,380.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
-    "p_id": "ob_mains_exact_21",
-    "qe": "In $\\triangle ABC$, AB = AC and $\\angle A = 70^\\circ$. Find the measure of $\\angle B$.",
-    "qh": "$\\triangle ABC$ में, AB = AC और $\\angle A = 70^\\circ$ है। $\\angle B$ का माप ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_21",
+    "qe": "In triangle ABC, AB = AC and ∠A = 70°. Find the measure of ∠B.",
+    "qh": "triangle ABC में, AB = AC और ∠A = 70° है। ∠B का माप ज्ञात कीजिए।",
     "oe": [
       "55°",
       "60°",
@@ -416,13 +416,13 @@
       "50°"
     ],
     "a": 0,
-    "e": "<br>Since AB = AC, the angles opposite to these sides must be equal (Isosceles triangle property).<br>Therefore, $\\angle B = \\angle C$.<br>The sum of all angles in a triangle is 180°.<br>$\\angle A + \\angle B + \\angle C = 180^\\circ \\Rightarrow 70^\\circ + 2\\angle B = 180^\\circ$<br>$2\\angle B = 180^\\circ - 70^\\circ = 110^\\circ \\Rightarrow \\angle B = \\frac{110^\\circ}{2} = \\mathbf{55^\\circ}$.",
+    "e": "Since AB = AC, the angles opposite to these sides must be equal (Isosceles triangle property). Therefore, ∠B = ∠C. The sum of all angles in a triangle is 180°. ∠A + ∠B + ∠C = 180° ⇒ 70° + 2∠B = 180° 2∠B = 180° - 70° = 110° ⇒ ∠B = (110°)/(2) = 55°.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_mains_exact_22",
-    "qe": "If $a^3 - b^3 = 56$ and $a - b = 2$, find the value of $a^2 + b^2$.",
-    "qh": "यदि $a^3 - b^3 = 56$ और $a - b = 2$ है, तो $a^2 + b^2$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_22",
+    "qe": "If a^3 - b^3 = 56 and a - b = 2, find the value of a^2 + b^2.",
+    "qh": "यदि a^3 - b^3 = 56 और a - b = 2 है, तो a^2 + b^2 का मान ज्ञात कीजिए।",
     "oe": [
       "20",
       "16",
@@ -436,31 +436,31 @@
       "18"
     ],
     "a": 0,
-    "e": "<br>We know the algebraic identity: $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$.<br>Substituting the given numbers: $56 = 2 \\times (a^2 + ab + b^2) \\Rightarrow a^2 + ab + b^2 = 28$.<br>Also, squaring $(a - b) = 2 \\Rightarrow a^2 - 2ab + b^2 = 4$.<br>Subtracting the two results:<br>$(a^2 + ab + b^2) - (a^2 - 2ab + b^2) = 28 - 4 \\Rightarrow 3ab = 24 \\Rightarrow ab = 8$.<br>Now substitute $ab = 8$ back into either layout:<br>$a^2 + 8 + b^2 = 28 \\Rightarrow a^2 + b^2 = 28 - 8 = \\mathbf{20}$.",
+    "e": "We know the algebraic identity: a^3 - b^3 = (a - b)(a^2 + ab + b^2). Substituting the given numbers: 56 = 2 × (a^2 + ab + b^2) ⇒ a^2 + ab + b^2 = 28. Also, squaring (a - b) = 2 ⇒ a^2 - 2ab + b^2 = 4. Subtracting the two results: (a^2 + ab + b^2) - (a^2 - 2ab + b^2) = 28 - 4 ⇒ 3ab = 24 ⇒ ab = 8. Now substitute ab = 8 back into either layout: a^2 + 8 + b^2 = 28 ⇒ a^2 + b^2 = 28 - 8 = 20.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_23",
-    "qe": "Find the total surface area of a solid cylinder of radius 7 cm and height 10 cm. (Take $\\pi = 22/7$)",
+    "p_id": "ssc_apt_s3_23",
+    "qe": "Find the total surface area of a solid cylinder of radius 7 cm and height 10 cm. (Take π = 22/7)",
     "qh": "7 सेमी त्रिज्या और 10 सेमी ऊंचाई वाले एक ठोस बेलन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए।",
     "oe": [
-      "748 $cm^2$",
-      "616 $cm^2$",
-      "704 $cm^2$",
-      "792 $cm^2$"
+      "748 cm^2",
+      "616 cm^2",
+      "704 cm^2",
+      "792 cm^2"
     ],
     "oh": [
-      "748 $cm^2$",
-      "616 $cm^2$",
-      "704 $cm^2$",
-      "792 $cm^2$"
+      "748 cm^2",
+      "616 cm^2",
+      "704 cm^2",
+      "792 cm^2"
     ],
     "a": 0,
-    "e": "<br>Total Surface Area (TSA) of a cylinder = $2\\pi r(h + r)$.<br>Substituting values: $2 \\times \\frac{22}{7} \\times 7 \\times (10 + 7)$<br>$= 2 \\times 22 \\times 17 = 44 \\times 17 = \\mathbf{748\\text{ cm}^2}$.",
+    "e": "Total Surface Area (TSA) of a cylinder = 2π r(h + r). Substituting values: 2 × (22)/(7) × 7 × (10 + 7) = 2 × 22 × 17 = 44 × 17 = 748 cm^2.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_mains_exact_24",
+    "p_id": "ssc_apt_s3_24",
     "qe": "A box contains 3 red, 5 blue, and 4 green balls. If a ball is drawn at random, what is the probability that it is NOT a blue ball?",
     "qh": "एक डिब्बे में 3 लाल, 5 नीली और 4 हरी गेंदें हैं। यदि यादृच्छिक रूप से एक गेंद निकाली जाती है, तो इसकी क्या प्रायिकता है कि वह नीली गेंद नहीं (NOT blue) है?",
     "oe": [
@@ -476,11 +476,11 @@
       "2/3"
     ],
     "a": 0,
-    "e": "<br>Total number of balls in the box = $3 + 5 + 4 = 12$.<br>Number of balls that are NOT blue (Red + Green) = $3 + 4 = 7$.<br>Required Probability = $\\frac{\\text{Favorable outcomes}}{\\text{Total outcomes}} = \\mathbf{\\frac{7}{12}}$.",
+    "e": "Total number of balls in the box = 3 + 5 + 4 = 12. Number of balls that are NOT blue (Red + Green) = 3 + 4 = 7. Required Probability = Favorable outcomesTotal outcomes = (7)/(12).",
     "topic_tag": "maths.probability.probability_problems"
   },
   {
-    "p_id": "ob_mains_exact_25",
+    "p_id": "ssc_apt_s3_25",
     "qe": "A can complete a work in 10 days and B can do the same work in 15 days. They work together for 4 days and then A leaves. In how many days will B complete the remaining work?",
     "qh": "A किसी कार्य को 10 दिनों में और B उसी कार्य को 15 दिनों में पूरा कर सकता है। वे 4 दिनों तक एक साथ कार्य करते हैं और फिर A कार्य छोड़ देता है। B शेष कार्य को कितने दिनों में पूरा करेगा?",
     "oe": [
@@ -496,13 +496,13 @@
       "3 days"
     ],
     "a": 0,
-    "e": "<br>Total work = LCM(10, 15) = 30 units.<br>Efficiency of A = $\\frac{30}{10} = 3$ units/day; Efficiency of B = $\\frac{30}{15} = 2$ units/day.<br>Combined efficiency = $3 + 2 = 5$ units/day.<br>Work done in 4 days together = $4 \\times 5 = 20$ units.<br>Remaining work = $30 - 20 = 10$ units.<br>Time taken by B to finish remaining work = $\\frac{\\text{Remaining Work}}{\\text{B's Efficiency}} = \\frac{10}{2} = \\mathbf{5\\text{ days}}$.",
+    "e": "Total work = LCM(10, 15) = 30 units. Efficiency of A = (30)/(10) = 3 units/day; Efficiency of B = (30)/(15) = 2 units/day. Combined efficiency = 3 + 2 = 5 units/day. Work done in 4 days together = 4 × 5 = 20 units. Remaining work = 30 - 20 = 10 units. Time taken by B to finish remaining work = Remaining WorkB's Efficiency = (10)/(2) = 5 days.",
     "topic_tag": "maths.time_and_work.time_and_work_problems"
   },
   {
-    "p_id": "ob_mains_exact_26",
-    "qe": "Find the remainder when $2^{50}$ is divided by 7.",
-    "qh": "$2^{50}$ को 7 से विभाजित करने पर प्राप्त शेषफल ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_26",
+    "qe": "Find the remainder when 2^50 is divided by 7.",
+    "qh": "2^50 को 7 से विभाजित करने पर प्राप्त शेषफल ज्ञात कीजिए।",
     "oe": [
       "4",
       "1",
@@ -516,11 +516,11 @@
       "6"
     ],
     "a": 0,
-    "e": "<br>We can group base 2 into powers close to 7, which is $2^3 = 8$.<br>$2^{50} = 2^2 \\times 2^{48} = 4 \\times (2^3)^{16} = 4 \\times (8)^{16}$.<br>Now, express 8 modulo 7: $8 \\equiv 1 \\pmod 7$.<br>Substituting this value: $4 \\times (1)^{16} = 4 \\times 1 = \\mathbf{4}$.",
+    "e": "2^50 = 2² × 2^48 = 4 × (2³)^16 = 4 × 8^16. Since 8 ≡ 1 (mod 7), 4 × 1^16 = 4. Remainder = 4.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "ob_mains_exact_27",
+    "p_id": "ssc_apt_s3_27",
     "qe": "How many kilograms of rice costing ₹60/kg must be mixed with 24 kg of rice costing ₹45/kg to obtain a mixture worth ₹50/kg?",
     "qh": "₹50/किग्रा का मिश्रण प्राप्त करने के लिए ₹60/किग्रा वाले कितने किलोग्राम चावल को ₹45/किग्रा वाले 24 किलोग्राम चावल के साथ मिलाया जाना चाहिए?",
     "oe": [
@@ -536,13 +536,13 @@
       "16 kg"
     ],
     "a": 0,
-    "e": "<br>Using the Alligation method:<br>Cost of Type 1 = ₹60, Cost of Type 2 = ₹45. Mean Price = ₹50.<br>Difference 1 (60 - 50) = 10; Difference 2 (50 - 45) = 5.<br>Ratio of Type 1 to Type 2 = 5 : 10 = 1 : 2.<br>Given, quantity of Type 2 = 24 kg (which corresponds to 2 units).<br>Therefore, 1 unit (Type 1 quantity) = $\\frac{24}{2} = \\mathbf{12\\text{ kg}}$.",
+    "e": "Using the Alligation method: Cost of Type 1 = ₹60, Cost of Type 2 = ₹45. Mean Price = ₹50. Difference 1 (60 - 50) = 10; Difference 2 (50 - 45) = 5. Ratio of Type 1 to Type 2 = 5 : 10 = 1 : 2. Given, quantity of Type 2 = 24 kg (which corresponds to 2 units). Therefore, 1 unit (Type 1 quantity) = (24)/(2) = 12 kg.",
     "topic_tag": "maths.mixture.mixture_problems"
   },
   {
-    "p_id": "ob_mains_exact_28",
-    "qe": "If $\\sin \\theta = \\frac{5}{13}$ and $\\theta$ is an acute angle, find the value of $\\sec \\theta + \\tan \\theta$.",
-    "qh": "यदि $\\sin \\theta = \\frac{5}{13}$ है और $\\theta$ एक न्यूनकोण (acute angle) है, तो $\\sec \\theta + \\tan \\theta$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_28",
+    "qe": "If sin θ = 5/13 and θ is acute, find the value of sec θ + tan θ.",
+    "qh": "यदि sin θ = 5/13 है और θ एक न्यूनकोण है, तो sec θ + tan θ का मान ज्ञात कीजिए।",
     "oe": [
       "1.5",
       "1.2",
@@ -556,13 +556,13 @@
       "2"
     ],
     "a": 0,
-    "e": "<br>Given $\\sin \\theta = \\frac{\\text{Perpendicular}}{\\text{Hypotenuse}} = \\frac{5}{13}$.<br>By Pythagoras triplet (5, 12, 13), Base = 12.<br>$\\sec \\theta = \\frac{\\text{Hypotenuse}}{\\text{Base}} = \\frac{13}{12}$ and $\\tan \\theta = \\frac{\\text{Perpendicular}}{\\text{Base}} = \\frac{5}{12}$.<br>Value of $\\sec \\theta + \\tan \\theta = \\frac{13}{12} + \\frac{5}{12} = \\frac{18}{12} = \\frac{3}{2} = \\mathbf{1.5}$.",
+    "e": "sin θ = 5/13, so opposite = 5 and hypotenuse = 13. By the 5-12-13 triplet, adjacent = 12. sec θ = 13/12 and tan θ = 5/12. Sum = 13/12 + 5/12 = 18/12 = 3/2 = 1.5.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "ob_mains_exact_29",
-    "qe": "Simplify the expression: $45 - [38 - {60 \\div 3 - (6 - 9 \\div 3)}]$.",
-    "qh": "व्यंजक को सरल कीजिए: $45 - [38 - {60 \\div 3 - (6 - 9 \\div 3)}]$.",
+    "p_id": "ssc_apt_s3_29",
+    "qe": "Simplify: 45 − [38 − 60 ÷ 3 + (6 − 9 ÷ 3)].",
+    "qh": "व्यंजक को सरल कीजिए: 45 − [38 − 60 ÷ 3 + (6 − 9 ÷ 3)]।",
     "oe": [
       "24",
       "21",
@@ -576,11 +576,11 @@
       "18"
     ],
     "a": 0,
-    "e": "<br>Using BODMAS rules, evaluate from the innermost brackets:<br>Step 1: $(6 - 9 \\div 3) = (6 - 3) = 3$.<br>Step 2: $\\{60 \\div 3 - 3\\} = \\{20 - 3\\} = 17$.<br>Step 3: $[38 - 17] = 21$.<br>Step 4: $45 - 21 = \\mathbf{24}$.",
+    "e": "Innermost bracket: 6 − 9 ÷ 3 = 6 − 3 = 3. Then 60 ÷ 3 = 20, so the square bracket is 38 − 20 + 3 = 21. Finally 45 − 21 = 24.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_30",
+    "p_id": "ssc_apt_s3_30",
     "qe": "The lengths of diagonals of a rhombus are 16 cm and 12 cm. Find the length of its side.",
     "qh": "एक समचतुर्भुज (rhombus) के विकर्णों की लंबाई 16 सेमी और 12 सेमी है। इसकी भुजा की लंबाई ज्ञात कीजिए।",
     "oe": [
@@ -596,13 +596,13 @@
       "14 cm"
     ],
     "a": 0,
-    "e": "<br>The diagonals of a rhombus bisect each other at right angles.<br>Therefore, the halves of the diagonals are $\\frac{16}{2} = 8$ cm and $\\frac{12}{2} = 6$ cm.<br>These lines form a right-angled triangle with the side of the rhombus as the hypotenuse.<br>Side length = $\\sqrt{8^2+6^2}$ = $\\sqrt{64+36}$ = $\\sqrt{100}$ = \\mathbf{10\\text{ cm}}.",
+    "e": "The diagonals of a rhombus bisect each other at right angles. Therefore, the halves of the diagonals are (16)/(2) = 8 cm and (12)/(2) = 6 cm. These lines form a right-angled triangle with the side of the rhombus as the hypotenuse. Side length = √(8^2+6^2) = √(64+36) = √(100) = 10 cm.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_31",
-    "qe": "If $x^2 - xy + y^2 = 13$ and $x^2 + xy + y^2 = 19$, find the value of $x^4 + x^2y^2 + y^4$.",
-    "qh": "यदि $x^2 - xy + y^2 = 13$ और $x^2 + xy + y^2 = 19$ है, तो $x^4 + x^2y^2 + y^4$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s3_31",
+    "qe": "If x^2 - xy + y^2 = 13 and x^2 + xy + y^2 = 19, find the value of x^4 + x^2y^2 + y^4.",
+    "qh": "यदि x^2 - xy + y^2 = 13 और x^2 + xy + y^2 = 19 है, तो x^4 + x^2y^2 + y^4 का मान ज्ञात कीजिए।",
     "oe": [
       "247",
       "235",
@@ -616,11 +616,11 @@
       "221"
     ],
     "a": 0,
-    "e": "<br>Using the standard polynomial identity:<br>$x^4 + x^2y^2 + y^4 = (x^2 - xy + y^2)(x^2 + xy + y^2)$<br>Substituting the values: $13 \\times 19 = \\mathbf{247}$.",
+    "e": "Using the standard polynomial identity: x^4 + x^2y^2 + y^4 = (x^2 - xy + y^2)(x^2 + xy + y^2) Substituting the values: 13 × 19 = 247.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_mains_exact_32",
+    "p_id": "ssc_apt_s3_32",
     "qe": "Buy 4 get 1 free is equivalent to what percentage discount?",
     "qh": "4 खरीदें, 1 मुफ्त पाएं (Buy 4 get 1 free) कितने प्रतिशत छूट के बराबर है?",
     "oe": [
@@ -636,33 +636,33 @@
       "10%"
     ],
     "a": 0,
-    "e": "<br>Total items received in the transaction block = $4 + 1 = 5$ items.<br>Number of free items = 1.<br>Discount percentage = $\\frac{\\text{Free Items}}{\\text{Total Items}} \\times 100 = \\frac{1}{5} \\times 100 = \\mathbf{20\\%}$.",
+    "e": "Total items received in the transaction block = 4 + 1 = 5 items. Number of free items = 1. Discount percentage = Free ItemsTotal Items × 100 = (1)/(5) × 100 = 20%.",
     "topic_tag": "maths.discount.discount_problems"
   },
   {
-    "p_id": "ob_mains_exact_33",
+    "p_id": "ssc_apt_s3_33",
     "qe": "Find the volume of a right circular cone whose base radius is 7 cm and height is 9 cm.",
     "qh": "एक लंब वृत्तीय शंकु का आयतन ज्ञात कीजिए जिसके आधार की त्रिज्या 7 सेमी और ऊंचाई 9 सेमी है।",
     "oe": [
-      "462 $cm^3$",
-      "616 $cm^3$",
-      "154 $cm^3$",
-      "308 $cm^3$"
+      "462 cm^3",
+      "616 cm^3",
+      "154 cm^3",
+      "308 cm^3"
     ],
     "oh": [
-      "462 $cm^3$",
-      "616 $cm^3$",
-      "154 $cm^3$",
-      "308 $cm^3$"
+      "462 cm^3",
+      "616 cm^3",
+      "154 cm^3",
+      "308 cm^3"
     ],
     "a": 0,
-    "e": "<br>Volume of a cone = $\\frac{1}{3}\\pi r^2 h$.<br>Substituting parameters: $\\frac{1}{3} \\times \\frac{22}{7} \\times 7 \\times 7 \\times 9 = 22 \\times 7 \\times 3 = \\mathbf{462\\text{ cm}^3}$.",
+    "e": "Volume of a cone = (1)/(3)π r^2 h. Substituting parameters: (1)/(3) × (22)/(7) × 7 × 7 × 9 = 22 × 7 × 3 = 462 cm^3.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_mains_exact_34",
-    "qe": "Simplify: $(\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta) + \\sin^2\\theta + \\cos^2\\theta$.",
-    "qh": "सरल कीजिए: $(\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta) + \\sin^2\\theta + \\cos^2\\theta$.",
+    "p_id": "ssc_apt_s3_34",
+    "qe": "Simplify: (sec θ − tan θ)(sec θ + tan θ) + sin²θ + cos²θ.",
+    "qh": "सरल कीजिए: (sec θ − tan θ)(sec θ + tan θ) + sin²θ + cos²θ।",
     "oe": [
       "2",
       "1",
@@ -676,13 +676,13 @@
       "None"
     ],
     "a": 0,
-    "e": "<br>We know two fundamental trigonometric identities:<br>1. $(\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta) = \\sec^2\\theta - \\tan^2\\theta = 1$.<br>2. $\\sin^2\\theta + \\cos^2\\theta = 1$.<br>Substituting these values into the expression: $1 + 1 = \\mathbf{2}$.",
+    "e": "(sec θ − tan θ)(sec θ + tan θ) = sec²θ − tan²θ = 1, and sin²θ + cos²θ = 1. Therefore the expression equals 1 + 1 = 2.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "ob_mains_exact_35",
-    "qe": "What is the highest common factor (HCF) of $2^3 \\times 3^2 \\times 5$ and $2^2 \\times 3^3 \\times 7$?",
-    "qh": "$2^3 \\times 3^2 \\times 5$ और $2^2 \\times 3^3 \\times 7$ का महत्तम समापवर्तक (HCF) क्या है?",
+    "p_id": "ssc_apt_s3_35",
+    "qe": "What is the highest common factor (HCF) of 2^3 × 3^2 × 5 and 2^2 × 3^3 × 7?",
+    "qh": "2^3 × 3^2 × 5 और 2^2 × 3^3 × 7 का महत्तम समापवर्तक (HCF) क्या है?",
     "oe": [
       "36",
       "12",
@@ -696,11 +696,11 @@
       "72"
     ],
     "a": 0,
-    "e": "<br>To find the HCF from prime factorization, take the lowest power of the common prime bases.<br>Common prime bases are 2 and 3.<br>Lowest power of 2 is $2^2$. Lowest power of 3 is $3^2$.<br>HCF = $2^2 \\times 3^2 = 4 \\times 9 = \\mathbf{36}$.",
+    "e": "To find the HCF from prime factorization, take the lowest power of the common prime bases. Common prime bases are 2 and 3. Lowest power of 2 is 2^2. Lowest power of 3 is 3^2. HCF = 2^2 × 3^2 = 4 × 9 = 36.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "ob_mains_exact_36",
+    "p_id": "ssc_apt_s3_36",
     "qe": "The average of 5 consecutive even numbers is 24. Find the sum of the smallest and largest of these numbers.",
     "qh": "5 लगातार सम संख्याओं का औसत 24 है। इन संख्याओं में से सबसे छोटी और सबसे बड़ी संख्या का योग ज्ञात कीजिए।",
     "oe": [
@@ -716,7 +716,7 @@
       "50"
     ],
     "a": 0,
-    "e": "<br>For an odd count of consecutive terms in an arithmetic progression, the average is exactly the middle term.<br>So, the 3rd term = 24.<br>The numbers are: 20, 22, 24, 26, 28.<br>Smallest number = 20, Largest number = 28.<br>Required sum = $20 + 28 = \\mathbf{\\48}$.<br><b>Shortcut:</b> In any AP series, the sum of the first and last terms is exactly equal to twice the average $\\Rightarrow 2 \\times 24 = 48$.",
+    "e": "For an odd count of consecutive terms in an arithmetic progression, the average is exactly the middle term. So, the 3rd term = 24. The numbers are: 20, 22, 24, 26, 28. Smallest number = 20, Largest number = 28. Required sum = 20 + 28 = 48. Shortcut: In any AP series, the sum of the first and last terms is exactly equal to twice the average ⇒ 2 × 24 = 48.",
     "topic_tag": "maths.age.age_problems"
   }
 ]

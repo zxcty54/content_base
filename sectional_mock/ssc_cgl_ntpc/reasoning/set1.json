@@ -1,8 +1,8 @@
 [
   {
-    "p_id": "mains_logical_401",
-    "qe": "Statement: Should there be a complete ban on the use of plastic bags in India? <br>Arguments: I. Yes, plastic bags are non-biodegradable and cause severe environmental pollution. II. No, it will cause inconvenience to thousands of small traders and the common man.",
-    "qh": "कथन: क्या भारत में प्लास्टिक बैग के उपयोग पर पूर्ण प्रतिबंध लगा दिया जाना चाहिए? <br>तर्क: I. हाँ, प्लास्टिक बैग गैर-बायोडिग्रेडेबल हैं और गंभीर पर्यावरणीय प्रदूषण का कारण बनते हैं। II. नहीं, इससे हजारों छोटे व्यापारियों और आम आदमी को असुविधा होगी।",
+    "p_id": "ssc_reason_s1_01",
+    "qe": "Statement: Should there be a complete ban on the use of plastic bags in India? Arguments: I. Yes, plastic bags are non-biodegradable and cause severe environmental pollution. II. No, it will cause inconvenience to thousands of small traders and the common man.",
+    "qh": "कथन: क्या भारत में प्लास्टिक बैग के उपयोग पर पूर्ण प्रतिबंध लगा दिया जाना चाहिए? तर्क: I. हाँ, प्लास्टिक बैग गैर-बायोडिग्रेडेबल हैं और गंभीर पर्यावरणीय प्रदूषण का कारण बनते हैं। II. नहीं, इससे हजारों छोटे व्यापारियों और आम आदमी को असुविधा होगी।",
     "oe": [
       "Only I is strong",
       "Only II is strong",
@@ -20,9 +20,9 @@
     "topic_tag": "reasoning.inequality.coded_inequalities"
   },
   {
-    "p_id": "set1_2",
-    "qe": "Statements: $A > B = C \\ge D$; $E < F \\le B$. <br>Conclusions: I. $A > E$  II. $D \\le F$",
-    "qh": "कथन: $A > B = C \\ge D$; $E < F \\le B$. <br>निष्कर्ष: I. $A > E$  II. $D \\le F$",
+    "p_id": "ssc_reason_s1_02",
+    "qe": "Statements: A > B = C ≥ D; E < F ≤ B. Conclusions: I. A > E II. D ≤ F",
+    "qh": "कथन: A > B = C ≥ D; E < F ≤ B. निष्कर्ष: I. A > E II. D ≤ F",
     "oe": [
       "Only I follows",
       "Only II follows",
@@ -36,13 +36,13 @@
       "Neither follows"
     ],
     "a": 0,
-    "e": "For I: $A > B \\ge F > E$, so $A > E$ is True. For II: $D \\le C = B \\ge F$, signs are opposite, so no definite relation. Only I follows.",
+    "e": "For I: A > B ≥ F > E, so A > E is True. For II: D ≤ C = B ≥ F, signs are opposite, so no definite relation. Only I follows.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
-    "p_id": "mains_puzzle_circle_02",
-    "qe": "7 people (P, Q, R, S, T, U, V) are sitting around a circular table facing the center. <br>* P is 2nd to the left of R. <br>* Q is 3rd to the right of P. <br>* S is the immediate neighbor of U. <br>* V sits 2nd to the right of T. <br>* T is not an immediate neighbor of P. <br><b>Question:</b> Who sits to the immediate right of P?",
-    "qh": "7 व्यक्ति (P-V) एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। <br>* P, R के बाएं से दूसरे स्थान पर है। <br>* Q, P के दाएं से तीसरे स्थान पर है। <br>* S, U का निकटतम पड़ोसी है। <br>* V, T के दाएं से दूसरे स्थान पर बैठा है। <br>* T, P का निकटतम पड़ोसी नहीं है। <br><b>प्रश्न:</b> P के ठीक दाएं कौन बैठा है?",
+    "p_id": "ssc_reason_s1_03",
+    "qe": "7 people (P, Q, R, S, T, U, V) are sitting around a circular table facing the center. * P is 2nd to the left of R. * Q is 3rd to the right of P. * S is the immediate neighbor of U. * V sits 2nd to the right of T. * T is not an immediate neighbor of P. Question: Who sits to the immediate right of P?",
+    "qh": "7 व्यक्ति (P-V) एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। * P, R के बाएं से दूसरे स्थान पर है। * Q, P के दाएं से तीसरे स्थान पर है। * S, U का निकटतम पड़ोसी है। * V, T के दाएं से दूसरे स्थान पर बैठा है। * T, P का निकटतम पड़ोसी नहीं है। प्रश्न: P के ठीक दाएं कौन बैठा है?",
     "oe": [
       "U",
       "V",
@@ -56,13 +56,13 @@
       "Q"
     ],
     "a": 1,
-    "e": "The clockwise order is P, V, R, T, Q, U, S. The person to the immediate right of P is <b>V</b>.",
+    "e": "The clockwise order is P, V, R, T, Q, U, S. The person to the immediate right of P is V.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
-    "p_id": "set1_4",
-    "qe": "Among five friends A, B, C, D and E, who is the heaviest? <br>I. B is heavier than A and C but lighter than D. <br>II. E is not the heaviest.",
-    "qh": "पांच दोस्तों A, B, C, D और E में से सबसे भारी कौन है? <br>I. B, A और C से भारी है लेकिन D से हल्का है। <br>II. E सबसे भारी नहीं है।",
+    "p_id": "ssc_reason_s1_04",
+    "qe": "Among five friends A, B, C, D and E, who is the heaviest? I. B is heavier than A and C but lighter than D. II. E is not the heaviest.",
+    "qh": "पांच दोस्तों A, B, C, D और E में से सबसे भारी कौन है? I. B, A और C से भारी है लेकिन D से हल्का है। II. E सबसे भारी नहीं है।",
     "oe": [
       "Only I is sufficient",
       "Only II is sufficient",
@@ -76,13 +76,13 @@
       "Insufficient even together"
     ],
     "a": 2,
-    "e": "From I: $D > B > A, C$. From II: $E$ is not top. Combining both, $D$ must be the heaviest because $D$ is heavier than $B, A, C$ and $E$ is ruled out by II.",
+    "e": "From I: D > B > A, C. From II: E is not top. Combining both, D must be the heaviest because D is heavier than B, A, C and E is ruled out by II.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_5",
-    "qe": "Statements: Only a few Mangoes are Sweet. No Sweet is Red. <br>Conclusions: I. All Mangoes can never be Red. II. Some Mangoes are definitely not Sweet.",
-    "qh": "कथन: केवल कुछ आम मीठे हैं। कोई मीठा लाल नहीं है। <br>निष्कर्ष: I. सभी आम कभी लाल नहीं हो सकते। II. कुछ आम निश्चित रूप से मीठे नहीं हैं।",
+    "p_id": "ssc_reason_s1_05",
+    "qe": "Statements: Only a few Mangoes are Sweet. No Sweet is Red. Conclusions: I. All Mangoes can never be Red. II. Some Mangoes are definitely not Sweet.",
+    "qh": "कथन: केवल कुछ आम मीठे हैं। कोई मीठा लाल नहीं है। निष्कर्ष: I. सभी आम कभी लाल नहीं हो सकते। II. कुछ आम निश्चित रूप से मीठे नहीं हैं।",
     "oe": [
       "Only I follows",
       "Only II follows",
@@ -100,9 +100,9 @@
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
-    "p_id": "set1_6",
-    "qe": "If 'M + N' means M is the husband of N, 'M - N' means M is the sister of N, and 'M * N' means M is the son of N. How is K related to P in 'K - L + M * P'?",
-    "qh": "'M + N' पति, 'M - N' बहन, 'M * N' बेटा। 'K - L + M * P' में K, P से कैसे संबंधित है?",
+    "p_id": "ssc_reason_s1_06",
+    "qe": "If 'M + N' means M is the husband of N, 'M - N' means M is the sister of N, and 'M * N' means M is the son of N, how is K related to M in 'K - L + M * P'?",
+    "qh": "यदि 'M + N' का अर्थ M, N का पति है; 'M - N' का अर्थ M, N की बहन है; और 'M * N' का अर्थ M, N का पुत्र है, तो 'K - L + M * P' में K, M से किस प्रकार संबंधित है?",
     "oe": [
       "Daughter-in-law",
       "Sister",
@@ -115,12 +115,12 @@
       "Sister-in-law",
       "Niece"
     ],
-    "a": 0,
-    "e": "L is husband of M. M is son of P (Wait, gender clash in standard interpretation, let's re-eval: L is husband of M, M is son of P). K is sister of L. So K is the <b>Daughter-in-law</b> of P (as L's sister but logic suggests relationship via L).",
+    "a": 2,
+    "e": "K - L means K is the sister of L. L + M means L is the husband of M. Therefore K is the sister of M's husband, i.e. M's sister-in-law. Atah, sahi vikalp 'Sister-in-law' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
-    "p_id": "set1_7",
+    "p_id": "ssc_reason_s1_07",
     "qe": "Complete the analogy: 14 : 210 :: 16 : ?",
     "qh": "सादृश्य पूरी कीजिए: 14 : 210 :: 16 : ?",
     "oe": [
@@ -136,11 +136,11 @@
       "289"
     ],
     "a": 0,
-    "e": "$n^2 + n$. $14^2 + 14 = 196 + 14 = 210$. Similarly, $16^2 + 16 = 256 + 16 = 272$.",
+    "e": "n^2 + n. 14^2 + 14 = 196 + 14 = 210. Similarly, 16^2 + 16 = 256 + 16 = 272.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
   {
-    "p_id": "set1_8",
+    "p_id": "ssc_reason_s1_08",
     "qe": "A person starts walking towards the West. He turns 45° clockwise, then 180° anti-clockwise, and finally 90° clockwise. Which direction is he facing now?",
     "qh": "एक व्यक्ति पश्चिम की ओर चलना शुरू करता है। वह 45° दक्षिणावर्त मुड़ता है, फिर 180° वामावर्त, और अंत में 90° दक्षिणावर्त मुड़ता है। अब उसका मुख किस दिशा में है?",
     "oe": [
@@ -156,11 +156,11 @@
       "North-East"
     ],
     "a": 0,
-    "e": "West (-90°) -> NW (-45°) -> SE (+135°) -> SW (+225°). Final position is <b>South-West</b>.",
+    "e": "West (-90°) -> NW (-45°) -> SE (+135°) -> SW (+225°). Final position is South-West.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_9",
+    "p_id": "ssc_reason_s1_09",
     "qe": "Choose the odd one: 343, 1331, 2197, 3375.",
     "qh": "विषम चुनें: 343, 1331, 2197, 3375.",
     "oe": [
@@ -176,11 +176,11 @@
       "2197"
     ],
     "a": 0,
-    "e": "343 ($7^3$), 1331 ($11^3$), 2197 ($13^3$) are cubes of <b>Prime Numbers</b>. 3375 is $15^3$ (not prime).",
+    "e": "343 (7^3), 1331 (11^3), 2197 (13^3) are cubes of Prime Numbers. 3375 is 15^3 (not prime).",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_10",
+    "p_id": "ssc_reason_s1_10",
     "qe": "Find the next term: 4, 10, 22, 46, 94, ?",
     "qh": "अगला पद ज्ञात कीजिए: 4, 10, 22, 46, 94, ?",
     "oe": [
@@ -196,11 +196,11 @@
       "192"
     ],
     "a": 0,
-    "e": "$\\times 2 + 2$. $94 \\times 2 + 2 = 188 + 2 = 190$.",
+    "e": "× 2 + 2. 94 × 2 + 2 = 188 + 2 = 190.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_11",
+    "p_id": "ssc_reason_s1_11",
     "qe": "Select the mirror image of 'JUDGEMENT' (mirror on the right).",
     "qh": "'JUDGEMENT' की दर्पण छवि चुनें (दर्पण दाईं ओर है)।",
     "oe": [
@@ -220,7 +220,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_12",
+    "p_id": "ssc_reason_s1_12",
     "qe": "B, E, I, N, T, ?",
     "qh": "B, E, I, N, T, ?",
     "oe": [
@@ -236,11 +236,11 @@
       "B"
     ],
     "a": 0,
-    "e": "Gap: +3, +4, +5, +6. Next is +7. T(20)+7 = 27th letter = <b>A</b>.",
+    "e": "Gap: +3, +4, +5, +6. Next is +7. T(20)+7 = 27th letter = A.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_13",
+    "p_id": "ssc_reason_s1_13",
     "qe": "Animals, Mammals, Dogs.",
     "qh": "जानवर, स्तनधारी, कुत्ते।",
     "oe": [
@@ -260,7 +260,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_14",
+    "p_id": "ssc_reason_s1_14",
     "qe": "In a class of 45 students, Neha's rank is 15th from the top. What is her rank from the bottom?",
     "qh": "45 छात्रों की एक कक्षा में, नेहा का स्थान ऊपर से 15वां है। नीचे से उसका स्थान क्या है?",
     "oe": [
@@ -276,11 +276,11 @@
       "32"
     ],
     "a": 0,
-    "e": "$Total - Top + 1 = 45 - 15 + 1 = 31$.",
+    "e": "Total - Top + 1 = 45 - 15 + 1 = 31.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
-    "p_id": "set1_15",
+    "p_id": "ssc_reason_s1_15",
     "qe": "Complete the pair: Hand : Glove :: Head : ?",
     "qh": "जोड़ी पूरी कीजिए: हाथ : दस्ताने :: सिर : ?",
     "oe": [
@@ -296,13 +296,13 @@
       "Face"
     ],
     "a": 0,
-    "e": "Glove covers the hand, <b>Helmet</b> covers the head.",
+    "e": "Glove covers the hand, Helmet covers the head.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_16",
-    "qe": "Statements: Some Square are Circle. No Circle is Triangle. <br>Conclusions: I. Some Square are not Triangle. II. All Triangle can be Square.",
-    "qh": "कथन: कुछ वर्ग वृत्त हैं। कोई वृत्त त्रिकोण नहीं है। <br>निष्कर्ष: I. कुछ वर्ग त्रिकोण नहीं हैं। II. सभी त्रिकोण वर्ग हो सकते हैं।",
+    "p_id": "ssc_reason_s1_16",
+    "qe": "Statements: Some Square are Circle. No Circle is Triangle. Conclusions: I. Some Square are not Triangle. II. All Triangle can be Square.",
+    "qh": "कथन: कुछ वर्ग वृत्त हैं। कोई वृत्त त्रिकोण नहीं है। निष्कर्ष: I. कुछ वर्ग त्रिकोण नहीं हैं। II. सभी त्रिकोण वर्ग हो सकते हैं।",
     "oe": [
       "Both follow",
       "Only I",
@@ -320,7 +320,7 @@
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
-    "p_id": "set1_17",
+    "p_id": "ssc_reason_s1_17",
     "qe": "X is the brother of Y. Y is the father of Z. How is X related to Z?",
     "qh": "X, Y का भाई है। Y, Z का पिता है। X, Z से कैसे संबंधित है?",
     "oe": [
@@ -336,11 +336,11 @@
       "Grandfather"
     ],
     "a": 0,
-    "e": "Father's brother is <b>Uncle</b>.",
+    "e": "Father's brother is Uncle.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
-    "p_id": "set1_18",
+    "p_id": "ssc_reason_s1_18",
     "qe": "[8, 15, 225], [12, 7, 49], [9, 11, ?]",
     "qh": "[8, 15, 225], [12, 7, 49], [9, 11, ?]",
     "oe": [
@@ -356,11 +356,11 @@
       "144"
     ],
     "a": 0,
-    "e": "$(Col2)^2$. $15^2=225, 7^2=49, 11^2=121$.",
+    "e": "(Col2)^2. 15^2=225, 7^2=49, 11^2=121.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_19",
+    "p_id": "ssc_reason_s1_19",
     "qe": "If 26th January 2024 was a Friday, what was the day on 15th August 2024?",
     "qh": "यदि 26 जनवरी 2024 को शुक्रवार था, तो 15 अगस्त 2024 को कौन सा दिन था?",
     "oe": [
@@ -376,11 +376,11 @@
       "Tuesday"
     ],
     "a": 0,
-    "e": "Jan(5), Feb(29), Mar(31), Apr(30), May(31), Jun(30), Jul(31), Aug(15). Total odd days = 202 $\\div$ 7 $\\Rightarrow$ Remainder 6. Friday + 6 = Thursday.",
+    "e": "Jan(5), Feb(29), Mar(31), Apr(30), May(31), Jun(30), Jul(31), Aug(15). Total odd days = 202 ÷ 7 ⇒ Remainder 6. Friday + 6 = Thursday.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_20",
+    "p_id": "ssc_reason_s1_20",
     "qe": "If 'BIRD' is '29184' and 'CAT' is '3120', how is 'DOG' coded?",
     "qh": "यदि 'BIRD' '29184' है, तो 'DOG' का कोड क्या होगा?",
     "oe": [
@@ -396,13 +396,13 @@
       "4150"
     ],
     "a": 0,
-    "e": "Alphabet positions: D(4), O(15), G(7) $\\Rightarrow$ 4157.",
+    "e": "Alphabet positions: D(4), O(15), G(7) ⇒ 4157.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_21",
-    "qe": "Statement: There is a heavy traffic jam in the center of the city due to a protest. <br>Action: I. Police should divert traffic to alternative routes. II. Protesters should be arrested immediately.",
-    "qh": "कथन: विरोध प्रदर्शन के कारण शहर के केंद्र में भारी ट्रैफिक जाम है। <br>कार्यवाही: I. पुलिस को यातायात को वैकल्पिक मार्गों पर मोड़ना चाहिए। II. प्रदर्शनकारियों को तुरंत गिरफ्तार किया जाना चाहिए।",
+    "p_id": "ssc_reason_s1_21",
+    "qe": "Statement: There is a heavy traffic jam in the center of the city due to a protest. Action: I. Police should divert traffic to alternative routes. II. Protesters should be arrested immediately.",
+    "qh": "कथन: विरोध प्रदर्शन के कारण शहर के केंद्र में भारी ट्रैफिक जाम है। कार्यवाही: I. पुलिस को यातायात को वैकल्पिक मार्गों पर मोड़ना चाहिए। II. प्रदर्शनकारियों को तुरंत गिरफ्तार किया जाना चाहिए।",
     "oe": [
       "Only I",
       "Only II",
@@ -420,7 +420,7 @@
     "topic_tag": "reasoning.inequality.coded_inequalities"
   },
   {
-    "p_id": "set1_22",
+    "p_id": "ssc_reason_s1_22",
     "qe": "In 'PRODUCT', how many letters remain in the same position when arranged alphabetically?",
     "qh": "'PRODUCT' में वर्णमाला के अनुसार व्यवस्थित करने पर कितने अक्षरों का स्थान अपरिवर्तित रहता है?",
     "oe": [
@@ -440,7 +440,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_23",
+    "p_id": "ssc_reason_s1_23",
     "qe": "Complete the series: 1, 8, 27, 64, ?",
     "qh": "श्रेणी पूरी कीजिए: 1, 8, 27, 64, ?",
     "oe": [
@@ -456,11 +456,11 @@
       "150"
     ],
     "a": 0,
-    "e": "Cubes: $1^3, 2^3, 3^3, 4^3, 5^3 = 125$.",
+    "e": "Cubes: 1^3, 2^3, 3^3, 4^3, 5^3 = 125.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_24",
+    "p_id": "ssc_reason_s1_24",
     "qe": "Arrange: 1. Key 2. Door 3. Lock 4. Room 5. Switch on.",
     "qh": "व्यवस्थित करें: 1. चाबी 2. दरवाजा 3. ताला 4. कमरा 5. स्विच ऑन।",
     "oe": [
@@ -480,7 +480,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_25",
+    "p_id": "ssc_reason_s1_25",
     "qe": "Find the angle between hands at 5:40?",
     "qh": "5:40 पर सुइयों के बीच का कोण ज्ञात कीजिए?",
     "oe": [
@@ -496,11 +496,11 @@
       "90°"
     ],
     "a": 0,
-    "e": "$|30(5) - 5.5(40)| = |150 - 220| = 70°$.",
+    "e": "|30(5) - 5.5(40)| = |150 - 220| = 70°.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_26",
+    "p_id": "ssc_reason_s1_26",
     "qe": "In which option is the 'T' shape hidden?",
     "qh": "किस विकल्प में 'T' आकार छिपा हुआ है?",
     "oe": [
@@ -520,9 +520,9 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_27",
-    "qe": "If '+' means '$\\times$', '-' means '$\\div$', '$\\times$' means '+', and '$\\div$' means '-', find $20 + 5 \\div 100 \\times 2$?",
-    "qh": "$20 + 5 \\div 100 \\times 2$ का मान क्या होगा?",
+    "p_id": "ssc_reason_s1_27",
+    "qe": "If '+' means '×', '-' means '÷', '×' means '+', and '÷' means '-', find 20 + 5 ÷ 100 × 2?",
+    "qh": "20 + 5 ÷ 100 × 2 का मान क्या होगा?",
     "oe": [
       "2",
       "4",
@@ -536,13 +536,13 @@
       "10"
     ],
     "a": 0,
-    "e": "$20 \\times 5 - 100 + 2 = 100 - 100 + 2 = 2$.",
+    "e": "20 × 5 - 100 + 2 = 100 - 100 + 2 = 2.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_28",
-    "qe": "Statements: $X \\le Y < Z = W$. <br>Conclusion: I. $W > X$  II. $W = X$",
-    "qh": "कथन: $X \\le Y < Z = W$. <br>निष्कर्ष: I. $W > X$  II. $W = X$",
+    "p_id": "ssc_reason_s1_28",
+    "qe": "Statements: X ≤ Y < Z = W. Conclusion: I. W > X II. W = X",
+    "qh": "कथन: X ≤ Y < Z = W. निष्कर्ष: I. W > X II. W = X",
     "oe": [
       "Only I",
       "Only II",
@@ -556,11 +556,11 @@
       "Neither"
     ],
     "a": 0,
-    "e": "$W = Z > Y \\ge X \\Rightarrow W > X$.",
+    "e": "W = Z > Y ≥ X ⇒ W > X.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
-    "p_id": "set1_29",
+    "p_id": "ssc_reason_s1_29",
     "qe": "Odd one: [Pigeon, Fly], [Snake, Slither], [Fish, Swim], [Penguin, Fly].",
     "qh": "विषम: [पक्षी, उड़ना], [सांप, रेंगना], [मछली, तैरना], [पेंगुइन, उड़ना]।",
     "oe": [
@@ -580,7 +580,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_30",
+    "p_id": "ssc_reason_s1_30",
     "qe": "If 'A' = 1, 'M' = 13, find 'ACE'.",
     "qh": "ACE का मान क्या होगा?",
     "oe": [
@@ -596,11 +596,11 @@
       "8"
     ],
     "a": 0,
-    "e": "$1+3+5 = 9$.",
+    "e": "1+3+5 = 9.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_31",
+    "p_id": "ssc_reason_s1_31",
     "qe": "Mirror image of '2024' (mirror on bottom).",
     "qh": "'2024' की जल छवि (दर्पण नीचे)।",
     "oe": [
@@ -620,7 +620,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_32",
+    "p_id": "ssc_reason_s1_32",
     "qe": "Find the missing word: Shoe : Leather :: Table : ?",
     "qh": "अनुपस्थित शब्द ज्ञात कीजिए: जूता : चमड़ा :: मेज : ?",
     "oe": [
@@ -640,7 +640,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_33",
+    "p_id": "ssc_reason_s1_33",
     "qe": "If A is 5th from right and B is 10th from left, after interchanging A is 15th from right. Total?",
     "qh": "स्थान बदलने के बाद कुल संख्या?",
     "oe": [
@@ -656,11 +656,11 @@
       "20"
     ],
     "a": 0,
-    "e": "$15 + 10 - 1 = 24$.",
+    "e": "15 + 10 - 1 = 24.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_34",
+    "p_id": "ssc_reason_s1_34",
     "qe": "A triangle is folded and cut at the apex. Result?",
     "qh": "त्रिभुज को मोड़ा और काटा गया। परिणाम?",
     "oe": [
@@ -680,7 +680,7 @@
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
-    "p_id": "set1_35",
+    "p_id": "ssc_reason_s1_35",
     "qe": "What should replace the question mark? Current : Ampere :: Voltage : ?",
     "qh": "प्रश्नवाचक चिह्न के स्थान पर क्या आएगा? करंट : एम्पीयर :: वोल्टेज : ?",
     "oe": [

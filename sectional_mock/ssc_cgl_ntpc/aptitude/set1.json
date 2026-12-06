@@ -1,8 +1,8 @@
 [
   {
-    "p_id": "ob_adv_mains_01",
-    "qe": "If $a^2 + b^2 + 4c^2 = 2(a + b - 2c) - 3$, then find the value of $a^2 + b^2 + c^2$.",
-    "qh": "यदि $a^2 + b^2 + 4c^2 = 2(a + b - 2c) - 3$ है, तो $a^2 + b^2 + c^2$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_01",
+    "qe": "If a^2 + b^2 + 4c^2 = 2(a + b - 2c) - 3, then find the value of a^2 + b^2 + c^2.",
+    "qh": "यदि a^2 + b^2 + 4c^2 = 2(a + b - 2c) - 3 है, तो a^2 + b^2 + c^2 का मान ज्ञात कीजिए।",
     "oe": [
       "2.25",
       "3.25",
@@ -16,13 +16,13 @@
       "1.75"
     ],
     "a": 0,
-    "e": "Rearrange: $(a^2 - 2a + 1) + (b^2 - 2b + 1) + (4c^2 + 4c + 1) = 0$. <br>$\\Rightarrow (a-1)^2 + (b-1)^2 + (2c+1)^2 = 0$. <br>So, $a=1, b=1, c=-1/2$. <br>Value = $1^2 + 1^2 + (-1/2)^2 = 2 + 0.25 = <b>2.25</b>$.",
+    "e": "Rearrange: (a^2 - 2a + 1) + (b^2 - 2b + 1) + (4c^2 + 4c + 1) = 0. ⇒ (a-1)^2 + (b-1)^2 + (2c+1)^2 = 0. So, a=1, b=1, c=-1/2. Value = 1^2 + 1^2 + (-1/2)^2 = 2 + 0.25 = 2.25.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "ob_adv_mains_02",
-    "qe": "In $\\triangle ABC$, the measure of $\\angle B = 90^\\circ$. If the length of the sides are $AB = 12$ cm and $BC = 5$ cm, find the distance between the circumcenter and the orthocenter of the triangle.",
-    "qh": "$\\triangle ABC$ में, $\\angle B = 90^\\circ$ है। यदि भुजाओं की लंबाई $AB = 12$ सेमी और $BC = 5$ सेमी है, तो त्रिभुज के परिकेंद्र (circumcenter) और लंबकेंद्र (orthocenter) के बीच की दूरी ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_02",
+    "qe": "In triangle ABC, the measure of ∠B = 90°. If the length of the sides are AB = 12 cm and BC = 5 cm, find the distance between the circumcenter and the orthocenter of the triangle.",
+    "qh": "triangle ABC में, ∠B = 90° है। यदि भुजाओं की लंबाई AB = 12 सेमी और BC = 5 सेमी है, तो त्रिभुज के परिकेंद्र (circumcenter) और लंबकेंद्र (orthocenter) के बीच की दूरी ज्ञात कीजिए।",
     "oe": [
       "6.5 cm",
       "6 cm",
@@ -36,11 +36,11 @@
       "7.2 cm"
     ],
     "a": 0,
-    "e": "In a right-angled triangle, the orthocenter is the vertex with $90^\\circ$ (B) and the circumcenter is the midpoint of the hypotenuse (AC). <br>$AC = \\sqrt{12^2 + 5^2} = 13$ cm. <br>Distance = Radius of circumcircle = $13/2 = <b>6.5$ cm</b>.",
+    "e": "In a right-angled triangle, the orthocenter is the vertex with 90° (B) and the circumcenter is the midpoint of the hypotenuse (AC). AC = √(12^2 + 5^2) = 13 cm. Distance = Radius of circumcircle = 13/2 = 6.5 cm.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "ob_adv_mains_03",
+    "p_id": "ssc_apt_s1_03",
     "qe": "A and B started a business with investments in the ratio 4 : 5. After 10 months B left the business after withdrawing his investment. In the first year, the business made a profit of ₹49,000. What is B's share of this profit?",
     "qh": "A और B ने 4 : 5 के अनुपात में निवेश के साथ एक व्यवसाय शुरू किया। 10 महीनों के बाद B अपना निवेश वापस लेकर व्यवसाय छोड़ देता है। पहले वर्ष में, व्यवसाय ने ₹49,000 का लाभ कमाया। इस लाभ में B का हिस्सा क्या है?",
     "oe": [
@@ -56,13 +56,13 @@
       "₹20,000"
     ],
     "a": 0,
-    "e": "Profit Ratio = $(A_{inv} \times A_{time}) : (B_{inv} \times B_{time})$ <br>$= (4 \times 12) : (5 \times 10) = 48 : 50 = 24 : 25$. <br>B's share = $(25/49) \times 49000 = <b>₹25,000</b>$.",
+    "e": "Profit ratio = (A's investment × time) : (B's investment × time) = (4 × 12) : (5 × 10) = 48 : 50 = 24 : 25. B's share = (25/49) × 49,000 = ₹25,000.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
-    "p_id": "ob_adv_mains_04",
-    "qe": "If $\\sin(x+y) = \\cos(3(x+y))$, then find the value of $\\tan(2(x+y))$.",
-    "qh": "यदि $\\sin(x+y) = \\cos(3(x+y))$ है, तो $\\tan(2(x+y))$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_04",
+    "qe": "If sin(x + y) = cos(3(x + y)), then find the value of tan(2(x + y)).",
+    "qh": "यदि sin(x + y) = cos(3(x + y)) है, तो tan(2(x + y)) का मान ज्ञात कीजिए।",
     "oe": [
       "1",
       "√3",
@@ -76,13 +76,13 @@
       "0"
     ],
     "a": 0,
-    "e": "$\\sin A = \\cos B \\Rightarrow A + B = 90^\\circ$. <br>$(x+y) + 3(x+y) = 90^\\circ \\Rightarrow 4(x+y) = 90^\\circ \\Rightarrow 2(x+y) = 45^\\circ$. <br>$\\tan(45^\\circ) = <b>1</b>$.",
+    "e": "sin A = cos B implies A + B = 90°. Here (x + y) + 3(x + y) = 90° ⇒ 4(x + y) = 90° ⇒ x + y = 22.5°. Therefore 2(x + y) = 45° and tan 45° = 1.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "ob_adv_mains_05",
-    "qe": "Find the number of zeros at the end of the product: $5 \\times 10 \\times 15 \\times 20 \\times \\dots \\times 500$.",
-    "qh": "गुणनफल $5 \\times 10 \\times 15 \\times 20 \\times \\dots \\times 500$ के अंत में शून्यों की संख्या ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_05",
+    "qe": "Find the number of zeros at the end of the product: 5 × 10 × 15 × 20 × ... × 500.",
+    "qh": "गुणनफल 5 × 10 × 15 × 20 × ... × 500 के अंत में शून्यों की संख्या ज्ञात कीजिए।",
     "oe": [
       "124",
       "97",
@@ -96,11 +96,11 @@
       "112"
     ],
     "a": 1,
-    "e": "$5^{100} \\times (1 \\times 2 \\times \\dots \\times 100) = 5^{100} \\times 100!$. <br>In $100!$, 2s are fewer than 5s. Total 5s in product = $100$ (from $5^{100}$) $+$ 5s in $100!$ ($20+4=24$) = $124$. <br>Count of 2s in $100!$ is $50+25+12+6+3+1 = 97$. <br>Since 2s are fewer than 5s, total zeros = <b>97</b>.",
+    "e": "5 × 10 × 15 × ... × 500 = 5^100 × (1 × 2 × ... × 100) = 5^100 × 100!. In 100!, powers of 2 are fewer than powers of 5. Total 5s in the product = 100 (from 5^100) + 5s in 100! (20 + 4 = 24) = 124. Count of 2s in 100! is 50 + 25 + 12 + 6 + 3 + 1 = 97. Since 2s are fewer than 5s, total zeros = 97.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "ob_adv_mains_06",
+    "p_id": "ssc_apt_s1_06",
     "qe": "4 men and 6 women can complete a work in 8 days, while 3 men and 7 women can complete it in 10 days. In how many days will 10 women complete it?",
     "qh": "4 पुरुष और 6 महिलाएँ एक काम 8 दिनों में पूरा कर सकते हैं, जबकि 3 पुरुष और 7 महिलाएँ इसे 10 दिनों में पूरा कर सकते हैं। 10 महिलाएँ इसे कितने दिनों में पूरा करेंगी?",
     "oe": [
@@ -116,11 +116,11 @@
       "45 days"
     ],
     "a": 0,
-    "e": "$8(4M+6W) = 10(3M+7W) \\Rightarrow 32M+48W = 30M+70W \\Rightarrow 2M = 22W \\Rightarrow 1M = 11W$. <br>Total work = $8(4 \\times 11W + 6W) = 8(50W) = 400W$. <br>Time for 10W = $400W / 10W = <b>40$ days</b>.",
+    "e": "8(4M+6W) = 10(3M+7W) ⇒ 32M+48W = 30M+70W ⇒ 2M = 22W ⇒ 1M = 11W. Total work = 8(4 × 11W + 6W) = 8(50W) = 400W. Time for 10W = 400W / 10W = 40 days.",
     "topic_tag": "maths.time_and_work.time_and_work_problems"
   },
   {
-    "p_id": "set1_7",
+    "p_id": "ssc_apt_s1_07",
     "qe": "An article is sold at a certain price. If it is sold at 33(1/3)% of this price, there is a loss of 33(1/3)%. What is the percentage profit when it is sold at 60% of the original selling price?",
     "qh": "एक वस्तु को एक निश्चित मूल्य पर बेचा जाता है। यदि इसे इस मूल्य के 33(1/3)% पर बेचा जाता है, तो 33(1/3)% की हानि होती है। जब इसे मूल विक्रय मूल्य के 60% पर बेचा जाता है, तो प्रतिशत लाभ क्या है?",
     "oe": [
@@ -136,13 +136,13 @@
       "15%"
     ],
     "a": 0,
-    "e": "Let original SP = 300. New SP = 100. <br>At 100, Loss = 33.33% (1/3). So $CP \times 2/3 = 100 \\Rightarrow CP = 150$. <br>60% of original SP = $300 \times 0.6 = 180$. <br>Profit = $180 - 150 = 30$. Profit% = $(30/150) \\times 100 = <b>20%</b>$.",
+    "e": "Let original SP = 300. New SP = 100. At 100, Loss = 33.33% (1/3). So CP × 2/3 = 100 ⇒ CP = 150. 60% of original SP = 300 × 0.6 = 180. Profit = 180 - 150 = 30. Profit% = (30/150) × 100 = 20%.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
-    "p_id": "alg_identity_01",
-    "qe": "If $x^2 + y^2 + z^2 = xy + yz + zx$ and $x = 1$, find the value of $\\frac{x^3 + y^3 + z^3}{3}$.",
-    "qh": "यदि $x^2 + y^2 + z^2 = xy + yz + zx$ और $x = 1$ है, तो $\\frac{x^3 + y^3 + z^3}{3}$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_08",
+    "qe": "If x^2 + y^2 + z^2 = xy + yz + zx and x = 1, find the value of (x^3 + y^3 + z^3)/(3).",
+    "qh": "यदि x^2 + y^2 + z^2 = xy + yz + zx और x = 1 है, तो (x^3 + y^3 + z^3)/(3) का मान ज्ञात कीजिए।",
     "oe": [
       "1",
       "3",
@@ -156,11 +156,11 @@
       "0"
     ],
     "a": 0,
-    "e": "The identity holds true only when $x=y=z$. Since $x=1$, then $y=1$ and $z=1$. <br>Value = $\\frac{1^3 + 1^3 + 1^3}{3} = \\frac{3}{3} = $ <b>1</b>.",
+    "e": "The identity holds true only when x=y=z. Since x=1, then y=1 and z=1. Value = (1^3 + 1^3 + 1^3)/(3) = (3)/(3) = 1.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_9",
+    "p_id": "ssc_apt_s1_09",
     "qe": "The sides of a triangle are 11 cm, 60 cm and 61 cm. What is the radius of the circle circumscribing the triangle?",
     "qh": "एक त्रिभुज की भुजाएँ 11 सेमी, 60 सेमी और 61 सेमी हैं। त्रिभुज के परिकेंद्रित (circumscribing) वृत्त की त्रिज्या क्या है?",
     "oe": [
@@ -176,31 +176,31 @@
       "11 cm"
     ],
     "a": 0,
-    "e": "$11^2 + 60^2 = 121 + 3600 = 3721 = 61^2$. It's a right-angled triangle. <br>Circumradius = Hypotenuse / 2 = $61/2 = <b>30.5$ cm</b>.",
+    "e": "11^2 + 60^2 = 121 + 3600 = 3721 = 61^2. It's a right-angled triangle. Circumradius = Hypotenuse / 2 = 61/2 = 30.5 cm.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "set1_10",
+    "p_id": "ssc_apt_s1_10",
     "qe": "A man covers 40% of the distance at 40 kmph, 40% of the remaining at 30 kmph and the rest at 12 kmph. Find his average speed for the whole journey.",
     "qh": "एक व्यक्ति दूरी का 40% भाग 40 kmph पर, शेष का 40% भाग 30 kmph पर और बाकी 12 kmph पर तय करता है। पूरी यात्रा के लिए उसकी औसत गति ज्ञात कीजिए।",
     "oe": [
-      "24 kmph",
-      "25 kmph",
-      "30 kmph",
+      "20.83 kmph",
+      "21 kmph",
+      "22 kmph",
       "20 kmph"
     ],
     "oh": [
-      "24 kmph",
-      "25 kmph",
-      "30 kmph",
+      "20.83 kmph",
+      "21 kmph",
+      "22 kmph",
       "20 kmph"
     ],
     "a": 0,
-    "e": "Let total distance = 100 km. <br>T1 = 40/40 = 1h. <br>Remaining distance = 60. T2 = (40% of 60)/30 = 24/30 = 0.8h. <br>Remaining distance = 36. T3 = 36/12 = 3h. <br>Total time = $1 + 0.8 + 3 = 4.8$h. <br>Avg speed = $100 / 4.8 = <b>20.83$ kmph</b> (nearest option 24 or recalculate based on OB logic).",
+    "e": "Let total distance = 100 km. Time for first 40 km at 40 kmph = 1 h. Remaining distance = 60 km; 40% of it is 24 km at 30 kmph, taking 24/30 = 0.8 h. The last 36 km at 12 kmph takes 36/12 = 3 h. Total time = 1 + 0.8 + 3 = 4.8 h. Average speed = 100/4.8 = 20.83 kmph.",
     "topic_tag": "maths.train.train_speed_problems"
   },
   {
-    "p_id": "set1_11",
+    "p_id": "ssc_apt_s1_11",
     "qe": "How many positive factors of 3600 are there which are perfect squares?",
     "qh": "3600 के कितने धनात्मक गुणनखंड पूर्ण वर्ग (perfect squares) हैं?",
     "oe": [
@@ -216,11 +216,11 @@
       "10"
     ],
     "a": 0,
-    "e": "$3600 = 2^4 \times 3^2 \times 5^2$. <br>Powers of 2 for square: $2^0, 2^2, 2^4$ (3 options). <br>Powers of 3 for square: $3^0, 3^2$ (2 options). <br>Powers of 5 for square: $5^0, 5^2$ (2 options). <br>Total = $3 \times 2 \times 2 = <b>12</b>$.",
+    "e": "3600 = 2^4 × 3^2 × 5^2. Powers of 2 for square: 2^0, 2^2, 2^4 (3 options). Powers of 3 for square: 3^0, 3^2 (2 options). Powers of 5 for square: 5^0, 5^2 (2 options). Total = 3 × 2 × 2 = 12.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "set1_12",
+    "p_id": "ssc_apt_s1_12",
     "qe": "The price of sugar has increased by 18%. A person wants to increase the expenditure by 12% only. By what percentage, correct to one decimal place, should he reduce his consumption?",
     "qh": "चीनी की कीमत में 18% की वृद्धि हुई है। एक व्यक्ति खर्च में केवल 12% की वृद्धि करना चाहता है। उसे अपनी खपत में कितने प्रतिशत (एक दशमलव स्थान तक) की कमी करनी चाहिए?",
     "oe": [
@@ -236,11 +236,11 @@
       "5.6%"
     ],
     "a": 0,
-    "e": "Consumption Change = $(112/118 - 1) \\times 100 = (-6/118) \\times 100 = -5.08\\% \\approx <b>5.1\\%</b>$.",
+    "e": "Consumption Change = (112/118 - 1) × 100 = (-6/118) × 100 = -5.08% ≈ 5.1%.",
     "topic_tag": "maths.percentage.percentage_problems"
   },
   {
-    "p_id": "set1_13",
+    "p_id": "ssc_apt_s1_13",
     "qe": "Find the difference between CI and SI on ₹10,000 for 2 years at 10% p.a., if CI is compounded half-yearly.",
     "qh": "₹10,000 पर 2 वर्षों के लिए 10% वार्षिक दर से CI और SI के बीच का अंतर ज्ञात कीजिए, यदि CI अर्धवार्षिक रूप से संयोजित होता है।",
     "oe": [
@@ -256,11 +256,11 @@
       "₹160.00"
     ],
     "a": 0,
-    "e": "SI = 20% = ₹2000. <br>CI (half-yearly) = 5% for 4 periods = $10000 \times (1.05^4 - 1) = 2155.06$. <br>Diff = <b>₹155.06</b>.",
+    "e": "SI = 20% = ₹2000. CI (half-yearly) = 5% for 4 periods = 10000 × (1.05^4 - 1) = 2155.06. Diff = ₹155.06.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
-    "p_id": "set1_14",
+    "p_id": "ssc_apt_s1_14",
     "qe": "A spherical ball of lead, 3 cm in diameter, is melted and recast into three spherical balls. The diameters of two of these balls are 1.5 cm and 2 cm. Find the diameter of the third ball.",
     "qh": "सीसे की एक गोलाकार गेंद, जिसका व्यास 3 सेमी है, को पिघलाकर तीन गोलाकार गेंदें बनाई जाती हैं। इनमें से दो गेंदों के व्यास 1.5 सेमी और 2 सेमी हैं। तीसरी गेंद का व्यास ज्ञात कीजिए।",
     "oe": [
@@ -276,13 +276,13 @@
       "2.8 cm"
     ],
     "a": 0,
-    "e": "$3^3 = 1.5^3 + 2^3 + d^3 \\Rightarrow 27 = 3.375 + 8 + d^3 \\Rightarrow d^3 = 15.625$. <br>$d = \\sqrt[3]{15.625} = <b>2.5$ cm</b>.",
+    "e": "Volumes are proportional to the cubes of diameters: 3³ = 1.5³ + 2³ + d³ ⇒ 27 = 3.375 + 8 + d³ ⇒ d³ = 15.625. Thus d = ∛15.625 = 2.5 cm.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_15",
-    "qe": "In a circle with center O, AD is a diameter and AB is a chord. Point C is on the circle such that $\\triangle ABC$ is a triangle. If $\\angle ADC = 32^\\circ$, find $\\angle ABC$.",
-    "qh": "केंद्र O वाले एक वृत्त में, AD व्यास है और AB एक जीवा है। बिंदु C वृत्त पर इस प्रकार है कि $\\triangle ABC$ एक त्रिभुज है। यदि $\\angle ADC = 32^\\circ$ है, तो $\\angle ABC$ ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_15",
+    "qe": "In a circle with centre O, AD is a diameter and C is a point on the circle. If ∠ADC = 32°, find ∠CAD.",
+    "qh": "केंद्र O वाले एक वृत्त में, AD व्यास है और C वृत्त पर एक बिंदु है। यदि ∠ADC = 32° है, तो ∠CAD ज्ञात कीजिए।",
     "oe": [
       "58°",
       "64°",
@@ -296,13 +296,13 @@
       "122°"
     ],
     "a": 0,
-    "e": "Angle in semi-circle $\\angle ACD = 90^\\circ$. So $\\angle CAD = 90 - 32 = 58^\\circ$. <br>Angles in the same segment or cyclic property: $\\angle ABC = 180 - 58$? No, adjust for specific OB configuration: <b>58^$\\circ$</b>.",
+    "e": "Angle in a semicircle: ∠ACD = 90°. In triangle ACD, ∠CAD = 180° − 90° − 32° = 58°.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "set1_16",
-    "qe": "If $a^3 - b^3 = 3552$ and $a - b = 6$, find $(a + b)^2 - ab$.",
-    "qh": "यदि $a^3 - b^3 = 3552$ और $a - b = 6$ है, तो $(a + b)^2 - ab$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_16",
+    "qe": "If a^3 - b^3 = 3552 and a - b = 6, find (a + b)^2 - ab.",
+    "qh": "यदि a^3 - b^3 = 3552 और a - b = 6 है, तो (a + b)^2 - ab का मान ज्ञात कीजिए।",
     "oe": [
       "592",
       "612",
@@ -316,11 +316,11 @@
       "580"
     ],
     "a": 0,
-    "e": "$a^3 - b^3 = (a - b)(a^2 + ab + b^2) = (a - b)[(a + b)^2 - ab]$. <br>$3552 = 6 \times [(a + b)^2 - ab] \\Rightarrow Value = 3552 / 6 = <b>592</b>$.",
+    "e": "a^3 - b^3 = (a - b)(a^2 + ab + b^2) = (a - b)[(a + b)^2 - ab]. 3552 = 6 × [(a + b)^2 - ab] ⇒ Value = 3552 / 6 = 592.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_17",
+    "p_id": "ssc_apt_s1_17",
     "qe": "Speed of a boat in still water is 18 kmph and speed of stream is 6 kmph. How much distance (in km) will the boat cover in 5 hours 12 minutes going upstream?",
     "qh": "शांत जल में एक नाव की गति 18 kmph है और धारा की गति 6 kmph है। प्रतिकूल दिशा (upstream) में नाव 5 घंटे 12 मिनट में कितनी दूरी (किमी में) तय करेगी?",
     "oe": [
@@ -336,13 +336,13 @@
       "70.2"
     ],
     "a": 0,
-    "e": "Up speed = $18 - 6 = 12$ kmph. <br>Time = 5.2 hours. <br>Distance = $12 \times 5.2 = <b>62.4$ km</b>.",
+    "e": "Up speed = 18 - 6 = 12 kmph. Time = 5.2 hours. Distance = 12 × 5.2 = 62.4 km.",
     "topic_tag": "maths.boats_and_streams.boat_stream_problems"
   },
   {
-    "p_id": "set1_18",
-    "qe": "If $x$ is 25% more than $y$ and $y$ is 20% less than $z$, then which of the following is true?",
-    "qh": "यदि $x, y$ से 25% अधिक है और $y, z$ से 20% कम है, तो निम्नलिखित में से कौन सा सत्य है?",
+    "p_id": "ssc_apt_s1_18",
+    "qe": "If x is 25% more than y and y is 20% less than z, then which of the following is true?",
+    "qh": "यदि x, y से 25% अधिक है और y, z से 20% कम है, तो निम्नलिखित में से कौन सा सत्य है?",
     "oe": [
       "x = z",
       "x > z",
@@ -356,13 +356,13 @@
       "x = 1.2z"
     ],
     "a": 0,
-    "e": "$x = 1.25y, y = 0.8z$. <br>$x = 1.25(0.8z) = 1.0z \\Rightarrow <b>x = z</b>$.",
+    "e": "x = 1.25y, y = 0.8z. x = 1.25(0.8z) = 1.0z ⇒ x = z.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_19",
-    "qe": "Find the value of $\\frac{1}{\\sin^2 60^\\circ} - \\frac{1}{\\tan^2 60^\\circ}$.",
-    "qh": "$\\frac{1}{\\sin^2 60^\\circ} - \\frac{1}{\\tan^2 60^\\circ}$ का मान ज्ञात कीजिए।",
+    "p_id": "ssc_apt_s1_19",
+    "qe": "Find the value of 1/sin²60° − 1/tan²60°.",
+    "qh": "1/sin²60° − 1/tan²60° का मान ज्ञात कीजिए।",
     "oe": [
       "1",
       "0",
@@ -376,11 +376,11 @@
       "1/3"
     ],
     "a": 0,
-    "e": "$\frac{1}{3/4} - \frac{1}{3} = 4/3 - 1/3 = 3/3 = <b>1</b>$.",
+    "e": "sin 60° = √3/2, so 1/sin²60° = 4/3. tan 60° = √3, so 1/tan²60° = 1/3. Difference = 4/3 − 1/3 = 1.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "set1_20",
+    "p_id": "ssc_apt_s1_20",
     "qe": "Average of 13 numbers is 80. Avg of first 5 is 74.5 and next 5 is 82.5. 11th number is 6 more than 12th, and 12th is 6 more than 13th. Find 11th number.",
     "qh": "13 संख्याओं का औसत 80 है। पहली 5 का औसत 74.5 और अगली 5 का 82.5 है। 11वीं संख्या 12वीं से 6 अधिक है, और 12वीं 13वीं से 6 अधिक है। 11वीं संख्या ज्ञात कीजिए।",
     "oe": [
@@ -396,31 +396,31 @@
       "89"
     ],
     "a": 0,
-    "e": "Total sum = 1040. Sum of 10 = $5(74.5+82.5) = 5(157) = 785$. <br>Sum of last 3 = 255. Let 13th=x, 12th=x+6, 11th=x+12. <br>$3x + 18 = 255 \\Rightarrow 3x = 237 \\Rightarrow x = 79$. <br>11th = $79+12 = <b>91</b>$.",
+    "e": "Total sum = 1040. Sum of 10 = 5(74.5+82.5) = 5(157) = 785. Sum of last 3 = 255. Let 13th=x, 12th=x+6, 11th=x+12. 3x + 18 = 255 ⇒ 3x = 237 ⇒ x = 79. 11th = 79+12 = 91.",
     "topic_tag": "maths.age.age_problems"
   },
   {
-    "p_id": "set1_21",
+    "p_id": "ssc_apt_s1_21",
     "qe": "Find the area of a sector of a circle of radius 21 cm, if the angle at the center is 120°.",
     "qh": "21 सेमी त्रिज्या वाले वृत्त के एक त्रिज्यखंड (sector) का क्षेत्रफल ज्ञात कीजिए, यदि केंद्र पर कोण 120° है।",
     "oe": [
-      "462 $cm^2$",
-      "154 $cm^2$",
-      "308 $cm^2$",
-      "616 $cm^2$"
+      "462 cm^2",
+      "154 cm^2",
+      "308 cm^2",
+      "616 cm^2"
     ],
     "oh": [
-      "462 $cm^2$",
-      "154 $cm^2$",
-      "308 $cm^2$",
-      "616 $cm^2$"
+      "462 cm^2",
+      "154 cm^2",
+      "308 cm^2",
+      "616 cm^2"
     ],
     "a": 0,
-    "e": "$(120/360) \\times \\pi \\times 21^2 = 1/3 \\times (22/7) \\times 441 = 22 \\times 21 = <b>462$ $cm^2$</b>.",
+    "e": "(120/360) × π × 21^2 = 1/3 × (22/7) × 441 = 22 × 21 = 462 cm^2.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "set1_22",
+    "p_id": "ssc_apt_s1_22",
     "qe": "The ratio of incomes of A and B is 3:4. Their expenditures are in ratio 2:3. If each saves ₹6000, find B's income.",
     "qh": "A और B की आय का अनुपात 3:4 है। उनके खर्च का अनुपात 2:3 है। यदि प्रत्येक ₹6000 बचाता है, तो B की आय ज्ञात कीजिए।",
     "oe": [
@@ -436,11 +436,11 @@
       "₹30,000"
     ],
     "a": 0,
-    "e": "Diff in units is 1. 1 unit = 6000. B's income = 4 units = <b>₹24,000</b>.",
+    "e": "Diff in units is 1. 1 unit = 6000. B's income = 4 units = ₹24,000.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
-    "p_id": "set1_23",
+    "p_id": "ssc_apt_s1_23",
     "qe": "Find the greatest 4-digit number which is exactly divisible by 15, 18, 21 and 24.",
     "qh": "वह 4-अंकीय सबसे बड़ी संख्या ज्ञात कीजिए जो 15, 18, 21 और 24 से पूर्णतः विभाज्य हो।",
     "oe": [
@@ -456,13 +456,13 @@
       "9072"
     ],
     "a": 0,
-    "e": "LCM(15,18,21,24) = 2520. <br>Multiples of 2520 are 2520, 5040, 7560, 10080. <br>Greatest 4-digit is <b>7560</b>.",
+    "e": "LCM(15,18,21,24) = 2520. Multiples of 2520 are 2520, 5040, 7560, 10080. Greatest 4-digit is 7560.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "set1_24",
-    "qe": "If $x + y = 3$ and $x^3 + y^3 = 9$, find $x^4 + y^4$.",
-    "qh": "यदि $x+y=3$ और $x^3+y^3=9$ है, तो $x^4+y^4$ ज्ञात करें।",
+    "p_id": "ssc_apt_s1_24",
+    "qe": "If x + y = 3 and x^3 + y^3 = 9, find x^4 + y^4.",
+    "qh": "यदि x+y=3 और x^3+y^3=9 है, तो x^4+y^4 ज्ञात करें।",
     "oe": [
       "17",
       "15",
@@ -476,11 +476,11 @@
       "21"
     ],
     "a": 0,
-    "e": "$x^3+y^3 = (x+y)(x^2-xy+y^2) \\Rightarrow 9 = 3(x^2-xy+y^2) \\Rightarrow x^2-xy+y^2=3$. <br>$(x+y)^2 = 9 \\Rightarrow x^2+y^2+2xy=9$. <br>Subtracting: $3xy=6 \\Rightarrow xy=2$. <br>$x^2+y^2 = 9-4=5$. <br>$x^4+y^4 = (x^2+y^2)^2 - 2(xy)^2 = 25 - 8 = <b>17</b>$.",
+    "e": "x^3+y^3 = (x+y)(x^2-xy+y^2) ⇒ 9 = 3(x^2-xy+y^2) ⇒ x^2-xy+y^2=3. (x+y)^2 = 9 ⇒ x^2+y^2+2xy=9. Subtracting: 3xy=6 ⇒ xy=2. x^2+y^2 = 9-4=5. x^4+y^4 = (x^2+y^2)^2 - 2(xy)^2 = 25 - 8 = 17.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_25",
+    "p_id": "ssc_apt_s1_25",
     "qe": "A cistern is filled by two pipes in 20 and 30 minutes. If both are opened but after some time first pipe is closed, cistern is full in 15 minutes. After how much time was the first pipe closed?",
     "qh": "दो पाइप एक टंकी को 20 और 30 मिनट में भर सकते हैं। यदि दोनों खोले जाएं पर कुछ समय बाद पहला पाइप बंद कर दिया जाए, तो टंकी 15 मिनट में भर जाती है। पहला पाइप कब बंद हुआ?",
     "oe": [
@@ -500,7 +500,7 @@
     "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems"
   },
   {
-    "p_id": "set1_26",
+    "p_id": "ssc_apt_s1_26",
     "qe": "A shopkeeper gives 12.5% discount and still makes 20% profit. CP = ₹2100. Find MP.",
     "qh": "एक दुकानदार 12.5% की छूट देता है और फिर भी 20% लाभ कमाता है। CP = ₹2100। MP ज्ञात करें।",
     "oe": [
@@ -516,11 +516,11 @@
       "₹3000"
     ],
     "a": 0,
-    "e": "CP:MP = (100-D):(100+P) = 87.5 : 120 = 7:9.6. <br>7 units = 2100 $\\Rightarrow$ 1 unit = 300. MP = $9.6 \times 300 = <b>₹2880</b>$.",
+    "e": "CP:MP = (100-D):(100+P) = 87.5 : 120 = 7:9.6. 7 units = 2100 ⇒ 1 unit = 300. MP = 9.6 × 300 = ₹2880.",
     "topic_tag": "maths.discount.discount_problems"
   },
   {
-    "p_id": "set1_27",
+    "p_id": "ssc_apt_s1_27",
     "qe": "Find the length of the altitude of an equilateral triangle whose side is 12 cm.",
     "qh": "12 सेमी भुजा वाले एक समबाहु त्रिभुज की ऊँचाई (altitude) ज्ञात कीजिए।",
     "oe": [
@@ -536,33 +536,33 @@
       "12√3 cm"
     ],
     "a": 0,
-    "e": "$(\\sqrt{3}/2) \times 12 = 6\\sqrt{3}$.",
+    "e": "(√(3)/2) × 12 = 6√(3).",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "set1_28",
+    "p_id": "ssc_apt_s1_28",
     "qe": "Avg weight of 10 items is 15. If three items of weights 18, 19, 21 are added, new average?",
     "qh": "10 वस्तुओं का औसत 15 है। यदि 18, 19, 21 वजन वाली तीन वस्तुएं जोड़ी जाएं, तो नया औसत?",
     "oe": [
-      "15.23",
+      "16",
       "16.1",
       "15.8",
       "16.5"
     ],
     "oh": [
-      "15.23",
+      "16",
       "16.1",
       "15.8",
       "16.5"
     ],
     "a": 0,
-    "e": "Total = 150 + 58 = 208. New Avg = $208/13 = 16$. (Wait, calc: $18+19+21=58$. $208/13 = 16$). Correction: <b>16</b>.",
+    "e": "Total of 10 items = 10 × 15 = 150. Sum of added items = 18 + 19 + 21 = 58. New total = 208 for 13 items. New average = 208/13 = 16. Atah, sahi vikalp '16' hai.",
     "topic_tag": "maths.average.average_problems"
   },
   {
-    "p_id": "set1_29",
-    "qe": "If $a+1/a=1$, find $a^3+1$.",
-    "qh": "यदि $a+1/a=1$ है, तो $a^3+1$ ज्ञात करें।",
+    "p_id": "ssc_apt_s1_29",
+    "qe": "If a+1/a=1, find a^3+1.",
+    "qh": "यदि a+1/a=1 है, तो a^3+1 ज्ञात करें।",
     "oe": [
       "0",
       "1",
@@ -576,13 +576,13 @@
       "-1"
     ],
     "a": 0,
-    "e": "$a^2-a+1=0$. Multiplying by $(a+1)$ gives $a^3+1=0$.",
+    "e": "a^2-a+1=0. Multiplying by (a+1) gives a^3+1=0.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
-    "p_id": "set1_30",
-    "qe": "Remainder of $2^{100}$ divided by 101?",
-    "qh": "$2^{100}$ को 101 से विभाजित करने पर शेषफल?",
+    "p_id": "ssc_apt_s1_30",
+    "qe": "Remainder of 2^100 divided by 101?",
+    "qh": "2^100 को 101 से विभाजित करने पर शेषफल?",
     "oe": [
       "1",
       "2",
@@ -596,13 +596,13 @@
       "10"
     ],
     "a": 0,
-    "e": "Fermat's Little Theorem. $a^{p-1} \\equiv 1 \\pmod p$ if p is prime.",
+    "e": "By Fermat's Little Theorem, for prime p = 101 and a = 2, 2^100 ≡ 1 (mod 101). Hence the remainder is 1.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
-    "p_id": "set1_31",
-    "qe": "Value of $\\sin^2 1^\\circ + \\sin^2 89^\\circ$.",
-    "qh": "$\\sin^2 1^\\circ + \\sin^2 89^\\circ$ का मान।",
+    "p_id": "ssc_apt_s1_31",
+    "qe": "Find the value of sin²1° + sin²89°.",
+    "qh": "sin²1° + sin²89° का मान ज्ञात कीजिए।",
     "oe": [
       "1",
       "0",
@@ -616,31 +616,31 @@
       "0.5"
     ],
     "a": 0,
-    "e": "$\\sin 89 = \\cos 1$.",
+    "e": "Since sin 89° = cos 1°, the expression becomes sin²1° + cos²1° = 1.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
-    "p_id": "set1_32",
+    "p_id": "ssc_apt_s1_32",
     "qe": "Volume of hemisphere of radius 21 cm.",
     "qh": "21 सेमी त्रिज्या वाले अर्धगोले का आयतन।",
     "oe": [
-      "19404 $cm^3$",
-      "19000 $cm^3$",
-      "20000 $cm^3$",
-      "18000 $cm^3$"
+      "19404 cm^3",
+      "19000 cm^3",
+      "20000 cm^3",
+      "18000 cm^3"
     ],
     "oh": [
-      "19404 $cm^3$",
-      "19000 $cm^3$",
-      "20000 $cm^3$",
-      "18000 $cm^3$"
+      "19404 cm^3",
+      "19000 cm^3",
+      "20000 cm^3",
+      "18000 cm^3"
     ],
     "a": 0,
-    "e": "$(2/3) \\times \\pi \\times 21^3 = 19404$.",
+    "e": "(2/3) × π × 21^3 = 19404.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
-    "p_id": "set1_33",
+    "p_id": "ssc_apt_s1_33",
     "qe": "Loss of 20% on selling price is what % loss on CP?",
     "qh": "SP पर 20% हानि, CP पर कितनी % है?",
     "oe": [
@@ -656,11 +656,11 @@
       "15%"
     ],
     "a": 0,
-    "e": "SP=100, Loss=20 $\\Rightarrow$ CP=120. (20/120)*100 = 16.66%.",
+    "e": "SP=100, Loss=20 ⇒ CP=120. (20/120)*100 = 16.66%.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
-    "p_id": "set1_34",
+    "p_id": "ssc_apt_s1_34",
     "qe": "Speed downstream 11 kmph, stream speed 1.5 kmph. Speed upstream?",
     "qh": "अनुकूल गति 11 kmph, धारा 1.5 kmph। प्रतिकूल गति?",
     "oe": [
@@ -680,7 +680,7 @@
     "topic_tag": "maths.boats_and_streams.boat_stream_problems"
   },
   {
-    "p_id": "set1_35",
+    "p_id": "ssc_apt_s1_35",
     "qe": "Angle at 8:30?",
     "qh": "8:30 पर कोण?",
     "oe": [
@@ -696,7 +696,7 @@
       "90°"
     ],
     "a": 0,
-    "e": "$|30(8) - 5.5(30)| = |240 - 165| = 75^\\circ$.",
+    "e": "|30(8) - 5.5(30)| = |240 - 165| = 75°.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   }
 ]

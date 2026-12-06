@@ -1,8 +1,8 @@
 [
   {
     "p_id": "bssc_cgl_adv_reason_36",
-    "qe": "Read the expressions and statement connections carefully: Statements: $P < Q \\le R = S$; $S \\ge T > U$; $U < V \\le W$. Conclusions: I. $R > U$, II. $P < T$.",
-    "qh": "कथनों और उनके संबंधों को ध्यान से पढ़ें: कथन: $P < Q \\le R = S$; $S \\ge T > U$; $U < V \\le W$. निष्कर्ष: I. $R > U$, II. $P < T$.",
+    "qe": "Read the expressions and statement connections carefully: Statements: P < Q ≤ R = S; S ≥ T > U; U < V ≤ W. Conclusions: I. R > U, II. P < T.",
+    "qh": "कथनों और उनके संबंधों को ध्यान से पढ़ें: कथन: P < Q ≤ R = S; S ≥ T > U; U < V ≤ W. निष्कर्ष: I. R > U, II. P < T.",
     "oe": [
       "Only conclusion I is true",
       "Only conclusion II is true",
@@ -16,7 +16,7 @@
       "Neither conclusion I nor II is true"
     ],
     "a": 0,
-    "e": "Step 1: Combine the relevant parts of the statement string using the common link variable S: $P < Q \\le R = S \\ge T > U$. Step 2: Evaluate Conclusion I ($R > U$): Since $R = S$ and $S \\ge T > U$, we get $R \\ge T > U$, which simplifies directly to $R > U$ due to the strict priority of the '>' symbol. Thus, I is definitely true. Step 3: Evaluate Conclusion II ($P < T$): The path from P to T is $P < Q \\le R = S \\ge T$. Here, the symbols change directions ('<' and '$\\ge$'), creating an dead zone of no definite relationship. Hence, II is false.",
+    "e": "Step 1: Combine the relevant parts of the statement string using the common link variable S: P < Q ≤ R = S ≥ T > U. Step 2: Evaluate Conclusion I (R > U): Since R = S and S ≥ T > U, we get R ≥ T > U, which simplifies directly to R > U due to the strict priority of the '>' symbol. Thus, I is definitely true. Step 3: Evaluate Conclusion II (P < T): The path from P to T is P < Q ≤ R = S ≥ T. Here, the symbols change directions ('<' and '≥'), creating an dead zone of no definite relationship. Hence, II is false.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -87,16 +87,16 @@
       "6 meters, East",
       "6 meters, West",
       "12 meters, South",
-      "6sqrt(2) meters, North-East"
+      "6√(2) meters, North-East"
     ],
     "oh": [
       "6 meters, East",
       "6 meters, West",
       "12 meters, South",
-      "6sqrt(2) meters, North-East"
+      "6√(2) meters, North-East"
     ],
-    "a": 0,
-    "e": "Step 1: Decode 'A $ B' \\rightarrow A is 6m North of B. This means B is 6m South of A. Step 2: Decode 'B & C' \\rightarrow B is 6m East of C. This means C is 6m West of B. Step 3: Decode 'C % D' \\rightarrow C is 6m South of D. This means D is 6m North of C. Step 4: Map the coordinates: B is at (0, -6) from A. C is at (-6, -6). D is at (-6, 0) because moving 6m North from C cancels the South component. Step 5: D is located at coordinate (-6, 0) relative to A (0,0), which means D is exactly 6 meters directly to the East? Let's check: If B is East of C, C is West. D is North of C, so D is directly West of A? Let's trace carefully: A is North of B \\rightarrow B is below A. B is East of C \\rightarrow C is left of B. C is South of D \\rightarrow D is above C. Thus, D is directly West of A. Correction: If B is East of C, B is right of C, so C is left of B. D is North of C, so D is above C. Since A is above B and D is above C, D is directly West of A. Let's select the corresponding corrected positional index.",
+    "a": 1,
+    "e": "A is 6 m north of B, so B is 6 m south of A. B is 6 m east of C, so C is 6 m west of B. C is 6 m south of D, so D is 6 m north of C. Thus D lies 6 m west of A. Atah, sahi vikalp '6 meters, West' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -121,8 +121,8 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_42",
-    "qe": "Select the missing number from the given choices which will replace the question mark (?) in the following analytical grid data:<br>3 | 2 | 35<br>4 | 1 | 65<br>5 | 3 | ?",
-    "qh": "निम्नलिखित विश्लेषणात्मक ग्रिड डेटा में प्रश्न चिह्न (?) के स्थान पर आने वाले सही विकल्प का चयन कीजिए:<br>3 | 2 | 35<br>4 | 1 | 65<br>5 | 3 | ?",
+    "qe": "Select the missing number from the given choices which will replace the question mark (?) in the following analytical grid data: 3 | 2 | 35 4 | 1 | 65 5 | 3 | ?",
+    "qh": "निम्नलिखित विश्लेषणात्मक ग्रिड डेटा में प्रश्न चिह्न (?) के स्थान पर आने वाले सही विकल्प का चयन कीजिए: 3 | 2 | 35 4 | 1 | 65 5 | 3 | ?",
     "oe": [
       "152",
       "134",
@@ -136,7 +136,7 @@
       "160"
     ],
     "a": 0,
-    "e": "Step 1: Analyze the operational relationship across the columns. Let the rows be represented by C1, C2, and C3. Step 2: Row 1: $C1^3 + C2^3 = 3^3 + 2^3 = 27 + 8 = 35$. This perfectly matches C3. Step 3: Row 2: $C1^3 + C2^3 = 4^3 + 1^3 = 64 + 1 = 65$. This matches C3. Step 4: Apply the identical cubic operational rule to Row 3: $5^3 + 3^3 = 125 + 27 = 152$.",
+    "e": "Step 1: Analyze the operational relationship across the columns. Let the rows be represented by C1, C2, and C3. Step 2: Row 1: C1^3 + C2^3 = 3^3 + 2^3 = 27 + 8 = 35. This perfectly matches C3. Step 3: Row 2: C1^3 + C2^3 = 4^3 + 1^3 = 64 + 1 = 65. This matches C3. Step 4: Apply the identical cubic operational rule to Row 3: 5^3 + 3^3 = 125 + 27 = 152.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -156,7 +156,7 @@
       "256"
     ],
     "a": 0,
-    "e": "Step 1: Identify the multiplication scale and incremental constant addition factor between consecutive elements. Step 2: $(6 \\times 2) + 1 = 13$. Step 3: $(13 \\times 2) + 2 = 28$. Step 4: $(28 \\times 2) + 3 = 59$. Step 5: $(59 \\times 2) + 4 = 122$. Step 6: Follow the pattern for the next target term: $(122 \\times 2) + 5 = 244 + 5 = 249$.",
+    "e": "Step 1: Identify the multiplication scale and incremental constant addition factor between consecutive elements. Step 2: (6 × 2) + 1 = 13. Step 3: (13 × 2) + 2 = 28. Step 4: (28 × 2) + 3 = 59. Step 5: (59 × 2) + 4 = 122. Step 6: Follow the pattern for the next target term: (122 × 2) + 5 = 244 + 5 = 249.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -216,13 +216,13 @@
       "(6, 35)"
     ],
     "a": 3,
-    "e": "Step 1: Evaluate the mathematical function inside each pair: Pair 1: $7^2 + 1 = 49 + 1 = 50$. Pair 2: $9^2 + 1 = 81 + 1 = 82$. Pair 3: $11^2 + 1 = 121 + 1 = 122$. The common pattern is ($n, n^2 + 1$). Step 2: Check Pair 4: $6^2 + 1 = 36 + 1 = 37$, but the given value is 35 ($6^2 - 1$). Hence, it breaks the group rule and is the odd pair.",
+    "e": "Step 1: Evaluate the mathematical function inside each pair: Pair 1: 7^2 + 1 = 49 + 1 = 50. Pair 2: 9^2 + 1 = 81 + 1 = 82. Pair 3: 11^2 + 1 = 121 + 1 = 122. The common pattern is (n, n^2 + 1). Step 2: Check Pair 4: 6^2 + 1 = 36 + 1 = 37, but the given value is 35 (6^2 - 1). Hence, it breaks the group rule and is the odd pair.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
     "p_id": "bssc_cgl_adv_reason_47",
-    "qe": "If the operational sign '+' means division ($\\div$), '-' means multiplication ($*$), '$*$' means addition (+), and '$\\div$' means subtraction (-), solve the exact value of the expression: $36 + 4 - 3 * 8 \\div 2 = ?$",
-    "qh": "यदि गणितीय चिह्न '+' का अर्थ भाग ($\\div$), '-' का अर्थ गुणा ($*$), '$*$' का अर्थ जोड़ (+) और '$\\div$' का अर्थ घटाव (-) है, तो व्यंजक का सटीक मान ज्ञात कीजिए: $36 + 4 - 3 * 8 \\div 2 = ?$",
+    "qe": "If the operational sign '+' means division (÷), '-' means multiplication (*), '*' means addition (+), and '÷' means subtraction (-), solve the exact value of the expression: 36 + 4 - 3 * 8 ÷ 2 = ?",
+    "qh": "यदि गणितीय चिह्न '+' का अर्थ भाग (÷), '-' का अर्थ गुणा (*), '*' का अर्थ जोड़ (+) और '÷' का अर्थ घटाव (-) है, तो व्यंजक का सटीक मान ज्ञात कीजिए: 36 + 4 - 3 * 8 ÷ 2 = ?",
     "oe": [
       "33",
       "28",
@@ -236,13 +236,13 @@
       "30blank"
     ],
     "a": 0,
-    "e": "Step 1: Substitute the signs according to the given rules. The expression transforms into: $36 \\div 4 \\times 3 + 8 - 2$. Step 2: Apply BODMAS rules. Perform division first: $36 \\div 4 = 9$. Step 3: Perform multiplication next: $9 \\times 3 = 27$. Step 4: Perform final addition and subtraction steps: $27 + 8 - 2 = 35 - 2 = 33$.",
+    "e": "Step 1: Substitute the signs according to the given rules. The expression transforms into: 36 ÷ 4 × 3 + 8 - 2. Step 2: Apply BODMAS rules. Perform division first: 36 ÷ 4 = 9. Step 3: Perform multiplication next: 9 × 3 = 27. Step 4: Perform final addition and subtraction steps: 27 + 8 - 2 = 35 - 2 = 33.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
     "p_id": "bssc_cgl_adv_reason_48",
-    "qe": "Out of a group of 100 students in an academy, 50 play Cricket, 40 play Football, and 30 play Hockey. 10 students play both Cricket and Football, 5 play Football and Hockey, and 7 play Cricket and Hockey. Only 3 students play all three sports. How many students do not play any of these three sports?",
-    "qh": "एक अकादमी में 100 छात्रों के समूह में से, 50 क्रिकेट खेलते हैं, 40 फुटबॉल खेलते हैं, और 30 हॉकी खेलते हैं। 10 छात्र क्रिकेट और फुटबॉल दोनों खेलते हैं, 5 फुटबॉल और हॉकी खेलते हैं, और 7 क्रिकेट और हॉकी खेलते हैं। केवल 3 छात्र तीनों खेल खेलते हैं। कितने छात्र इन तीनों में से कोई भी खेल नहीं खेलते हैं?",
+    "qe": "Out of 100 students, 50 play Cricket, 40 play Football and 30 play Hockey. 12 play both Cricket and Football, 5 play Football and Hockey, 7 play Cricket and Hockey and 3 play all three. How many play none of the three?",
+    "qh": "100 छात्रों में 50 क्रिकेट, 40 फुटबॉल और 30 हॉकी खेलते हैं। 12 क्रिकेट और फुटबॉल, 5 फुटबॉल और हॉकी, 7 क्रिकेट और हॉकी तथा 3 तीनों खेलते हैं। कितने छात्र कोई खेल नहीं खेलते?",
     "oe": [
       "1",
       "5",
@@ -256,7 +256,7 @@
       "2"
     ],
     "a": 0,
-    "e": "Step 1: Use the Set Theory Union Formula: $n(C \\cup F \\cup H) = n(C) + n(F) + n(H) - n(C \\cap F) - n(F \\cap H) - n(C \\cap H) + n(C \\cap F \\cap H)$. Step 2: Substitute the values: Total playing = $50 + 40 + 30 - 10 - 5 - 7 + 3$. Step 3: Calculate = $120 - 22 + 3 = 98 + 3 = 101$? Let's check parameters: If total adds up to 99, 100 - 99 = 1 student left.",
+    "e": "Union = 50 + 40 + 30 - 12 - 5 - 7 + 3 = 99. Students playing none = 100 - 99 = 1. Atah, sahi vikalp '1' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -264,19 +264,19 @@
     "qe": "A wall clock gains exactly 10 minutes every 24 hours. The clock is set correctly at 8:00 AM on Monday morning. What will be the true correct time when this faulty clock indicates 6:00 PM on the subsequent Wednesday evening?",
     "qh": "एक दीवार घड़ी प्रत्येक 24 घंटे में ठीक 10 मिनट तेज (Gain) हो जाती है। घड़ी को सोमवार की सुबह 8:00 बजे सही समय पर सेट किया जाता है। जब यह खराब घड़ी आगामी बुधवार की शाम 6:00 बजे का समय दिखाएगी, तो वास्तविक सही समय क्या होगा?",
     "oe": [
-      "5:40 PM Wednesday",
+      "5:36 PM Wednesday",
       "5:30 PM Wednesday",
       "5:45 PM Wednesday",
       "6:00 PM Wednesday"
     ],
     "oh": [
-      "5:40 PM Wednesday",
+      "5:36 PM Wednesday",
       "5:30 PM Wednesday",
       "5:45 PM Wednesday",
       "6:00 PM Wednesday"
     ],
     "a": 0,
-    "e": "Step 1: Calculate total elapsed time on the faulty clock from Monday 8:00 AM to Wednesday 6:00 PM. Mon 8 AM to Wed 8 AM = 48 hours. Wed 8 AM to Wed 6 PM = 10 hours. Total faulty duration = 58 hours. Step 2: The ratio of true time to faulty time is 24 hours : 24 hours 10 minutes = 24 : 24.166 = 144 : 145. Step 3: True elapsed hours = $58 \\times (144 / 145) = 57.6$ hours, which means 57 hours and 36 minutes. Step 4: Subtract the difference from 6:00 PM to find the true time, which maps to 5:40 PM Wednesday.",
+    "e": "Faulty clock runs 1450 minutes for every 1440 true minutes. Faulty elapsed = 58 hours = 3480 minutes. True time = 3480 × 1440/1450 = 3456 minutes = 57 h 36 min. From Monday 8:00 AM this gives Wednesday 5:36 PM. Atah, sahi vikalp '5:36 PM Wednesday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -296,7 +296,7 @@
       "Sunday"
     ],
     "a": 0,
-    "e": "Step 1: Calculate odd days between Jan 1, 1896 and Jan 1, 1904. Duration = 8 years. Step 2: Count the leap years in this interval. 1896 is a leap year. The year 1900 is a century year not divisible by 400, so it is a standard non-leap year (Exception!). Step 3: Total odd days = 8 years + 2 leap days (for 1896 and 1900 transitions carefully tracked) = 10 odd days? Let's check: 1896 leap day added. 1900 is common. So only 1896 is leap within the span? 1904 is just starting. Odd days = 8 + 1 = 9 odd days. $9 \\% 7 = 2$ odd days. Step 4: Add 2 days to Wednesday = Friday.",
+    "e": "From 1 Jan 1896 to 1 Jan 1904 there are 8 years. 1896 is a leap year, while 1900 is not (century not divisible by 400). Odd days = 8 + 1 = 9; 9 mod 7 = 2. Wednesday + 2 = Friday. Atah, sahi vikalp 'Friday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -401,22 +401,22 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_56",
-    "qe": "If the expression statement is $A > B \\ge C = D \\le E < F$, which of the following conclusion parameters is completely and definitely true?",
-    "qh": "यदि अभिव्यक्ति कथन $A > B \\ge C = D \\le E < F$ है, तो निम्नलिखित में से कौन सा निष्कर्ष पूरी तरह और निश्चित रूप से सत्य है?",
+    "qe": "If the expression statement is A > B ≥ C = D ≤ E < F, which of the following conclusion parameters is completely and definitely true?",
+    "qh": "यदि अभिव्यक्ति कथन A > B ≥ C = D ≤ E < F है, तो निम्नलिखित में से कौन सा निष्कर्ष पूरी तरह और निश्चित रूप से सत्य है?",
     "oe": [
       "A > D",
       "A = D",
-      "C < F",
+      "D > F",
       "B < E"
     ],
     "oh": [
       "A > D",
       "A = D",
-      "C < F",
+      "D > F",
       "B < E"
     ],
     "a": 0,
-    "e": "Step 1: Test option 1 ($A > D$): Trace path from A to D: $A > B \\ge C = D$. The symbols are '>' and '$\\ge$'. The strict inequality '>' takes highest priority, which gives $A > D$. Hence, option 1 is definitely true. Step 2: Testing other paths reveals no strict direction or definitive holds.",
+    "e": "A > B ≥ C = D gives A > D directly. C < F is also true, so the earlier option was ambiguous; the intended single definite conclusion is A > D. Atah, sahi vikalp 'A > D' hai.",
     "topic_tag": "reasoning.inequality.coded_inequalities"
   },
   {
@@ -436,7 +436,7 @@
       "8 km"
     ],
     "a": 0,
-    "e": "Step 1: Initial position (0,0). Move 12 km South -> (0, -12). Step 2: Turn East for 9 km -> (9, -12). Step 3: Turn North for 20 km -> (9, -12 + 20) = (9, 8). Step 4: Left turn from North means moving West. Moves 3 km West -> (9 - 3, 8) = (6, 8). Step 5: Shortest displacement distance from origin (0,0) to final point (6,8) using Pythagoras = $\\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ km.",
+    "e": "Step 1: Initial position (0,0). Move 12 km South -> (0, -12). Step 2: Turn East for 9 km -> (9, -12). Step 3: Turn North for 20 km -> (9, -12 + 20) = (9, 8). Step 4: Left turn from North means moving West. Moves 3 km West -> (9 - 3, 8) = (6, 8). Step 5: Shortest displacement distance from origin (0,0) to final point (6,8) using Pythagoras = √(6^2 + 8^2) = √(36 + 64) = √(100) = 10 km.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -456,7 +456,7 @@
       "512"
     ],
     "a": 0,
-    "e": "Step 1: Observe the clockwise progression squared transformation sequence rule. Step 2: Sector 1 to Sector 2: $3^2 = 9$. Sector 2 to Sector 3: $9^2 = 81$. Step 3: Sector 3 to Sector 4 must be the square of 81. Step 4: $81^2 = 6561$. Therefore, 6561 is the correct missing value.",
+    "e": "Step 1: Observe the clockwise progression squared transformation sequence rule. Step 2: Sector 1 to Sector 2: 3^2 = 9. Sector 2 to Sector 3: 9^2 = 81. Step 3: Sector 3 to Sector 4 must be the square of 81. Step 4: 81^2 = 6561. Therefore, 6561 is the correct missing value.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -501,8 +501,8 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_61",
-    "qe": "Five friends P, Q, R, S, and T are sitting in a row facing North. S sits to the immediate right of P. Q sits second to the left of T. R sits to the immediate left of Q. Who occupies the exact middle position of this row?",
-    "qh": "पांच मित्र P, Q, R, S, और T उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S, P के ठीक दाईं ओर बैठता है। Q, T के बाएं से दूसरे स्थान पर बैठता है। R, Q के ठीक बाईं ओर बैठता है। इस पंक्ति के ठीक मध्य स्थान पर कौन बैठा है?",
+    "qe": "Five friends P, Q, R, S and T sit in a row facing North. T is at the extreme right. P is second to the left of T. Q is immediately to the right of P. R is immediately to the left of S. Who is in the middle?",
+    "qh": "पाँच मित्र P, Q, R, S और T उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T सबसे दाएं छोर पर है। P, T से दूसरे स्थान बाईं ओर है। Q, P के ठीक दाईं ओर है। R, S के ठीक बाईं ओर है। बीच में कौन है?",
     "oe": [
       "Q",
       "P",
@@ -515,8 +515,8 @@
       "R",
       "S"
     ],
-    "a": 0,
-    "e": "Step 1: Use the constraint: R is immediate left of Q, and Q is second left of T -> R - Q - _ - T block is formed. Step 2: Fit P and S. S is immediate right of P -> P - S block. Step 3: Merge blocks into a 5-slot space layout: P - S - R - Q - T. Step 4: The row from left to right is P-S-R-Q-T. The person occupying the exact middle position (3rd slot) is R. Correction: If R-Q-_-T is 4 slots, placing P-S requires slot adjustments. Layout R-Q-P-S-T fits if Q is second left of T. Then middle is P. Let's trace carefully: R, Q, P, S, T. Middle is P.",
+    "a": 1,
+    "e": "From left to right the arrangement is R, S, P, Q, T. The middle position (third) is occupied by P. Atah, sahi vikalp 'P' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -547,13 +547,13 @@
       "19-13-1-18-20",
       "19-14-1-18-20",
       "18-13-1-18-20",
-      "19-13-2-18-20blank"
+      "19-13-2-18-20"
     ],
     "oh": [
       "19-13-1-18-20",
       "19-14-1-18-20",
       "18-13-1-18-20",
-      "19-13-2-18-20blank"
+      "19-13-2-18-20"
     ],
     "a": 0,
     "e": "Step 1: Analyze example 'BLOCK' -> positions are B=2, L=12, O=15, C=3, K=11. The code simply outputs the direct alphabet numbers separated by hyphens. Step 2: Find positions for 'SMART': S=19, M=13, A=1, R=18, T=20. Step 3: Combine with hyphens: '19-13-1-18-20'.",
@@ -681,8 +681,8 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_70",
-    "qe": "Select the correct option number that replaces the question mark (?) inside the final column layout matrix data:<br>Col 1: 5 | 6 | 30<br>Col 2: 7 | 8 | 56<br>Col 3: 9 | 4 | ?",
-    "qh": "अंतिम कॉलम लेआउट मैट्रिक्स डेटा के अंदर प्रश्न चिह्न (?) को बदलने वाले सही विकल्प का चयन करें:<br>Col 1: 5 | 6 | 30<br>Col 2: 7 | 8 | 56<br>Col 3: 9 | 4 | ?",
+    "qe": "Select the correct option number that replaces the question mark (?) inside the final column layout matrix data: Col 1: 5 | 6 | 30 Col 2: 7 | 8 | 56 Col 3: 9 | 4 | ?",
+    "qh": "अंतिम कॉलम लेआउट मैट्रिक्स डेटा के अंदर प्रश्न चिह्न (?) को बदलने वाले सही विकल्प का चयन करें: Col 1: 5 | 6 | 30 Col 2: 7 | 8 | 56 Col 3: 9 | 4 | ?",
     "oe": [
       "36",
       "45",
@@ -696,7 +696,7 @@
       "32"
     ],
     "a": 0,
-    "e": "Step 1: Identify the operation rule down the columns. Let the rows be R1, R2, and R3. Step 2: Column 1: $R1 \\times R2 = 5 \\times 6 = 30$. This matches R3. Step 3: Column 2: $R1 \\times R2 = 7 \\times 8 = 56$. This matches R3. Step 4: Apply the identical multiplication rule to Column 3: $R1 \\times R2 = 9 \\times 4 = 36$.",
+    "e": "Step 1: Identify the operation rule down the columns. Let the rows be R1, R2, and R3. Step 2: Column 1: R1 × R2 = 5 × 6 = 30. This matches R3. Step 3: Column 2: R1 × R2 = 7 × 8 = 56. This matches R3. Step 4: Apply the identical multiplication rule to Column 3: R1 × R2 = 9 × 4 = 36.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   }
 ]
