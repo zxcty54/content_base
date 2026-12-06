@@ -4,19 +4,19 @@
     "qe": "If 1 is added to each odd digit and 1 is subtracted from each even digit in the number 81947263, what is the new number?",
     "qh": "यदि संख्या 81947263 के प्रत्येक विषम अंक में 1 जोड़ा जाए और प्रत्येक सम अंक से 1 घटाया जाए, तो नई संख्या क्या होगी?",
     "oe": [
-      "72038154",
-      "72038145",
       "81947263",
-      "72138154"
+      "72038154",
+      "72138154",
+      "72038145"
     ],
     "oh": [
-      "72038154",
-      "72038145",
       "81947263",
-      "72138154"
+      "72038154",
+      "72138154",
+      "72038145"
     ],
-    "a": 0,
-    "e": "Step 1: Har digit par rule lagao: odd +1, even -1.\nStep 2: 81947263 -> 72038154.\nStep 3: Atah, sahi vikalp '72038154' hai.",
+    "a": 1,
+    "e": "Har digit par rule lagao: odd +1, even -1. 81947263 -> 72038154. Atah, sahi vikalp '72038154' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -24,19 +24,19 @@
     "qe": "How many even digits are there in the number 81293705?",
     "qh": "संख्या 81293705 में कितने सम अंक हैं?",
     "oe": [
-      "2",
-      "3",
+      "5",
       "4",
-      "5"
+      "3",
+      "2"
     ],
     "oh": [
-      "2",
-      "3",
+      "5",
       "4",
-      "5"
+      "3",
+      "2"
     ],
-    "a": 1,
-    "e": "Step 1: Even digits: 8, 2, 0.\nStep 2: Total even digits = 3.\nStep 3: Atah, sahi vikalp '3' hai.",
+    "a": 2,
+    "e": "Even digits: 8, 2, 0. Total even digits = 3. Atah, sahi vikalp '3' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -44,19 +44,19 @@
     "qe": "Six persons D, E, F, G, H and I are sitting around a circular table, facing the centre. D sits opposite G. E sits immediately to the left of D. F sits second to the left of D. H sits opposite E. Who sits second to the right of H?",
     "qh": "छह व्यक्ति D, E, F, G, H और I एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। D, G के विपरीत बैठा है। E, D के ठीक बाएँ बैठा है। F, D के बाएँ दूसरे स्थान पर बैठा है। H, E के विपरीत बैठा है। H के दाएँ दूसरे स्थान पर कौन बैठा है?",
     "oe": [
-      "D",
-      "E",
       "F",
+      "E",
+      "D",
       "G"
     ],
     "oh": [
-      "D",
-      "E",
       "F",
+      "E",
+      "D",
       "G"
     ],
-    "a": 2,
-    "e": "Step 1: Clues se arrangement (clockwise): D, E, F, G, H, I.\nStep 2: F ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'F' hai.",
+    "a": 0,
+    "e": "Clues se arrangement (clockwise): D, E, F, G, H, I. F ka sthaan sawaal ke anusaar sahi hai. Atah, sahi vikalp 'F' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -64,19 +64,19 @@
     "qe": "Six persons D, E, F, G, H and I are sitting around a circular table, facing the centre. D sits opposite G. E sits immediately to the left of D. F sits second to the left of D. H sits opposite E. Who sits opposite E?",
     "qh": "छह व्यक्ति D, E, F, G, H और I एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। D, G के विपरीत बैठा है। E, D के ठीक बाएँ बैठा है। F, D के बाएँ दूसरे स्थान पर बैठा है। H, E के विपरीत बैठा है। E के विपरीत कौन बैठा है?",
     "oe": [
+      "F",
       "D",
       "E",
-      "F",
       "H"
     ],
     "oh": [
+      "F",
       "D",
       "E",
-      "F",
       "H"
     ],
     "a": 3,
-    "e": "Step 1: Clues se arrangement (clockwise): D, E, F, G, H, I.\nStep 2: H ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'H' hai.",
+    "e": "Clues se arrangement (clockwise): D, E, F, G, H, I. H ka sthaan sawaal ke anusaar sahi hai. Atah, sahi vikalp 'H' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -84,19 +84,19 @@
     "qe": "Seven persons D, E, F, G, H, I and J are sitting in a straight row facing north. F sits at the extreme left end and J at the extreme right end. D sits immediately to the right of F. E sits immediately to the right of H. I sits immediately to the right of E. G sits immediately to the left of J. Who sits immediately to the right of H?",
     "qh": "सात व्यक्ति D, E, F, G, H, I और J उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। F सबसे बाएँ छोर पर और J सबसे दाएँ छोर पर बैठा है। D, F के ठीक दाएँ बैठा है। E, H के ठीक दाएँ बैठा है। I, E के ठीक दाएँ बैठा है। G, J के ठीक बाएँ बैठा है। H के ठीक दाएँ कौन बैठा है?",
     "oe": [
-      "E",
-      "D",
       "F",
-      "G"
+      "G",
+      "E",
+      "D"
     ],
     "oh": [
-      "E",
-      "D",
       "F",
-      "G"
+      "G",
+      "E",
+      "D"
     ],
-    "a": 0,
-    "e": "Step 1: Clues se arrangement (left se right): F, D, H, E, I, G, J.\nStep 2: E ka sthaan sawaal ke anusaar sahi hai.\nStep 3: Atah, sahi vikalp 'E' hai.",
+    "a": 2,
+    "e": "Clues se arrangement (left se right): F, D, H, E, I, G, J. E ka sthaan sawaal ke anusaar sahi hai. Atah, sahi vikalp 'E' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -104,19 +104,19 @@
     "qe": "Seven persons D, E, F, G, H, I and J are sitting in a straight row facing north. F sits at the extreme left end and J at the extreme right end. D sits immediately to the right of F. E sits immediately to the right of H. I sits immediately to the right of E. G sits immediately to the left of J. How many persons sit between D and G?",
     "qh": "सात व्यक्ति D, E, F, G, H, I और J उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। F सबसे बाएँ छोर पर और J सबसे दाएँ छोर पर बैठा है। D, F के ठीक दाएँ बैठा है। E, H के ठीक दाएँ बैठा है। I, E के ठीक दाएँ बैठा है। G, J के ठीक बाएँ बैठा है। D और G के बीच कितने व्यक्ति बैठे हैं?",
     "oe": [
-      "1",
-      "3",
       "2",
+      "3",
+      "1",
       "4"
     ],
     "oh": [
-      "1",
-      "3",
       "2",
+      "3",
+      "1",
       "4"
     ],
     "a": 1,
-    "e": "Step 1: Clues se arrangement (left se right): F, D, H, E, I, G, J.\nStep 2: Beech me 3 vyakti baithte hain.\nStep 3: Atah, sahi vikalp '3' hai.",
+    "e": "Clues se arrangement (left se right): F, D, H, E, I, G, J. Beech me 3 vyakti baithte hain. Atah, sahi vikalp '3' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -124,19 +124,19 @@
     "qe": "What should come in place of the question mark (?) in the given series? 17, 29, 41, 53, 65, ?",
     "qh": "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? 17, 29, 41, 53, 65, ?",
     "oe": [
-      "75",
-      "80",
+      "70",
       "77",
-      "70"
+      "75",
+      "80"
     ],
     "oh": [
-      "75",
-      "80",
+      "70",
       "77",
-      "70"
+      "75",
+      "80"
     ],
-    "a": 2,
-    "e": "Step 1: Har term me 12 jud raha hai.\nStep 2: 65 + 12 = 77.\nStep 3: Atah, sahi vikalp '77' hai.",
+    "a": 1,
+    "e": "Har term me 12 jud raha hai. 65 + 12 = 77. Atah, sahi vikalp '77' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -144,19 +144,19 @@
     "qe": "Complete the series: 2, 10, 42, 170, 682, ?",
     "qh": "श्रेणी पूरी कीजिए: 2, 10, 42, 170, 682, ?",
     "oe": [
-      "3412",
       "2725",
       "2737",
-      "2730"
+      "2730",
+      "3412"
     ],
     "oh": [
-      "3412",
       "2725",
       "2737",
-      "2730"
+      "2730",
+      "3412"
     ],
-    "a": 3,
-    "e": "Step 1: Har term = pichla x 4 + 2.\nStep 2: 682 x 4 + 2 = 2730.\nStep 3: Atah, sahi vikalp '2730' hai.",
+    "a": 2,
+    "e": "Har term = pichla x 4 + 2. 682 x 4 + 2 = 2730. Atah, sahi vikalp '2730' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -164,19 +164,19 @@
     "qe": "Find the missing number in the series: 200, 215, 210, 225, 220, ?",
     "qh": "श्रेणी में अनुपस्थित संख्या ज्ञात कीजिए: 200, 215, 210, 225, 220, ?",
     "oe": [
-      "235",
       "250",
       "230",
+      "235",
       "237"
     ],
     "oh": [
-      "235",
       "250",
       "230",
+      "235",
       "237"
     ],
-    "a": 0,
-    "e": "Step 1: Series me +15 aur -5 baari-baari ho raha hai.\nStep 2: Agla +15: 220 + 15 = 235.\nStep 3: Atah, sahi vikalp '235' hai.",
+    "a": 2,
+    "e": "Series me +15 aur -5 baari-baari ho raha hai. Agla +15: 220 + 15 = 235. Atah, sahi vikalp '235' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -186,17 +186,17 @@
     "oe": [
       "A",
       "Y",
-      "B",
-      "C"
+      "C",
+      "B"
     ],
     "oh": [
       "A",
       "Y",
-      "B",
-      "C"
+      "C",
+      "B"
     ],
     "a": 1,
-    "e": "Step 1: Har letter 4 aage hai.\nStep 2: U + 4 = Y.\nStep 3: Atah, sahi vikalp 'Y' hai.",
+    "e": "Har letter 4 aage hai. U + 4 = Y. Atah, sahi vikalp 'Y' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
@@ -204,19 +204,19 @@
     "qe": "Complete the series: S, O, K, G, C, ?",
     "qh": "श्रेणी पूरी कीजिए: S, O, K, G, C, ?",
     "oe": [
-      "A",
       "B",
-      "Y",
-      "C"
+      "A",
+      "C",
+      "Y"
     ],
     "oh": [
-      "A",
       "B",
-      "Y",
-      "C"
+      "A",
+      "C",
+      "Y"
     ],
-    "a": 2,
-    "e": "Step 1: Har letter 4 peeche hai.\nStep 2: C - 4 = Y.\nStep 3: Atah, sahi vikalp 'Y' hai.",
+    "a": 3,
+    "e": "Har letter 4 peeche hai. C - 4 = Y. Atah, sahi vikalp 'Y' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
@@ -224,19 +224,19 @@
     "qe": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd letter-cluster: ACF, FHK, KMP, QSX",
     "qh": "दिए गए चार अक्षर-समूहों में से तीन किसी प्रकार समान हैं और एक भिन्न है। विषम अक्षर-समूह चुनिए: ACF, FHK, KMP, QSX",
     "oe": [
-      "ACF",
       "FHK",
+      "QSX",
       "KMP",
-      "QSX"
+      "ACF"
     ],
     "oh": [
-      "ACF",
       "FHK",
+      "QSX",
       "KMP",
-      "QSX"
+      "ACF"
     ],
-    "a": 3,
-    "e": "Step 1: Pehle teen me +2, phir +3 ka pattern hai.\nStep 2: QSX me ye pattern nahi hai.\nStep 3: Atah, sahi vikalp 'QSX' hai.",
+    "a": 1,
+    "e": "Pehle teen me +2, phir +3 ka pattern hai. QSX me ye pattern nahi hai. Atah, sahi vikalp 'QSX' hai.",
     "topic_tag": "reasoning.odd_one_out.odd_one_out"
   },
   {
@@ -245,18 +245,18 @@
     "qh": "किसी कूट भाषा में 'MOUSE' को 'PRXVH' लिखा जाता है। 'TABLE' कैसे लिखा जाएगा?",
     "oe": [
       "WDEOH",
-      "WDEOI",
       "WDEOG",
-      "SZAKD"
+      "SZAKD",
+      "WDEOI"
     ],
     "oh": [
       "WDEOH",
-      "WDEOI",
       "WDEOG",
-      "SZAKD"
+      "SZAKD",
+      "WDEOI"
     ],
     "a": 0,
-    "e": "Step 1: Har letter 3 aage badha hai.\nStep 2: TABLE me +3 = WDEOH.\nStep 3: Atah, sahi vikalp 'WDEOH' hai.",
+    "e": "Har letter 3 aage badha hai. TABLE me +3 = WDEOH. Atah, sahi vikalp 'WDEOH' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -264,19 +264,19 @@
     "qe": "If PEN is coded as 35 (sum of letter positions), what is the code for BIRD?",
     "qh": "यदि PEN को 35 (अक्षर-स्थानों का योग) के रूप में कूटबद्ध किया जाता है, तो BIRD का कूट क्या है?",
     "oe": [
-      "29",
-      "33",
       "38",
-      "24"
+      "24",
+      "33",
+      "29"
     ],
     "oh": [
-      "29",
-      "33",
       "38",
-      "24"
+      "24",
+      "33",
+      "29"
     ],
-    "a": 1,
-    "e": "Step 1: PEN = 16 + 5 + 14 = 35.\nStep 2: BIRD = 2 + 9 + 18 + 4 = 33.\nStep 3: Atah, sahi vikalp '33' hai.",
+    "a": 2,
+    "e": "PEN = 16 + 5 + 14 = 35. BIRD = 2 + 9 + 18 + 4 = 33. Atah, sahi vikalp '33' hai.",
     "topic_tag": "reasoning.coding.number_coding"
   },
   {
@@ -284,19 +284,19 @@
     "qe": "If '-' means '+' and '/' means 'x', find the value of: 20 - 5 / 2",
     "qh": "यदि '-' का अर्थ '+' और '/' का अर्थ 'x' है, तो मान ज्ञात कीजिए: 20 - 5 / 2",
     "oe": [
-      "33",
       "26",
-      "30",
-      "60"
+      "33",
+      "60",
+      "30"
     ],
     "oh": [
-      "33",
       "26",
-      "30",
-      "60"
+      "33",
+      "60",
+      "30"
     ],
-    "a": 2,
-    "e": "Step 1: Symbols badalne par: 20 + 5 x 2.\nStep 2: BODMAS se maan = 30.\nStep 3: Atah, sahi vikalp '30' hai.",
+    "a": 3,
+    "e": "Symbols badalne par: 20 + 5 x 2. BODMAS se maan = 30. Atah, sahi vikalp '30' hai.",
     "topic_tag": "reasoning.coding.mixed_coding"
   },
   {
@@ -304,19 +304,19 @@
     "qe": "R is the sister of S. T is the mother of S. How is R related to T?",
     "qh": "R, S की बहन है। T, S की माँ है। R का T से क्या संबंध है?",
     "oe": [
-      "Sister",
-      "Niece",
       "Mother",
-      "Daughter"
+      "Daughter",
+      "Niece",
+      "Sister"
     ],
     "oh": [
-      "Sister",
-      "Niece",
       "Mother",
-      "Daughter"
+      "Daughter",
+      "Niece",
+      "Sister"
     ],
-    "a": 3,
-    "e": "Step 1: T S ki maa hai aur R S ki behen.\nStep 2: Isliye R T ki daughter hai.\nStep 3: Atah, sahi vikalp 'Daughter' hai.",
+    "a": 1,
+    "e": "T S ki maa hai aur R S ki behen. Isliye R T ki daughter hai. Atah, sahi vikalp 'Daughter' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -324,19 +324,19 @@
     "qe": "Pointing to a photo, R said, 'She is the daughter of my mother's only son.' How is the girl related to R?",
     "qh": "तस्वीर की ओर इशारा करते हुए R ने कहा, 'वह मेरी माँ के इकलौते पुत्र की बेटी है।' वह लड़की R से कैसे संबंधित है?",
     "oe": [
-      "Niece",
       "Daughter",
-      "Sister",
-      "Cousin"
+      "Cousin",
+      "Niece",
+      "Sister"
     ],
     "oh": [
-      "Niece",
       "Daughter",
-      "Sister",
-      "Cousin"
+      "Cousin",
+      "Niece",
+      "Sister"
     ],
-    "a": 0,
-    "e": "Step 1: Mother's only son = speaker ka bhai.\nStep 2: Us ki beti = R ki niece.\nStep 3: Atah, sahi vikalp 'Niece' hai.",
+    "a": 2,
+    "e": "Mother's only son = speaker ka bhai. Us ki beti = R ki niece. Atah, sahi vikalp 'Niece' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -344,19 +344,19 @@
     "qe": "R's father is the only son of T. How is T related to R?",
     "qh": "R के पिता T के इकलौते पुत्र हैं। T का R से क्या संबंध है?",
     "oe": [
+      "Sister",
       "Mother",
-      "Grandmother",
       "Aunt",
-      "Sister"
+      "Grandmother"
     ],
     "oh": [
+      "Sister",
       "Mother",
-      "Grandmother",
       "Aunt",
-      "Sister"
+      "Grandmother"
     ],
-    "a": 1,
-    "e": "Step 1: T ke iklote putra = R ke pita.\nStep 2: Isliye T R ki grandmother hain.\nStep 3: Atah, sahi vikalp 'Grandmother' hai.",
+    "a": 3,
+    "e": "T ke iklote putra = R ke pita. Isliye T R ki grandmother hain. Atah, sahi vikalp 'Grandmother' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -365,18 +365,18 @@
     "qh": "एक व्यक्ति 15 किमी पूर्व, फिर बाएँ मुड़कर 8 किमी चलता है। वह प्रारंभ से कितनी दूर है?",
     "oe": [
       "19 km",
-      "7 km",
+      "23 km",
       "17 km",
-      "23 km"
+      "7 km"
     ],
     "oh": [
       "19 km",
-      "7 km",
+      "23 km",
       "17 km",
-      "23 km"
+      "7 km"
     ],
     "a": 2,
-    "e": "Step 1: East 15 aur North 8 se right triangle.\nStep 2: sqrt(15^2 + 8^2) = 17 km.\nStep 3: Atah, sahi vikalp '17 km' hai.",
+    "e": "East 15 aur North 8 se right triangle. √(15^2 + 8^2) = 17 km. Atah, sahi vikalp '17 km' hai.",
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
@@ -384,19 +384,19 @@
     "qe": "A man walks 7 km North, then 24 km West, then 7 km South. How far is he from the starting point?",
     "qh": "एक व्यक्ति 7 किमी North, फिर 24 किमी West, फिर 7 किमी South चलता है। प्रारंभ से कितनी दूर है?",
     "oe": [
-      "27 km",
-      "48 km",
+      "24 km",
       "25 km",
-      "24 km"
+      "48 km",
+      "27 km"
     ],
     "oh": [
-      "27 km",
-      "48 km",
+      "24 km",
       "25 km",
-      "24 km"
+      "48 km",
+      "27 km"
     ],
-    "a": 3,
-    "e": "Step 1: Net East-West = -24 km, North-South = 0 km.\nStep 2: Distance = sqrt(-24^2 + 0^2) = 24 km.\nStep 3: Atah, sahi vikalp '24 km' hai.",
+    "a": 0,
+    "e": "Net East-West = -24 km, North-South = 0 km. Distance = √(-24^2 + 0^2) = 24 km. Atah, sahi vikalp '24 km' hai.",
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
@@ -404,19 +404,19 @@
     "qe": "A man is facing North. He turns 90° clockwise and then 90° anticlockwise. Which direction is he facing now?",
     "qh": "एक व्यक्ति North की ओर मुख किया है। वह 90° दक्षिणावर्त और फिर 90° वामावर्त मुड़ता है। अब किस दिशा में है?",
     "oe": [
-      "North",
-      "South",
       "East",
-      "West"
+      "South",
+      "West",
+      "North"
     ],
     "oh": [
-      "North",
-      "South",
       "East",
-      "West"
+      "South",
+      "West",
+      "North"
     ],
-    "a": 0,
-    "e": "Step 1: Start North se 90° clockwise = East.\nStep 2: Uske baad 90° anticlockwise mool roop se North deta hai.\nStep 3: Atah, sahi vikalp 'North' hai.",
+    "a": 3,
+    "e": "Start North se 90° clockwise = East. Uske baad 90° anticlockwise mool roop se North deta hai. Atah, sahi vikalp 'North' hai.",
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
@@ -425,18 +425,18 @@
     "qh": "एक विद्यार्थी ऊपर से 27वें और नीचे से 13वें स्थान पर है। कक्षा में कुल कितने विद्यार्थी हैं?",
     "oe": [
       "37",
-      "39",
       "42",
+      "39",
       "40"
     ],
     "oh": [
       "37",
-      "39",
       "42",
+      "39",
       "40"
     ],
-    "a": 1,
-    "e": "Step 1: Total = top rank + bottom rank - 1.\nStep 2: 27 + 13 - 1 = 39.\nStep 3: Atah, sahi vikalp '39' hai.",
+    "a": 2,
+    "e": "Total = top rank + bottom rank - 1. 27 + 13 - 1 = 39. Atah, sahi vikalp '39' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -444,19 +444,19 @@
     "qe": "A is 8th from the left and 14th from the right in a row. How many students are in the row?",
     "qh": "एक पंक्ति में A बाएँ से 8वें और दाएँ से 14वें स्थान पर है। पंक्ति में कितने विद्यार्थी हैं?",
     "oe": [
+      "21",
       "20",
       "22",
-      "21",
       "23"
     ],
     "oh": [
+      "21",
       "20",
       "22",
-      "21",
       "23"
     ],
-    "a": 2,
-    "e": "Step 1: Total = left + right - 1.\nStep 2: 8 + 14 - 1 = 21.\nStep 3: Atah, sahi vikalp '21' hai.",
+    "a": 0,
+    "e": "Total = left + right - 1. 8 + 14 - 1 = 21. Atah, sahi vikalp '21' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -464,19 +464,19 @@
     "qe": "Statements: Some birds are penguins. All penguins are swimmers. Which conclusion definitely follows?",
     "qh": "कथन: Some birds are penguins. All penguins are swimmers. कौन-सा निष्कर्ष निश्चित रूप से निकलता है?",
     "oe": [
-      "All birds are swimmers.",
-      "No penguin is a bird.",
       "All swimmers are birds.",
-      "Some birds are swimmers."
+      "All birds are swimmers.",
+      "Some birds are swimmers.",
+      "No penguin is a bird."
     ],
     "oh": [
-      "All birds are swimmers.",
-      "No penguin is a bird.",
       "All swimmers are birds.",
-      "Some birds are swimmers."
+      "All birds are swimmers.",
+      "Some birds are swimmers.",
+      "No penguin is a bird."
     ],
-    "a": 3,
-    "e": "Step 1: Statements ko Venn diagram se samjhein.\nStep 2: Jo birds penguins hain wo swimmers bhi hain.\nStep 3: Atah, sahi vikalp 'Some birds are swimmers.' hai.",
+    "a": 2,
+    "e": "Statements ko Venn diagram se samjhein. Jo birds penguins hain wo swimmers bhi hain. Atah, sahi vikalp 'Some birds are swimmers.' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -496,7 +496,7 @@
       "16"
     ],
     "a": 0,
-    "e": "Step 1: 2^3 = 8.\nStep 2: 4^3 = 64.\nStep 3: Atah, sahi vikalp '64' hai.",
+    "e": "2^3 = 8. 4^3 = 64. Atah, sahi vikalp '64' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
   {
@@ -504,39 +504,39 @@
     "qe": "Select the related letter-cluster: IJ : MN :: WX : ?",
     "qh": "संबंधित अक्षर-समूह चुनिए: IJ : MN :: WX : ?",
     "oe": [
-      "AC",
       "AB",
       "AA",
+      "AC",
       "BB"
     ],
     "oh": [
-      "AC",
       "AB",
       "AA",
+      "AC",
       "BB"
     ],
-    "a": 1,
-    "e": "Step 1: Dono letters 4 aage hain.\nStep 2: WX + 4 = AB.\nStep 3: Atah, sahi vikalp 'AB' hai.",
+    "a": 0,
+    "e": "Dono letters 4 aage hain. WX + 4 = AB. Atah, sahi vikalp 'AB' hai.",
     "topic_tag": "reasoning.analogy.word_analogy"
   },
   {
     "p_id": "rrb_groupd_reason_s5_27",
     "qe": "Study the arrangement and answer: 2 Z 8 X 4 V 6 T 1 R 9 P How many digits are immediately followed by a letter?",
-    "qh": "व्यवस्था का अध्ययन करें: 2 Z 8 X 4 V 6 T 1 R 9 P\nकितने अंकों के तुरंत बाद अक्षर आता है?",
+    "qh": "व्यवस्था का अध्ययन करें: 2 Z 8 X 4 V 6 T 1 R 9 P कितने अंकों के तुरंत बाद अक्षर आता है?",
     "oe": [
-      "7",
       "5",
+      "8",
       "6",
-      "8"
+      "7"
     ],
     "oh": [
-      "7",
       "5",
+      "8",
       "6",
-      "8"
+      "7"
     ],
     "a": 2,
-    "e": "Step 1: Har digit ke baad wala element dekhein.\nStep 2: Aise 6 sthaan hain.\nStep 3: Atah, sahi vikalp '6' hai.",
+    "e": "Har digit ke baad wala element dekhein. Aise 6 sthaan hain. Atah, sahi vikalp '6' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -544,19 +544,19 @@
     "qe": "Find the odd one out: 16, 25, 36, 45",
     "qh": "विषम संख्या चुनिए: 16, 25, 36, 45",
     "oe": [
+      "45",
       "16",
       "25",
-      "36",
-      "45"
+      "36"
     ],
     "oh": [
+      "45",
       "16",
       "25",
-      "36",
-      "45"
+      "36"
     ],
-    "a": 3,
-    "e": "Step 1: Baaki teen ek hi pattern (square/cube/prime) follow karte hain.\nStep 2: 45 fit nahi hota.\nStep 3: Atah, sahi vikalp '45' hai.",
+    "a": 0,
+    "e": "Baaki teen ek hi pattern (square/cube/prime) follow karte hain. 45 fit nahi hota. Atah, sahi vikalp '45' hai.",
     "topic_tag": "reasoning.odd_one_out.odd_one_out"
   },
   {
@@ -564,39 +564,19 @@
     "qe": "Complete the series: E5, G7, I9, ?",
     "qh": "श्रेणी पूरी कीजिए: E5, G7, I9, ?",
     "oe": [
-      "K11",
-      "L11",
+      "M11",
       "K12",
-      "M11"
+      "K11",
+      "L11"
     ],
     "oh": [
-      "K11",
-      "L11",
+      "M11",
       "K12",
-      "M11"
+      "K11",
+      "L11"
     ],
-    "a": 0,
-    "e": "Step 1: Letter aur number dono +2 badh rahe hain.\nStep 2: Agla term = K11.\nStep 3: Atah, sahi vikalp 'K11' hai.",
+    "a": 2,
+    "e": "Letter aur number dono +2 badh rahe hain. Agla term = K11. Atah, sahi vikalp 'K11' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
-  },
-  {
-    "p_id": "rrb_groupd_reason_s5_30",
-    "qe": "Select the related word: Fish : Water :: Camel : ?",
-    "qh": "संबंधित शब्द चुनिए: Fish : Water :: Camel : ?",
-    "oe": [
-      "School",
-      "Desert",
-      "Hive",
-      "Cut"
-    ],
-    "oh": [
-      "School",
-      "Desert",
-      "Hive",
-      "Cut"
-    ],
-    "a": 1,
-    "e": "Step 1: Fish ka sthaan/kaam Water se juda hai.\nStep 2: Usi tarah Camel ke liye Desert sahi hai.\nStep 3: Atah, sahi vikalp 'Desert' hai.",
-    "topic_tag": "reasoning.analogy.word_analogy"
   }
 ]

@@ -4,19 +4,19 @@
     "qe": "Find the next term in the series: 3, 8, 18, 38, 78, ?",
     "qh": "श्रेणी में अगला पद ज्ञात कीजिए: 3, 8, 18, 38, 78, ?",
     "oe": [
-      "160",
       "158",
+      "160",
       "161",
       "163"
     ],
     "oh": [
-      "160",
       "158",
+      "160",
       "161",
       "163"
     ],
-    "a": 1,
-    "e": "Step 1: Har term = pichla x 2 + 2.\nStep 2: 78 x 2 + 2 = 158.\nStep 3: Atah, sahi vikalp '158' hai.",
+    "a": 0,
+    "e": "Har term = pichla x 2 + 2. 78 x 2 + 2 = 158. Atah, sahi vikalp '158' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -36,7 +36,7 @@
       "JOL"
     ],
     "a": 2,
-    "e": "Step 1: Pehla letter +3, teesra letter +3; beech wala pehle se +5.\nStep 2: Agla cluster = JOM.\nStep 3: Atah, sahi vikalp 'JOM' hai.",
+    "e": "Pehla letter +3, teesra letter +3; beech wala pehle se +5. Agla cluster = JOM. Atah, sahi vikalp 'JOM' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
@@ -46,17 +46,17 @@
     "oe": [
       "KIHH",
       "KIKF",
-      "JHGE",
-      "KIHF"
+      "KIHF",
+      "JHGE"
     ],
     "oh": [
       "KIHH",
       "KIKF",
-      "JHGE",
-      "KIHF"
+      "KIHF",
+      "JHGE"
     ],
-    "a": 3,
-    "e": "Step 1: Har letter 2 peeche khisak raha hai.\nStep 2: MKJH -> KIHF.\nStep 3: Atah, sahi vikalp 'KIHF' hai.",
+    "a": 2,
+    "e": "Har letter 2 peeche khisak raha hai. MKJH -> KIHF. Atah, sahi vikalp 'KIHF' hai.",
     "topic_tag": "reasoning.analogy.word_analogy"
   },
   {
@@ -64,19 +64,19 @@
     "qe": "In a code, 'LAND' is '4129' and 'DEAL' is '9514'. Find the code for 'DANE'.",
     "qh": "एक कूट में 'LAND' = '4129' और 'DEAL' = '9514' है। 'DANE' का कूट ज्ञात कीजिए।",
     "oe": [
-      "9125",
       "5219",
       "9126",
-      "1259"
+      "1259",
+      "9125"
     ],
     "oh": [
-      "9125",
       "5219",
       "9126",
-      "1259"
+      "1259",
+      "9125"
     ],
-    "a": 0,
-    "e": "Step 1: Har letter ka ek fixed digit hai.\nStep 2: DANE -> 9125.\nStep 3: Atah, sahi vikalp '9125' hai.",
+    "a": 3,
+    "e": "Har letter ka ek fixed digit hai. DANE -> 9125. Atah, sahi vikalp '9125' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -84,19 +84,19 @@
     "qe": "In a code, 'gold ring pure' is coded as 'ab cd ef' and 'ring metal shine' is coded as 'cd gh ij'. What is the code of 'ring'?",
     "qh": "एक कूट में, 'gold ring pure' को 'ab cd ef' और 'ring metal shine' को 'cd gh ij' लिखा जाता है। 'ring' का कूट क्या है?",
     "oe": [
-      "sw",
-      "cd",
       "dr",
+      "cd",
+      "sw",
       "ej"
     ],
     "oh": [
-      "sw",
-      "cd",
       "dr",
+      "cd",
+      "sw",
       "ej"
     ],
     "a": 1,
-    "e": "Step 1: Dono vaakyon me common word 'ring' aur common code 'cd' hai.\nStep 2: Atah 'ring' = 'cd'.\nStep 3: Atah, sahi vikalp 'cd' hai.",
+    "e": "Dono vaakyon me common word 'ring' aur common code 'cd' hai. Isliye 'ring' = 'cd'. Atah, sahi vikalp 'cd' hai.",
     "topic_tag": "reasoning.coding.mixed_coding"
   },
   {
@@ -104,19 +104,19 @@
     "qe": "The letter positions of 'DOG' add up to 26. What is the code for 'RAIN'?",
     "qh": "'DOG' के अक्षर-स्थानों का योग 26 है। 'RAIN' का कूट क्या होगा?",
     "oe": [
-      "46",
-      "39",
       "42",
-      "51"
+      "46",
+      "51",
+      "39"
     ],
     "oh": [
-      "46",
-      "39",
       "42",
-      "51"
+      "46",
+      "51",
+      "39"
     ],
-    "a": 2,
-    "e": "Step 1: DOG = 4 + 15 + 7 = 26.\nStep 2: RAIN = 18 + 1 + 9 + 14 = 42.\nStep 3: Atah, sahi vikalp '42' hai.",
+    "a": 0,
+    "e": "DOG = 4 + 15 + 7 = 26. RAIN = 18 + 1 + 9 + 14 = 42. Atah, sahi vikalp '42' hai.",
     "topic_tag": "reasoning.coding.number_coding"
   },
   {
@@ -124,19 +124,19 @@
     "qe": "Given 'A' stands for '×', 'B' stands for '÷', 'C' stands for '−' and 'D' stands for '+', evaluate: 24 B 6 A 2 C 9.",
     "qh": "'A' का अर्थ '×', 'B' का अर्थ '÷', 'C' का अर्थ '−' और 'D' का अर्थ '+' है; 24 B 6 A 2 C 9 का मान ज्ञात कीजिए।",
     "oe": [
-      "1",
+      "-1",
       "-3",
-      "5",
-      "-1"
+      "1",
+      "5"
     ],
     "oh": [
-      "1",
+      "-1",
       "-3",
-      "5",
-      "-1"
+      "1",
+      "5"
     ],
-    "a": 3,
-    "e": "Step 1: Symbols badalne par: 24 ÷ 6 × 2 − 9.\nStep 2: BODMAS se maan = -1.\nStep 3: Atah, sahi vikalp '-1' hai.",
+    "a": 0,
+    "e": "Symbols badalne par: 24 ÷ 6 × 2 − 9. BODMAS se maan = -1. Atah, sahi vikalp '-1' hai.",
     "topic_tag": "reasoning.coding.mixed_coding"
   },
   {
@@ -144,19 +144,19 @@
     "qe": "In the number 5927413, add 1 to every odd digit and subtract 1 from every even digit. What number is obtained?",
     "qh": "संख्या 5927413 में प्रत्येक विषम अंक में 1 जोड़िए और प्रत्येक सम अंक से 1 घटाइए। नई संख्या क्या होगी?",
     "oe": [
+      "6018313",
       "6018324",
-      "4238106",
       "5928324",
-      "6018313"
+      "4238106"
     ],
     "oh": [
+      "6018313",
       "6018324",
-      "4238106",
       "5928324",
-      "6018313"
+      "4238106"
     ],
-    "a": 0,
-    "e": "Step 1: Rule: odd +1, even -1.\nStep 2: 5927413 -> 6018324.\nStep 3: Atah, sahi vikalp '6018324' hai.",
+    "a": 1,
+    "e": "Rule: odd +1, even -1. 5927413 -> 6018324. Atah, sahi vikalp '6018324' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -164,19 +164,19 @@
     "qe": "Arrange the digits of 6941352 in descending order, and also in ascending order. What is the difference between the two numbers?",
     "qh": "संख्या 6941352 के अंकों को अवरोही और आरोही क्रम में लिखिए। दोनों संख्याओं का अंतर क्या है?",
     "oe": [
+      "8420652",
       "8419842",
       "8419752",
-      "8419662",
-      "8420652"
+      "8419662"
     ],
     "oh": [
+      "8420652",
       "8419842",
       "8419752",
-      "8419662",
-      "8420652"
+      "8419662"
     ],
-    "a": 1,
-    "e": "Step 1: Descending = 9654321, ascending = 1234569.\nStep 2: 9654321 - 1234569 = 8419752.\nStep 3: Atah, sahi vikalp '8419752' hai.",
+    "a": 2,
+    "e": "Descending = 9654321, ascending = 1234569. 9654321 - 1234569 = 8419752. Atah, sahi vikalp '8419752' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -184,19 +184,19 @@
     "qe": "Interchange the first two digits of each of these numbers: 462, 381, 254, 719, 836. Which number is the largest now?",
     "qh": "इन संख्याओं के पहले दो अंक आपस में बदलिए: 462, 381, 254, 719, 836। अब कौन-सी संख्या सबसे बड़ी है?",
     "oe": [
-      "462",
-      "254",
       "381",
-      "719"
+      "719",
+      "254",
+      "462"
     ],
     "oh": [
-      "462",
-      "254",
       "381",
-      "719"
+      "719",
+      "254",
+      "462"
     ],
-    "a": 2,
-    "e": "Step 1: Badalne ke baad: 462->642, 381->831, 254->524, 719->179, 836->386.\nStep 2: Sabse badi = 381.\nStep 3: Atah, sahi vikalp '381' hai.",
+    "a": 0,
+    "e": "Badalne ke baad: 462->642, 381->831, 254->524, 719->179, 836->386. Sabse badi = 381. Atah, sahi vikalp '381' hai.",
     "topic_tag": "reasoning.number_series.number_series"
   },
   {
@@ -205,18 +205,18 @@
     "qh": "निम्नलिखित चार अक्षर-समूहों में से तीन एक ही पैटर्न पर हैं। कौन-सा भिन्न है? ADF, GJL, MPR, SWY",
     "oe": [
       "ADF",
-      "GJL",
       "MPR",
-      "SWY"
+      "SWY",
+      "GJL"
     ],
     "oh": [
       "ADF",
-      "GJL",
       "MPR",
-      "SWY"
+      "SWY",
+      "GJL"
     ],
-    "a": 3,
-    "e": "Step 1: Pehle teen me +3 aur +2 ka pattern hai.\nStep 2: SWY is pattern ko follow nahi karta.\nStep 3: Atah, sahi vikalp 'SWY' hai.",
+    "a": 2,
+    "e": "Pehle teen me +3 aur +2 ka pattern hai. SWY is pattern ko follow nahi karta. Atah, sahi vikalp 'SWY' hai.",
     "topic_tag": "reasoning.odd_one_out.odd_one_out"
   },
   {
@@ -224,19 +224,19 @@
     "qe": "Change every vowel of POINTED to the next alphabet letter. Which new word is formed?",
     "qh": "शब्द POINTED के प्रत्येक स्वर को उसके अगले अक्षर से बदलिए। नया शब्द क्या बनेगा?",
     "oe": [
-      "PPJNTFD",
+      "SPJNTFD",
       "QPJNTFD",
       "RPJNTFD",
-      "SPJNTFD"
+      "PPJNTFD"
     ],
     "oh": [
-      "PPJNTFD",
+      "SPJNTFD",
       "QPJNTFD",
       "RPJNTFD",
-      "SPJNTFD"
+      "PPJNTFD"
     ],
-    "a": 0,
-    "e": "Step 1: Sirf vowels A, E, I, O, U badalte hain.\nStep 2: POINTED -> PPJNTFD.\nStep 3: Atah, sahi vikalp 'PPJNTFD' hai.",
+    "a": 3,
+    "e": "Sirf vowels A, E, I, O, U badalte hain. POINTED -> PPJNTFD. Atah, sahi vikalp 'PPJNTFD' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
@@ -245,18 +245,18 @@
     "qh": "शब्द BLASTED के अक्षरों को वर्णमाला क्रम में रखिए। कितने अक्षर अपने मूल स्थान पर रहेंगे?",
     "oe": [
       "1",
-      "0",
       "2",
-      "3"
+      "3",
+      "0"
     ],
     "oh": [
       "1",
-      "0",
       "2",
-      "3"
+      "3",
+      "0"
     ],
-    "a": 1,
-    "e": "Step 1: Alphabetical order = ABDELST.\nStep 2: 0 letter apne sthaan par hain.\nStep 3: Atah, sahi vikalp '0' hai.",
+    "a": 3,
+    "e": "Alphabetical order = ABDELST. 0 letter apne sthaan par hain. Atah, sahi vikalp '0' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
@@ -264,19 +264,19 @@
     "qe": "Six students P, Q, R, S, T and U scored different marks. P scored less than R but more than S. R was the second highest scorer. T did not score more than R. Q did not score less than P. How many students scored more than T?",
     "qh": "छह विद्यार्थियों P, Q, R, S, T और U ने अलग-अलग अंक प्राप्त किए। P ने R से कम परंतु S से अधिक अंक प्राप्त किए। R दूसरा सर्वाधिक अंक पाने वाला था। T ने R से अधिक अंक नहीं पाए। Q ने P से कम अंक नहीं पाए। T से अधिक कितने विद्यार्थियों ने अंक प्राप्त किए?",
     "oe": [
-      "1",
       "2",
       "3",
+      "1",
       "4"
     ],
     "oh": [
-      "1",
       "2",
       "3",
+      "1",
       "4"
     ],
-    "a": 2,
-    "e": "Step 1: Arohi kram (kam se zyada): S, P, T, Q, R, U.\nStep 2: T se zyada Q, R, U ne score kiya, yani 3 log.\nStep 3: Atah, sahi vikalp '3' hai.",
+    "a": 1,
+    "e": "Arohi kram (kam se zyada): S, P, T, Q, R, U. T se zyada Q, R, U ne score kiya, yani 3 log. Atah, sahi vikalp '3' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -284,19 +284,19 @@
     "qe": "A woman says, 'This man's mother is the only daughter of my mother.' How is the woman related to the man?",
     "qh": "एक महिला कहती है, 'इस आदमी की माँ मेरी माँ की इकलौती बेटी है।' वह महिला उस आदमी से किस संबंध में है?",
     "oe": [
+      "Maternal grandmother",
       "Sister",
-      "Aunt",
       "Cousin",
-      "Maternal grandmother"
+      "Aunt"
     ],
     "oh": [
+      "Maternal grandmother",
       "Sister",
-      "Aunt",
       "Cousin",
-      "Maternal grandmother"
+      "Aunt"
     ],
-    "a": 3,
-    "e": "Step 1: Rishton ki chain banao.\nStep 2: Sahi rishta = Maternal grandmother.\nStep 3: Atah, sahi vikalp 'Maternal grandmother' hai.",
+    "a": 0,
+    "e": "Rishton ki chain banao. Sahi rishta = Maternal grandmother. Atah, sahi vikalp 'Maternal grandmother' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -304,19 +304,19 @@
     "qe": "A man starts from point A and walks 9 km towards North. He then takes a right turn and walks 12 km. How far is he from point A?",
     "qh": "एक व्यक्ति बिंदु A से North की ओर 9 किमी चलता है। फिर right मुड़कर 12 किमी चलता है। वह बिंदु A से कितनी दूर है?",
     "oe": [
-      "15 km",
+      "21 km",
       "17 km",
-      "13 km",
-      "21 km"
+      "15 km",
+      "13 km"
     ],
     "oh": [
-      "15 km",
+      "21 km",
       "17 km",
-      "13 km",
-      "21 km"
+      "15 km",
+      "13 km"
     ],
-    "a": 0,
-    "e": "Step 1: Final position = 12 km east, 9 km north.\nStep 2: Doori = sqrt(12^2 + 9^2) = 15 km.\nStep 3: Atah, sahi vikalp '15 km' hai.",
+    "a": 2,
+    "e": "Final position = 12 km east, 9 km north. Doori = √(12^2 + 9^2) = 15 km. Atah, sahi vikalp '15 km' hai.",
     "topic_tag": "reasoning.direction_sense.direction_and_distance"
   },
   {
@@ -324,19 +324,19 @@
     "qe": "Six persons A, B, C, D, E and F live on six different floors of a building. The lowermost floor is numbered 1 and the topmost floor is numbered 6. Only 2 people live between A and D. Only 4 people live between B and D. E lives on floor 2. Only 1 person lives between A and C. On which floor does B live?",
     "qh": "छह व्यक्ति A, B, C, D, E और F एक इमारत की छह अलग-अलग मंज़िलों पर रहते हैं। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। A और D के बीच केवल 2 लोग रहते हैं। B और D के बीच केवल 4 लोग रहते हैं। E मंज़िल 2 पर रहता है। A और C के बीच केवल 1 व्यक्ति रहता है। B किस मंज़िल पर रहता है?",
     "oe": [
-      "Floor number 2",
-      "Floor number 1",
       "Floor number 3",
-      "Floor number 4"
+      "Floor number 4",
+      "Floor number 2",
+      "Floor number 1"
     ],
     "oh": [
-      "Floor number 2",
-      "Floor number 1",
       "Floor number 3",
-      "Floor number 4"
+      "Floor number 4",
+      "Floor number 2",
+      "Floor number 1"
     ],
-    "a": 1,
-    "e": "Step 1: Floor arrangement (1 se 6): B, E, A, F, C, D.\nStep 2: B floor 1 par hai.\nStep 3: Atah, sahi vikalp 'Floor number 1' hai.",
+    "a": 3,
+    "e": "Floor arrangement (1 se 6): B, E, A, F, C, D. B floor 1 par hai. Atah, sahi vikalp 'Floor number 1' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -345,18 +345,18 @@
     "qh": "छह व्यक्ति A, B, C, D, E और F एक इमारत की छह अलग-अलग मंज़िलों पर रहते हैं। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। A और D के बीच केवल 2 लोग रहते हैं। B और D के बीच केवल 4 लोग रहते हैं। E मंज़िल 2 पर रहता है। A और C के बीच केवल 1 व्यक्ति रहता है। A और C के बीच कितने लोग रहते हैं?",
     "oe": [
       "0",
-      "2",
       "1",
+      "2",
       "3"
     ],
     "oh": [
       "0",
-      "2",
       "1",
+      "2",
       "3"
     ],
-    "a": 2,
-    "e": "Step 1: A floor 3, C floor 5.\nStep 2: Beech me 1 vyakti hai.\nStep 3: Atah, sahi vikalp '1' hai.",
+    "a": 1,
+    "e": "A floor 3, C floor 5. Beech me 1 vyakti hai. Atah, sahi vikalp '1' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -365,18 +365,18 @@
     "qh": "सात व्यक्ति A, B, C, D, E, F और G एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। F A के बाएँ तीसरे स्थान पर बैठा है। G E के दाएँ तीसरे स्थान पर बैठा है। F B के ठीक बाएँ बैठा है। C A के दाएँ तीसरे स्थान पर बैठा है। B के बाएँ दूसरे स्थान पर कौन बैठा है?",
     "oe": [
       "A",
-      "B",
+      "C",
       "D",
-      "C"
+      "B"
     ],
     "oh": [
       "A",
-      "B",
+      "C",
       "D",
-      "C"
+      "B"
     ],
-    "a": 3,
-    "e": "Step 1: Arrangement (clockwise): A, E, B, F, C, G, D.\nStep 2: B ke baayein doosra sthaan C ka hai.\nStep 3: Atah, sahi vikalp 'C' hai.",
+    "a": 1,
+    "e": "Arrangement (clockwise): A, E, B, F, C, G, D. B ke baayein doosra sthaan C ka hai. Atah, sahi vikalp 'C' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -396,7 +396,7 @@
       "C"
     ],
     "a": 0,
-    "e": "Step 1: Arrangement (clockwise): A, E, B, F, C, G, D.\nStep 2: E ke daayein teesra sthaan G ka hai.\nStep 3: Atah, sahi vikalp 'G' hai.",
+    "e": "Arrangement (clockwise): A, E, B, F, C, G, D. E ke daayein teesra sthaan G ka hai. Atah, sahi vikalp 'G' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -405,18 +405,18 @@
     "qh": "सात व्यक्ति P, Q, R, S, T, U और V उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। S R के दाएँ दूसरे स्थान पर बैठा है। U Q के ठीक दाएँ बैठा है। P सबसे बाएँ छोर पर बैठा है। T R के बाएँ तीसरे स्थान पर बैठा है। बाएँ छोर से तीसरे स्थान पर कौन बैठा है?",
     "oe": [
       "P",
+      "S",
       "Q",
-      "R",
-      "S"
+      "R"
     ],
     "oh": [
       "P",
+      "S",
       "Q",
-      "R",
-      "S"
+      "R"
     ],
-    "a": 1,
-    "e": "Step 1: Row (left se right): P, T, Q, U, R, V, S.\nStep 2: Teesra = Q.\nStep 3: Atah, sahi vikalp 'Q' hai.",
+    "a": 2,
+    "e": "Row (left se right): P, T, Q, U, R, V, S. Teesra = Q. Atah, sahi vikalp 'Q' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -424,19 +424,19 @@
     "qe": "Seven persons P, Q, R, S, T, U and V are sitting in a straight row facing north. S sits second to the right of R. U sits immediately to the right of Q. P sits at the extreme left end. T sits third to the left of R. How many persons sit between Q and T?",
     "qh": "सात व्यक्ति P, Q, R, S, T, U और V उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। S R के दाएँ दूसरे स्थान पर बैठा है। U Q के ठीक दाएँ बैठा है। P सबसे बाएँ छोर पर बैठा है। T R के बाएँ तीसरे स्थान पर बैठा है। Q और T के बीच कितने व्यक्ति बैठे हैं?",
     "oe": [
-      "1",
+      "3",
       "2",
       "0",
-      "3"
+      "1"
     ],
     "oh": [
-      "1",
+      "3",
       "2",
       "0",
-      "3"
+      "1"
     ],
     "a": 2,
-    "e": "Step 1: Row (left se right): P, T, Q, U, R, V, S.\nStep 2: Beech me 0 vyakti hain.\nStep 3: Atah, sahi vikalp '0' hai.",
+    "e": "Row (left se right): P, T, Q, U, R, V, S. Beech me 0 vyakti hain. Atah, sahi vikalp '0' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -446,17 +446,17 @@
     "oe": [
       "E",
       "G",
-      "H",
-      "F"
+      "F",
+      "H"
     ],
     "oh": [
       "E",
       "G",
-      "H",
-      "F"
+      "F",
+      "H"
     ],
-    "a": 3,
-    "e": "Step 1: Din kram: Monday-F, Tuesday-W, Wednesday-E, Thursday-X, Friday-G, Saturday-Y, Sunday-H.\nStep 2: Monday ko F ki pariksha hai.\nStep 3: Atah, sahi vikalp 'F' hai.",
+    "a": 2,
+    "e": "Din kram: Monday-F, Tuesday-W, Wednesday-E, Thursday-X, Friday-G, Saturday-Y, Sunday-H. Monday ko F ki pariksha hai. Atah, sahi vikalp 'F' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -464,39 +464,39 @@
     "qe": "Each of E, F, G, H, W, X and Y has an exam on a different day of a week starting from Monday. Only 1 exam is scheduled between W's exam and X's exam. Only 2 exams are scheduled between H's exam and X's exam. Only 4 exams are scheduled between F's exam and Y's exam. Y's exam is on Saturday. Only 3 exams are scheduled between F's exam and G's exam. How many exams are scheduled between the exams of F and X?",
     "qh": "सप्ताह के सोमवार से शुरू होने वाले अलग-अलग दिनों में E, F, G, H, W, X और Y में से प्रत्येक की परीक्षा है। W और X की परीक्षाओं के बीच केवल 1 परीक्षा है। H और X की परीक्षाओं के बीच केवल 2 परीक्षाएँ हैं। F और Y की परीक्षाओं के बीच केवल 4 परीक्षाएँ हैं। Y की परीक्षा शनिवार को है। F और G की परीक्षाओं के बीच केवल 3 परीक्षाएँ हैं। F और X की परीक्षाओं के बीच कितनी परीक्षाएँ हैं?",
     "oe": [
-      "2",
-      "0",
       "1",
-      "3"
+      "3",
+      "2",
+      "0"
     ],
     "oh": [
-      "2",
-      "0",
       "1",
-      "3"
+      "3",
+      "2",
+      "0"
     ],
-    "a": 0,
-    "e": "Step 1: F = Monday, X = Thursday.\nStep 2: Beech me 2 parikshaayein hain.\nStep 3: Atah, sahi vikalp '2' hai.",
+    "a": 2,
+    "e": "F = Monday, X = Thursday. Beech me 2 parikshaayein hain. Atah, sahi vikalp '2' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
     "p_id": "rrb_alp_reason_s2_25",
-    "qe": "Read the statements and conclusions carefully and decide which conclusion logically follows. Statements: Some cats are dogs. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals.",
+    "qe": "Decide which conclusion logically follows. Statements: Some cats are dogs. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals.",
     "qh": "कथन और निष्कर्ष ध्यान से पढ़िए और तय कीजिए कि कौन-सा निष्कर्ष तार्किक रूप से निकलता है। कथन: कुछ बिल्लियाँ कुत्ते हैं। सभी कुत्ते जानवर हैं। निष्कर्ष: I. कुछ बिल्लियाँ जानवर हैं। II. सभी बिल्लियाँ जानवर हैं।",
     "oe": [
-      "Only conclusion II follows",
-      "Only conclusion I follows",
       "Both follow",
-      "Neither follows"
+      "Neither follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
     ],
     "oh": [
-      "Only conclusion II follows",
-      "Only conclusion I follows",
       "Both follow",
-      "Neither follows"
+      "Neither follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
     ],
-    "a": 1,
-    "e": "Step 1: Venn diagram se statements ko samjho.\nStep 2: Sirf wahi nishkarsh valid hai jo har sthiti me sach ho.\nStep 3: Atah, sahi vikalp 'Only conclusion I follows' hai.",
+    "a": 2,
+    "e": "Venn diagram se statements ko samjho. Sirf wahi nishkarsh valid hai jo har sthiti me sach ho. Atah, sahi vikalp 'Only conclusion I follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -504,19 +504,19 @@
     "qe": "In the question below, a statement is followed by two assumptions. Decide which assumption(s) is/are implicit. Statement: 'Our school will remain closed tomorrow due to heavy rain.' - A message to parents. Assumptions: I. Parents will read the message. II. Heavy rain may make travel unsafe.",
     "qh": "नीचे एक कथन के बाद दो पूर्वधारणाएँ दी गई हैं। तय कीजिए कि कौन-सी पूर्वधारणा/पूर्वधारणाएँ निहित हैं। कथन: 'भारी बारिश के कारण कल हमारा स्कूल बंद रहेगा।' - अभिभावकों को संदेश। पूर्वधारणाएँ: I. अभिभावक संदेश पढ़ेंगे। II. भारी बारिश से यात्रा असुरक्षित हो सकती है।",
     "oe": [
-      "Only assumption I is implicit",
       "Only assumption II is implicit",
-      "Both I and II are implicit",
-      "Neither is implicit"
+      "Neither is implicit",
+      "Only assumption I is implicit",
+      "Both I and II are implicit"
     ],
     "oh": [
-      "Only assumption I is implicit",
       "Only assumption II is implicit",
-      "Both I and II are implicit",
-      "Neither is implicit"
+      "Neither is implicit",
+      "Only assumption I is implicit",
+      "Both I and II are implicit"
     ],
-    "a": 2,
-    "e": "Step 1: Statement ke liye kaun si baat zaroori maani gayi hai, dekho.\nStep 2: Jo assumption statement ko meaningful banati hai, wahi implicit hai.\nStep 3: Atah, sahi vikalp 'Both I and II are implicit' hai.",
+    "a": 3,
+    "e": "Statement ke liye kaun si baat zaroori maani gayi hai, dekho. Jo assumption statement ko meaningful banati hai, wahi implicit hai. Atah, sahi vikalp 'Both I and II are implicit' hai.",
     "topic_tag": "reasoning.logical_reasoning.critical_reasoning"
   },
   {
@@ -526,17 +526,17 @@
     "oe": [
       "Statement I alone is sufficient, while statement II alone is not.",
       "Statement II alone is sufficient, while statement I alone is not.",
-      "Both statements together are not sufficient.",
-      "Both statements together are sufficient, but neither alone is sufficient."
+      "Both statements together are sufficient, but neither alone is sufficient.",
+      "Both statements together are not sufficient."
     ],
     "oh": [
       "Statement I alone is sufficient, while statement II alone is not.",
       "Statement II alone is sufficient, while statement I alone is not.",
-      "Both statements together are not sufficient.",
-      "Both statements together are sufficient, but neither alone is sufficient."
+      "Both statements together are sufficient, but neither alone is sufficient.",
+      "Both statements together are not sufficient."
     ],
-    "a": 3,
-    "e": "Step 1: Har statement ko alag-alag check karo.\nStep 2: Dono ko milakar dekho ki answer nikalta hai ya nahi.\nStep 3: Atah, sahi vikalp 'Both statements together are sufficient, but neither alone is sufficient.' hai.",
+    "a": 2,
+    "e": "Har statement ko alag-alag check karo. Dono ko milakar dekho ki answer nikalta hai ya nahi. Atah, sahi vikalp 'Both statements together are sufficient, but neither alone is sufficient.' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -544,19 +544,19 @@
     "qe": "Choose the word that best completes the analogy: Bird : Nest :: Bee : ?",
     "qh": "अनुरूपता को सर्वोत्तम रूप से पूरा करने वाला शब्द चुनिए: Bird : Nest :: Bee : ?",
     "oe": [
-      "Hive",
       "School",
-      "Cut",
-      "Rungs"
+      "Hive",
+      "Rungs",
+      "Cut"
     ],
     "oh": [
-      "Hive",
       "School",
-      "Cut",
-      "Rungs"
+      "Hive",
+      "Rungs",
+      "Cut"
     ],
-    "a": 0,
-    "e": "Step 1: Pehle jodi me sthaan/upayog ka sambandh hai.\nStep 2: Isi tarah sahi vikalp Hive hai.\nStep 3: Atah, sahi vikalp 'Hive' hai.",
+    "a": 1,
+    "e": "Pehle jodi me sthaan/upayog ka sambandh hai. Isi tarah sahi vikalp Hive hai. Atah, sahi vikalp 'Hive' hai.",
     "topic_tag": "reasoning.analogy.word_analogy"
   },
   {
@@ -564,19 +564,19 @@
     "qe": "If 12 : 143 under a rule, then 13 : ?",
     "qh": "यदि 12 : 143 एक नियम से है, तो 13 : ?",
     "oe": [
-      "169",
       "168",
       "167",
+      "169",
       "170"
     ],
     "oh": [
-      "169",
       "168",
       "167",
+      "169",
       "170"
     ],
-    "a": 1,
-    "e": "Step 1: 12^2 - 1 = 143.\nStep 2: 13^2 - 1 = 168.\nStep 3: Atah, sahi vikalp '168' hai.",
+    "a": 0,
+    "e": "12^2 - 1 = 143. 13^2 - 1 = 168. Atah, sahi vikalp '168' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
   {
@@ -584,19 +584,19 @@
     "qe": "A is 18th from the left and B is 36th from the right end of a row. After they swap places, A is 25th from the left. Find the total number of students.",
     "qh": "एक पंक्ति में A बाएँ से 18th और B दाएँ छोर से 36th स्थान पर है। स्थान बदलने पर A बाएँ से 25th हो जाता है। कुल विद्यार्थी ज्ञात कीजिए।",
     "oe": [
-      "59",
       "61",
-      "60",
-      "62"
+      "62",
+      "59",
+      "60"
     ],
     "oh": [
-      "59",
       "61",
-      "60",
-      "62"
+      "62",
+      "59",
+      "60"
     ],
-    "a": 2,
-    "e": "Step 1: Total = A ka naya sthaan (left se) + B ka purana sthaan (right se) - 1.\nStep 2: 25 + 36 - 1 = 60.\nStep 3: Atah, sahi vikalp '60' hai.",
+    "a": 3,
+    "e": "Total = A ka naya sthaan (left se) + B ka purana sthaan (right se) - 1. 25 + 36 - 1 = 60. Atah, sahi vikalp '60' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   }
 ]
