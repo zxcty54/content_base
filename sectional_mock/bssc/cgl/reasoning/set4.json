@@ -16,7 +16,7 @@
       "Only conclusion I is true"
     ],
     "a": 1,
-    "e": "Step 1: Combine the relevant sections of the statements using the common link variable P: M ≥ N > O = P ≤ Q < R. Step 2: Evaluate Conclusion I (M > P): Moving from M to P, the symbols are '≥' and '>'. The strict inequality '>' takes highest priority, which yields M > P. Thus, I is true. Step 3: Evaluate Conclusion II (R > O): Moving from R to O, the path is R > Q ≥ P = O, which simplifies directly to R > O. Therefore, both conclusions are true. Atah, sahi vikalp 'Both conclusions I and II are true' hai.",
+    "e": "Combine the relevant sections of the statements using the common link variable P: M ≥ N > O = P ≤ Q < R. Evaluate Conclusion I (M > P): Moving from M to P, the symbols are '≥' and '>'. The strict inequality '>' takes highest priority, which yields M > P. Thus, I is true. Evaluate Conclusion II (R > O): Moving from R to O, the path is R > Q ≥ P = O, which simplifies directly to R > O. Therefore, both conclusions are true. Atah, sahi vikalp 'Both conclusions I and II are true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -36,7 +36,7 @@
       "Both conclusions I and II follow"
     ],
     "a": 0,
-    "e": "Step 1: The phrase 'Only a few Pens are Pencils' indicates that Some Pens are Pencils AND Some Pens are NOT Pencils. Because of this restriction, all Pens can never enter the Pencil circle, making Conclusion I false. Step 2: All Pencils are inside Erasers, and no Eraser can touch Sharpener. This means no Pencil can touch Sharpener either. Step 3: The specific part of Pens that overlaps with Pencils/Erasers can never touch Sharpener. Hence, those Pens are definitely not Sharpeners. Only conclusion II follows. Atah, sahi vikalp 'Only conclusion II follows' hai.",
+    "e": "The phrase 'Only a few Pens are Pencils' indicates that Some Pens are Pencils AND Some Pens are NOT Pencils. Because of this restriction, all Pens can never enter the Pencil circle, making Conclusion I false. All Pencils are inside Erasers, and no Eraser can touch Sharpener. This means no Pencil can touch Sharpener either. The specific part of Pens that overlaps with Pencils/Erasers can never touch Sharpener. Hence, those Pens are definitely not Sharpeners. Only conclusion II follows. Atah, sahi vikalp 'Only conclusion II follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -56,7 +56,7 @@
       "Paternal Aunt"
     ],
     "a": 2,
-    "e": "Step 1: Decode the expression from left to right. 'X / Y' means X is the mother of Y (X is female). Step 2: 'Y * Z' means Y is the father of Z (Y is male). Step 3: 'Z - W' means Z is the sister of W, and 'W + V' means W is the brother of V. This implies Z, W, and V are siblings, and Y is the father of all three. Step 4: Since X is the mother of their father (Y), X is explicitly the Paternal Grandmother (दादी) of V. Atah, sahi vikalp 'Paternal Grandmother' hai.",
+    "e": "Decode the expression from left to right. 'X / Y' means X is the mother of Y (X is female). 'Y * Z' means Y is the father of Z (Y is male). 'Z - W' means Z is the sister of W, and 'W + V' means W is the brother of V. This implies Z, W, and V are siblings, and Y is the father of all three. Since X is the mother of their father (Y), X is explicitly the Paternal Grandmother (दादी) of V. Atah, sahi vikalp 'Paternal Grandmother' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -76,7 +76,7 @@
       "Data insufficient to determine direction"
     ],
     "a": 0,
-    "e": "Step 1: Place A at a corner facing outward. Facing outward, 'immediate right' means moving in a clockwise direction. This places B at the adjacent middle side seat. B faces inside. Step 2: C sits directly opposite to B. On a square table arrangement, the position opposite to a side middle seat is another side middle seat. Step 3: Therefore, C is sitting at the middle of a side facing inside. Atah, sahi vikalp 'At the middle of a side facing inside' hai.",
+    "e": "Place A at a corner facing outward. Facing outward, 'immediate right' means moving in a clockwise direction. This places B at the adjacent middle side seat. B faces inside. C sits directly opposite to B. On a square table arrangement, the position opposite to a side middle seat is another side middle seat. Therefore, C is sitting at the middle of a side facing inside. Atah, sahi vikalp 'At the middle of a side facing inside' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -116,7 +116,7 @@
       "3"
     ],
     "a": 0,
-    "e": "Step 1: Total students (N) = 50. Left position of Amit (L) = 26. Right position of Sumit (R) = 28. Step 2: Calculate the sum of individual ranks from both ends: L + R = 26 + 28 = 54. Step 3: Since (L + R) > Total (54 > 50), this is an explicit case of Overlapping. Step 4: Use the overlapping formula: Number of students between = (L + R) - Total - 2. Step 5: Students between = 54 - 50 - 2 = 4 - 2 = 2. Atah, sahi vikalp '2' hai.",
+    "e": "Total students (N) = 50. Left position of Amit (L) = 26. Right position of Sumit (R) = 28. Calculate the sum of individual ranks from both ends: L + R = 26 + 28 = 54. Since (L + R) > Total (54 > 50), this is an explicit case of Overlapping. Use the overlapping formula: Number of students between = (L + R) - Total - 2. Students between = 54 - 50 - 2 = 4 - 2 = 2. Atah, sahi vikalp '2' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -136,7 +136,7 @@
       "74"
     ],
     "a": 3,
-    "e": "Step 1: Analyze the pattern across the columns. Let the rows be represented by C1, C2, and C3. Step 2: Row 1: C1^2 + C2^2 = 3^2 + 5^2 = 9 + 25 = 34. This matches C3. Step 3: Row 2: C1^2 + C2^2 = 4^2 + 6^2 = 16 + 36 = 52. This matches C3. Step 4: Apply the identical squared rule to Row 3: 5^2 + 7^2 = 25 + 49 = 74. Atah, sahi vikalp '74' hai.",
+    "e": "Analyze the pattern across the columns. Let the rows be represented by C1, C2, and C3. Row 1: C1^2 + C2^2 = 3^2 + 5^2 = 9 + 25 = 34. This matches C3. Row 2: C1^2 + C2^2 = 4^2 + 6^2 = 16 + 36 = 52. This matches C3. Apply the identical squared rule to Row 3: 5^2 + 7^2 = 25 + 49 = 74. Atah, sahi vikalp '74' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -156,7 +156,7 @@
       "1957"
     ],
     "a": 3,
-    "e": "Step 1: Identify the increasing multiplication scale and constant addition factor between consecutive elements. Step 2: (2 × 2) + 1 = 5. Step 3: (5 × 3) + 1 = 16. Step 4: (16 × 4) + 1 = 65. Step 5: (65 × 5) + 1 = 326. Step 6: Follow the pattern for the next target term: (326 × 6) + 1 = 1956 + 1 = 1957. Atah, sahi vikalp '1957' hai.",
+    "e": "Identify the increasing multiplication scale and constant addition factor between consecutive elements. (2 × 2) + 1 = 5. (5 × 3) + 1 = 16. (16 × 4) + 1 = 65. (65 × 5) + 1 = 326. Follow the pattern for the next target term: (326 × 6) + 1 = 1956 + 1 = 1957. Atah, sahi vikalp '1957' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -176,7 +176,7 @@
       "7-5-1-17"
     ],
     "a": 0,
-    "e": "Step 1: Identify the standard alphabetical positions of the letters from A=1 to Z=26. M=13, A=1, T=20, H=8. The code is simply the numerical value of each letter. Step 2: Find the positions for the word 'GEAR': G=7, E=5, A=1, R=18. Step 3: Combine them using hyphens: '7-5-1-18'. Atah, sahi vikalp '7-5-1-18' hai.",
+    "e": "Identify the standard alphabetical positions of the letters from A=1 to Z=26. M=13, A=1, T=20, H=8. The code is simply the numerical value of each letter. Find the positions for the word 'GEAR': G=7, E=5, A=1, R=18. Combine them using hyphens: '7-5-1-18'. Atah, sahi vikalp '7-5-1-18' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -196,7 +196,7 @@
       "WVT"
     ],
     "a": 0,
-    "e": "Step 1: Analyze the pair ABC : ZYX. Each letter is replaced by its exact opposite counterpart from the reverse alphabet scaling chart (A-Z, B-Y, C-X). Step 2: Apply the identical opposite letter chart rule to DEF. Step 3: D's opposite is W, E's opposite is V, and F's opposite is U. Combining them gives 'WVU'. Atah, sahi vikalp 'WVU' hai.",
+    "e": "Analyze the pair ABC : ZYX. Each letter is replaced by its exact opposite counterpart from the reverse alphabet scaling chart (A-Z, B-Y, C-X). Apply the identical opposite letter chart rule to DEF. D's opposite is W, E's opposite is V, and F's opposite is U. Combining them gives 'WVU'. Atah, sahi vikalp 'WVU' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -216,7 +216,7 @@
       "(11, 120)"
     ],
     "a": 3,
-    "e": "Step 1: Evaluate the mathematical function inside each pair: Pair 1: 5^2 + 1 = 25 + 1 = 26. Pair 2: 7^2 + 1 = 49 + 1 = 50. Pair 3: 9^2 + 1 = 81 + 1 = 82. The common pattern is (n, n^2 + 1). Step 2: Check Pair 4: 11^2 + 1 = 121 + 1 = 122, but the given value is 120 (11^2 - 1). Hence, it breaks the group rule and is the odd pair. Atah, sahi vikalp '(11, 120)' hai.",
+    "e": "Evaluate the mathematical function inside each pair: Pair 1: 5^2 + 1 = 25 + 1 = 26. Pair 2: 7^2 + 1 = 49 + 1 = 50. Pair 3: 9^2 + 1 = 81 + 1 = 82. The common pattern is (n, n^2 + 1). Check Pair 4: 11^2 + 1 = 121 + 1 = 122, but the given value is 120 (11^2 - 1). Hence, it breaks the group rule and is the odd pair. Atah, sahi vikalp '(11, 120)' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -236,7 +236,7 @@
       "104"
     ],
     "a": 2,
-    "e": "Step 1: Substitute the signs according to the given rules. The expression transforms into: 20 × 5 - 10 ÷ 2 + 4. Step 2: Apply BODMAS rules. Perform division first: 10 ÷ 2 = 5. Step 3: Perform multiplication next: 20 × 5 = 100. Step 4: Perform final addition and subtraction steps: 100 - 5 + 4 = 95 + 4 = 99. Atah, sahi vikalp '99' hai.",
+    "e": "Substitute the signs according to the given rules. The expression transforms into: 20 × 5 - 10 ÷ 2 + 4. Apply BODMAS rules. Perform division first: 10 ÷ 2 = 5. Perform multiplication next: 20 × 5 = 100. Perform final addition and subtraction steps: 100 - 5 + 4 = 95 + 4 = 99. Atah, sahi vikalp '99' hai.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
@@ -244,19 +244,19 @@
     "qe": "Which of the following geometric layouts best illustrates the logical relationship between the three classes: 'Singers, Dancers, Artists'?",
     "qh": "निम्नलिखित में से कौन सा ज्यामितीय लेआउट तीन वर्गों: 'गायक, नर्तक, कलाकार' के बीच के संबंध को सबसे अच्छा दर्शाता है?",
     "oe": [
-      "Three completely intersecting circles",
+      "Three mutually intersecting circles",
       "Two separate non-intersecting circles inside a larger circle",
       "Three separate independent circles",
       "Two partially intersecting circles enclosed inside a larger circle"
     ],
     "oh": [
-      "Three completely intersecting circles",
+      "Three mutually intersecting circles",
       "Two separate non-intersecting circles inside a larger circle",
       "Three separate independent circles",
       "Two partially intersecting circles enclosed inside a larger circle"
     ],
     "a": 0,
-    "e": "Step 1: Both Singers and Dancers are sub-categories of 'Artists' since singing and dancing are forms of art. Step 2: Some Singers can also be Dancers simultaneously (overlapping professional domains). Step 3: This creates a layout where the two intersecting circles of Singers and Dancers are fully enclosed inside the larger Artist circle, which is structured best via the overlapping intersecting logic options. Atah, sahi vikalp 'Three completely intersecting circles' hai.",
+    "e": "Both Singers and Dancers are sub-categories of 'Artists' since singing and dancing are forms of art. Some Singers can also be Dancers simultaneously (overlapping professional domains). This creates a layout where the two intersecting circles of Singers and Dancers are fully enclosed inside the larger Artist circle, which is structured best via the overlapping intersecting logic options. Atah, sahi vikalp 'Three mutually intersecting circles' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -276,7 +276,7 @@
       "9:50:00 PM Wednesday"
     ],
     "a": 0,
-    "e": "Step 1: Calculate total true elapsed hours from Monday 10:00 AM to Wednesday 10:00 PM. Monday 10 AM to Wednesday 10 AM = 48 hours. Wednesday 10 AM to Wednesday 10 PM = 12 hours. Total True Time = 48 + 12 = 60 hours. Step 2: Rate of loss = 5 minutes / 24 hours = 5/24 minutes per hour. Step 3: Total loss in 60 hours = (5 / 24) * 60 = 300 / 24 = 12.5 minutes = 12 minutes and 30 seconds. Step 4: Time shown = 10:00 PM - 12 mins 30 secs = 9:47:30 PM Wednesday. Atah, sahi vikalp '9:47:30 PM Wednesday' hai.",
+    "e": "Calculate total true elapsed hours from Monday 10:00 AM to Wednesday 10:00 PM. Monday 10 AM to Wednesday 10 AM = 48 hours. Wednesday 10 AM to Wednesday 10 PM = 12 hours. Total True Time = 48 + 12 = 60 hours. Rate of loss = 5 minutes / 24 hours = 5/24 minutes per hour. Total loss in 60 hours = (5 / 24) * 60 = 300 / 24 = 12.5 minutes = 12 minutes and 30 seconds. Time shown = 10:00 PM - 12 mins 30 secs = 9:47:30 PM Wednesday. Atah, sahi vikalp '9:47:30 PM Wednesday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -296,7 +296,7 @@
       "Thursday"
     ],
     "a": 0,
-    "e": "Step 1: The year 2024 is a perfect leap year because it is divisible by 4. Step 2: A leap year consists of 366 days, which means 52 complete weeks and exactly 2 extra odd days. Step 3: Therefore, the day of the week advances by 2 days. Monday + 2 days = Wednesday. Atah, sahi vikalp 'Wednesday' hai.",
+    "e": "The year 2024 is a perfect leap year because it is divisible by 4. A leap year consists of 366 days, which means 52 complete weeks and exactly 2 extra odd days. Therefore, the day of the week advances by 2 days. Monday + 2 days = Wednesday. Atah, sahi vikalp 'Wednesday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -316,7 +316,7 @@
       "Aunt"
     ],
     "a": 1,
-    "e": "Step 1: U (Grandfather, Doctor) is married to S (Grandmother, Housewife). Step 2: Q (Engineer, Father of T) belongs to the second generation. He must be married to P (who is the Teacher and Mother of T and R). Step 3: T and R belong to the third generation as siblings. Step 4: Therefore, P is explicitly the Mother (माता) of R. Atah, sahi vikalp 'Mother' hai.",
+    "e": "U (Grandfather, Doctor) is married to S (Grandmother, Housewife). Q (Engineer, Father of T) belongs to the second generation. He must be married to P (who is the Teacher and Mother of T and R). T and R belong to the third generation as siblings. Therefore, P is explicitly the Mother (माता) of R. Atah, sahi vikalp 'Mother' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -336,7 +336,7 @@
       "C"
     ],
     "a": 0,
-    "e": "Step 1: Set up the 4 columns for both rows. Row 1 (South facing): [D, C, B, A]. Row 2 (North facing): [Q, S, P, R]. Step 2: Verify match constraints: A faces R, B is to the immediate right of A (on paper left since facing south). P faces B. C faces S. Step 3: The only remaining unfilled column pairs D with Q. Therefore, D faces Q. Atah, sahi vikalp 'D' hai.",
+    "e": "Set up the 4 columns for both rows. Row 1 (South facing): [D, C, B, A]. Row 2 (North facing): [Q, S, P, R]. Verify match constraints: A faces R, B is to the immediate right of A (on paper left since facing south). P faces B. C faces S. The only remaining unfilled column pairs D with Q. Therefore, D faces Q. Atah, sahi vikalp 'D' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -356,7 +356,7 @@
       "Neither conclusion I nor II follows"
     ],
     "a": 0,
-    "e": "Step 1: All Cats are inside Dogs. No Dog can touch Cow. Since Cats are entirely inside Dogs, no Cat can ever touch Cow. Thus, Conclusion I follows. Step 2: Some Cows are Goats. The specific part of Goats that overlaps with Cows can never enter Dogs because no Cow touches Dogs. Hence, those Goats are definitely not Dogs. Both conclusions follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
+    "e": "All Cats are inside Dogs. No Dog can touch Cow. Since Cats are entirely inside Dogs, no Cat can ever touch Cow. Thus, Conclusion I follows. Some Cows are Goats. The specific part of Goats that overlaps with Cows can never enter Dogs because no Cow touches Dogs. Hence, those Goats are definitely not Dogs. Both conclusions follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -376,7 +376,7 @@
       "2"
     ],
     "a": 1,
-    "e": "Step 1: Compare sentences 1 and 2: 'worship' is common, digit '6' is common. So, worship = 6. Step 2: Compare sentences 1 and 3: 'is' is common, digit '2' is common. So, is = 2. Step 3: In sentence 1, the remaining word is 'work', and the remaining digit code is 4. Therefore, work = 4. Atah, sahi vikalp '4' hai.",
+    "e": "Compare sentences 1 and 2: 'worship' is common, digit '6' is common. So, worship = 6. Compare sentences 1 and 3: 'is' is common, digit '2' is common. So, is = 2. In sentence 1, the remaining word is 'work', and the remaining digit code is 4. Therefore, work = 4. Atah, sahi vikalp '4' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -416,7 +416,7 @@
       "17 km"
     ],
     "a": 2,
-    "e": "Step 1: Initial position (0,0). Move 5 km South -> (0, -5). Step 2: Turn East for 12 km -> (12, -5). Step 3: Turn North for 10 km -> (12, -5 + 10) = (12, 5). Step 4: Shortest displacement distance from origin (0,0) to final point (12,5) using Pythagoras = √(12^2 + 5^2) = √(144 + 25) = √(169) = 13 km. Atah, sahi vikalp '13 km' hai.",
+    "e": "Initial position (0,0). Move 5 km South -> (0, -5). Turn East for 12 km -> (12, -5). Turn North for 10 km -> (12, -5 + 10) = (12, 5). Shortest displacement distance from origin (0,0) to final point (12,5) using Pythagoras = √(12^2 + 5^2) = √(144 + 25) = √(169) = 13 km. Atah, sahi vikalp '13 km' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -436,7 +436,7 @@
       "85"
     ],
     "a": 3,
-    "e": "Step 1: Observe the horizontal row operation pattern. Let columns be C1, C2, and C3. Step 2: Row 1: C1^2 + C2^2 = 2^2 + 3^2 = 4 + 9 = 13. This matches C3. Step 3: Row 2: C1^2 + C2^2 = 4^2 + 5^2 = 16 + 25 = 41. This matches C3. Step 4: Apply to Row 3: C1^2 + C2^2 = 6^2 + 7^2 = 36 + 49 = 85. Atah, sahi vikalp '85' hai.",
+    "e": "Observe the horizontal row operation pattern. Let columns be C1, C2, and C3. Row 1: C1^2 + C2^2 = 2^2 + 3^2 = 4 + 9 = 13. This matches C3. Row 2: C1^2 + C2^2 = 4^2 + 5^2 = 16 + 25 = 41. This matches C3. Apply to Row 3: C1^2 + C2^2 = 6^2 + 7^2 = 36 + 49 = 85. Atah, sahi vikalp '85' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -456,7 +456,7 @@
       "K"
     ],
     "a": 3,
-    "e": "Step 1: Track the letter positions: Z=26, W=23, T=20, Q=17, N=14. Step 2: The constant pattern is subtracting 3 positions (-3) each time. Step 3: Next positional value = 14 - 3 = 11, which corresponds to the letter K. Atah, sahi vikalp 'K' hai.",
+    "e": "Track the letter positions: Z=26, W=23, T=20, Q=17, N=14. The constant pattern is subtracting 3 positions (-3) each time. Next positional value = 14 - 3 = 11, which corresponds to the letter K. Atah, sahi vikalp 'K' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -476,7 +476,7 @@
       "Moon"
     ],
     "a": 3,
-    "e": "Step 1: Mercury, Venus, and Mars are all independent primary Planets orbiting the Sun. Step 2: The Moon is a natural Satellite orbiting the Planet Earth. Thus, Moon is the odd one out. Atah, sahi vikalp 'Moon' hai.",
+    "e": "Mercury, Venus, and Mars are all independent primary Planets orbiting the Sun. The Moon is a natural Satellite orbiting the Planet Earth. Thus, Moon is the odd one out. Atah, sahi vikalp 'Moon' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -516,7 +516,7 @@
       "43"
     ],
     "a": 2,
-    "e": "Step 1: After interchanging, Rohan occupies Sohan's original position. Step 2: Therefore, this position is 25th from the left end and was 18th from the right end. Step 3: Use total ranking formula: Total = Position from Left + Position from Right - 1. Step 4: Total students = 25 + 18 - 1 = 43 - 1 = 42. Atah, sahi vikalp '42' hai.",
+    "e": "After interchanging, Rohan occupies Sohan's original position. Therefore, this position is 25th from the left end and was 18th from the right end. Use total ranking formula: Total = Position from Left + Position from Right - 1. Total students = 25 + 18 - 1 = 43 - 1 = 42. Atah, sahi vikalp '42' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -536,7 +536,7 @@
       "24-26-7"
     ],
     "a": 3,
-    "e": "Step 1: Reverse position calculation rule: Reverse position = 27 - Standard position. D=27-4=23; O=27-15=12; G=27-7=20. Step 2: Find reverse positions for 'CAT': C = 27 - 3 = 24. A = 27 - 1 = 26. T = 27 - 20 = 7. Step 3: String them together with hyphens: '24-26-7'. Atah, sahi vikalp '24-26-7' hai.",
+    "e": "Reverse position calculation rule: Reverse position = 27 - Standard position. D=27-4=23; O=27-15=12; G=27-7=20. Find reverse positions for 'CAT': C = 27 - 3 = 24. A = 27 - 1 = 26. T = 27 - 20 = 7. String them together with hyphens: '24-26-7'. Atah, sahi vikalp '24-26-7' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -576,7 +576,7 @@
       "UzTj"
     ],
     "a": 3,
-    "e": "Step 1: Analyze the letter shift in 'NAME' -> 'OzNd'. N(+1)->O, A(-1)->z, M(+1)->N, E(-1)->d. The pattern alternates between shifting +1 forward and -1 backward with alternating case. Step 2: Apply this pattern to 'TASK': T(+1)=U, A(-1)=z, S(+1)=T, K(-1)=j. Step 3: Combine them: 'UzTj'. Atah, sahi vikalp 'UzTj' hai.",
+    "e": "Analyze the letter shift in 'NAME' -> 'OzNd'. N(+1)->O, A(-1)->z, M(+1)->N, E(-1)->d. The pattern alternates between shifting +1 forward and -1 backward with alternating case. Apply this pattern to 'TASK': T(+1)=U, A(-1)=z, S(+1)=T, K(-1)=j. Combine them: 'UzTj'. Atah, sahi vikalp 'UzTj' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -596,7 +596,7 @@
       "Deer : Fawn"
     ],
     "a": 1,
-    "e": "Step 1: Analyze the relationship in the pairs. Cow-Calf, Deer-Fawn, and Horse-Foal represent the relationship between an adult animal and its young offspring. Step 2: Cat-Drake is mismatched because a Drake is a male adult Duck, not the offspring of a Cat (which is a kitten). Therefore, it is the odd pair. Atah, sahi vikalp 'Cat : Drake' hai.",
+    "e": "Analyze the relationship in the pairs. Cow-Calf, Deer-Fawn, and Horse-Foal represent the relationship between an adult animal and its young offspring. Cat-Drake is mismatched because a Drake is a male adult Duck, not the offspring of a Cat (which is a kitten). Therefore, it is the odd pair. Atah, sahi vikalp 'Cat : Drake' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -607,16 +607,16 @@
       "Two partially intersecting circles inside a larger circle",
       "Three separate independent circles",
       "Two separate non-intersecting circles inside a larger circle",
-      "Three completely intersecting circles"
+      "Three mutually intersecting circles"
     ],
     "oh": [
       "Two partially intersecting circles inside a larger circle",
       "Three separate independent circles",
       "Two separate non-intersecting circles inside a larger circle",
-      "Three completely intersecting circles"
+      "Three mutually intersecting circles"
     ],
     "a": 0,
-    "e": "Step 1: Both Teachers and Engineers are entirely subsets belonging underneath the larger 'Humans' enclosing circle. Step 2: Some Teachers can also be Engineers simultaneously (such as engineering professors, creating a partial intersection between the two inner circles). Step 3: This forms a structure of two intersecting circles inside a larger circle. Atah, sahi vikalp 'Two partially intersecting circles inside a larger circle' hai.",
+    "e": "Both Teachers and Engineers are entirely subsets belonging underneath the larger 'Humans' enclosing circle. Some Teachers can also be Engineers simultaneously (such as engineering professors, creating a partial intersection between the two inner circles). This forms a structure of two intersecting circles inside a larger circle. Atah, sahi vikalp 'Two partially intersecting circles inside a larger circle' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -636,7 +636,7 @@
       "130 degrees"
     ],
     "a": 3,
-    "e": "Step 1: Use the standard clock angle formula: Angle = |30H - (11/2)M|. Step 2: Substitute H = 8 and M = 20. Step 3: Angle = |30(8) - (11/2)(20)| = |240 - 110| = 130 degrees. Atah, sahi vikalp '130 degrees' hai.",
+    "e": "Use the standard clock angle formula: Angle = |30H - (11/2)M|. Substitute H = 8 and M = 20. Angle = |30(8) - (11/2)(20)| = |240 - 110| = 130 degrees. Atah, sahi vikalp '130 degrees' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -656,7 +656,7 @@
       "Wednesday"
     ],
     "a": 0,
-    "e": "Step 1: Standard benchmark calendar calculations for the specific reference date 26th January 1950 prove that it fell exactly on a Thursday. Atah, sahi vikalp 'Thursday' hai.",
+    "e": "Standard benchmark calendar calculations for the specific reference date 26th January 1950 prove that it fell exactly on a Thursday. Atah, sahi vikalp 'Thursday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -676,7 +676,7 @@
       "72"
     ],
     "a": 3,
-    "e": "Step 1: Identify the operation rule across rows. Let columns be C1, C2, and C3. Step 2: Row 1: C1 × C2 = 4 × 5 = 20. This matches C3. Row 2: C1 × C2 = 6 × 7 = 42. This matches C3. Step 3: Apply to Row 3: 8 × 9 = 72. Atah, sahi vikalp '72' hai.",
+    "e": "Identify the operation rule across rows. Let columns be C1, C2, and C3. Row 1: C1 × C2 = 4 × 5 = 20. This matches C3. Row 2: C1 × C2 = 6 × 7 = 42. This matches C3. Apply to Row 3: 8 × 9 = 72. Atah, sahi vikalp '72' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   }
 ]

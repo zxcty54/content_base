@@ -16,7 +16,7 @@
       "Both conclusions I and II are true"
     ],
     "a": 2,
-    "e": "Step 1: Combine the relevant parts of the statement string using the common link variable S: P < Q ≤ R = S ≥ T > U. Step 2: Evaluate Conclusion I (R > U): Since R = S and S ≥ T > U, we get R ≥ T > U, which simplifies directly to R > U due to the strict priority of the '>' symbol. Thus, I is definitely true. Step 3: Evaluate Conclusion II (P < T): The path from P to T is P < Q ≤ R = S ≥ T. Here, the symbols change directions ('<' and '≥'), creating an dead zone of no definite relationship. Hence, II is false. Atah, sahi vikalp 'Only conclusion I is true' hai.",
+    "e": "Combine the relevant parts of the statement string using the common link variable S: P < Q ≤ R = S ≥ T > U. Evaluate Conclusion I (R > U): Since R = S and S ≥ T > U, we get R ≥ T > U, which simplifies directly to R > U due to the strict priority of the '>' symbol. Thus, I is definitely true. Evaluate Conclusion II (P < T): The path from P to T is P < Q ≤ R = S ≥ T. Here, the symbols change directions ('<' and '≥'), creating an dead zone of no definite relationship. Hence, II is false. Atah, sahi vikalp 'Only conclusion I is true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -36,7 +36,7 @@
       "Both conclusions I and II follow"
     ],
     "a": 2,
-    "e": "Step 1: The phrase 'Only a few Laptops are Computers' establishes two definite facts: Some Laptops are Computers AND Some Laptops are NOT Computers. Step 2: All Computers are inside Machines, and no Machine can touch Television. This means no Computer can touch Television either. Step 3: Evaluate Conclusion I: The part of Laptops that are inside Computers (and therefore inside Machines) can never touch Television. Hence, those Laptops are definitely not Televisions. I is true. Step 4: Evaluate Conclusion II: Since 'Only a few' restricts all Laptops from entering Computers, it is impossible for all Laptops to be Computers. II is false. Atah, sahi vikalp 'Only conclusion I follows' hai.",
+    "e": "The phrase 'Only a few Laptops are Computers' establishes two definite facts: Some Laptops are Computers AND Some Laptops are NOT Computers. All Computers are inside Machines, and no Machine can touch Television. This means no Computer can touch Television either. Evaluate Conclusion I: The part of Laptops that are inside Computers (and therefore inside Machines) can never touch Television. Hence, those Laptops are definitely not Televisions. I is true. Evaluate Conclusion II: Since 'Only a few' restricts all Laptops from entering Computers, it is impossible for all Laptops to be Computers. II is false. Atah, sahi vikalp 'Only conclusion I follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -56,7 +56,7 @@
       "Maternal Uncle"
     ],
     "a": 3,
-    "e": "Step 1: Decode the equation from left to right. 'M + N' means M is the brother of N. Step 2: 'N ÷ O' means N is the mother of O. Thus, M is the maternal uncle (mama) of O. Step 3: 'O - P' means O is the daughter of P. Since N is already the mother of O, P must be the father of O and married to N. Step 4: 'P * Q' means P is the father of Q. This implies O and Q are siblings (children of P and N). Step 5: Since M is the brother of their mother (N), M is explicitly the Maternal Uncle (मामा) of Q. Atah, sahi vikalp 'Maternal Uncle' hai.",
+    "e": "Decode the equation from left to right. 'M + N' means M is the brother of N. 'N ÷ O' means N is the mother of O. Thus, M is the maternal uncle (mama) of O. 'O - P' means O is the daughter of P. Since N is already the mother of O, P must be the father of O and married to N. 'P * Q' means P is the father of Q. This implies O and Q are siblings (children of P and N). Since M is the brother of their mother (N), M is explicitly the Maternal Uncle (मामा) of Q. Atah, sahi vikalp 'Maternal Uncle' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -76,7 +76,7 @@
       "Q"
     ],
     "a": 1,
-    "e": "Step 1: Set up a 6-position circular table. Place T facing outward. P is second to the right of T (counter-clockwise position). Step 2: R sits immediate left of P. Test both possibilities for P's direction. Following all constraints (U is third to right of R, Q is second to left of U), the correct configuration maps the clockwise sequence layout as T - U - R - P - Q - S. Step 3: S occupies the final slot between T and Q. Analyzing directions reveals that S faces inside, making T sit to the immediate left of S. Atah, sahi vikalp 'T' hai.",
+    "e": "Set up a 6-position circular table. Place T facing outward. P is second to the right of T (counter-clockwise position). R sits immediate left of P. Test both possibilities for P's direction. Following all constraints (U is third to right of R, Q is second to left of U), the correct configuration maps the clockwise sequence layout as T - U - R - P - Q - S. S occupies the final slot between T and Q. Analyzing directions reveals that S faces inside, making T sit to the immediate left of S. Atah, sahi vikalp 'T' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -116,7 +116,7 @@
       "6"
     ],
     "a": 1,
-    "e": "Step 1: Identify Total students (N) = 40. Left position of Rohan (L) = 25. Right position of Nitin (R) = 22. Step 2: Calculate the sum of individual ranks from both ends: L + R = 25 + 22 = 47. Step 3: Since (L + R) > Total (47 > 40), this is an explicit case of Overlapping. Step 4: Use the overlapping formula: Number of students between = (L + R) - Total - 2. Step 5: Students between = (25 + 22) - 40 - 2 = 47 - 42 = 5. Atah, sahi vikalp '5' hai.",
+    "e": "Identify Total students (N) = 40. Left position of Rohan (L) = 25. Right position of Nitin (R) = 22. Calculate the sum of individual ranks from both ends: L + R = 25 + 22 = 47. Since (L + R) > Total (47 > 40), this is an explicit case of Overlapping. Use the overlapping formula: Number of students between = (L + R) - Total - 2. Students between = (25 + 22) - 40 - 2 = 47 - 42 = 5. Atah, sahi vikalp '5' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -136,7 +136,7 @@
       "134"
     ],
     "a": 1,
-    "e": "Step 1: Analyze the pattern across the columns. Let the rows be represented by C1, C2, and C3. Step 2: Row 1: C1^3 + C2^3 = 3^3 + 2^3 = 27 + 8 = 35. This perfectly matches C3. Step 3: Row 2: C1^3 + C2^3 = 4^3 + 1^3 = 64 + 1 = 65. This matches C3. Step 4: Apply the identical cubic rule to Row 3: 5^3 + 3^3 = 125 + 27 = 152. Atah, sahi vikalp '152' hai.",
+    "e": "Analyze the pattern across the columns. Let the rows be represented by C1, C2, and C3. Row 1: C1^3 + C2^3 = 3^3 + 2^3 = 27 + 8 = 35. This perfectly matches C3. Row 2: C1^3 + C2^3 = 4^3 + 1^3 = 64 + 1 = 65. This matches C3. Apply the identical cubic rule to Row 3: 5^3 + 3^3 = 125 + 27 = 152. Atah, sahi vikalp '152' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -156,7 +156,7 @@
       "251"
     ],
     "a": 2,
-    "e": "Step 1: Identify the multiplication scale and incremental constant addition factor between consecutive elements. Step 2: (6 × 2) + 1 = 13. Step 3: (13 × 2) + 2 = 28. Step 4: (28 × 2) + 3 = 59. Step 5: (59 × 2) + 4 = 122. Step 6: Follow the pattern for the next target term: (122 × 2) + 5 = 244 + 5 = 249. Atah, sahi vikalp '249' hai.",
+    "e": "Identify the multiplication scale and incremental constant addition factor between consecutive elements. (6 × 2) + 1 = 13. (13 × 2) + 2 = 28. (28 × 2) + 3 = 59. (59 × 2) + 4 = 122. Follow the pattern for the next target term: (122 × 2) + 5 = 244 + 5 = 249. Atah, sahi vikalp '249' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -176,7 +176,7 @@
       "16-18-9-4-5"
     ],
     "a": 3,
-    "e": "Step 1: Identify the standard alphabetical positions of the letters from A=1 to Z=26. T=20, R=18, A=1, I=9, N=14. The code is simply the numerical value of each letter. Step 2: Find the positions for the word 'PRIDE': P=16, R=18, I=9, D=4, E=5. Step 3: Combine them using hyphens: '16-18-9-4-5'. Atah, sahi vikalp '16-18-9-4-5' hai.",
+    "e": "Identify the standard alphabetical positions of the letters from A=1 to Z=26. T=20, R=18, A=1, I=9, N=14. The code is simply the numerical value of each letter. Find the positions for the word 'PRIDE': P=16, R=18, I=9, D=4, E=5. Combine them using hyphens: '16-18-9-4-5'. Atah, sahi vikalp '16-18-9-4-5' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -196,7 +196,7 @@
       "GT"
     ],
     "a": 0,
-    "e": "Step 1: Analyze the pair EV : CX. E and V are opposite letters of the alphabet, and C and X are also opposite letters. The first letter E (-2 positions) drops to C. Step 2: Apply the identical logic to HS. H and S are opposites. Moving the first letter H backward by 2 positions (H - 2) gives F. Step 3: Find the opposite letter for F, which is U. Combining them gives 'FU'. Atah, sahi vikalp 'FU' hai.",
+    "e": "Analyze the pair EV : CX. E and V are opposite letters of the alphabet, and C and X are also opposite letters. The first letter E (-2 positions) drops to C. Apply the identical logic to HS. H and S are opposites. Moving the first letter H backward by 2 positions (H - 2) gives F. Find the opposite letter for F, which is U. Combining them gives 'FU'. Atah, sahi vikalp 'FU' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -216,27 +216,27 @@
       "(9, 82)"
     ],
     "a": 1,
-    "e": "Step 1: Evaluate the mathematical function inside each pair: Pair 1: 7^2 + 1 = 49 + 1 = 50. Pair 2: 9^2 + 1 = 81 + 1 = 82. Pair 3: 11^2 + 1 = 121 + 1 = 122. The common pattern is (n, n^2 + 1). Step 2: Check Pair 4: 6^2 + 1 = 36 + 1 = 37, but the given value is 35 (6^2 - 1). Hence, it breaks the group rule and is the odd pair. Atah, sahi vikalp '(6, 35)' hai.",
+    "e": "Evaluate the mathematical function inside each pair: Pair 1: 7^2 + 1 = 49 + 1 = 50. Pair 2: 9^2 + 1 = 81 + 1 = 82. Pair 3: 11^2 + 1 = 121 + 1 = 122. The common pattern is (n, n^2 + 1). Check Pair 4: 6^2 + 1 = 36 + 1 = 37, but the given value is 35 (6^2 - 1). Hence, it breaks the group rule and is the odd pair. Atah, sahi vikalp '(6, 35)' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
     "p_id": "bssc_cgl_adv_reason_47",
-    "qe": "If the symbol '+' means division (÷), '-' means multiplication (*), '*' means addition (+), and '÷' means subtraction (-), solve the exact value of the expression: 36 + 4 - 3 * 8 ÷ 2 = ?",
+    "qe": "If the symbol '+' means division (÷), '-' means multiplication (*), '*' means addition (+), and '÷' means subtraction (-), find the value of the expression: 36 + 4 - 3 * 8 ÷ 2 = ?",
     "qh": "यदि गणितीय चिह्न '+' का अर्थ भाग (÷), '-' का अर्थ गुणा (*), '*' का अर्थ जोड़ (+) और '÷' का अर्थ घटाव (-) है, तो व्यंजक का सटीक मान ज्ञात कीजिए: 36 + 4 - 3 * 8 ÷ 2 = ?",
     "oe": [
-      "30blank",
+      "30",
       "33",
       "28",
       "35"
     ],
     "oh": [
-      "30blank",
+      "30",
       "33",
       "28",
       "35"
     ],
     "a": 1,
-    "e": "Step 1: Substitute the signs according to the given rules. The expression transforms into: 36 ÷ 4 × 3 + 8 - 2. Step 2: Apply BODMAS rules. Perform division first: 36 ÷ 4 = 9. Step 3: Perform multiplication next: 9 × 3 = 27. Step 4: Perform final addition and subtraction steps: 27 + 8 - 2 = 35 - 2 = 33. Atah, sahi vikalp '33' hai.",
+    "e": "Substitute the signs according to the given rules. The expression transforms into: 36 ÷ 4 × 3 + 8 - 2. Apply BODMAS rules. Perform division first: 36 ÷ 4 = 9. Perform multiplication next: 9 × 3 = 27. Perform final addition and subtraction steps: 27 + 8 - 2 = 35 - 2 = 33. Atah, sahi vikalp '33' hai.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
@@ -316,7 +316,7 @@
       "Aunt"
     ],
     "a": 2,
-    "e": "Step 1: U (Grandfather, Contractor) is married to S (Grandmother, Housewife). Step 2: Q (Doctor, Father of T) belongs to the second generation. He must be married to P (who will be the Nurse and Mother of T and R). Step 3: T and R belong to the third generation as students. Step 4: Therefore, P is explicitly the Mother of T. Atah, sahi vikalp 'Mother' hai.",
+    "e": "U (Grandfather, Contractor) is married to S (Grandmother, Housewife). Q (Doctor, Father of T) belongs to the second generation. He must be married to P (who will be the Nurse and Mother of T and R). T and R belong to the third generation as students. Therefore, P is explicitly the Mother of T. Atah, sahi vikalp 'Mother' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -336,7 +336,7 @@
       "R"
     ],
     "a": 3,
-    "e": "Step 1: Set up two rows of 4 slots each. Row 1 (facing South), Row 2 (facing North). Step 2: The problem explicitly states 'V faces R'. Therefore, the question 'Who faces V?' contains its own direct answer inside the premise constraint, which is R. Atah, sahi vikalp 'R' hai.",
+    "e": "Set up two rows of 4 slots each. Row 1 (facing South), Row 2 (facing North). The problem explicitly states 'V faces R'. Therefore, the question 'Who faces V?' contains its own direct answer inside the premise constraint, which is R. Atah, sahi vikalp 'R' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -356,7 +356,7 @@
       "10"
     ],
     "a": 1,
-    "e": "Step 1: Count lines for the outer square box = 4 lines. Step 2: Count the 2 full internal diagonal lines passing through center = 2 lines. Step 3: A standard star (two intersecting triangles) requires 3 + 3 = 6 lines. Step 4: Total straight lines required = 4 + 2 + 6 = 12 lines. Atah, sahi vikalp '12' hai.",
+    "e": "Count lines for the outer square box = 4 lines. Count the 2 full internal diagonal lines passing through center = 2 lines. A standard star (two intersecting triangles) requires 3 + 3 = 6 lines. Total straight lines required = 4 + 2 + 6 = 12 lines. Atah, sahi vikalp '12' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -376,7 +376,7 @@
       "Only conclusion II follows"
     ],
     "a": 0,
-    "e": "Step 1: All Locks are inside Keys. Keys partially overlap Doors. No Door can touch Window. Step 2: Test Conclusion I: There is no direct negative restriction preventing Locks from overlapping Doors. Hence, an overlapping possibility diagram is valid. I follows. Step 3: Test Conclusion II: Windows cannot touch Doors, but they can still overlap the remaining separate section of Keys. Thus, saying 'No Key is a Window' with absolute certainty is false. Only I follows. Atah, sahi vikalp 'Only conclusion I follows' hai.",
+    "e": "All Locks are inside Keys. Keys partially overlap Doors. No Door can touch Window. Test Conclusion I: There is no direct negative restriction preventing Locks from overlapping Doors. Hence, an overlapping possibility diagram is valid. I follows. Test Conclusion II: Windows cannot touch Doors, but they can still overlap the remaining separate section of Keys. Thus, saying 'No Key is a Window' with absolute certainty is false. Only I follows. Atah, sahi vikalp 'Only conclusion I follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -396,7 +396,7 @@
       "7"
     ],
     "a": 0,
-    "e": "Step 1: Compare sentences 1 and 2: 'louder' is common, digit '9' is common. So, louder = 9. Step 2: Compare sentences 1 and 3: 'speaks' is common, digit '7' is common. So, speaks = 7. Step 3: In sentence 1, the remaining word is 'action', and the remaining digit code is 5. Therefore, action = 5. Atah, sahi vikalp '5' hai.",
+    "e": "Compare sentences 1 and 2: 'louder' is common, digit '9' is common. So, louder = 9. Compare sentences 1 and 3: 'speaks' is common, digit '7' is common. So, speaks = 7. In sentence 1, the remaining word is 'action', and the remaining digit code is 5. Therefore, action = 5. Atah, sahi vikalp '5' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -436,7 +436,7 @@
       "10 km"
     ],
     "a": 3,
-    "e": "Step 1: Initial position (0,0). Move 12 km South -> (0, -12). Step 2: Turn East for 9 km -> (9, -12). Step 3: Turn North for 20 km -> (9, -12 + 20) = (9, 8). Step 4: Left turn from North means moving West. Moves 3 km West -> (9 - 3, 8) = (6, 8). Step 5: Shortest displacement distance from origin (0,0) to final point (6,8) using Pythagoras = √(6^2 + 8^2) = √(36 + 64) = √(100) = 10 km. Atah, sahi vikalp '10 km' hai.",
+    "e": "Initial position (0,0). Move 12 km South -> (0, -12). Turn East for 9 km -> (9, -12). Turn North for 20 km -> (9, -12 + 20) = (9, 8). Left turn from North means moving West. Moves 3 km West -> (9 - 3, 8) = (6, 8). Shortest displacement distance from origin (0,0) to final point (6,8) using Pythagoras = √(6^2 + 8^2) = √(36 + 64) = √(100) = 10 km. Atah, sahi vikalp '10 km' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -456,7 +456,7 @@
       "512"
     ],
     "a": 1,
-    "e": "Step 1: Observe the clockwise progression squared transformation sequence rule. Step 2: Sector 1 to Sector 2: 3^2 = 9. Sector 2 to Sector 3: 9^2 = 81. Step 3: Sector 3 to Sector 4 must be the square of 81. Step 4: 81^2 = 6561. Therefore, 6561 is the correct missing value. Atah, sahi vikalp '6561' hai.",
+    "e": "Observe the clockwise progression squared transformation sequence rule. Sector 1 to Sector 2: 3^2 = 9. Sector 2 to Sector 3: 9^2 = 81. Sector 3 to Sector 4 must be the square of 81. 81^2 = 6561. Therefore, 6561 is the correct missing value. Atah, sahi vikalp '6561' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -476,7 +476,7 @@
       "VHK"
     ],
     "a": 0,
-    "e": "Step 1: Analyze first letters of each cluster: Z (-1) -> Y (-1) -> X (-1) -> W (-1) -> V. Step 2: Analyze second letters: A (+2) -> C (+2) -> E (+2) -> G (+2) -> I. Step 3: Analyze third letters: D (+2) -> F (+2) -> H (+2) -> J (+2) -> L. Step 4: Combine the components to form the cluster 'VIL'. Atah, sahi vikalp 'VIL' hai.",
+    "e": "Analyze first letters of each cluster: Z (-1) -> Y (-1) -> X (-1) -> W (-1) -> V. Analyze second letters: A (+2) -> C (+2) -> E (+2) -> G (+2) -> I. Analyze third letters: D (+2) -> F (+2) -> H (+2) -> J (+2) -> L. Combine the components to form the cluster 'VIL'. Atah, sahi vikalp 'VIL' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -496,7 +496,7 @@
       "Cataract"
     ],
     "a": 3,
-    "e": "Step 1: Myopia, Hypermetropia, and Astigmatism are all refractive errors or focusing defects of the human eye lens mechanism. Step 2: Cataract is a medical disease condition involving clouding of the eye lens due to protein breakdown. Hence, Cataract is distinct. Atah, sahi vikalp 'Cataract' hai.",
+    "e": "Myopia, Hypermetropia, and Astigmatism are all refractive errors or focusing defects of the human eye lens mechanism. Cataract is a medical disease condition involving clouding of the eye lens due to protein breakdown. Hence, Cataract is distinct. Atah, sahi vikalp 'Cataract' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -536,7 +536,7 @@
       "36"
     ],
     "a": 3,
-    "e": "Step 1: After interchanging, Amit occupies Deepak's original position. Step 2: Therefore, this new position is 22nd from the left end and was 15th from the right end. Step 3: Use total ranking formula: Total = Position from Left + Position from Right - 1. Step 4: Total students = 22 + 15 - 1 = 37 - 1 = 36. Atah, sahi vikalp '36' hai.",
+    "e": "After interchanging, Amit occupies Deepak's original position. Therefore, this new position is 22nd from the left end and was 15th from the right end. Use total ranking formula: Total = Position from Left + Position from Right - 1. Total students = 22 + 15 - 1 = 37 - 1 = 36. Atah, sahi vikalp '36' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -556,7 +556,7 @@
       "19-13-2-18-20"
     ],
     "a": 1,
-    "e": "Step 1: Analyze example 'BLOCK' -> positions are B=2, L=12, O=15, C=3, K=11. The code simply outputs the direct alphabet numbers separated by hyphens. Step 2: Find positions for 'SMART': S=19, M=13, A=1, R=18, T=20. Step 3: Combine with hyphens: '19-13-1-18-20'. Atah, sahi vikalp '19-13-1-18-20' hai.",
+    "e": "Analyze example 'BLOCK' -> positions are B=2, L=12, O=15, C=3, K=11. The code simply outputs the direct alphabet numbers separated by hyphens. Find positions for 'SMART': S=19, M=13, A=1, R=18, T=20. Combine with hyphens: '19-13-1-18-20'. Atah, sahi vikalp '19-13-1-18-20' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -576,7 +576,7 @@
       "J * K + L"
     ],
     "a": 0,
-    "e": "Step 1: Test option 1 'J + K + L'. Step 2: 'J + K' means J is the father of K (J is male). Step 3: 'K + L' means K is the father of L (K is male). Step 4: Since J is the father of L's father (K), J is explicitly the paternal grandfather (दादा) of L. Hence, option 1 is correct. Atah, sahi vikalp 'J + K + L' hai.",
+    "e": "Test option 1 'J + K + L'. 'J + K' means J is the father of K (J is male). 'K + L' means K is the father of L (K is male). Since J is the father of L's father (K), J is explicitly the paternal grandfather (दादा) of L. Hence, option 1 is correct. Atah, sahi vikalp 'J + K + L' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -596,7 +596,7 @@
       "67.5 degrees"
     ],
     "a": 3,
-    "e": "Step 1: Use the standard clock angle formula: Angle = |30H - (11/2)M|. Step 2: Substitute H = 5 and M = 15. Step 3: Angle = |30(5) - (11/2)(15)| = |150 - 82.5| = 67.5 degrees. Atah, sahi vikalp '67.5 degrees' hai.",
+    "e": "Use the standard clock angle formula: Angle = |30H - (11/2)M|. Substitute H = 5 and M = 15. Angle = |30(5) - (11/2)(15)| = |150 - 82.5| = 67.5 degrees. Atah, sahi vikalp '67.5 degrees' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -616,7 +616,7 @@
       "2032"
     ],
     "a": 0,
-    "e": "Step 1: Check the placement of the year relative to leap years. 2024 is a leap year, so 2025 is a (Leap Year + 1) year. Step 2: A standard non-leap year that immediately follows a leap year repeats its full calendar profile after exactly 6 years. Step 3: Repeating Year = 2025 + 6 = 2031. Atah, sahi vikalp '2031' hai.",
+    "e": "Check the placement of the year relative to leap years. 2024 is a leap year, so 2025 is a (Leap Year + 1) year. A standard non-leap year that immediately follows a leap year repeats its full calendar profile after exactly 6 years. Repeating Year = 2025 + 6 = 2031. Atah, sahi vikalp '2031' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -624,19 +624,19 @@
     "qe": "Which of the following geometric layouts best illustrates the group: 'Mammals, Tigers, Carnivores'?",
     "qh": "निम्नलिखित में से कौन सा ज्यामितीय लेआउट समूह: 'स्तनधारी, बाघ, मांसाहारी' को सबसे अच्छा दर्शाता है?",
     "oe": [
-      "One circle completely inside another circle, which partially intersects a third circle",
+      "One circle inside another circle, which partially intersects a third circle",
       "Three completely concentric circles enclosed inside each other",
-      "Three completely intersecting circles",
+      "Three mutually intersecting circles",
       "Two separate non-intersecting circles inside a larger circle"
     ],
     "oh": [
-      "One circle completely inside another circle, which partially intersects a third circle",
+      "One circle inside another circle, which partially intersects a third circle",
       "Three completely concentric circles enclosed inside each other",
-      "Three completely intersecting circles",
+      "Three mutually intersecting circles",
       "Two separate non-intersecting circles inside a larger circle"
     ],
     "a": 0,
-    "e": "Step 1: All Tigers are completely inside the 'Mammals' category circle. Step 2: Some Mammals are Carnivores, and all Tigers are Carnivores (or vice-versa under dietary taxonomy). Under logic groups, Tigers sit inside the intersection of Mammals and Carnivores, represented best by option 1. Atah, sahi vikalp 'One circle completely inside another circle, which partially intersects a third circle' hai.",
+    "e": "All Tigers are completely inside the 'Mammals' category circle. Some Mammals are Carnivores, and all Tigers are Carnivores (or vice-versa under dietary taxonomy). Under logic groups, Tigers sit inside the intersection of Mammals and Carnivores, represented best by option 1. Atah, sahi vikalp 'One circle inside another circle, which partially intersects a third circle' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -656,7 +656,7 @@
       "Only conclusion I follows"
     ],
     "a": 1,
-    "e": "Step 1: Check conditions for Either-Or pair: 1. Both conclusions must have same subject and predicate (Clips and Bands). 2. Both must be individual false/uncertain scenarios. 3. One must be positive (Some) and one negative (No). Step 2: All three conditions are satisfied here. Hence, the relationship explicitly forms an Either-Or case layout. Atah, sahi vikalp 'Either conclusion I or II follows' hai.",
+    "e": "Check conditions for Either-Or pair: 1. Both conclusions must have same subject and predicate (Clips and Bands). 2. Both must be individual false/uncertain scenarios. 3. One must be positive (Some) and one negative (No). All three conditions are satisfied here. Hence, the relationship explicitly forms an Either-Or case layout. Atah, sahi vikalp 'Either conclusion I or II follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -666,17 +666,17 @@
     "oe": [
       "8",
       "14",
-      "12blank",
+      "12",
       "10"
     ],
     "oh": [
       "8",
       "14",
-      "12blank",
+      "12",
       "10"
     ],
     "a": 3,
-    "e": "Step 1: Count cubes visible and hidden layer by layer from top to bottom. Layer 1 (top): 1 cube. Layer 2: 3 cubes (2 visible + 1 hidden underneath top). Layer 3 (bottom): 6 cubes. Step 2: Total number of cubes = 1 + 3 + 6 = 10 cubes. Atah, sahi vikalp '10' hai.",
+    "e": "Count cubes visible and hidden layer by layer from top to bottom. Layer 1 (top): 1 cube. Layer 2: 3 cubes (2 visible + 1 hidden underneath top). Layer 3 (bottom): 6 cubes. Total number of cubes = 1 + 3 + 6 = 10 cubes. Atah, sahi vikalp '10' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -696,7 +696,7 @@
       "40"
     ],
     "a": 0,
-    "e": "Step 1: Identify the operation rule down the columns. Let the rows be R1, R2, and R3. Step 2: Column 1: R1 × R2 = 5 × 6 = 30. This matches R3. Step 3: Column 2: R1 × R2 = 7 × 8 = 56. This matches R3. Step 4: Apply the identical multiplication rule to Column 3: R1 × R2 = 9 × 4 = 36. Atah, sahi vikalp '36' hai.",
+    "e": "Identify the operation rule down the columns. Let the rows be R1, R2, and R3. Column 1: R1 × R2 = 5 × 6 = 30. This matches R3. Column 2: R1 × R2 = 7 × 8 = 56. This matches R3. Apply the identical multiplication rule to Column 3: R1 × R2 = 9 × 4 = 36. Atah, sahi vikalp '36' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   }
 ]

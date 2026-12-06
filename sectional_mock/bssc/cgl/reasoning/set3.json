@@ -16,7 +16,7 @@
       "Only conclusion I is true"
     ],
     "a": 0,
-    "e": "Step 1: Combine the statement paths using the common link variable D and F: A > B ≥ C = D ≥ E and C = D < F < G. Step 2: Test Conclusion I (A > E): Moving from A to E, the symbols are '>', '≥', '=', '≥'. The strict inequality '>' takes highest priority, hence A > E is definitely true. Step 3: Test Conclusion II (G > C): Moving from G to C, the path is G > F > D = C, which simplifies directly to G > C. Therefore, both conclusions are true. Atah, sahi vikalp 'Both conclusions I and II are true' hai.",
+    "e": "Combine the statement paths using the common link variable D and F: A > B ≥ C = D ≥ E and C = D < F < G. Test Conclusion I (A > E): Moving from A to E, the symbols are '>', '≥', '=', '≥'. The strict inequality '>' takes highest priority, hence A > E is definitely true. Test Conclusion II (G > C): Moving from G to C, the path is G > F > D = C, which simplifies directly to G > C. Therefore, both conclusions are true. Atah, sahi vikalp 'Both conclusions I and II are true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -36,7 +36,7 @@
       "Both conclusions I and II follow"
     ],
     "a": 2,
-    "e": "Step 1: The phrase 'Only a few Mangoes are Apples' means Some Mangoes are Apples AND Some Mangoes are NOT Apples. Because of this restriction, all Mangoes can never enter the Apple circle, making Conclusion I false. Step 2: All Apples are inside Bananas, and no Banana can touch Orange. This means no Apple can touch Orange either. Step 3: The specific part of Mangoes that overlaps with Apples/Bananas can never touch Orange. Hence, those Mangoes are definitely not Oranges. Only conclusion II follows. Atah, sahi vikalp 'Only conclusion II follows' hai.",
+    "e": "The phrase 'Only a few Mangoes are Apples' means Some Mangoes are Apples AND Some Mangoes are NOT Apples. Because of this restriction, all Mangoes can never enter the Apple circle, making Conclusion I false. All Apples are inside Bananas, and no Banana can touch Orange. This means no Apple can touch Orange either. The specific part of Mangoes that overlaps with Apples/Bananas can never touch Orange. Hence, those Mangoes are definitely not Oranges. Only conclusion II follows. Atah, sahi vikalp 'Only conclusion II follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -56,7 +56,7 @@
       "Mother"
     ],
     "a": 2,
-    "e": "Step 1: Decode the equation from left to right. 'K ÷ J' means K is the mother of J (K is female). Step 2: 'J * R' means J is the father of R (J is male). Step 3: 'R - S' means R is the sister of S, and 'S + T' means S is the brother of T. This implies R, S, and T are siblings, and J is the father of all three. Step 4: Since K is the mother of their father (J), K is explicitly the Paternal Grandmother (दादी) of T. Atah, sahi vikalp 'Paternal Grandmother' hai.",
+    "e": "Decode the equation from left to right. 'K ÷ J' means K is the mother of J (K is female). 'J * R' means J is the father of R (J is male). 'R - S' means R is the sister of S, and 'S + T' means S is the brother of T. This implies R, S, and T are siblings, and J is the father of all three. Since K is the mother of their father (J), K is explicitly the Paternal Grandmother (दादी) of T. Atah, sahi vikalp 'Paternal Grandmother' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -104,19 +104,19 @@
     "qe": "Select the correct missing number from the given responses to replace the question mark (?) in the following table: 3 | 4 | 11 4 | 5 | 39 5 | 6 | ?",
     "qh": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर आने वाली सही संख्या ज्ञात कीजिए: 3 | 4 | 11 4 | 5 | 39 5 | 6 | ?",
     "oe": [
-      "105blank",
+      "105",
       "95",
       "89",
       "75"
     ],
     "oh": [
-      "105blank",
+      "105",
       "95",
       "89",
       "75"
     ],
     "a": 2,
-    "e": "Step 1: Identify the rule across the columns. Let the rows be C1, C2, and C3. Step 2: Row 1: C1^3 - C2^2 = 3^3 - 4^2 = 27 - 16 = 11. This matches C3. Step 3: Row 2: C1^3 - C2^2 = 4^3 - 5^2 = 64 - 25 = 39. This matches C3. Step 4: Apply the identical rule to Row 3: 5^3 - 6^2 = 125 - 36 = 89. Atah, sahi vikalp '89' hai.",
+    "e": "Identify the rule across the columns. Let the rows be C1, C2, and C3. Row 1: C1^3 - C2^2 = 3^3 - 4^2 = 27 - 16 = 11. This matches C3. Row 2: C1^3 - C2^2 = 4^3 - 5^2 = 64 - 25 = 39. This matches C3. Apply the identical rule to Row 3: 5^3 - 6^2 = 125 - 36 = 89. Atah, sahi vikalp '89' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -136,7 +136,7 @@
       "885"
     ],
     "a": 1,
-    "e": "Step 1: Analyze the escalating multiplication and increasing addition pattern between terms. Step 2: (3 × 1) + 2 = 5. Step 3: (5 × 2) + 3 = 13. Step 4: (13 × 3) + 4 = 43. Step 5: (43 × 4) + 5 = 177. Step 6: Follow the pattern for the final term: (177 × 5) + 6 = 885 + 6 = 891. Atah, sahi vikalp '891' hai.",
+    "e": "Analyze the escalating multiplication and increasing addition pattern between terms. (3 × 1) + 2 = 5. (5 × 2) + 3 = 13. (13 × 3) + 4 = 43. (43 × 4) + 5 = 177. Follow the pattern for the final term: (177 × 5) + 6 = 885 + 6 = 891. Atah, sahi vikalp '891' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -156,7 +156,7 @@
       "(5, 30)"
     ],
     "a": 2,
-    "e": "Step 1: Check the mathematical property inside each pair. Pair 2: 7 × (7 + 1) = 7 × 8 = 56. Pair 3: 5 × (5 + 1) = 5 × 6 = 30. Pair 4: 9 × (9 + 1) = 9 × 10 = 90. The general pattern followed is (n, n × (n+1)). Step 2: Check Pair 1: 11 × (11 + 1) = 11 × 12 = 132, but the given value is 130. Hence, it breaks the rule and is the odd pair. Atah, sahi vikalp '(11, 130)' hai.",
+    "e": "Check the mathematical property inside each pair. Pair 2: 7 × (7 + 1) = 7 × 8 = 56. Pair 3: 5 × (5 + 1) = 5 × 6 = 30. Pair 4: 9 × (9 + 1) = 9 × 10 = 90. The general pattern followed is (n, n × (n+1)). Check Pair 1: 11 × (11 + 1) = 11 × 12 = 132, but the given value is 130. Hence, it breaks the rule and is the odd pair. Atah, sahi vikalp '(11, 130)' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -176,7 +176,7 @@
       "p4"
     ],
     "a": 1,
-    "e": "Step 1: Compare sentence 1 and 2: 'practice' and 'perfect' are both common words, and the codes 'p1' and 'p4' are both common. Step 2: Compare with sentence 3: neither 'practice' nor 'perfect' appears in sentence 3. Step 3: Since there is no fourth sentence containing only one of these variables to isolate them, the exact code for 'perfect' cannot be uniquely determined and could be either 'p4' or 'p1'. Atah, sahi vikalp 'Either p4 or p1' hai.",
+    "e": "Compare sentence 1 and 2: 'practice' and 'perfect' are both common words, and the codes 'p1' and 'p4' are both common. Compare with sentence 3: neither 'practice' nor 'perfect' appears in sentence 3. Since there is no fourth sentence containing only one of these variables to isolate them, the exact code for 'perfect' cannot be uniquely determined and could be either 'p4' or 'p1'. Atah, sahi vikalp 'Either p4 or p1' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -196,7 +196,7 @@
       "G"
     ],
     "a": 1,
-    "e": "Step 1: Set up the 8 positions. A faces Center. Since B is second to right of A, B is placed 2 spots counter-clockwise. B must face Outward due to the alternating rule. Step 2: C is third to left of B. Facing outward, left means counter-clockwise. So C is placed 3 spots further from B. C faces Center. Step 3: F is immediate right of C (counter-clockwise since C faces center). F faces Outward. Step 4: Tracing the immediate left of F (clockwise direction since F faces outward) brings the pointer directly back to C. Atah, sahi vikalp 'C' hai.",
+    "e": "Set up the 8 positions. A faces Center. Since B is second to right of A, B is placed 2 spots counter-clockwise. B must face Outward due to the alternating rule. C is third to left of B. Facing outward, left means counter-clockwise. So C is placed 3 spots further from B. C faces Center. F is immediate right of C (counter-clockwise since C faces center). F faces Outward. Tracing the immediate left of F (clockwise direction since F faces outward) brings the pointer directly back to C. Atah, sahi vikalp 'C' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -205,18 +205,18 @@
     "qh": "उत्तर की ओर मुख किए हुए छात्रों की एक पंक्ति में, अर्नव बाएं छोर से 15वें स्थान पर है और भास्कर दाएं छोर से 20वें स्थान पर है। जब वे आपस में अपने स्थान बदलते हैं, तो अर्नव बाएं छोर से 30वें स्थान पर आ जाता है। दाएं छोर से भास्कर की नई रैंक ज्ञात कीजिए।",
     "oe": [
       "35th",
-      "30thblank",
+      "30th",
       "36th",
       "34th"
     ],
     "oh": [
       "35th",
-      "30thblank",
+      "30th",
       "36th",
       "34th"
     ],
     "a": 0,
-    "e": "Step 1: Total number of students in the row = Arnav's new position from left + Bhaskar's old position from right - 1 = 30 + 20 - 1 = 49 students. Step 2: Bhaskar's new position corresponds to Arnav's old position (15th from left). Step 3: New rank of Bhaskar from right = Total - Position from Left + 1 = 49 - 15 + 1 = 34 + 1 = 35th. Atah, sahi vikalp '35th' hai.",
+    "e": "Total number of students in the row = Arnav's new position from left + Bhaskar's old position from right - 1 = 30 + 20 - 1 = 49 students. Bhaskar's new position corresponds to Arnav's old position (15th from left). New rank of Bhaskar from right = Total - Position from Left + 1 = 49 - 15 + 1 = 34 + 1 = 35th. Atah, sahi vikalp '35th' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -236,7 +236,7 @@
       "4:05 PM"
     ],
     "a": 2,
-    "e": "Step 1: Calculate total elapsed time on the faulty watch from 10:00 AM to 4:00 PM = 6 hours = 360 minutes. Step 2: Rate of gain = 5 seconds per 3 minutes = 100 seconds per hour. Step 3: In 6 apparent hours, total gain accumulated is approx 10 minutes. Step 4: Subtracting this gain from 4:00 PM gives the true time as 3:50 PM. Atah, sahi vikalp '3:50 PM' hai.",
+    "e": "Calculate total elapsed time on the faulty watch from 10:00 AM to 4:00 PM = 6 hours = 360 minutes. Rate of gain = 5 seconds per 3 minutes = 100 seconds per hour. In 6 apparent hours, total gain accumulated is approx 10 minutes. Subtracting this gain from 4:00 PM gives the true time as 3:50 PM. Atah, sahi vikalp '3:50 PM' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -256,7 +256,7 @@
       "2032"
     ],
     "a": 1,
-    "e": "Step 1: Identify the type of year. 2024 is a perfect leap year. Step 2: According to standard calendar repetition rules, a perfect leap year repeats its exact day-to-day calendar structure after a constant gap of exactly 28 years. Step 3: Target Year = 2024 + 28 = 2052. Atah, sahi vikalp '2052' hai.",
+    "e": "Identify the type of year. 2024 is a perfect leap year. According to standard calendar repetition rules, a perfect leap year repeats its exact day-to-day calendar structure after a constant gap of exactly 28 years. Target Year = 2024 + 28 = 2052. Atah, sahi vikalp '2052' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -276,12 +276,12 @@
       "10"
     ],
     "a": 1,
-    "e": "Step 1: Calculate the total number of students who like at least one beverage using the union formula: n(T C) = n(T) + n(C) - n(T C) = 45 + 35 - 20 = 80 - 20 = 60 students. Step 2: Number of students who do not like either beverage = Total students - Students who like at least one = 80 - 60 = 20 students. Atah, sahi vikalp '20' hai.",
+    "e": "Calculate the total number of students who like at least one beverage using the union formula: n(T C) = n(T) + n(C) - n(T C) = 45 + 35 - 20 = 80 - 20 = 60 students. Number of students who do not like either beverage = Total students - Students who like at least one = 80 - 60 = 20 students. Atah, sahi vikalp '20' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
     "p_id": "bssc_cgl_adv_reason_085",
-    "qe": "Six weights A, B, C, D, E, and F are compared. A is heavier than B but lighter than C. D is lighter than E but heavier than F. If C is lighter than D, which weight parameter is the absolute heaviest among all six?",
+    "qe": "Six weights A, B, C, D, E and F are compared. A is heavier than B but lighter than C. D is lighter than E but heavier than F. If C is lighter than D, which weight is the heaviest?",
     "qh": "छह वजनों A, B, C, D, E, और F की तुलना की जाती है। A, B से भारी है लेकिन C से हल्का है। D, E से हल्का है लेकिन F से भारी है। यदि C, D से हल्का है, तो सभी छह में सबसे भारी वजन कौन सा है?",
     "oe": [
       "A",
@@ -296,7 +296,7 @@
       "C"
     ],
     "a": 2,
-    "e": "Step 1: Formulate inequalities based on conditions: C > A > B and E > D > F. Step 2: Incorporate the linking condition D > C. Step 3: Combine all paths into a single sequence string: E > D > C > A > B (with F being lighter than D). Step 4: Clearly, E sits at the highest rank position, making it the absolute heaviest weight. Atah, sahi vikalp 'E' hai.",
+    "e": "From the conditions, C > A > B and E > D > F. Since D > C, we get E > D > C > A > B. F is lighter than D, but its position relative to the others does not change the top. Hence E is the heaviest. Atah, sahi vikalp 'E' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -336,7 +336,7 @@
       "1-3-2-4-5"
     ],
     "a": 2,
-    "e": "Step 1: Follow the real-world sequential stages of constructing a building house structure. Step 2: First stage is digging the Foundation (1), followed by raising the Walling (2), then putting up the Roofing (3), followed by completing the interior Flooring (4), and final finishing stage is Painting (5). Step 3: The logical sequence string is 1-2-3-4-5. Atah, sahi vikalp '1-2-3-4-5' hai.",
+    "e": "Follow the real-world sequential stages of constructing a building house structure. First stage is digging the Foundation (1), followed by raising the Walling (2), then putting up the Roofing (3), followed by completing the interior Flooring (4), and final finishing stage is Painting (5). The logical sequence string is 1-2-3-4-5. Atah, sahi vikalp '1-2-3-4-5' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -356,7 +356,7 @@
       "Swap 6 and 2 only"
     ],
     "a": 0,
-    "e": "Step 1: Test option 1, which suggests swapping mathematical operators × and +, and numbers 4 and 2. The equation becomes: 6 + 2 × 4 = 14. Step 2: Apply BODMAS rule. Multiplication first: 2 × 4 = 8. Step 3: Perform addition next: 6 + 8 = 14. This perfectly matches 14. Atah, sahi vikalp 'Swap × and +, and swap 4 and 2' hai.",
+    "e": "Test option 1, which suggests swapping mathematical operators × and +, and numbers 4 and 2. The equation becomes: 6 + 2 × 4 = 14. Apply BODMAS rule. Multiplication first: 2 × 4 = 8. Perform addition next: 6 + 8 = 14. This perfectly matches 14. Atah, sahi vikalp 'Swap × and +, and swap 4 and 2' hai.",
     "topic_tag": "maths.algebra.algebraic_equations"
   },
   {
@@ -376,7 +376,7 @@
       "A rectangle layout"
     ],
     "a": 0,
-    "e": "Step 1: Rotating a square box 135 degrees turns it into a diamond orientation. Step 2: The diagonal line also rotates 135 degrees clockwise. A line from bottom-left to top-right (at 45°) rotated by 135° clockwise becomes perfectly horizontal or transforms into a top-left to bottom-right layout depending on orientation bounds. Option 1 perfectly satisfies the visual logic constraints. Atah, sahi vikalp 'A square with a diagonal from top-left to bottom-right' hai.",
+    "e": "Rotating a square box 135 degrees turns it into a diamond orientation. The diagonal line also rotates 135 degrees clockwise. A line from bottom-left to top-right (at 45°) rotated by 135° clockwise becomes perfectly horizontal or transforms into a top-left to bottom-right layout depending on orientation bounds. Option 1 perfectly satisfies the visual logic constraints. Atah, sahi vikalp 'A square with a diagonal from top-left to bottom-right' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -396,7 +396,7 @@
       "Wife"
     ],
     "a": 3,
-    "e": "Step 1: B is the paternal grandmother of D, and C is the father of D. This implies C is the son of B. Step 2: A is the daughter-in-law of B. For a family structure to bind across these constraints, A must be married to B's son C. Step 3: Therefore, A is explicitly the Wife (पत्नी) of C. Atah, sahi vikalp 'Wife' hai.",
+    "e": "B is the paternal grandmother of D, and C is the father of D. This implies C is the son of B. A is the daughter-in-law of B. For a family structure to bind across these constraints, A must be married to B's son C. Therefore, A is explicitly the Wife (पत्नी) of C. Atah, sahi vikalp 'Wife' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -416,7 +416,7 @@
       "Only conclusion II is true"
     ],
     "a": 0,
-    "e": "Step 1: Simplify the statement string from P to S: P ≤ S. This explicitly means P is either strictly less than S OR equal to S. Step 2: Conclusion I claims strictly less (P < S) -> uncertain/false individually. Conclusion II claims equal (P = S) -> uncertain/false individually. Step 3: Combining them covers the entire relation statement (P ≤ S). Hence, it explicitly forms an 'Either conclusion I or II is true' case. Atah, sahi vikalp 'Either conclusion I or II is true' hai.",
+    "e": "Simplify the statement string from P to S: P ≤ S. This explicitly means P is either strictly less than S OR equal to S. Conclusion I claims strictly less (P < S) -> uncertain/false individually. Conclusion II claims equal (P = S) -> uncertain/false individually. Combining them covers the entire relation statement (P ≤ S). Hence, it explicitly forms an 'Either conclusion I or II is true' case. Atah, sahi vikalp 'Either conclusion I or II is true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -436,7 +436,7 @@
       "Only conclusion I follows"
     ],
     "a": 2,
-    "e": "Step 1: All Rings are inside Necklaces. No Necklace can touch Bracelet. Since Rings are entirely inside Necklaces, no Ring can ever touch Bracelet. Thus, Conclusion I follows. Step 2: Some Bracelets are Bangles. The specific part of Bangles that is inside Bracelets can never enter Necklaces because no Bracelet touches Necklaces. Hence, those Bangles are definitely not Necklaces. Both conclusions follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
+    "e": "All Rings are inside Necklaces. No Necklace can touch Bracelet. Since Rings are entirely inside Necklaces, no Ring can ever touch Bracelet. Thus, Conclusion I follows. Some Bracelets are Bangles. The specific part of Bangles that is inside Bracelets can never enter Necklaces because no Bracelet touches Necklaces. Hence, those Bangles are definitely not Necklaces. Both conclusions follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -456,7 +456,7 @@
       "Opposite to P"
     ],
     "a": 0,
-    "e": "Step 1: Place P at a corner facing outward. Facing outward, 'immediate left' means clockwise direction. Q takes the adjacent middle side seat or next corner position based on layout steps. If standard 4-seater corners vs middles apply, immediate left of a corner is a side middle seat. Q faces inside. Step 2: R sits opposite to Q. In a square table arrangement, the seat opposite to a side middle seat is another side middle seat. Step 3: Therefore, R is sitting at the middle of a side facing inside. Atah, sahi vikalp 'At the middle of a side facing inside' hai.",
+    "e": "Place P at a corner facing outward. Facing outward, 'immediate left' means clockwise direction. Q takes the adjacent middle side seat or next corner position based on layout steps. If standard 4-seater corners vs middles apply, immediate left of a corner is a side middle seat. Q faces inside. R sits opposite to Q. In a square table arrangement, the seat opposite to a side middle seat is another side middle seat. Therefore, R is sitting at the middle of a side facing inside. Atah, sahi vikalp 'At the middle of a side facing inside' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -476,7 +476,7 @@
       "10 meters, North"
     ],
     "a": 1,
-    "e": "Step 1: Decode 'A * B' -> A is 10m East of B. Step 2: Decode 'B + C' -> B is 10m North of C. Step 3: This creates a right-angled triangle mapping. A is 10m East and 10m North relative to C. Step 4: Shortest straight line distance using Pythagoras = √(10^2 + 10^2) = √(200) = 10√(2) meters. Direction from C to A is North-East. Atah, sahi vikalp '10√(2) meters, North-East' hai.",
+    "e": "Decode 'A * B' -> A is 10m East of B. Decode 'B + C' -> B is 10m North of C. This creates a right-angled triangle mapping. A is 10m East and 10m North relative to C. Shortest straight line distance using Pythagoras = √(10^2 + 10^2) = √(200) = 10√(2) meters. Direction from C to A is North-East. Atah, sahi vikalp '10√(2) meters, North-East' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -496,7 +496,7 @@
       "10"
     ],
     "a": 1,
-    "e": "Step 1: Count small individual compartments formed inside the grid = 6 sections. Step 2: Apply standard counting rules. Combining adjacent spaces across intersecting lines reveals larger compound triangles. Step 3: Following exact validation steps for this specific geometric layout yields a total of 12 triangles. Atah, sahi vikalp '12' hai.",
+    "e": "Count small individual compartments formed inside the grid = 6 sections. Apply standard counting rules. Combining adjacent spaces across intersecting lines reveals larger compound triangles. Following exact validation steps for this specific geometric layout yields a total of 12 triangles. Atah, sahi vikalp '12' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -516,7 +516,7 @@
       "Euglena"
     ],
     "a": 2,
-    "e": "Step 1: Amoeba, Paramecium, and Euglena are primitive microscopic unicellular (एककोशकीय) organisms consisting of a single cell. Step 2: Hydra is a multicellular (बहुकोशकीय) simple freshwater organism. Therefore, Hydra is the odd one out. Atah, sahi vikalp 'Hydra' hai.",
+    "e": "Amoeba, Paramecium, and Euglena are primitive microscopic unicellular (एककोशकीय) organisms consisting of a single cell. Hydra is a multicellular (बहुकोशकीय) simple freshwater organism. Therefore, Hydra is the odd one out. Atah, sahi vikalp 'Hydra' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -556,7 +556,7 @@
       "80 degrees"
     ],
     "a": 1,
-    "e": "Step 1: Use the standard clock angle formula: Angle = |30H - (11/2)M|. Step 2: Substitute Hours H = 7 and Minutes M = 24 into the expression. Step 3: Angle = |30(7) - (11/2)(24)| = |211 - 11(12)| = |210 - 132| = 78 degrees. Atah, sahi vikalp '78 degrees' hai.",
+    "e": "Use the standard clock angle formula: Angle = |30H - (11/2)M|. Substitute Hours H = 7 and Minutes M = 24 into the expression. Angle = |30(7) - (11/2)(24)| = |211 - 11(12)| = |210 - 132| = 78 degrees. Atah, sahi vikalp '78 degrees' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -636,7 +636,7 @@
       "23-12-20"
     ],
     "a": 3,
-    "e": "Step 1: Identify reverse position calculation rule: Reverse position = 27 - Standard position. C=27-3=24; A=27-1=26; T=27-20=7. Step 2: Find reverse positions for 'DOG': D = 27 - 4 = 23. O = 27 - 15 = 12. G = 27 - 7 = 20. Step 3: String them together with hyphens: '23-12-20'. Atah, sahi vikalp '23-12-20' hai.",
+    "e": "Identify reverse position calculation rule: Reverse position = 27 - Standard position. C=27-3=24; A=27-1=26; T=27-20=7. Find reverse positions for 'DOG': D = 27 - 4 = 23. O = 27 - 15 = 12. G = 27 - 7 = 20. String them together with hyphens: '23-12-20'. Atah, sahi vikalp '23-12-20' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -656,7 +656,7 @@
       "14"
     ],
     "a": 2,
-    "e": "Step 1: Use the asymmetric square summation formula: Total Squares = (m × n) + (m-1)(n-1) + (m-2)(n-2) until one factor becomes zero. Step 2: Substitute rows m = 3 and columns n = 4. Step 3: Calculation = (3 × 4) + (2 × 3) + (1 × 2) = 12 + 6 + 2 = 20 squares. Atah, sahi vikalp '20' hai.",
+    "e": "Use the asymmetric square summation formula: Total Squares = (m × n) + (m-1)(n-1) + (m-2)(n-2) until one factor becomes zero. Substitute rows m = 3 and columns n = 4. Calculation = (3 × 4) + (2 × 3) + (1 × 2) = 12 + 6 + 2 = 20 squares. Atah, sahi vikalp '20' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -676,7 +676,7 @@
       "Both conclusions I and II follow"
     ],
     "a": 3,
-    "e": "Step 1: Some Tools overlap Gears. No Gear can touch Shaft. This means the specific part of Tools inside Gears can never enter Shaft either. Thus, Conclusion I follows. Step 2: There is no restriction preventing all Gears from entering the positive open section of Tools. Hence, an overlapping diagram is possible, making Conclusion II valid. Both follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
+    "e": "Some Tools overlap Gears. No Gear can touch Shaft. This means the specific part of Tools inside Gears can never enter Shaft either. Thus, Conclusion I follows. There is no restriction preventing all Gears from entering the positive open section of Tools. Hence, an overlapping diagram is possible, making Conclusion II valid. Both follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {

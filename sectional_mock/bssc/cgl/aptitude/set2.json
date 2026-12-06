@@ -16,7 +16,7 @@
       "5"
     ],
     "a": 3,
-    "e": "Step 1: Find the Euler's totient value (18). Since 18 = 2^1 × 3^2, (18) = 18 × (1 - 1/2) × (1 - 1/3) = 18 × (1/2) × (2/3) = 6. Step 2: According to Euler's Theorem, since 5 and 18 are co-prime, 5^6 1 mod18. Step 3: Divide the exponent 97 by the totient value 6 to find the remaining power: 97 % 6 = 1. Step 4: Therefore, 5^97 5^1 5 mod18. The required remainder is 5. Atah, sahi vikalp '5' hai.",
+    "e": "Euler's totient of 18 is φ(18) = 18 × (1 − 1/2) × (1 − 1/3) = 6. Since 5 and 18 are coprime, Euler's theorem gives 5^6 ≡ 1 (mod 18). The exponent 97 leaves remainder 1 when divided by 6, so 5^97 ≡ 5 (mod 18). The remainder is 5. Atah, sahi vikalp '5' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -36,7 +36,7 @@
       "12 days"
     ],
     "a": 1,
-    "e": "Step 1: Total work (LCM of 20 and 30) = 60 units. Efficiency of X = 60/20 = 3 units/day, Efficiency of Y = 60/30 = 2 units/day. Step 2: Y worked alone for the last 10 days. Work completed by Y alone = 2 units/day * 10 days = 20 units. Step 3: Remaining work done by X and Y together initially = 60 - 20 = 40 units. Step 4: Combined efficiency of X and Y = 3 + 2 = 5 units/day. Step 5: Number of days X worked = 40 / 5 = 8 days. Atah, sahi vikalp '8 days' hai.",
+    "e": "Total work (LCM of 20 and 30) = 60 units. Efficiency of X = 60/20 = 3 units/day, Efficiency of Y = 60/30 = 2 units/day. Y worked alone for the last 10 days. Work completed by Y alone = 2 units/day * 10 days = 20 units. Remaining work done by X and Y together initially = 60 - 20 = 40 units. Combined efficiency of X and Y = 3 + 2 = 5 units/day. Number of days X worked = 40 / 5 = 8 days. Atah, sahi vikalp '8 days' hai.",
     "topic_tag": "maths.time_and_work.time_and_work_problems"
   },
   {
@@ -76,7 +76,7 @@
       "43200"
     ],
     "a": 0,
-    "e": "Step 1: First, seat the 6 gentlemen around the circular table. The number of ways to arrange n people in a circle is (n - 1)!. For 6 gentlemen, ways = (6 - 1)! = 5! = 120 ways. Step 2: Seating 6 gentlemen creates exactly 6 empty gaps between them. Step 3: Since no two ladies can sit together, the 6 ladies must occupy these 6 gaps. The number of ways to arrange 6 ladies in 6 distinct linear gaps is 6! = 720 ways. Step 4: Total unique arrangements = Arrangements of gentlemen * Arrangements of ladies = 120 * 720 = 86400. Atah, sahi vikalp '86400' hai.",
+    "e": "First, seat the 6 gentlemen around the circular table. The number of ways to arrange n people in a circle is (n - 1)!. For 6 gentlemen, ways = (6 - 1)! = 5! = 120 ways. Seating 6 gentlemen creates exactly 6 empty gaps between them. Since no two ladies can sit together, the 6 ladies must occupy these 6 gaps. The number of ways to arrange 6 ladies in 6 distinct linear gaps is 6! = 720 ways. Total unique arrangements = Arrangements of gentlemen * Arrangements of ladies = 120 * 720 = 86400. Atah, sahi vikalp '86400' hai.",
     "topic_tag": "maths.combinatorics.counting_and_arrangements"
   },
   {
@@ -96,7 +96,7 @@
       "5/18"
     ],
     "a": 0,
-    "e": "Step 1: Total number of possible outcomes when two dice are rolled = 6 * 6 = 36 outcomes. Step 2: Identify pairs whose product is a perfect square. Product = 1: (1,1) -> 1 pair. Product = 4: (1,4), (2,2), (4,1) -> 3 pairs. Product = 9: (3,3) -> 1 pair. Product = 16: (4,4) -> 1 pair. Product = 25: (5,5) -> 1 pair. Product = 36: (6,6) -> 1 pair. Step 3: Total favorable outcomes = 1 + 3 + 1 + 1 + 1 + 1 = 8 outcomes. Step 4: Required Probability = Favorable Outcomes / Total Outcomes = 8 / 36 = 2 / 9. Atah, sahi vikalp '2/9' hai.",
+    "e": "Total number of possible outcomes when two dice are rolled = 6 * 6 = 36 outcomes. Identify pairs whose product is a perfect square. Product = 1: (1,1) -> 1 pair. Product = 4: (1,4), (2,2), (4,1) -> 3 pairs. Product = 9: (3,3) -> 1 pair. Product = 16: (4,4) -> 1 pair. Product = 25: (5,5) -> 1 pair. Product = 36: (6,6) -> 1 pair. Total favorable outcomes = 1 + 3 + 1 + 1 + 1 + 1 = 8 outcomes. Required Probability = Favorable Outcomes / Total Outcomes = 8 / 36 = 2 / 9. Atah, sahi vikalp '2/9' hai.",
     "topic_tag": "maths.probability.probability_problems"
   },
   {
@@ -116,7 +116,7 @@
       "50.00%"
     ],
     "a": 1,
-    "e": "Step 1: Let the standard cost price be Re. 1 per gram. While buying, he pays for 1000g but takes 1200g due to 20% cheating. His effective cost = Rs. 1000 for 1200g. Step 2: His marked price for 1000g becomes 1000 * 1.10 = Rs. 1100. Step 3: While selling, he charges for 1000g (Rs. 1100) but gives only 900g due to 10% cheating. Step 4: Scale the selling revenue to 1200g to match cost units: Revenue for 1200g = (1100 / 900) * 1200 = Rs. 1466.67. Step 5: Profit % = ((1466.67 - 1000) / 1000) * 100 = 466.67 / 10 = 46.67%. Atah, sahi vikalp '46.67%' hai.",
+    "e": "Let the standard cost price be Re. 1 per gram. While buying, he pays for 1000g but takes 1200g due to 20% cheating. His effective cost = Rs. 1000 for 1200g. His marked price for 1000g becomes 1000 * 1.10 = Rs. 1100. While selling, he charges for 1000g (Rs. 1100) but gives only 900g due to 10% cheating. Scale the selling revenue to 1200g to match cost units: Revenue for 1200g = (1100 / 900) * 1200 = Rs. 1466.67. Profit % = ((1466.67 - 1000) / 1000) * 100 = 466.67 / 10 = 46.67%. Atah, sahi vikalp '46.67%' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -156,7 +156,7 @@
       "72.0 liters"
     ],
     "a": 0,
-    "e": "Step 1: Apply the sequential variable reduction formula: Remaining Volume = Initial Volume * (1 - x1 / V) * (1 - x2 / V). Step 2: Given Initial Volume V = 90 liters, first reduction x1 = 9 liters, second reduction x2 = 18 liters. Step 3: Remaining Alcohol = 90 * (1 - 9 / 90) * (1 - 18 / 90) = 90 * (81 / 90) * (72 / 90). Step 4: Simplify calculation: 90 * (9 / 10) * (4 / 5) = 9 * 9 * 4 / 5 = 324 / 5 = 64.8 liters. Atah, sahi vikalp '64.8 liters' hai.",
+    "e": "Apply the sequential variable reduction formula: Remaining Volume = Initial Volume * (1 - x1 / V) * (1 - x2 / V). Given Initial Volume V = 90 liters, first reduction x1 = 9 liters, second reduction x2 = 18 liters. Remaining Alcohol = 90 * (1 - 9 / 90) * (1 - 18 / 90) = 90 * (81 / 90) * (72 / 90). Simplify calculation: 90 * (9 / 10) * (4 / 5) = 9 * 9 * 4 / 5 = 324 / 5 = 64.8 liters. Atah, sahi vikalp '64.8 liters' hai.",
     "topic_tag": "maths.mixture.mixture_problems"
   },
   {
@@ -196,7 +196,7 @@
       "24"
     ],
     "a": 3,
-    "e": "Step 1: Perform the prime factorization of 240 = 2^4 × 3^1 × 5^1. Step 2: To find the sum of only odd factors, completely ignore the base 2 prime component and use only the odd prime factor components. Step 3: Sum of odd factors = (3^0 + 3^1) × (5^0 + 5^1) = (1 + 3) × (1 + 5) = 4 × 6 = 24. Atah, sahi vikalp '24' hai.",
+    "e": "Perform the prime factorization of 240 = 2^4 × 3^1 × 5^1. To find the sum of only odd factors, completely ignore the base 2 prime component and use only the odd prime factor components. Sum of odd factors = (3^0 + 3^1) × (5^0 + 5^1) = (1 + 3) × (1 + 5) = 4 × 6 = 24. Atah, sahi vikalp '24' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -216,7 +216,7 @@
       "30 seconds"
     ],
     "a": 3,
-    "e": "Step 1: Total distance to be covered in a circular lap to meet each other = Length of circular track = 1200 meters. Step 2: Since they run in opposite directions, relative speed = Sum of individual speeds = 15 + 25 = 40 m/s. Step 3: Time taken to meet for the first time = Length of track / Relative Speed = 1200 / 40 = 30 seconds. Atah, sahi vikalp '30 seconds' hai.",
+    "e": "Total distance to be covered in a circular lap to meet each other = Length of circular track = 1200 meters. Since they run in opposite directions, relative speed = Sum of individual speeds = 15 + 25 = 40 m/s. Time taken to meet for the first time = Length of track / Relative Speed = 1200 / 40 = 30 seconds. Atah, sahi vikalp '30 seconds' hai.",
     "topic_tag": "maths.train.train_speed_problems"
   },
   {
@@ -236,7 +236,7 @@
       "72"
     ],
     "a": 1,
-    "e": "Step 1: Volume of cylinder = pi * R^2 * H = pi * 8^2 * 9 = pi * 64 * 9 = 576 * pi cm^3. Step 2: Volume of a single recast cone = (1 / 3) * pi * r^2 * h = (1 / 3) * pi * 2^2 * 3 = 4 * pi cm^3. Step 3: Total number of cones formed = Volume of cylinder / Volume of one cone = (576 * pi) / (4 * pi) = 144. Atah, sahi vikalp '144' hai.",
+    "e": "Volume of cylinder = pi * R^2 * H = pi * 8^2 * 9 = pi * 64 * 9 = 576 * pi cm^3. Volume of a single recast cone = (1 / 3) * pi * r^2 * h = (1 / 3) * pi * 2^2 * 3 = 4 * pi cm^3. Total number of cones formed = Volume of cylinder / Volume of one cone = (576 * pi) / (4 * pi) = 144. Atah, sahi vikalp '144' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -256,7 +256,7 @@
       "5.4"
     ],
     "a": 2,
-    "e": "Step 1: Calculate the mean of the data set: Mean = (4 + 7 + 8 + 9 + 12) / 5 = 40 / 5 = 8. Step 2: Find the squared deviations from the mean for each term: (4-8)^2=16; (7-8)^2=1; (8-8)^2=0; (9-8)^2=1; (12-8)^2=16. Step 3: Sum of squared deviations = 16 + 1 + 0 + 1 + 16 = 34. Step 4: Variance = Sum of squared deviations / Number of terms = 34 / 5 = 6.8. Atah, sahi vikalp '6.8' hai.",
+    "e": "Calculate the mean of the data set: Mean = (4 + 7 + 8 + 9 + 12) / 5 = 40 / 5 = 8. Find the squared deviations from the mean for each term: (4-8)^2=16; (7-8)^2=1; (8-8)^2=0; (9-8)^2=1; (12-8)^2=16. Sum of squared deviations = 16 + 1 + 0 + 1 + 16 = 34. Variance = Sum of squared deviations / Number of terms = 34 / 5 = 6.8. Atah, sahi vikalp '6.8' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -276,7 +276,7 @@
       "Rs. 42"
     ],
     "a": 1,
-    "e": "Step 1: Set up the equations: 2N + 3P + 1E = 95 (Eq 1) and 3N + 2P + 4E = 135 (Eq 2). Step 2: Add Eq 1 and Eq 2 together: (2N + 3N) + (3P + 2P) + (1E + 4E) = 95 + 135 ⇒ 5N + 5P + 5E = 230. Step 3: Divide the entire sum equation by 5 to find the value for one unit of each: 5(N + P + E) = 230 ⇒ N + P + E = 230 / 5 = Rs. 46. Atah, sahi vikalp 'Rs. 46' hai.",
+    "e": "Set up the equations: 2N + 3P + 1E = 95 (Eq 1) and 3N + 2P + 4E = 135 (Eq 2). Add Eq 1 and Eq 2 together: (2N + 3N) + (3P + 2P) + (1E + 4E) = 95 + 135 ⇒ 5N + 5P + 5E = 230. Divide the entire sum equation by 5 to find the value for one unit of each: 5(N + P + E) = 230 ⇒ N + P + E = 230 / 5 = Rs. 46. Atah, sahi vikalp 'Rs. 46' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -296,7 +296,7 @@
       "Rs. 200000"
     ],
     "a": 3,
-    "e": "Step 1: Let the initial original gross income be I. Tax paid initially = 12% of I = 0.12I. Step 2: New gross income = I + 40000. New tax paid = 10% of (I + 40000) = 0.10(I + 40000). Step 3: Since tax amounts are identical, equate them: 0.12I = 0.10(I + 40000) => 0.12I = 0.10I + 4000 => 0.02I = 4000. Step 4: Solve for I: I = 4000 / 0.02 = Rs. 200000. Atah, sahi vikalp 'Rs. 200000' hai.",
+    "e": "Let the initial original gross income be I. Tax paid initially = 12% of I = 0.12I. New gross income = I + 40000. New tax paid = 10% of (I + 40000) = 0.10(I + 40000). Since tax amounts are identical, equate them: 0.12I = 0.10(I + 40000) => 0.12I = 0.10I + 4000 => 0.02I = 4000. Solve for I: I = 4000 / 0.02 = Rs. 200000. Atah, sahi vikalp 'Rs. 200000' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -336,7 +336,7 @@
       "49 years"
     ],
     "a": 0,
-    "e": "Step 1: Let the present age of the son be x years. Father's present age = x^2 years. Step 2: Five years hence: Son's age = x + 5, Father's age = x^2 + 5. Step 3: Set up equation based on condition: x^2 + 5 = 3(x + 5) => x^2 + 5 = 3x + 15 => x^2 - 3x - 10 = 0. Step 4: Solve the quadratic equation: (x - 5)(x + 2) = 0. Since age cannot be negative, x = 5. Step 5: Father's present age = x^2 = 5^2 = 25 years. Atah, sahi vikalp '25 years' hai.",
+    "e": "Let the present age of the son be x years. Father's present age = x^2 years. Five years hence: Son's age = x + 5, Father's age = x^2 + 5. Set up equation based on condition: x^2 + 5 = 3(x + 5) => x^2 + 5 = 3x + 15 => x^2 - 3x - 10 = 0. Solve the quadratic equation: (x - 5)(x + 2) = 0. Since age cannot be negative, x = 5. Father's present age = x^2 = 5^2 = 25 years. Atah, sahi vikalp '25 years' hai.",
     "topic_tag": "maths.age.age_problems"
   },
   {
@@ -356,7 +356,7 @@
       "2*√(3)"
     ],
     "a": 1,
-    "e": "Step 1: Let the expression string be equal to x. x = √(12 × x). Step 2: Square both sides of the equation: x^2 = 12x. Step 3: Divide by x on both sides assuming x is a non-zero positive infinite series (x ≠ 0): x = 12. Atah, sahi vikalp '12' hai.",
+    "e": "Let the expression string be equal to x. x = √(12 × x). Square both sides of the equation: x^2 = 12x. Divide by x on both sides assuming x is a non-zero positive infinite series (x ≠ 0): x = 12. Atah, sahi vikalp '12' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -376,7 +376,7 @@
       "2"
     ],
     "a": 3,
-    "e": "Step 1: Let the two numbers be 12a and 12b, where a and b are co-prime integers. Step 2: Product equation: 12a * 12b = 2160 => 144ab = 2160 => ab = 2160 / 144 = 15. Step 3: Find distinct pairs of factors of 15 that are co-prime to each other: (1, 15) and (3, 5). Step 4: There are exactly 2 such valid pairs. Atah, sahi vikalp '2' hai.",
+    "e": "Let the two numbers be 12a and 12b, where a and b are co-prime integers. Product equation: 12a * 12b = 2160 => 144ab = 2160 => ab = 2160 / 144 = 15. Find distinct pairs of factors of 15 that are co-prime to each other: (1, 15) and (3, 5). There are exactly 2 such valid pairs. Atah, sahi vikalp '2' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -396,7 +396,7 @@
       "2 cm"
     ],
     "a": 3,
-    "e": "Step 1: Find the hypotenuse (h) of the right-angled triangle using Pythagoras theorem: h = √(6^2 + 8^2) = √(36 + 64) = √(100) = 10 cm. Step 2: For a right-angled triangle, a standard formula for the in-radius (r) is: r = (Perpendicular + Base - Hypotenuse) / 2. Step 3: Substitute the lengths: r = (6 + 8 - 10) / 2 = (14 - 10) / 2 = 4 / 2 = 2 cm. Atah, sahi vikalp '2 cm' hai.",
+    "e": "Find the hypotenuse (h) of the right-angled triangle using Pythagoras theorem: h = √(6^2 + 8^2) = √(36 + 64) = √(100) = 10 cm. For a right-angled triangle, a standard formula for the in-radius (r) is: r = (Perpendicular + Base - Hypotenuse) / 2. Substitute the lengths: r = (6 + 8 - 10) / 2 = (14 - 10) / 2 = 4 / 2 = 2 cm. Atah, sahi vikalp '2 cm' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -456,7 +456,7 @@
       "32"
     ],
     "a": 2,
-    "e": "Step 1: Use Legendre's formula to find the exponent of a prime p in n!. Divide 80 successively by powers of 3. Step 2: 80 / 3 = 26 (quotient). Step 3: 26 / 3 = 8 (quotient). Step 4: 8 / 3 = 2 (quotient). Step 5: Sum of all quotients = 26 + 8 + 2 = 36. Therefore, the highest power of 3 is 36. Atah, sahi vikalp '36' hai.",
+    "e": "Use Legendre's formula to find the exponent of a prime p in n!. Divide 80 successively by powers of 3. 80 / 3 = 26 (quotient). 26 / 3 = 8 (quotient). 8 / 3 = 2 (quotient). Sum of all quotients = 26 + 8 + 2 = 36. Therefore, the highest power of 3 is 36. Atah, sahi vikalp '36' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -476,7 +476,7 @@
       "Rs. 6000"
     ],
     "a": 1,
-    "e": "Step 1: Let each installment value be X. Step 2: Present value formula for 2 installments: Present Value = X / (1 + R/100) + X / (1 + R/100)^2. Step 3: Here, Rate = 10%, PV = 10200. 10200 = X / 1.1 + X / 1.21 ⇒ 10200 = (1.1X + X) / 1.21 ⇒ 10200 = 2.1X / 1.21. Step 4: X = (10200 × 1.21) / 2.1 = 12342 / 2.1 = Rs. 5880. Atah, sahi vikalp 'Rs. 5880' hai.",
+    "e": "Let each installment value be X. Present value formula for 2 installments: Present Value = X / (1 + R/100) + X / (1 + R/100)^2. Here, Rate = 10%, PV = 10200. 10200 = X / 1.1 + X / 1.21 ⇒ 10200 = (1.1X + X) / 1.21 ⇒ 10200 = 2.1X / 1.21. X = (10200 × 1.21) / 2.1 = 12342 / 2.1 = Rs. 5880. Atah, sahi vikalp 'Rs. 5880' hai.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
@@ -496,7 +496,7 @@
       "2/7"
     ],
     "a": 1,
-    "e": "Step 1: A normal non-leap year has 365 days, which means 52 complete weeks and exactly 1 extra odd day. Step 2: This 1 odd day can be any of the 7 days of the week with equal likelihood (Mon, Tue, Wed, Thu, Fri, Sat, Sun). Step 3: For the year to have exactly 53 Mondays, this extra odd day must be a Monday. Step 4: There is exactly 1 favorable outcome out of 7 total options, so probability = 1 / 7. Atah, sahi vikalp '1/7' hai.",
+    "e": "A normal non-leap year has 365 days, which means 52 complete weeks and exactly 1 extra odd day. This 1 odd day can be any of the 7 days of the week with equal likelihood (Mon, Tue, Wed, Thu, Fri, Sat, Sun). For the year to have exactly 53 Mondays, this extra odd day must be a Monday. There is exactly 1 favorable outcome out of 7 total options, so probability = 1 / 7. Atah, sahi vikalp '1/7' hai.",
     "topic_tag": "maths.probability.probability_problems"
   },
   {
@@ -516,7 +516,7 @@
       "7 months"
     ],
     "a": 1,
-    "e": "Step 1: Equivalent capital for P = 8000 * 6 = 48000. Equivalent capital for Q = 10000 * 8 = 80000. Step 2: Sum of P and Q equivalent capitals = 48000 + 80000 = 128000. Step 3: Total profit share ratio of (P+Q) : R = (10000 - 3600) : 3600 = 6400 : 3600 = 16 : 9. Step 4: (P+Q Capital) / R Capital = 16 / 9 => 128000 / (12000 * t) = 16 / 9 => 128 / 12t = 16 / 9 => 32 / 3t = 16 / 9 => 2 / t = 1 / 3 => t = 6 months. Atah, sahi vikalp '6 months' hai.",
+    "e": "Equivalent capital for P = 8000 * 6 = 48000. Equivalent capital for Q = 10000 * 8 = 80000. Sum of P and Q equivalent capitals = 48000 + 80000 = 128000. Total profit share ratio of (P+Q) : R = (10000 - 3600) : 3600 = 6400 : 3600 = 16 : 9. (P+Q Capital) / R Capital = 16 / 9 => 128000 / (12000 * t) = 16 / 9 => 128 / 12t = 16 / 9 => 32 / 3t = 16 / 9 => 2 / t = 1 / 3 => t = 6 months. Atah, sahi vikalp '6 months' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -536,7 +536,7 @@
       "Rs. 7000"
     ],
     "a": 0,
-    "e": "Step 1: Use the 2-year difference formula: Difference = P × (R / 100)^2. Step 2: Substitute given values: 65 = P × (10 / 100)^2 ⇒ 65 = P × (1 / 10)^2. Step 3: 65 = P × (1 / 100) ⇒ P = 65 × 100 = Rs. 6500. Atah, sahi vikalp 'Rs. 6500' hai.",
+    "e": "Use the 2-year difference formula: Difference = P × (R / 100)^2. Substitute given values: 65 = P × (10 / 100)^2 ⇒ 65 = P × (1 / 10)^2. 65 = P × (1 / 100) ⇒ P = 65 × 100 = Rs. 6500. Atah, sahi vikalp 'Rs. 6500' hai.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
@@ -556,7 +556,7 @@
       "72"
     ],
     "a": 3,
-    "e": "Step 1: Identify components of 'LEADER'. Vowels: E, A, E (3 vowels). Consonants: L, D, R (3 consonants). Step 2: Treat the 3 vowels as a single block entity. Total entities to arrange = 3 consonants + 1 vowel block = 4 entities. Step 3: Number of ways to arrange 4 distinct entities = 4! = 24 ways. Step 4: Arrange vowels inside their own block. There are 3 vowels where E repeats twice = 3! / 2! = 6 / 2 = 3 ways. Step 5: Total unique arrangements = 24 * 3 = 72. Atah, sahi vikalp '72' hai.",
+    "e": "Identify components of 'LEADER'. Vowels: E, A, E (3 vowels). Consonants: L, D, R (3 consonants). Treat the 3 vowels as a single block entity. Total entities to arrange = 3 consonants + 1 vowel block = 4 entities. Number of ways to arrange 4 distinct entities = 4! = 24 ways. Arrange vowels inside their own block. There are 3 vowels where E repeats twice = 3! / 2! = 6 / 2 = 3 ways. Total unique arrangements = 24 * 3 = 72. Atah, sahi vikalp '72' hai.",
     "topic_tag": "maths.combinatorics.counting_and_arrangements"
   },
   {
@@ -576,7 +576,7 @@
       "Rs. 250"
     ],
     "a": 3,
-    "e": "Step 1: Let the original CP be 100x. Original Selling Price (SP1) = 120x. Step 2: New CP = 90x. New SP (SP2) = 90x * 1.20 = 108x. Step 3: Given the difference between SP1 and SP2 is Rs. 30: 120x - 108x = 30 ⇒ 12x = 30 ⇒ x = 30 / 12 = 2.5. Step 4: Original Cost Price = 100x = 100 * 2.5 = Rs. 250. Atah, sahi vikalp 'Rs. 250' hai.",
+    "e": "Let the original CP be 100x. Original Selling Price (SP1) = 120x. New CP = 90x. New SP (SP2) = 90x * 1.20 = 108x. Given the difference between SP1 and SP2 is Rs. 30: 120x - 108x = 30 ⇒ 12x = 30 ⇒ x = 30 / 12 = 2.5. Original Cost Price = 100x = 100 * 2.5 = Rs. 250. Atah, sahi vikalp 'Rs. 250' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -596,7 +596,7 @@
       "24"
     ],
     "a": 1,
-    "e": "Step 1: Perform the prime factorization of 1200: 1200 = 2^4 × 3^1 × 5^2. Step 2: Formula for total number of factors = (p1 + 1) × (p2 + 1) × (p3 + 1), where p represents prime powers. Step 3: Total factors = (4 + 1) × (1 + 1) × (2 + 1) = 5 × 2 × 3 = 30. Atah, sahi vikalp '30' hai.",
+    "e": "Perform the prime factorization of 1200: 1200 = 2^4 × 3^1 × 5^2. Formula for total number of factors = (p1 + 1) × (p2 + 1) × (p3 + 1), where p represents prime powers. Total factors = (4 + 1) × (1 + 1) × (2 + 1) = 5 × 2 × 3 = 30. Atah, sahi vikalp '30' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -616,7 +616,7 @@
       "1.5 km/h"
     ],
     "a": 0,
-    "e": "Step 1: Let speed of stream be w. Downstream Speed = 9 + w, Upstream Speed = 9 - w. Step 2: Time is inversely proportional to speed, so Downstream Speed = 2 * Upstream Speed. Step 3: 9 + w = 2(9 - w) ⇒ 9 + w = 18 - 2w ⇒ 3w = 9 ⇒ w = 3 km/h. Atah, sahi vikalp '3 km/h' hai.",
+    "e": "Let speed of stream be w. Downstream Speed = 9 + w, Upstream Speed = 9 - w. Time is inversely proportional to speed, so Downstream Speed = 2 * Upstream Speed. 9 + w = 2(9 - w) ⇒ 9 + w = 18 - 2w ⇒ 3w = 9 ⇒ w = 3 km/h. Atah, sahi vikalp '3 km/h' hai.",
     "topic_tag": "maths.boats_and_streams.boat_stream_problems"
   },
   {
@@ -636,7 +636,7 @@
       "12"
     ],
     "a": 3,
-    "e": "Step 1: From the equation, sum of roots (α + β) = 4 and product of roots (α × β) = 2. Step 2: Use identity: α^2 + β^2 = (α + β)^2 - 2αβ. Step 3: Substitute the values = 4^2 - 2(2) = 16 - 4 = 12. Atah, sahi vikalp '12' hai.",
+    "e": "From the equation, sum of roots (α + β) = 4 and product of roots (α × β) = 2. Use identity: α^2 + β^2 = (α + β)^2 - 2αβ. Substitute the values = 4^2 - 2(2) = 16 - 4 = 12. Atah, sahi vikalp '12' hai.",
     "topic_tag": "maths.algebra.algebraic_equations"
   },
   {
@@ -656,7 +656,7 @@
       "62.50 liters"
     ],
     "a": 1,
-    "e": "Step 1: 25% removal means remaining volume fraction is 75% or 3/4 each time. Step 2: Number of operations n = 2. Step 3: Remaining Chemical = 100 × (3/4)^2 = 100 × (9/16) = 900 / 16 = 56.25 liters. Atah, sahi vikalp '56.25 liters' hai.",
+    "e": "25% removal means remaining volume fraction is 75% or 3/4 each time. Number of operations n = 2. Remaining Chemical = 100 × (3/4)^2 = 100 × (9/16) = 900 / 16 = 56.25 liters. Atah, sahi vikalp '56.25 liters' hai.",
     "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems"
   },
   {
@@ -676,7 +676,7 @@
       "20%"
     ],
     "a": 2,
-    "e": "Step 1: Surface area of a sphere is proportional to the square of its radius (A R^2). Step 2: Use successive percentage formula: x + y + (xy / 100) = 20 + 20 + (20 × 20 / 100) = 40 + 4 = 44% increase. Atah, sahi vikalp '44%' hai.",
+    "e": "Surface area of a sphere is proportional to the square of its radius (A R^2). Use successive percentage formula: x + y + (xy / 100) = 20 + 20 + (20 × 20 / 100) = 40 + 4 = 44% increase. Atah, sahi vikalp '44%' hai.",
     "topic_tag": "maths.percentage.percentage_problems"
   },
   {
@@ -696,7 +696,7 @@
       "12/5"
     ],
     "a": 1,
-    "e": "Step 1: Solve from the bottom: 2 + 1/2 = 5/2. Step 2: Expression becomes 1 / (2 + 1 / (5/2)) = 1 / (2 + 2/5). Step 3: Solve the next denominator: 2 + 2/5 = 12/5. Step 4: The inverted final value is 1 / (12/5) = 5/12. Atah, sahi vikalp '5/12' hai.",
+    "e": "Solve from the bottom: 2 + 1/2 = 5/2. Expression becomes 1 / (2 + 1 / (5/2)) = 1 / (2 + 2/5). Solve the next denominator: 2 + 2/5 = 12/5. The inverted final value is 1 / (12/5) = 5/12. Atah, sahi vikalp '5/12' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   }
 ]
