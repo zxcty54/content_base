@@ -4,19 +4,19 @@
     "qe": "Statement: Should there be a complete ban on the use of plastic bags in India? Arguments: I. Yes, plastic bags are non-biodegradable and cause severe environmental pollution. II. No, it will cause inconvenience to thousands of small traders and the common man.",
     "qh": "कथन: क्या भारत में प्लास्टिक बैग के उपयोग पर पूर्ण प्रतिबंध लगा दिया जाना चाहिए? तर्क: I. हाँ, प्लास्टिक बैग गैर-बायोडिग्रेडेबल हैं और गंभीर पर्यावरणीय प्रदूषण का कारण बनते हैं। II. नहीं, इससे हजारों छोटे व्यापारियों और आम आदमी को असुविधा होगी।",
     "oe": [
-      "Only I is strong",
-      "Only II is strong",
+      "Neither is strong",
       "Both I and II are strong",
-      "Neither is strong"
+      "Only II is strong",
+      "Only I is strong"
     ],
     "oh": [
-      "Only I is strong",
-      "Only II is strong",
+      "Neither is strong",
       "Both I and II are strong",
-      "Neither is strong"
+      "Only II is strong",
+      "Only I is strong"
     ],
-    "a": 2,
-    "e": "Environmental safety is a major concern (I), and socioeconomic impact on livelihoods/convenience is also a strong valid point (II). Both are strong.",
+    "a": 1,
+    "e": "Environmental safety is a major concern (I), and socioeconomic impact on livelihoods/convenience is also a strong valid point (II). Both are strong. Atah, sahi vikalp 'Both I and II are strong' hai.",
     "topic_tag": "reasoning.inequality.coded_inequalities"
   },
   {
@@ -24,19 +24,19 @@
     "qe": "Statements: A > B = C ≥ D; E < F ≤ B. Conclusions: I. A > E II. D ≤ F",
     "qh": "कथन: A > B = C ≥ D; E < F ≤ B. निष्कर्ष: I. A > E II. D ≤ F",
     "oe": [
-      "Only I follows",
       "Only II follows",
       "Both follow",
+      "Only I follows",
       "Neither follows"
     ],
     "oh": [
-      "Only I follows",
       "Only II follows",
       "Both follow",
+      "Only I follows",
       "Neither follows"
     ],
-    "a": 0,
-    "e": "For I: A > B ≥ F > E, so A > E is True. For II: D ≤ C = B ≥ F, signs are opposite, so no definite relation. Only I follows.",
+    "a": 2,
+    "e": "For I: A > B ≥ F > E, so A > E is True. For II: D ≤ C = B ≥ F, signs are opposite, so no definite relation. Only I follows. Atah, sahi vikalp 'Only I follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -44,19 +44,19 @@
     "qe": "7 people (P, Q, R, S, T, U, V) are sitting around a circular table facing the center. * P is 2nd to the left of R. * Q is 3rd to the right of P. * S is the immediate neighbor of U. * V sits 2nd to the right of T. * T is not an immediate neighbor of P. Question: Who sits to the immediate right of P?",
     "qh": "7 व्यक्ति (P-V) एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। * P, R के बाएं से दूसरे स्थान पर है। * Q, P के दाएं से तीसरे स्थान पर है। * S, U का निकटतम पड़ोसी है। * V, T के दाएं से दूसरे स्थान पर बैठा है। * T, P का निकटतम पड़ोसी नहीं है। प्रश्न: P के ठीक दाएं कौन बैठा है?",
     "oe": [
-      "U",
-      "V",
       "S",
-      "Q"
+      "Q",
+      "V",
+      "U"
     ],
     "oh": [
-      "U",
-      "V",
       "S",
-      "Q"
+      "Q",
+      "V",
+      "U"
     ],
-    "a": 1,
-    "e": "The clockwise order is P, V, R, T, Q, U, S. The person to the immediate right of P is V.",
+    "a": 2,
+    "e": "The clockwise order is P, V, R, T, Q, U, S. The person to the immediate right of P is V. Atah, sahi vikalp 'V' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -64,19 +64,19 @@
     "qe": "Among five friends A, B, C, D and E, who is the heaviest? I. B is heavier than A and C but lighter than D. II. E is not the heaviest.",
     "qh": "पांच दोस्तों A, B, C, D और E में से सबसे भारी कौन है? I. B, A और C से भारी है लेकिन D से हल्का है। II. E सबसे भारी नहीं है।",
     "oe": [
-      "Only I is sufficient",
-      "Only II is sufficient",
       "Both I and II together are sufficient",
-      "Insufficient even together"
+      "Only II is sufficient",
+      "Insufficient even together",
+      "Only I is sufficient"
     ],
     "oh": [
-      "Only I is sufficient",
-      "Only II is sufficient",
       "Both I and II together are sufficient",
-      "Insufficient even together"
+      "Only II is sufficient",
+      "Insufficient even together",
+      "Only I is sufficient"
     ],
-    "a": 2,
-    "e": "From I: D > B > A, C. From II: E is not top. Combining both, D must be the heaviest because D is heavier than B, A, C and E is ruled out by II.",
+    "a": 0,
+    "e": "From I: D > B > A, C. From II: E is not top. Combining both, D must be the heaviest because D is heavier than B, A, C and E is ruled out by II. Atah, sahi vikalp 'Both I and II together are sufficient' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -84,19 +84,19 @@
     "qe": "Statements: Only a few Mangoes are Sweet. No Sweet is Red. Conclusions: I. All Mangoes can never be Red. II. Some Mangoes are definitely not Sweet.",
     "qh": "कथन: केवल कुछ आम मीठे हैं। कोई मीठा लाल नहीं है। निष्कर्ष: I. सभी आम कभी लाल नहीं हो सकते। II. कुछ आम निश्चित रूप से मीठे नहीं हैं।",
     "oe": [
-      "Only I follows",
-      "Only II follows",
       "Both follow",
-      "Neither follows"
+      "Only I follows",
+      "Neither follows",
+      "Only II follows"
     ],
     "oh": [
-      "Only I follows",
-      "Only II follows",
       "Both follow",
-      "Neither follows"
+      "Only I follows",
+      "Neither follows",
+      "Only II follows"
     ],
-    "a": 2,
-    "e": "'Only a few' means some Mangoes are not Sweet (II True). Since the part of Mangoes that is Sweet can't be Red, 'All Mangoes' can never be Red (I True).",
+    "a": 0,
+    "e": "'Only a few' means some Mangoes are not Sweet (II True). Since the part of Mangoes that is Sweet can't be Red, 'All Mangoes' can never be Red (I True). Atah, sahi vikalp 'Both follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -104,18 +104,18 @@
     "qe": "If 'M + N' means M is the husband of N, 'M - N' means M is the sister of N, and 'M * N' means M is the son of N, how is K related to M in 'K - L + M * P'?",
     "qh": "यदि 'M + N' का अर्थ M, N का पति है; 'M - N' का अर्थ M, N की बहन है; और 'M * N' का अर्थ M, N का पुत्र है, तो 'K - L + M * P' में K, M से किस प्रकार संबंधित है?",
     "oe": [
-      "Daughter-in-law",
+      "Niece",
       "Sister",
-      "Sister-in-law",
-      "Niece"
+      "Daughter-in-law",
+      "Sister-in-law"
     ],
     "oh": [
-      "Daughter-in-law",
+      "Niece",
       "Sister",
-      "Sister-in-law",
-      "Niece"
+      "Daughter-in-law",
+      "Sister-in-law"
     ],
-    "a": 2,
+    "a": 3,
     "e": "K - L means K is the sister of L. L + M means L is the husband of M. Therefore K is the sister of M's husband, i.e. M's sister-in-law. Atah, sahi vikalp 'Sister-in-law' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
@@ -124,19 +124,19 @@
     "qe": "Complete the analogy: 14 : 210 :: 16 : ?",
     "qh": "सादृश्य पूरी कीजिए: 14 : 210 :: 16 : ?",
     "oe": [
+      "289",
       "272",
       "256",
-      "240",
-      "289"
+      "240"
     ],
     "oh": [
+      "289",
       "272",
       "256",
-      "240",
-      "289"
+      "240"
     ],
-    "a": 0,
-    "e": "n^2 + n. 14^2 + 14 = 196 + 14 = 210. Similarly, 16^2 + 16 = 256 + 16 = 272.",
+    "a": 1,
+    "e": "n^2 + n. 14^2 + 14 = 196 + 14 = 210. Similarly, 16^2 + 16 = 256 + 16 = 272. Atah, sahi vikalp '272' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
   {
@@ -145,18 +145,18 @@
     "qh": "एक व्यक्ति पश्चिम की ओर चलना शुरू करता है। वह 45° दक्षिणावर्त मुड़ता है, फिर 180° वामावर्त, और अंत में 90° दक्षिणावर्त मुड़ता है। अब उसका मुख किस दिशा में है?",
     "oe": [
       "South-West",
+      "North-East",
       "North-West",
-      "South-East",
-      "North-East"
+      "South-East"
     ],
     "oh": [
       "South-West",
+      "North-East",
       "North-West",
-      "South-East",
-      "North-East"
+      "South-East"
     ],
     "a": 0,
-    "e": "West (-90°) -> NW (-45°) -> SE (+135°) -> SW (+225°). Final position is South-West.",
+    "e": "West (-90°) -> NW (-45°) -> SE (+135°) -> SW (+225°). Final position is South-West. Atah, sahi vikalp 'South-West' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -166,17 +166,17 @@
     "oe": [
       "3375",
       "343",
-      "1331",
-      "2197"
+      "2197",
+      "1331"
     ],
     "oh": [
       "3375",
       "343",
-      "1331",
-      "2197"
+      "2197",
+      "1331"
     ],
     "a": 0,
-    "e": "343 (7^3), 1331 (11^3), 2197 (13^3) are cubes of Prime Numbers. 3375 is 15^3 (not prime).",
+    "e": "343 (7^3), 1331 (11^3), 2197 (13^3) are cubes of Prime Numbers. 3375 is 15^3 (not prime). Atah, sahi vikalp '3375' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -185,18 +185,18 @@
     "qh": "अगला पद ज्ञात कीजिए: 4, 10, 22, 46, 94, ?",
     "oe": [
       "190",
-      "188",
       "200",
-      "192"
+      "192",
+      "188"
     ],
     "oh": [
       "190",
-      "188",
       "200",
-      "192"
+      "192",
+      "188"
     ],
     "a": 0,
-    "e": "× 2 + 2. 94 × 2 + 2 = 188 + 2 = 190.",
+    "e": "× 2 + 2. 94 × 2 + 2 = 188 + 2 = 190. Atah, sahi vikalp '190' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -204,19 +204,19 @@
     "qe": "Select the mirror image of 'JUDGEMENT' (mirror on the right).",
     "qh": "'JUDGEMENT' की दर्पण छवि चुनें (दर्पण दाईं ओर है)।",
     "oe": [
+      "None",
       "TИƎMƎᎮᗡUႱ",
       "TИƎMƎGᗡUႱ",
-      "JUDGEMENT",
-      "None"
+      "JUDGEMENT"
     ],
     "oh": [
+      "None",
       "TИƎMƎᎮᗡUႱ",
       "TИƎMƎGᗡUႱ",
-      "JUDGEMENT",
-      "None"
+      "JUDGEMENT"
     ],
-    "a": 0,
-    "e": "Lateral inversion starts with T and ends with J.",
+    "a": 1,
+    "e": "Lateral inversion starts with T and ends with J. Atah, sahi vikalp 'TИƎMƎᎮᗡUႱ' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -225,18 +225,18 @@
     "qh": "B, E, I, N, T, ?",
     "oe": [
       "A",
+      "B",
       "Z",
-      "Y",
-      "B"
+      "Y"
     ],
     "oh": [
       "A",
+      "B",
       "Z",
-      "Y",
-      "B"
+      "Y"
     ],
     "a": 0,
-    "e": "Gap: +3, +4, +5, +6. Next is +7. T(20)+7 = 27th letter = A.",
+    "e": "Gap: +3, +4, +5, +6. Next is +7. T(20)+7 = 27th letter = A. Atah, sahi vikalp 'A' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -244,19 +244,19 @@
     "qe": "Animals, Mammals, Dogs.",
     "qh": "जानवर, स्तनधारी, कुत्ते।",
     "oe": [
-      "Three concentric circles",
       "Two intersecting inside one",
       "Three separate",
-      "None"
+      "None",
+      "Three concentric circles"
     ],
     "oh": [
-      "Three concentric circles",
       "Two intersecting inside one",
       "Three separate",
-      "None"
+      "None",
+      "Three concentric circles"
     ],
-    "a": 0,
-    "e": "All Dogs are Mammals, and all Mammals are Animals (Concentric).",
+    "a": 3,
+    "e": "All Dogs are Mammals, and all Mammals are Animals (Concentric). Atah, sahi vikalp 'Three concentric circles' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -264,19 +264,19 @@
     "qe": "In a class of 45 students, Neha's rank is 15th from the top. What is her rank from the bottom?",
     "qh": "45 छात्रों की एक कक्षा में, नेहा का स्थान ऊपर से 15वां है। नीचे से उसका स्थान क्या है?",
     "oe": [
-      "31",
-      "30",
       "29",
-      "32"
+      "31",
+      "32",
+      "30"
     ],
     "oh": [
-      "31",
-      "30",
       "29",
-      "32"
+      "31",
+      "32",
+      "30"
     ],
-    "a": 0,
-    "e": "Total - Top + 1 = 45 - 15 + 1 = 31.",
+    "a": 1,
+    "e": "Total - Top + 1 = 45 - 15 + 1 = 31. Atah, sahi vikalp '31' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -284,19 +284,19 @@
     "qe": "Complete the pair: Hand : Glove :: Head : ?",
     "qh": "जोड़ी पूरी कीजिए: हाथ : दस्ताने :: सिर : ?",
     "oe": [
-      "Helmet",
-      "Hair",
       "Neck",
+      "Hair",
+      "Helmet",
       "Face"
     ],
     "oh": [
-      "Helmet",
-      "Hair",
       "Neck",
+      "Hair",
+      "Helmet",
       "Face"
     ],
-    "a": 0,
-    "e": "Glove covers the hand, Helmet covers the head.",
+    "a": 2,
+    "e": "Glove covers the hand, Helmet covers the head. Atah, sahi vikalp 'Helmet' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -305,18 +305,18 @@
     "qh": "कथन: कुछ वर्ग वृत्त हैं। कोई वृत्त त्रिकोण नहीं है। निष्कर्ष: I. कुछ वर्ग त्रिकोण नहीं हैं। II. सभी त्रिकोण वर्ग हो सकते हैं।",
     "oe": [
       "Both follow",
-      "Only I",
+      "Neither",
       "Only II",
-      "Neither"
+      "Only I"
     ],
     "oh": [
       "Both follow",
-      "Only I",
+      "Neither",
       "Only II",
-      "Neither"
+      "Only I"
     ],
     "a": 0,
-    "e": "Squares that are circles can't be triangles (I True). Triangles have no direct relation with 'outside' squares (II True).",
+    "e": "Squares that are circles can't be triangles (I True). Triangles have no direct relation with 'outside' squares (II True). Atah, sahi vikalp 'Both follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -324,19 +324,19 @@
     "qe": "X is the brother of Y. Y is the father of Z. How is X related to Z?",
     "qh": "X, Y का भाई है। Y, Z का पिता है। X, Z से कैसे संबंधित है?",
     "oe": [
-      "Uncle",
+      "Grandfather",
       "Nephew",
       "Father",
-      "Grandfather"
+      "Uncle"
     ],
     "oh": [
-      "Uncle",
+      "Grandfather",
       "Nephew",
       "Father",
-      "Grandfather"
+      "Uncle"
     ],
-    "a": 0,
-    "e": "Father's brother is Uncle.",
+    "a": 3,
+    "e": "Father's brother is Uncle. Atah, sahi vikalp 'Uncle' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -346,17 +346,17 @@
     "oe": [
       "121",
       "100",
-      "81",
-      "144"
+      "144",
+      "81"
     ],
     "oh": [
       "121",
       "100",
-      "81",
-      "144"
+      "144",
+      "81"
     ],
     "a": 0,
-    "e": "(Col2)^2. 15^2=225, 7^2=49, 11^2=121.",
+    "e": "(Col2)^2. 15^2=225, 7^2=49, 11^2=121. Atah, sahi vikalp '121' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -364,19 +364,19 @@
     "qe": "If 26th January 2024 was a Friday, what was the day on 15th August 2024?",
     "qh": "यदि 26 जनवरी 2024 को शुक्रवार था, तो 15 अगस्त 2024 को कौन सा दिन था?",
     "oe": [
-      "Thursday",
       "Wednesday",
+      "Thursday",
       "Friday",
       "Tuesday"
     ],
     "oh": [
-      "Thursday",
       "Wednesday",
+      "Thursday",
       "Friday",
       "Tuesday"
     ],
-    "a": 0,
-    "e": "Jan(5), Feb(29), Mar(31), Apr(30), May(31), Jun(30), Jul(31), Aug(15). Total odd days = 202 ÷ 7 ⇒ Remainder 6. Friday + 6 = Thursday.",
+    "a": 1,
+    "e": "Jan(5), Feb(29), Mar(31), Apr(30), May(31), Jun(30), Jul(31), Aug(15). Total odd days = 202 ÷ 7 ⇒ Remainder 6. Friday + 6 = Thursday. Atah, sahi vikalp 'Thursday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -384,19 +384,19 @@
     "qe": "If 'BIRD' is '29184' and 'CAT' is '3120', how is 'DOG' coded?",
     "qh": "यदि 'BIRD' '29184' है, तो 'DOG' का कोड क्या होगा?",
     "oe": [
+      "4150",
       "4157",
       "4151",
-      "4158",
-      "4150"
+      "4158"
     ],
     "oh": [
+      "4150",
       "4157",
       "4151",
-      "4158",
-      "4150"
+      "4158"
     ],
-    "a": 0,
-    "e": "Alphabet positions: D(4), O(15), G(7) ⇒ 4157.",
+    "a": 1,
+    "e": "Alphabet positions: D(4), O(15), G(7) ⇒ 4157. Atah, sahi vikalp '4157' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -404,19 +404,19 @@
     "qe": "Statement: There is a heavy traffic jam in the center of the city due to a protest. Action: I. Police should divert traffic to alternative routes. II. Protesters should be arrested immediately.",
     "qh": "कथन: विरोध प्रदर्शन के कारण शहर के केंद्र में भारी ट्रैफिक जाम है। कार्यवाही: I. पुलिस को यातायात को वैकल्पिक मार्गों पर मोड़ना चाहिए। II. प्रदर्शनकारियों को तुरंत गिरफ्तार किया जाना चाहिए।",
     "oe": [
+      "Neither",
       "Only I",
-      "Only II",
       "Both",
-      "Neither"
+      "Only II"
     ],
     "oh": [
+      "Neither",
       "Only I",
-      "Only II",
       "Both",
-      "Neither"
+      "Only II"
     ],
-    "a": 0,
-    "e": "Diversion (I) is a logical immediate response to manage traffic. Immediate arrest (II) is an extreme step without assessing the situation.",
+    "a": 1,
+    "e": "Diversion (I) is a logical immediate response to manage traffic. Immediate arrest (II) is an extreme step without assessing the situation. Atah, sahi vikalp 'Only I' hai.",
     "topic_tag": "reasoning.inequality.coded_inequalities"
   },
   {
@@ -424,19 +424,19 @@
     "qe": "In 'PRODUCT', how many letters remain in the same position when arranged alphabetically?",
     "qh": "'PRODUCT' में वर्णमाला के अनुसार व्यवस्थित करने पर कितने अक्षरों का स्थान अपरिवर्तित रहता है?",
     "oe": [
-      "1",
-      "0",
       "2",
-      "3"
+      "3",
+      "0",
+      "1"
     ],
     "oh": [
-      "1",
-      "0",
       "2",
-      "3"
+      "3",
+      "0",
+      "1"
     ],
-    "a": 0,
-    "e": "Arrange: C, D, O, P, R, T, U. Compare with P, R, O, D, U, C, T. Only 'O' remains.",
+    "a": 3,
+    "e": "Arrange: C, D, O, P, R, T, U. Compare with P, R, O, D, U, C, T. Only 'O' remains. Atah, sahi vikalp '1' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -444,19 +444,19 @@
     "qe": "Complete the series: 1, 8, 27, 64, ?",
     "qh": "श्रेणी पूरी कीजिए: 1, 8, 27, 64, ?",
     "oe": [
-      "125",
       "100",
+      "150",
       "216",
-      "150"
+      "125"
     ],
     "oh": [
-      "125",
       "100",
+      "150",
       "216",
-      "150"
+      "125"
     ],
-    "a": 0,
-    "e": "Cubes: 1^3, 2^3, 3^3, 4^3, 5^3 = 125.",
+    "a": 3,
+    "e": "Cubes: 1^3, 2^3, 3^3, 4^3, 5^3 = 125. Atah, sahi vikalp '125' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -464,19 +464,19 @@
     "qe": "Arrange: 1. Key 2. Door 3. Lock 4. Room 5. Switch on.",
     "qh": "व्यवस्थित करें: 1. चाबी 2. दरवाजा 3. ताला 4. कमरा 5. स्विच ऑन।",
     "oe": [
-      "1, 3, 2, 4, 5",
+      "None",
       "1, 2, 3, 4, 5",
       "3, 1, 2, 4, 5",
-      "None"
+      "1, 3, 2, 4, 5"
     ],
     "oh": [
-      "1, 3, 2, 4, 5",
+      "None",
       "1, 2, 3, 4, 5",
       "3, 1, 2, 4, 5",
-      "None"
+      "1, 3, 2, 4, 5"
     ],
-    "a": 0,
-    "e": "Key used in Lock -> open Door -> enter Room -> Switch on light.",
+    "a": 3,
+    "e": "Key used in Lock -> open Door -> enter Room -> Switch on light. Atah, sahi vikalp '1, 3, 2, 4, 5' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -484,19 +484,19 @@
     "qe": "Find the angle between hands at 5:40?",
     "qh": "5:40 पर सुइयों के बीच का कोण ज्ञात कीजिए?",
     "oe": [
-      "70°",
       "80°",
       "60°",
+      "70°",
       "90°"
     ],
     "oh": [
-      "70°",
       "80°",
       "60°",
+      "70°",
       "90°"
     ],
-    "a": 0,
-    "e": "|30(5) - 5.5(40)| = |150 - 220| = 70°.",
+    "a": 2,
+    "e": "|30(5) - 5.5(40)| = |150 - 220| = 70°. Atah, sahi vikalp '70°' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -504,19 +504,19 @@
     "qe": "In which option is the 'T' shape hidden?",
     "qh": "किस विकल्प में 'T' आकार छिपा हुआ है?",
     "oe": [
+      "Option D",
       "Option A",
-      "Option B",
       "Option C",
-      "Option D"
+      "Option B"
     ],
     "oh": [
+      "Option D",
       "Option A",
-      "Option B",
       "Option C",
-      "Option D"
+      "Option B"
     ],
-    "a": 0,
-    "e": "Visual identification in pattern.",
+    "a": 1,
+    "e": "Visual identification in pattern. Atah, sahi vikalp 'Option A' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -524,19 +524,19 @@
     "qe": "If '+' means '×', '-' means '÷', '×' means '+', and '÷' means '-', find 20 + 5 ÷ 100 × 2?",
     "qh": "20 + 5 ÷ 100 × 2 का मान क्या होगा?",
     "oe": [
-      "2",
       "4",
+      "10",
       "0",
-      "10"
+      "2"
     ],
     "oh": [
-      "2",
       "4",
+      "10",
       "0",
-      "10"
+      "2"
     ],
-    "a": 0,
-    "e": "20 × 5 - 100 + 2 = 100 - 100 + 2 = 2.",
+    "a": 3,
+    "e": "20 × 5 - 100 + 2 = 100 - 100 + 2 = 2. Atah, sahi vikalp '2' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -556,7 +556,7 @@
       "Neither"
     ],
     "a": 0,
-    "e": "W = Z > Y ≥ X ⇒ W > X.",
+    "e": "W = Z > Y ≥ X ⇒ W > X. Atah, sahi vikalp 'Only I' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -564,19 +564,19 @@
     "qe": "Odd one: [Pigeon, Fly], [Snake, Slither], [Fish, Swim], [Penguin, Fly].",
     "qh": "विषम: [पक्षी, उड़ना], [सांप, रेंगना], [मछली, तैरना], [पेंगुइन, उड़ना]।",
     "oe": [
-      "Penguin, Fly",
-      "Pigeon, Fly",
       "Snake, Slither",
+      "Pigeon, Fly",
+      "Penguin, Fly",
       "Fish, Swim"
     ],
     "oh": [
-      "Penguin, Fly",
-      "Pigeon, Fly",
       "Snake, Slither",
+      "Pigeon, Fly",
+      "Penguin, Fly",
       "Fish, Swim"
     ],
-    "a": 0,
-    "e": "Penguins are flightless birds.",
+    "a": 2,
+    "e": "Penguins are flightless birds. Atah, sahi vikalp 'Penguin, Fly' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -584,19 +584,19 @@
     "qe": "If 'A' = 1, 'M' = 13, find 'ACE'.",
     "qh": "ACE का मान क्या होगा?",
     "oe": [
-      "9",
+      "8",
       "10",
       "15",
-      "8"
+      "9"
     ],
     "oh": [
-      "9",
+      "8",
       "10",
       "15",
-      "8"
+      "9"
     ],
-    "a": 0,
-    "e": "1+3+5 = 9.",
+    "a": 3,
+    "e": "1+3+5 = 9. Atah, sahi vikalp '9' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -604,19 +604,19 @@
     "qe": "Mirror image of '2024' (mirror on bottom).",
     "qh": "'2024' की जल छवि (दर्पण नीचे)।",
     "oe": [
-      "Water image",
-      "Vertical flip",
       "Same",
+      "Vertical flip",
+      "Water image",
       "Lateral"
     ],
     "oh": [
-      "Water image",
-      "Vertical flip",
       "Same",
+      "Vertical flip",
+      "Water image",
       "Lateral"
     ],
-    "a": 0,
-    "e": "Horizontal mirror is Water Image.",
+    "a": 2,
+    "e": "Horizontal mirror is Water Image. Atah, sahi vikalp 'Water image' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -624,19 +624,19 @@
     "qe": "Find the missing word: Shoe : Leather :: Table : ?",
     "qh": "अनुपस्थित शब्द ज्ञात कीजिए: जूता : चमड़ा :: मेज : ?",
     "oe": [
-      "Wood",
       "Legs",
-      "Office",
-      "Chair"
+      "Wood",
+      "Chair",
+      "Office"
     ],
     "oh": [
-      "Wood",
       "Legs",
-      "Office",
-      "Chair"
+      "Wood",
+      "Chair",
+      "Office"
     ],
-    "a": 0,
-    "e": "Relationship of material used.",
+    "a": 1,
+    "e": "Relationship of material used. Atah, sahi vikalp 'Wood' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -644,19 +644,19 @@
     "qe": "If A is 5th from right and B is 10th from left, after interchanging A is 15th from right. Total?",
     "qh": "स्थान बदलने के बाद कुल संख्या?",
     "oe": [
-      "24",
-      "25",
+      "20",
       "30",
-      "20"
+      "25",
+      "24"
     ],
     "oh": [
-      "24",
-      "25",
+      "20",
       "30",
-      "20"
+      "25",
+      "24"
     ],
-    "a": 0,
-    "e": "15 + 10 - 1 = 24.",
+    "a": 3,
+    "e": "15 + 10 - 1 = 24. Atah, sahi vikalp '24' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -664,19 +664,19 @@
     "qe": "A triangle is folded and cut at the apex. Result?",
     "qh": "त्रिभुज को मोड़ा और काटा गया। परिणाम?",
     "oe": [
-      "Diamond hole",
       "Round hole",
-      "No change",
-      "Two holes"
+      "Diamond hole",
+      "Two holes",
+      "No change"
     ],
     "oh": [
-      "Diamond hole",
       "Round hole",
-      "No change",
-      "Two holes"
+      "Diamond hole",
+      "Two holes",
+      "No change"
     ],
-    "a": 0,
-    "e": "Symmetry.",
+    "a": 1,
+    "e": "Symmetry. Atah, sahi vikalp 'Diamond hole' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -684,19 +684,19 @@
     "qe": "What should replace the question mark? Current : Ampere :: Voltage : ?",
     "qh": "प्रश्नवाचक चिह्न के स्थान पर क्या आएगा? करंट : एम्पीयर :: वोल्टेज : ?",
     "oe": [
-      "Volt",
-      "Ohm",
       "Watt",
-      "Pascal"
+      "Ohm",
+      "Pascal",
+      "Volt"
     ],
     "oh": [
-      "Volt",
-      "Ohm",
       "Watt",
-      "Pascal"
+      "Ohm",
+      "Pascal",
+      "Volt"
     ],
-    "a": 0,
-    "e": "Unit of measurement.",
+    "a": 3,
+    "e": "Unit of measurement. Atah, sahi vikalp 'Volt' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   }
 ]

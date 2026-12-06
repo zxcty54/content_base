@@ -4,19 +4,19 @@
     "qe": "In a certain secret code language, the word 'CGL' is encrypted as '9-49-144' and the word 'BPSC' is written as '4-256-361-9'. Following the exact same mathematical and positional positional logic, how will the word 'BIHAR' be written in that code language?",
     "qh": "एक निश्चित गुप्त कूट भाषा में, 'CGL' शब्द को '9-49-144' के रूप में कूटबद्ध किया जाता है और 'BPSC' शब्द को '4-256-361-9' लिखा जाता है। उसी सटीक गणितीय और वर्णमाला स्थिति के तर्क का पालन करते हुए, उस कूट भाषा में 'BIHAR' शब्द को कैसे लिखा जाएगा?",
     "oe": [
-      "2-9-8-1-18",
       "4-81-64-1-324",
+      "2-9-8-1-18",
       "4-81-64-1-18",
       "4-9-64-1-324"
     ],
     "oh": [
-      "2-9-8-1-18",
       "4-81-64-1-324",
+      "2-9-8-1-18",
       "4-81-64-1-18",
       "4-9-64-1-324"
     ],
-    "a": 1,
-    "e": "Step 1: Identify the standard alphabetical position of each letter in the word: B=2, I=9, H=8, A=1, R=18. Step 2: Square each of these single positional values: 2^2=4, 9^2=81, 8^2=64, 1^2=1, 18^2=324. Step 3: Combine the squared results with hyphens to form the final code string: '4-81-64-1-324'.",
+    "a": 0,
+    "e": "Step 1: Identify the standard alphabetical position of each letter in the word: B=2, I=9, H=8, A=1, R=18. Step 2: Square each of these single positional values: 2^2=4, 9^2=81, 8^2=64, 1^2=1, 18^2=324. Step 3: Combine the squared results with hyphens to form the final code string: '4-81-64-1-324'. Atah, sahi vikalp '4-81-64-1-324' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -24,16 +24,16 @@
     "qe": "Read the relationship definitions carefully: 'P @ Q' means P is the husband of Q; 'P # Q' means P is the sister of Q; 'P $ Q' means P is the son of Q; 'P % Q' means P is the mother of Q. Which of the following expressions explicitly indicates that 'K is the paternal grandmother of T'?",
     "qh": "संबंध परिभाषाओं को ध्यान से पढ़ें: 'P @ Q' का अर्थ है P, Q का पति है; 'P # Q' का अर्थ है P, Q की बहन है; 'P $ Q' का अर्थ है P, Q का पुत्र है; 'P % Q' का अर्थ है P, Q की माता है। निम्नलिखित में से कौन सी अभिव्यक्ति स्पष्ट रूप से दर्शाती है कि 'K, T की दादी (Paternal Grandmother) है'?",
     "oe": [
+      "T $ R @ J % K",
       "K % J @ R % T",
-      "K # J @ R $ T",
       "K % J @ R $ T",
-      "T $ R @ J % K"
+      "K # J @ R $ T"
     ],
     "oh": [
+      "T $ R @ J % K",
       "K % J @ R % T",
-      "K # J @ R $ T",
       "K % J @ R $ T",
-      "T $ R @ J % K"
+      "K # J @ R $ T"
     ],
     "a": 2,
     "e": "K % J means K is the mother of J. J @ R means J is the husband of R. R $ T means R is the son of T. Since J is T's father and K is J's mother, K is T's paternal grandmother. Atah, sahi vikalp 'K % J @ R $ T' hai.",
@@ -44,18 +44,18 @@
     "qe": "Six students A, B, C, D, E and F sit in a straight row facing North. F is at the extreme right end. C is second to the left of F. D is immediately to the left of C. A is third to the right of E. Who is at the extreme left end?",
     "qh": "छह छात्र A, B, C, D, E और F उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। F सबसे दाएं छोर पर है। C, F से दूसरे स्थान बाईं ओर है। D, C के ठीक बाईं ओर है। A, E से तीसरे स्थान दाईं ओर है। सबसे बाएं छोर पर कौन है?",
     "oe": [
-      "B",
-      "E",
+      "D",
       "A",
-      "D"
+      "E",
+      "B"
     ],
     "oh": [
-      "B",
-      "E",
+      "D",
       "A",
-      "D"
+      "E",
+      "B"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Positions 1 to 6 from left: F = 6, C = 4, D = 3. A is third to the right of E, so E = 2 and A = 5. The remaining position 1 is B. Atah, sahi vikalp 'B' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -65,18 +65,18 @@
     "qh": "कथन: सभी ग्रह तारे हैं। कुछ तारे धूमकेतु हैं। कोई धूमकेतु चंद्रमा नहीं है। निष्कर्ष: I. सभी ग्रहों के धूमकेतु होने की एक संभावना है। II. कुछ तारे निश्चित रूप से चंद्रमा नहीं हैं।",
     "oe": [
       "Only conclusion I follows",
-      "Only conclusion II follows",
       "Both conclusions I and II follow",
-      "Neither conclusion I nor II follows"
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
     ],
     "oh": [
       "Only conclusion I follows",
-      "Only conclusion II follows",
       "Both conclusions I and II follow",
-      "Neither conclusion I nor II follows"
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
     ],
-    "a": 2,
-    "e": "Step 1: Analyze Conclusion I: There is no direct negative relationship or restriction between Planets and Comets. Therefore, an overlapping Venn diagram where all Planets are inside Comets is completely valid. Hence, it is a possibility. Step 2: Analyze Conclusion II: The part of Stars that intersects with Comets can never touch or enter the Moon circle because No Comet is a Moon. Therefore, those specific Stars are definitely not Moons. Both conclusions follow.",
+    "a": 1,
+    "e": "Step 1: Analyze Conclusion I: There is no direct negative relationship or restriction between Planets and Comets. Therefore, an overlapping Venn diagram where all Planets are inside Comets is completely valid. Hence, it is a possibility. Step 2: Analyze Conclusion II: The part of Stars that intersects with Comets can never touch or enter the Moon circle because No Comet is a Moon. Therefore, those specific Stars are definitely not Moons. Both conclusions follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -84,18 +84,18 @@
     "qe": "A security guard starts from a check-post and walks 10 meters towards the North. He turns 90° clockwise and walks 15 meters. From there, he turns 135° anti-clockwise and walks 20 meters. In which exact compass direction quadrant is he traveling or situated now relative to his original starting check-post?",
     "qh": "एक सुरक्षा गार्ड एक चेक-पोस्ट से शुरू करता है और उत्तर की ओर 10 मीटर चलता है। वह 90° दक्षिणावर्त (Clockwise) मुड़ता है और 15 मीटर चलता है। वहां से, वह 135° वामावर्त (Anti-clockwise) मुड़ता है और 20 मीटर चलता है। वह अब अपने मूल प्रारंभिक चेक-पोस्ट के सापेक्ष किस सटीक दिशा चतुर्थांश (Direction Quadrant) में यात्रा कर रहा है या स्थित है?",
     "oe": [
-      "North-East",
       "North-West",
-      "South-East",
-      "South-West"
+      "North-East",
+      "South-West",
+      "South-East"
     ],
     "oh": [
-      "North-East",
       "North-West",
-      "South-East",
-      "South-West"
+      "North-East",
+      "South-West",
+      "South-East"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The guard faces North, then turns 90° clockwise to face East, then 135° anticlockwise to face North-West. After moving 20 m NW from (15,10), his final position is about (0.86,24.14), which lies in the North-East quadrant from the start. Atah, sahi vikalp 'North-East' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -104,19 +104,19 @@
     "qe": "Statements: X ≥ Y > Z = W; W ≤ U < V. Conclusions: I. X > W, II. V > Z.",
     "qh": "कथन: X ≥ Y > Z = W; W ≤ U < V. निष्कर्ष: I. X > W, II. V > Z.",
     "oe": [
-      "Only conclusion I is true",
       "Only conclusion II is true",
       "Both conclusions I and II are true",
-      "Neither conclusion I nor II is true"
+      "Neither conclusion I nor II is true",
+      "Only conclusion I is true"
     ],
     "oh": [
-      "Only conclusion I is true",
       "Only conclusion II is true",
       "Both conclusions I and II are true",
-      "Neither conclusion I nor II is true"
+      "Neither conclusion I nor II is true",
+      "Only conclusion I is true"
     ],
-    "a": 2,
-    "e": "Step 1: Combine the two statement strings using the common link variable W: X ≥ Y > Z = W ≤ U < V. Step 2: Test Conclusion I (X > W): Moving from X to W, the symbols are ≥ and >. The strict inequality > takes priority, so X > W is definitely true. Step 3: Test Conclusion II (V > Z): Since Z = W and W ≤ U < V, we can write Z ≤ U < V. Moving from V to Z gives V > U ≥ Z, which simplifies to V > Z. Both are true.",
+    "a": 1,
+    "e": "Step 1: Combine the two statement strings using the common link variable W: X ≥ Y > Z = W ≤ U < V. Step 2: Test Conclusion I (X > W): Moving from X to W, the symbols are ≥ and >. The strict inequality > takes priority, so X > W is definitely true. Step 3: Test Conclusion II (V > Z): Since Z = W and W ≤ U < V, we can write Z ≤ U < V. Moving from V to Z gives V > U ≥ Z, which simplifies to V > Z. Both are true. Atah, sahi vikalp 'Both conclusions I and II are true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -124,19 +124,19 @@
     "qe": "Select the missing number from the given options to replace the question mark (?) in the following table: 4 | 3 | 25 5 | 2 | 29 6 | 5 | ?",
     "qh": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर आने वाले सही विकल्प का चयन कीजिए: 4 | 3 | 25 5 | 2 | 29 6 | 5 | ?",
     "oe": [
-      "61",
       "55",
+      "61",
       "41",
       "50"
     ],
     "oh": [
-      "61",
       "55",
+      "61",
       "41",
       "50"
     ],
-    "a": 0,
-    "e": "Step 1: Analyze the mathematical pattern across the rows. Let the columns be C1, C2, and C3. Step 2: Row 1: C1^2 + C2^2 = 4^2 + 3^2 = 16 + 9 = 25. This matches C3. Step 3: Row 2: C1^2 + C2^2 = 5^2 + 2^2 = 25 + 4 = 29. This matches C3. Step 4: Apply the identical logic to Row 3: C1^2 + C2^2 = 6^2 + 5^2 = 36 + 25 = 61.",
+    "a": 1,
+    "e": "Step 1: Analyze the mathematical pattern across the rows. Let the columns be C1, C2, and C3. Step 2: Row 1: C1^2 + C2^2 = 4^2 + 3^2 = 16 + 9 = 25. This matches C3. Step 3: Row 2: C1^2 + C2^2 = 5^2 + 2^2 = 25 + 4 = 29. This matches C3. Step 4: Apply the identical logic to Row 3: C1^2 + C2^2 = 6^2 + 5^2 = 36 + 25 = 61. Atah, sahi vikalp '61' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -144,19 +144,19 @@
     "qe": "Find the missing term that should logically replace the question mark (?) to continue the sequence: 2, 3, 8, 27, 112, ?",
     "qh": "अनुक्रम को जारी रखने के लिए तार्किक रूप से प्रश्न चिह्न (?) के स्थान पर कौन सा पद आना चाहिए: 2, 3, 8, 27, 112, ?",
     "oe": [
-      "565",
-      "570",
       "448",
+      "570",
+      "565",
       "560"
     ],
     "oh": [
-      "565",
-      "570",
       "448",
+      "570",
+      "565",
       "560"
     ],
-    "a": 0,
-    "e": "Step 1: Identify the escalating multiplication and increasing constant addition pattern between consecutive terms. Step 2: (2 × 1) + 1 = 3. Step 3: (3 × 2) + 2 = 8. Step 4: (8 × 3) + 3 = 27. Step 5: (27 × 4) + 4 = 112. Step 6: Follow the pattern for the final missing term: (112 × 5) + 5 = 560 + 5 = 565.",
+    "a": 2,
+    "e": "Step 1: Identify the escalating multiplication and increasing constant addition pattern between consecutive terms. Step 2: (2 × 1) + 1 = 3. Step 3: (3 × 2) + 2 = 8. Step 4: (8 × 3) + 3 = 27. Step 5: (27 × 4) + 4 = 112. Step 6: Follow the pattern for the final missing term: (112 × 5) + 5 = 560 + 5 = 565. Atah, sahi vikalp '565' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -164,19 +164,19 @@
     "qe": "Choose the word from the given choices which does not belong with the others in the group based on core characteristics: Voltmeter, Ammeter, Galvanometer, Resistance",
     "qh": "मुख्य विशेषताओं के आधार पर दिए गए विकल्पों में से उस शब्द का चयन करें जो समूह के अन्य शब्दों से मेल नहीं खाता है: Voltmeter, Ammeter, Galvanometer, Resistance",
     "oe": [
-      "Voltmeter",
       "Ammeter",
+      "Resistance",
       "Galvanometer",
-      "Resistance"
+      "Voltmeter"
     ],
     "oh": [
-      "Voltmeter",
       "Ammeter",
+      "Resistance",
       "Galvanometer",
-      "Resistance"
+      "Voltmeter"
     ],
-    "a": 3,
-    "e": "Step 1: Voltmeter, Ammeter, and Galvanometer are all physical instrument devices used to measure different electrical parameters. Step 2: Resistance is an inherent physical property of a material, not a measuring instrument device. Therefore, Resistance is the odd one out.",
+    "a": 1,
+    "e": "Step 1: Voltmeter, Ammeter, and Galvanometer are all physical instrument devices used to measure different electrical parameters. Step 2: Resistance is an inherent physical property of a material, not a measuring instrument device. Therefore, Resistance is the odd one out. Atah, sahi vikalp 'Resistance' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -184,19 +184,19 @@
     "qe": "In a certain professional encryption code: 'invest in corporate bonds' is written as 'tma lmo kpa zni'; 'bonds yield high returns' is written as 'zni rsa vta bni'; 'corporate returns secure growth' is coded as 'kpa bni xpa jpa'. What is the definitive code for the word 'invest'?",
     "qh": "एक निश्चित कूट भाषा में: 'invest in corporate bonds' का कूट 'tma lmo kpa zni' है; 'bonds yield high returns' का कूट 'zni rsa vta bni' है; 'corporate returns secure growth' का कूट 'kpa bni xpa jpa' है। 'invest' शब्द का निश्चित कूट क्या है?",
     "oe": [
+      "Either tma or lmo",
       "tma",
-      "lmo",
       "kpa",
-      "Either tma or lmo"
+      "lmo"
     ],
     "oh": [
+      "Either tma or lmo",
       "tma",
-      "lmo",
       "kpa",
-      "Either tma or lmo"
+      "lmo"
     ],
-    "a": 3,
-    "e": "Step 1: Compare sentence 1 and 2: 'bonds' is common, the code 'zni' is common. Step 2: Compare sentence 1 and 3: 'corporate' is common, the code 'kpa' is common. Step 3: In sentence 1, the remaining words are 'invest' and 'in', and the remaining codes are 'tma' and 'lmo'. Step 4: Since there are no further sentences containing either 'invest' or 'in' to isolate variables, the exact code for 'invest' cannot be uniquely determined and could be either 'tma' or 'lmo'.",
+    "a": 0,
+    "e": "Step 1: Compare sentence 1 and 2: 'bonds' is common, the code 'zni' is common. Step 2: Compare sentence 1 and 3: 'corporate' is common, the code 'kpa' is common. Step 3: In sentence 1, the remaining words are 'invest' and 'in', and the remaining codes are 'tma' and 'lmo'. Step 4: Since there are no further sentences containing either 'invest' or 'in' to isolate variables, the exact code for 'invest' cannot be uniquely determined and could be either 'tma' or 'lmo'. Atah, sahi vikalp 'Either tma or lmo' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -204,19 +204,19 @@
     "qe": "Eight executives A, B, C, D, E, F, G, and H are sitting around a circular conference table facing the center. H is sitting third to the left of A. Only B is sitting exactly between F and C. E is sitting second to the right of C. G is sitting to the immediate left of A. Who is sitting to the immediate right of D?",
     "qh": "आठ कार्यकारी A, B, C, D, E, F, G, और H एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। H, A के बाएं से तीसरे स्थान पर बैठा है। केवल B, F और C के ठीक बीच में बैठा है। E, C के दाएं से दूसरे स्थान पर बैठा है। G, A के ठीक बाएं बैठा है। D के ठीक दाईं ओर कौन बैठा है?",
     "oe": [
-      "H",
       "A",
       "G",
-      "F"
+      "F",
+      "H"
     ],
     "oh": [
-      "H",
       "A",
       "G",
-      "F"
+      "F",
+      "H"
     ],
-    "a": 1,
-    "e": "Step 1: Draw a circular grid with 8 positions. Place A arbitrarily, and put G to its immediate left. Step 2: Place H third to the left of A. Step 3: Fit the remaining constraints sequentially: B sits between F and C, and E is second to the right of C. Step 4: The full clockwise arrangement layout resolves to A - D - E - F - B - C - H - G. Step 5: The person sitting to the immediate right of D (counter-clockwise direction) is A.",
+    "a": 0,
+    "e": "Step 1: Draw a circular grid with 8 positions. Place A arbitrarily, and put G to its immediate left. Step 2: Place H third to the left of A. Step 3: Fit the remaining constraints sequentially: B sits between F and C, and E is second to the right of C. Step 4: The full clockwise arrangement layout resolves to A - D - E - F - B - C - H - G. Step 5: The person sitting to the immediate right of D (counter-clockwise direction) is A. Atah, sahi vikalp 'A' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
   {
@@ -224,19 +224,19 @@
     "qe": "In a final selection list of successful candidates, Nitish ranked 14th from the top and 43rd from the bottom among those who cleared the examination. Additionally, 5 students did not appear in the exam and 3 students failed it. Find the total number of registered students in that class.",
     "qh": "सफल उम्मीदवारों की एक अंतिम चयन सूची में, नीतीश का स्थान उत्तीर्ण होने वालों में ऊपर से 14वां और नीचे से 43वां है। इसके अतिरिक्त, 5 छात्र परीक्षा में शामिल नहीं हुए और 3 छात्र अनुत्तीर्ण रहे। उस कक्षा में पंजीकृत कुल छात्रों की संख्या ज्ञात कीजिए।",
     "oe": [
-      "64",
       "63",
-      "56",
-      "61"
+      "64",
+      "61",
+      "56"
     ],
     "oh": [
-      "64",
       "63",
-      "56",
-      "61"
+      "64",
+      "61",
+      "56"
     ],
-    "a": 0,
-    "e": "Step 1: Find the number of students who cleared the exam using the ranking formula: Total Passed = Position from Top + Position from Bottom - 1 = 14 + 43 - 1 = 57 - 1 = 56 students. Step 2: Total registered students = Passed students + Absent students + Failed students = 56 + 5 + 3 = 64 students.",
+    "a": 1,
+    "e": "Step 1: Find the number of students who cleared the exam using the ranking formula: Total Passed = Position from Top + Position from Bottom - 1 = 14 + 43 - 1 = 57 - 1 = 56 students. Step 2: Total registered students = Passed students + Absent students + Failed students = 56 + 5 + 3 = 64 students. Atah, sahi vikalp '64' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -245,38 +245,38 @@
     "qh": "एक पारिवारिक सभा में एक सज्जन की ओर इशारा करते हुए, नेहा ने कहा, 'उनकी इकलौती बेटी का भाई मेरी बेटी के इकलौते भाई का चाचा/ताऊ है।' वह सज्जन नेहा से किस प्रकार संबंधित हैं?",
     "oe": [
       "Father",
-      "Father-in-law",
       "Uncle",
+      "Father-in-law",
       "Grandfather"
     ],
     "oh": [
       "Father",
-      "Father-in-law",
       "Uncle",
+      "Father-in-law",
       "Grandfather"
     ],
-    "a": 1,
-    "e": "Step 1: Simplify the phrase 'my daughter's only brother'. This refers to Neha's son. Step 2: The uncle of Neha's son must be Neha's husband's brother (brother-in-law). Step 3: The statement now becomes: 'His only daughter's brother is Neha's husband's brother'. Step 4: The gentleman's daughter's brother is simply the gentleman's son. Step 5: If the gentleman's son is Neha's husband's brother, then the gentleman must be the father of Neha's husband, which explicitly makes him Neha's Father-in-law.",
+    "a": 2,
+    "e": "Step 1: Simplify the phrase 'my daughter's only brother'. This refers to Neha's son. Step 2: The uncle of Neha's son must be Neha's husband's brother (brother-in-law). Step 3: The statement now becomes: 'His only daughter's brother is Neha's husband's brother'. Step 4: The gentleman's daughter's brother is simply the gentleman's son. Step 5: If the gentleman's son is Neha's husband's brother, then the gentleman must be the father of Neha's husband, which explicitly makes him Neha's Father-in-law. Atah, sahi vikalp 'Father-in-law' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
     "p_id": "bssc_cgl_adv_reason_14",
-    "qe": "Which of the following Venn diagram structural layouts best illustrates the logical relationship between the three classes: 'Government Employees, Technical Professionals, Humans'?",
+    "qe": "Which of the following Venn diagram layouts best illustrates the logical relationship between the three classes: 'Government Employees, Technical Professionals, Humans'?",
     "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना तीन वर्गों: 'सरकारी कर्मचारी, तकनीकी पेशेवर, मानव' के बीच के संबंध को सबसे अच्छा दर्शाता है?",
     "oe": [
       "Three completely separate independent circles",
-      "Three completely intersecting circles",
+      "Two separate non-intersecting circles inside a larger circle",
       "Two partially intersecting circles enclosed inside one larger circle",
-      "Two separate non-intersecting circles inside a larger circle"
+      "Three completely intersecting circles"
     ],
     "oh": [
       "Three completely separate independent circles",
-      "Three completely intersecting circles",
+      "Two separate non-intersecting circles inside a larger circle",
       "Two partially intersecting circles enclosed inside one larger circle",
-      "Two separate non-intersecting circles inside a larger circle"
+      "Three completely intersecting circles"
     ],
     "a": 2,
-    "e": "Step 1: Both Government Employees and Technical Professionals are entirely subsets of the 'Humans' category (outer large enclosing circle). Step 2: Some Government Employees can also be Technical Professionals simultaneously (such as government software engineers, creating a partial intersection between the two inner circles). Step 3: This matches the structure of two intersecting circles inside a larger circle.",
+    "e": "Step 1: Both Government Employees and Technical Professionals are entirely subsets of the 'Humans' category (outer large enclosing circle). Step 2: Some Government Employees can also be Technical Professionals simultaneously (such as government software engineers, creating a partial intersection between the two inner circles). Step 3: This matches the structure of two intersecting circles inside a larger circle. Atah, sahi vikalp 'Two partially intersecting circles enclosed inside one larger circle' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -284,19 +284,19 @@
     "qe": "Calculate the exact acute angle formed between the hour hand and the minute hand of a standard analog clock when the time shows exactly 3:40 PM.",
     "qh": "जब समय ठीक दोपहर के 3:40 बजे दिखाता है, तो एक मानक एनालॉग घड़ी की घंटे की सुई और मिनट की सुई के बीच बनने वाले सटीक न्यून कोण (Acute Angle) की गणना कीजिए।",
     "oe": [
-      "130 degrees",
-      "140 degrees",
       "145 degrees",
-      "125 degrees"
+      "140 degrees",
+      "125 degrees",
+      "130 degrees"
     ],
     "oh": [
-      "130 degrees",
-      "140 degrees",
       "145 degrees",
-      "125 degrees"
+      "140 degrees",
+      "125 degrees",
+      "130 degrees"
     ],
-    "a": 0,
-    "e": "Step 1: Use the standard clock angle formula: Angle = |30H - (11/2)M|, where H represents hours and M represents minutes. Step 2: Substitute H = 3 and M = 40 into the expression. Step 3: Angle = |30(3) - (11/2)(40)| = |90 - 11(20)| = |90 - 220| = |-130| = 130 degrees.",
+    "a": 3,
+    "e": "Step 1: Use the standard clock angle formula: Angle = |30H - (11/2)M|, where H represents hours and M represents minutes. Step 2: Substitute H = 3 and M = 40 into the expression. Step 3: Angle = |30(3) - (11/2)(40)| = |90 - 11(20)| = |90 - 220| = |-130| = 130 degrees. Atah, sahi vikalp '130 degrees' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -304,18 +304,18 @@
     "qe": "If 15 August in a non-leap year falls on Thursday, on which day will 26 January of the same year fall?",
     "qh": "यदि किसी अधिवर्ष रहित वर्ष में 15 अगस्त गुरुवार को पड़ता है, तो उसी वर्ष 26 जनवरी किस दिन पड़ेगी?",
     "oe": [
+      "Friday",
       "Saturday",
-      "Wednesday",
       "Monday",
-      "Friday"
+      "Wednesday"
     ],
     "oh": [
+      "Friday",
       "Saturday",
-      "Wednesday",
       "Monday",
-      "Friday"
+      "Wednesday"
     ],
-    "a": 0,
+    "a": 1,
     "e": "From 26 January to 15 August there are 201 days. 201 mod 7 = 5. Going 5 days back from Thursday gives Saturday. Atah, sahi vikalp 'Saturday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -336,7 +336,7 @@
       "A dice showing faces C, D, and F together"
     ],
     "a": 2,
-    "e": "Step 1: According to the rules of folding a cube, no two opposite faces can ever be visible or adjacent to each other at the same time on a solid dice. Step 2: Option 1 shows A and D together (opposites - impossible). Option 2 shows B and E together (opposites - impossible). Option 4 shows C and F together (opposites - impossible). Step 3: Option 3 shows A, B, and C, none of which are opposite to each other. Hence, it is possible.",
+    "e": "Step 1: According to the rules of folding a cube, no two opposite faces can ever be visible or adjacent to each other at the same time on a solid dice. Step 2: Option 1 shows A and D together (opposites - impossible). Option 2 shows B and E together (opposites - impossible). Option 4 shows C and F together (opposites - impossible). Step 3: Option 3 shows A, B, and C, none of which are opposite to each other. Hence, it is possible. Atah, sahi vikalp 'A dice showing faces A, B, and C together' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -344,18 +344,18 @@
     "qe": "MASTER is coded as OCUVGT. Following the same rule, how is INKJET coded?",
     "qh": "MASTER को OCUVGT लिखा जाता है। उसी नियम से INKJET को कैसे लिखा जाएगा?",
     "oe": [
-      "KPMKGV",
-      "KPLKGV",
       "KPMGIV",
-      "KPMLGV"
+      "KPMKGV",
+      "KPMLGV",
+      "KPLKGV"
     ],
     "oh": [
-      "KPMKGV",
-      "KPLKGV",
       "KPMGIV",
-      "KPMLGV"
+      "KPMKGV",
+      "KPMLGV",
+      "KPLKGV"
     ],
-    "a": 3,
+    "a": 2,
     "e": "Each letter of MASTER moves two places forward: M→O, A→C, S→U, T→V, E→G, R→T. Applying +2 to INKJET: I→K, N→P, K→M, J→L, E→G, T→V, giving KPMLGV. Atah, sahi vikalp 'KPMLGV' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -364,19 +364,19 @@
     "qe": "In the following question, four pairs of numbers are given. Choose the pair which breaks the common logical rule followed by the other three pairs: (14, 196), (16, 256), (12, 144), (15, 235)",
     "qh": "निम्नलिखित प्रश्न में संख्याओं के चार जोड़े दिए गए हैं। उस जोड़े का चयन करें जो अन्य तीन जोड़ों द्वारा अपनाए गए सामान्य तार्किक नियम को तोड़ता है: (14, 196), (16, 256), (12, 144), (15, 235)",
     "oe": [
-      "(14, 196)",
       "(16, 256)",
       "(12, 144)",
+      "(14, 196)",
       "(15, 235)"
     ],
     "oh": [
-      "(14, 196)",
       "(16, 256)",
       "(12, 144)",
+      "(14, 196)",
       "(15, 235)"
     ],
     "a": 3,
-    "e": "Step 1: Analyze the mathematical relationship in each pair. Pair 1: 14^2 = 196. Pair 2: 16^2 = 256. Pair 3: 12^2 = 144. All these represent a (Number, its Square) relationship. Step 2: Pair 4: 15^2 = 225, but the given value is 235, which breaks the rule. Therefore, it is the odd pair.",
+    "e": "Step 1: Analyze the mathematical relationship in each pair. Pair 1: 14^2 = 196. Pair 2: 16^2 = 256. Pair 3: 12^2 = 144. All these represent a (Number, its Square) relationship. Step 2: Pair 4: 15^2 = 225, but the given value is 235, which breaks the rule. Therefore, it is the odd pair. Atah, sahi vikalp '(15, 235)' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -385,18 +385,18 @@
     "qh": "कथन: केवल कुछ गोल्ड सिल्वर हैं। सभी सिल्वर प्लेटिनम हैं। निष्कर्ष: I. कुछ गोल्ड निश्चित रूप से प्लेटिनम नहीं हैं। II. सभी गोल्ड के सिल्वर होने की एक संभावना है।",
     "oe": [
       "Only conclusion I follows",
-      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
       "Both conclusions I and II follow",
-      "Neither conclusion I nor II follows"
+      "Only conclusion II follows"
     ],
     "oh": [
       "Only conclusion I follows",
-      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
       "Both conclusions I and II follow",
-      "Neither conclusion I nor II follows"
+      "Only conclusion II follows"
     ],
-    "a": 3,
-    "e": "Step 1: 'Only a few Gold are Silver' means Some Gold are Silver and Some Gold are NOT Silver. Step 2: Test Conclusion I: Some Gold are not Silver, but they can still completely enter the larger Platinum circle. Hence, saying they are 'definitely not Platinum' is false. Step 3: Test Conclusion II: Since 'Only a few' restricts all Gold from entering Silver, all Gold can never be Silver. Thus, neither conclusion follows.",
+    "a": 1,
+    "e": "Step 1: 'Only a few Gold are Silver' means Some Gold are Silver and Some Gold are NOT Silver. Step 2: Test Conclusion I: Some Gold are not Silver, but they can still completely enter the larger Platinum circle. Hence, saying they are 'definitely not Platinum' is false. Step 3: Test Conclusion II: Since 'Only a few' restricts all Gold from entering Silver, all Gold can never be Silver. Thus, neither conclusion follows. Atah, sahi vikalp 'Neither conclusion I nor II follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
@@ -405,18 +405,18 @@
     "qh": "यदि 'P # Q' का अर्थ है P, Q के 5 मीटर उत्तर में है; 'P @ Q' का अर्थ है P, Q के 5 मीटर पूर्व में है; 'P $ Q' का अर्थ है P, Q के 5 मीटर दक्षिण में है। यदि कथन अभिव्यक्ति 'A # B @ C $ D' है, तो A के सापेक्ष D की सीधी रेखा की दूरी और दिशा क्या है?",
     "oe": [
       "5 meters, East",
+      "0 meters, Same Point",
       "5 meters, West",
-      "10 meters, South",
-      "0 meters, Same Point"
+      "10 meters, South"
     ],
     "oh": [
       "5 meters, East",
+      "0 meters, Same Point",
       "5 meters, West",
-      "10 meters, South",
-      "0 meters, Same Point"
+      "10 meters, South"
     ],
-    "a": 1,
-    "e": "Step 1: 'A # B' -> A is 5m North of B. Step 2: 'B @ C' -> B is 5m East of C. This means C is 5m West of B. Step 3: 'C $ D' → C is 5m South of D. This implies D is 5m North of C. Step 4: Drawing the grid shows D aligns perfectly with A horizontally, situated exactly 5 meters to the West of A. Therefore, D is 5 meters West of A.",
+    "a": 2,
+    "e": "Step 1: 'A # B' -> A is 5m North of B. Step 2: 'B @ C' -> B is 5m East of C. This means C is 5m West of B. Step 3: 'C $ D' → C is 5m South of D. This implies D is 5m North of C. Step 4: Drawing the grid shows D aligns perfectly with A horizontally, situated exactly 5 meters to the West of A. Therefore, D is 5 meters West of A. Atah, sahi vikalp '5 meters, West' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -424,19 +424,19 @@
     "qe": "Calculate the total number of triangles formed inside a large geometric triangle which is divided vertically by 2 straight lines from the top vertex to the base line.",
     "qh": "एक बड़े ज्यामितीय त्रिभुज के भीतर बनने वाले त्रिभुजों की कुल संख्या की गणना कीजिए जो शीर्ष से आधार रेखा तक 2 सीधी ऊर्ध्वाधर रेखाओं द्वारा विभाजित है।",
     "oe": [
-      "3",
-      "4",
+      "6",
       "5",
-      "6"
+      "3",
+      "4"
     ],
     "oh": [
-      "3",
-      "4",
+      "6",
       "5",
-      "6"
+      "3",
+      "4"
     ],
-    "a": 3,
-    "e": "Step 1: The lines divide the base into 3 small individual compartments. Step 2: Use the summation shortcut formula for triangles formed by lines from a single vertex to the base: Total Triangles = 1 + 2 + 3 = 6. Step 3: Thus, there are exactly 6 triangles formed.",
+    "a": 0,
+    "e": "Step 1: The lines divide the base into 3 small individual compartments. Step 2: Use the summation shortcut formula for triangles formed by lines from a single vertex to the base: Total Triangles = 1 + 2 + 3 = 6. Step 3: Thus, there are exactly 6 triangles formed. Atah, sahi vikalp '6' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -444,19 +444,19 @@
     "qe": "If the word 'NIFTY' is coded as 'oJgUj' in a certain alternate shift language, how will the word 'STOCK' be coded following the exact same rule structure?",
     "qh": "यदि एक निश्चित भाषा में 'NIFTY' शब्द को 'oJgUj' कोडित किया जाता है, तो उसी नियम संरचना के अनुसार 'STOCK' शब्द को कैसे कोडित किया जाएगा?",
     "oe": [
-      "tUpDl",
-      "tUoDl",
+      "sUpDl",
       "tUpDm",
-      "sUpDl"
+      "tUoDl",
+      "tUpDl"
     ],
     "oh": [
-      "tUpDl",
-      "tUoDl",
+      "sUpDl",
       "tUpDm",
-      "sUpDl"
+      "tUoDl",
+      "tUpDl"
     ],
-    "a": 0,
-    "e": "Step 1: Analyze the letter shift in 'NIFTY' -> 'oJgUj'. N(+1)->o, I(+1)->J, F(+1)->g, T(+1)->U, Y(+1)->j. Every letter shifts +1 forward, but the case alternates: lowercase, uppercase, lowercase, uppercase, lowercase. Step 2: Apply +1 shift to 'STOCK': S->T, T->U, O->P, C->D, K->L. Step 3: Alternate case starting with lowercase: t, U, p, D, l -> 'tUpDl'.",
+    "a": 3,
+    "e": "Step 1: Analyze the letter shift in 'NIFTY' -> 'oJgUj'. N(+1)->o, I(+1)->J, F(+1)->g, T(+1)->U, Y(+1)->j. Every letter shifts +1 forward, but the case alternates: lowercase, uppercase, lowercase, uppercase, lowercase. Step 2: Apply +1 shift to 'STOCK': S->T, T->U, O->P, C->D, K->L. Step 3: Alternate case starting with lowercase: t, U, p, D, l -> 'tUpDl'. Atah, sahi vikalp 'tUpDl' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -464,16 +464,16 @@
     "qe": "Choose the pair that does not follow the rule n : n^3 + n.",
     "qh": "वह युग्म चुनिए जो n : n^3 + n के नियम का पालन नहीं करता।",
     "oe": [
+      "(6, 222)",
       "(3, 30)",
-      "(4, 68)",
       "(5, 135)",
-      "(6, 222)"
+      "(4, 68)"
     ],
     "oh": [
+      "(6, 222)",
       "(3, 30)",
-      "(4, 68)",
       "(5, 135)",
-      "(6, 222)"
+      "(4, 68)"
     ],
     "a": 2,
     "e": "3^3 + 3 = 30, 4^3 + 4 = 68 and 6^3 + 6 = 222. But 5^3 + 5 = 130, not 135. Hence (5, 135) is the odd pair. Atah, sahi vikalp '(5, 135)' hai.",
@@ -484,19 +484,19 @@
     "qe": "Arrange the following words in a completely logical and hierarchy-based ascending order: 1. Gram Panchayat, 2. District Council, 3. Block Samiti, 4. State Assembly.",
     "qh": "निम्नलिखित शब्दों को पूर्णतः तार्किक और पदानुक्रम-आधारित आरोही क्रम (Ascending Order) में व्यवस्थित कीजिए: 1. ग्राम पंचायत, 2. जिला परिषद, 3. ब्लॉक समिति, 4. राज्य विधानसभा।",
     "oe": [
-      "1-3-2-4",
       "1-2-3-4",
-      "4-2-3-1",
-      "1-3-4-2"
+      "1-3-4-2",
+      "1-3-2-4",
+      "4-2-3-1"
     ],
     "oh": [
-      "1-3-2-4",
       "1-2-3-4",
-      "4-2-3-1",
-      "1-3-4-2"
+      "1-3-4-2",
+      "1-3-2-4",
+      "4-2-3-1"
     ],
-    "a": 0,
-    "e": "Step 1: Arrange the administrative bodies from local level to state level. Step 2: Lowest tier is Gram Panchayat (1), followed by Block Samiti (3), then District Council/Zila Parishad (2), and highest is State Assembly (4). Step 3: The logical ascending string sequence is 1-3-2-4.",
+    "a": 2,
+    "e": "Step 1: Arrange the administrative bodies from local level to state level. Step 2: Lowest tier is Gram Panchayat (1), followed by Block Samiti (3), then District Council/Zila Parishad (2), and highest is State Assembly (4). Step 3: The logical ascending string sequence is 1-3-2-4. Atah, sahi vikalp '1-3-2-4' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -504,15 +504,15 @@
     "qe": "Which interchange of signs makes the equation 12 × 4 + 6 - 3 ÷ 2 = 3 correct?",
     "qh": "कौन-सा चिह्न परिवर्तन समीकरण 12 × 4 + 6 - 3 ÷ 2 = 3 को सही बनाता है?",
     "oe": [
-      "+ and -",
-      "× and ÷",
       "+ and ÷",
+      "× and ÷",
+      "+ and -",
       "- and ÷"
     ],
     "oh": [
-      "+ and -",
-      "× and ÷",
       "+ and ÷",
+      "× and ÷",
+      "+ and -",
       "- and ÷"
     ],
     "a": 1,
@@ -524,19 +524,19 @@
     "qe": "Find the missing number that should replace the question mark (?) in the given block data: Row 1: 8 | 15 | 22 Row 2: 4 | 11 | 18 Row 3: 12 | 19 | ?",
     "qh": "दिए गए ब्लॉक डेटा में प्रश्न चिह्न (?) के स्थान पर आने वाली संख्या ज्ञात कीजिए: Row 1: 8 | 15 | 22 Row 2: 4 | 11 | 18 Row 3: 12 | 19 | ?",
     "oe": [
-      "26",
+      "24",
       "25",
-      "30",
-      "24"
+      "26",
+      "30"
     ],
     "oh": [
-      "26",
+      "24",
       "25",
-      "30",
-      "24"
+      "26",
+      "30"
     ],
-    "a": 0,
-    "e": "Step 1: Analyze the row-wise progression across columns. Row 1: 8 (+7) -> 15 (+7) -> 22. Row 2: 4 (+7) -> 11 (+7) -> 18. Step 2: The constant difference pattern is adding 7 across each column step (+7). Step 3: Apply to Row 3: 12 (+7) -> 19 (+7) -> 26.",
+    "a": 2,
+    "e": "Step 1: Analyze the row-wise progression across columns. Row 1: 8 (+7) -> 15 (+7) -> 22. Row 2: 4 (+7) -> 11 (+7) -> 18. Step 2: The constant difference pattern is adding 7 across each column step (+7). Step 3: Apply to Row 3: 12 (+7) -> 19 (+7) -> 26. Atah, sahi vikalp '26' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -544,19 +544,19 @@
     "qe": "Complete the logical alphabet sequence pattern by selecting the right option: AZB, CYD, EXF, GWH, ?",
     "qh": "सही विकल्प का चयन करके तार्किक अक्षर श्रृंखला पैटर्न को पूरा करें: AZB, CYD, EXF, GWH, ?",
     "oe": [
-      "IVJ",
       "IUJ",
-      "IVK",
-      "HWJ"
+      "IVJ",
+      "HWJ",
+      "IVK"
     ],
     "oh": [
-      "IVJ",
       "IUJ",
-      "IVK",
-      "HWJ"
+      "IVJ",
+      "HWJ",
+      "IVK"
     ],
-    "a": 0,
-    "e": "Step 1: Track the first letters: A (+2) -> C (+2) -> E (+2) -> G (+2) -> I. Step 2: Track the second letters from reverse: Z (-1) -> Y (-1) -> X (-1) -> W (-1) -> V. Step 3: Track the third letters: B (+2) -> D (+2) -> F (+2) -> H (+2) -> J. Step 4: Combining the components gives the string 'IVJ'.",
+    "a": 1,
+    "e": "Step 1: Track the first letters: A (+2) -> C (+2) -> E (+2) -> G (+2) -> I. Step 2: Track the second letters from reverse: Z (-1) -> Y (-1) -> X (-1) -> W (-1) -> V. Step 3: Track the third letters: B (+2) -> D (+2) -> F (+2) -> H (+2) -> J. Step 4: Combining the components gives the string 'IVJ'. Atah, sahi vikalp 'IVJ' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -565,18 +565,18 @@
     "qh": "दिए गए विकल्पों में से संबंधित शब्द का चयन कीजिए: Earth : Planet :: Sun : ?",
     "oe": [
       "Star",
-      "Satellite",
+      "Asteroid",
       "Galaxy",
-      "Asteroid"
+      "Satellite"
     ],
     "oh": [
       "Star",
-      "Satellite",
+      "Asteroid",
       "Galaxy",
-      "Asteroid"
+      "Satellite"
     ],
     "a": 0,
-    "e": "Step 1: Identify the cosmic classification rule. The Earth is scientifically classified as a Planet. Step 2: Apply the identical logic to the target word. The Sun is classified as a Star. Therefore, Star is correct.",
+    "e": "Step 1: Identify the cosmic classification rule. The Earth is scientifically classified as a Planet. Step 2: Apply the identical logic to the target word. The Sun is classified as a Star. Therefore, Star is correct. Atah, sahi vikalp 'Star' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -584,19 +584,19 @@
     "qe": "Which of the following Venn diagram structures best represents the group: 'Doctors, Lawyers, Professionals'?",
     "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना समूह: 'डॉक्टर, वकील, पेशेवर' को सबसे अच्छा दर्शाती है?",
     "oe": [
-      "Two separate non-intersecting circles inside a larger circle",
       "Three completely intersecting circles",
       "Three separate independent circles",
-      "Two partially intersecting circles inside a larger circle"
+      "Two partially intersecting circles inside a larger circle",
+      "Two separate non-intersecting circles inside a larger circle"
     ],
     "oh": [
-      "Two separate non-intersecting circles inside a larger circle",
       "Three completely intersecting circles",
       "Three separate independent circles",
-      "Two partially intersecting circles inside a larger circle"
+      "Two partially intersecting circles inside a larger circle",
+      "Two separate non-intersecting circles inside a larger circle"
     ],
-    "a": 0,
-    "e": "Step 1: Both Doctors and Lawyers are entirely separate sub-categories belonging underneath the larger 'Professionals' enclosing circle. Step 2: A person registered as a practicing lawyer cannot simultaneously act as a practicing medical doctor under standard classification logic. Step 3: This forms a structure of two separate, non-intersecting circles completely inside a larger circle.",
+    "a": 3,
+    "e": "Step 1: Both Doctors and Lawyers are entirely separate sub-categories belonging underneath the larger 'Professionals' enclosing circle. Step 2: A person registered as a practicing lawyer cannot simultaneously act as a practicing medical doctor under standard classification logic. Step 3: This forms a structure of two separate, non-intersecting circles completely inside a larger circle. Atah, sahi vikalp 'Two separate non-intersecting circles inside a larger circle' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -604,19 +604,19 @@
     "qe": "A is the brother of B. C is the father of A. D is the brother of E. E is the daughter of B. Who is the paternal uncle or maternal aunt of D?",
     "qh": "A, B का भाई है। C, A का पिता है। D, E का भाई है। E, B की पुत्री है। D का चाचा/ताऊ या मामा कौन है?",
     "oe": [
+      "E",
       "A",
-      "C",
       "B",
-      "E"
+      "C"
     ],
     "oh": [
+      "E",
       "A",
-      "C",
       "B",
-      "E"
+      "C"
     ],
-    "a": 0,
-    "e": "Step 1: D and E are siblings (children of B). Step 2: A is the brother of B. Step 3: Since A is the brother of D's parent (B), A is explicitly the uncle (paternal or maternal depending on B's gender) of D.",
+    "a": 1,
+    "e": "Step 1: D and E are siblings (children of B). Step 2: A is the brother of B. Step 3: Since A is the brother of D's parent (B), A is explicitly the uncle (paternal or maternal depending on B's gender) of D. Atah, sahi vikalp 'A' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
@@ -624,19 +624,19 @@
     "qe": "In a row of 5 boxes ranked by weight, Box 3 is heavier than Box 1 but lighter than Box 4. Box 5 is the lightest. Which box is the absolute heaviest if Box 2 is lighter than Box 4 but heavier than Box 3?",
     "qh": "वजन के आधार पर क्रमबद्ध 5 बक्सों की एक पंक्ति में, बॉक्स 3 बॉक्स 1 से भारी है लेकिन बॉक्स 4 से हल्का है। बॉक्स 5 सबसे हल्का है। यदि बॉक्स 2 बॉक्स 4 से हल्का है लेकिन बॉक्स 3 से भारी है, तो सबसे भारी बॉक्स कौन सा है?",
     "oe": [
-      "Box 4",
       "Box 2",
-      "Box 3",
-      "Cannot be determined uniquely"
+      "Box 4",
+      "Cannot be determined uniquely",
+      "Box 3"
     ],
     "oh": [
-      "Box 4",
       "Box 2",
-      "Box 3",
-      "Cannot be determined uniquely"
+      "Box 4",
+      "Cannot be determined uniquely",
+      "Box 3"
     ],
-    "a": 0,
-    "e": "Step 1: Track inequalities: 4 > 3 > 1, and 5 is the lightest. Step 2: Condition 2 states 4 > 2 > 3. Step 3: Combine all paths: 4 > 2 > 3 > 1 > 5. Step 4: Box 4 is explicitly situated at the highest position, making it the absolute heaviest box.",
+    "a": 1,
+    "e": "Step 1: Track inequalities: 4 > 3 > 1, and 5 is the lightest. Step 2: Condition 2 states 4 > 2 > 3. Step 3: Combine all paths: 4 > 2 > 3 > 1 > 5. Step 4: Box 4 is explicitly situated at the highest position, making it the absolute heaviest box. Atah, sahi vikalp 'Box 4' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
@@ -646,17 +646,17 @@
     "oe": [
       "15-18-1-14-7-5",
       "15-18-2-14-7-5",
-      "14-17-1-13-6-4",
-      "15-19-1-14-7-6"
+      "15-19-1-14-7-6",
+      "14-17-1-13-6-4"
     ],
     "oh": [
       "15-18-1-14-7-5",
       "15-18-2-14-7-5",
-      "14-17-1-13-6-4",
-      "15-19-1-14-7-6"
+      "15-19-1-14-7-6",
+      "14-17-1-13-6-4"
     ],
     "a": 0,
-    "e": "Step 1: Identify standard positional values: O=15, R=18, A=1, N=14, G=7, E=5. Step 2: String them together with hyphens matching direct substitution: '15-18-1-14-7-5'.",
+    "e": "Step 1: Identify standard positional values: O=15, R=18, A=1, N=14, G=7, E=5. Step 2: String them together with hyphens matching direct substitution: '15-18-1-14-7-5'. Atah, sahi vikalp '15-18-1-14-7-5' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
@@ -665,18 +665,18 @@
     "qh": "उस विकल्प जोड़े का चयन करें जो अन्य विकल्पों द्वारा अपनाए गए वैश्विक प्रशासनिक राजधानी नियम को तोड़ता है: India : New Delhi, USA : Washington DC, France : Paris, Sydney : Australia",
     "oe": [
       "India : New Delhi",
-      "USA : Washington DC",
+      "Sydney : Australia",
       "France : Paris",
-      "Sydney : Australia"
+      "USA : Washington DC"
     ],
     "oh": [
       "India : New Delhi",
-      "USA : Washington DC",
+      "Sydney : Australia",
       "France : Paris",
-      "Sydney : Australia"
+      "USA : Washington DC"
     ],
-    "a": 3,
-    "e": "Step 1: Check the relationships: New Delhi is the capital of India, Washington DC is the capital of USA, and Paris is the capital of France (Country : Capital relationship). Step 2: Sydney is a major city in Australia, but the capital of Australia is Canberra. Therefore, this pair breaks the rule.",
+    "a": 1,
+    "e": "Step 1: Check the relationships: New Delhi is the capital of India, Washington DC is the capital of USA, and Paris is the capital of France (Country : Capital relationship). Step 2: Sydney is a major city in Australia, but the capital of Australia is Canberra. Therefore, this pair breaks the rule. Atah, sahi vikalp 'Sydney : Australia' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
@@ -684,19 +684,19 @@
     "qe": "If 'North-East' becomes 'South', and 'North-West' becomes 'East', then following this exact identical clockwise coordinate rotation rule, what will 'West' become?",
     "qh": "यदि 'उत्तर-पूर्व' 'दक्षिण' बन जाता है, और 'उत्तर-पश्चिम' 'पूर्व' बन जाता है, तो इसी सटीक दक्षिणावर्त समन्वय रोटेशन नियम का पालन करते हुए, 'पश्चिम' क्या बन जाएगा?",
     "oe": [
-      "North-East",
       "North-West",
-      "South-East",
-      "South-West"
+      "South-West",
+      "North-East",
+      "South-East"
     ],
     "oh": [
-      "North-East",
       "North-West",
-      "South-East",
-      "South-West"
+      "South-West",
+      "North-East",
+      "South-East"
     ],
-    "a": 0,
-    "e": "Step 1: Analyze the angular shift. Actual North-East rotates clockwise to South, which is a shift of 135 degrees clockwise. Step 2: Apply the identical 135-degree clockwise rotation shift to the 'West' axis. Step 3: Rotating 135 degrees clockwise from West moves through North (90 degrees) and lands perfectly inside the 'North-East' quadrant quadrant axis. Therefore, West becomes North-East.",
+    "a": 2,
+    "e": "Step 1: Analyze the angular shift. Actual North-East rotates clockwise to South, which is a shift of 135 degrees clockwise. Step 2: Apply the identical 135-degree clockwise rotation shift to the 'West' axis. Step 3: Rotating 135 degrees clockwise from West moves through North (90 degrees) and lands perfectly inside the 'North-East' quadrant quadrant axis. Therefore, West becomes North-East. Atah, sahi vikalp 'North-East' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   }
 ]

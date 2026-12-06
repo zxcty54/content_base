@@ -4,19 +4,19 @@
     "qe": "If a^2 + b^2 + 4c^2 = 2(a + b - 2c) - 3, then find the value of a^2 + b^2 + c^2.",
     "qh": "यदि a^2 + b^2 + 4c^2 = 2(a + b - 2c) - 3 है, तो a^2 + b^2 + c^2 का मान ज्ञात कीजिए।",
     "oe": [
+      "1.75",
       "2.25",
       "3.25",
-      "4.5",
-      "1.75"
+      "4.5"
     ],
     "oh": [
+      "1.75",
       "2.25",
       "3.25",
-      "4.5",
-      "1.75"
+      "4.5"
     ],
-    "a": 0,
-    "e": "Rearrange: (a^2 - 2a + 1) + (b^2 - 2b + 1) + (4c^2 + 4c + 1) = 0. ⇒ (a-1)^2 + (b-1)^2 + (2c+1)^2 = 0. So, a=1, b=1, c=-1/2. Value = 1^2 + 1^2 + (-1/2)^2 = 2 + 0.25 = 2.25.",
+    "a": 1,
+    "e": "Rearrange: (a^2 - 2a + 1) + (b^2 - 2b + 1) + (4c^2 + 4c + 1) = 0. ⇒ (a-1)^2 + (b-1)^2 + (2c+1)^2 = 0. So, a=1, b=1, c=-1/2. Value = 1^2 + 1^2 + (-1/2)^2 = 2 + 0.25 = 2.25. Atah, sahi vikalp '2.25' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -24,19 +24,19 @@
     "qe": "In triangle ABC, the measure of ∠B = 90°. If the length of the sides are AB = 12 cm and BC = 5 cm, find the distance between the circumcenter and the orthocenter of the triangle.",
     "qh": "triangle ABC में, ∠B = 90° है। यदि भुजाओं की लंबाई AB = 12 सेमी और BC = 5 सेमी है, तो त्रिभुज के परिकेंद्र (circumcenter) और लंबकेंद्र (orthocenter) के बीच की दूरी ज्ञात कीजिए।",
     "oe": [
-      "6.5 cm",
       "6 cm",
-      "5.5 cm",
-      "7.2 cm"
+      "6.5 cm",
+      "7.2 cm",
+      "5.5 cm"
     ],
     "oh": [
-      "6.5 cm",
       "6 cm",
-      "5.5 cm",
-      "7.2 cm"
+      "6.5 cm",
+      "7.2 cm",
+      "5.5 cm"
     ],
-    "a": 0,
-    "e": "In a right-angled triangle, the orthocenter is the vertex with 90° (B) and the circumcenter is the midpoint of the hypotenuse (AC). AC = √(12^2 + 5^2) = 13 cm. Distance = Radius of circumcircle = 13/2 = 6.5 cm.",
+    "a": 1,
+    "e": "In a right-angled triangle, the orthocenter is the vertex with 90° (B) and the circumcenter is the midpoint of the hypotenuse (AC). AC = √(12^2 + 5^2) = 13 cm. Distance = Radius of circumcircle = 13/2 = 6.5 cm. Atah, sahi vikalp '6.5 cm' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -45,18 +45,18 @@
     "qh": "A और B ने 4 : 5 के अनुपात में निवेश के साथ एक व्यवसाय शुरू किया। 10 महीनों के बाद B अपना निवेश वापस लेकर व्यवसाय छोड़ देता है। पहले वर्ष में, व्यवसाय ने ₹49,000 का लाभ कमाया। इस लाभ में B का हिस्सा क्या है?",
     "oe": [
       "₹25,000",
-      "₹22,000",
       "₹24,000",
-      "₹20,000"
+      "₹20,000",
+      "₹22,000"
     ],
     "oh": [
       "₹25,000",
-      "₹22,000",
       "₹24,000",
-      "₹20,000"
+      "₹20,000",
+      "₹22,000"
     ],
     "a": 0,
-    "e": "Profit ratio = (A's investment × time) : (B's investment × time) = (4 × 12) : (5 × 10) = 48 : 50 = 24 : 25. B's share = (25/49) × 49,000 = ₹25,000.",
+    "e": "Profit ratio = (A's investment × time) : (B's investment × time) = (4 × 12) : (5 × 10) = 48 : 50 = 24 : 25. B's share = (25/49) × 49,000 = ₹25,000. Atah, sahi vikalp '₹25,000' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -64,19 +64,19 @@
     "qe": "If sin(x + y) = cos(3(x + y)), then find the value of tan(2(x + y)).",
     "qh": "यदि sin(x + y) = cos(3(x + y)) है, तो tan(2(x + y)) का मान ज्ञात कीजिए।",
     "oe": [
-      "1",
+      "0",
       "√3",
       "1/√3",
-      "0"
+      "1"
     ],
     "oh": [
-      "1",
+      "0",
       "√3",
       "1/√3",
-      "0"
+      "1"
     ],
-    "a": 0,
-    "e": "sin A = cos B implies A + B = 90°. Here (x + y) + 3(x + y) = 90° ⇒ 4(x + y) = 90° ⇒ x + y = 22.5°. Therefore 2(x + y) = 45° and tan 45° = 1.",
+    "a": 3,
+    "e": "sin A = cos B implies A + B = 90°. Here (x + y) + 3(x + y) = 90° ⇒ 4(x + y) = 90° ⇒ x + y = 22.5°. Therefore 2(x + y) = 45° and tan 45° = 1. Atah, sahi vikalp '1' hai.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
@@ -84,19 +84,19 @@
     "qe": "Find the number of zeros at the end of the product: 5 × 10 × 15 × 20 × ... × 500.",
     "qh": "गुणनफल 5 × 10 × 15 × 20 × ... × 500 के अंत में शून्यों की संख्या ज्ञात कीजिए।",
     "oe": [
+      "100",
       "124",
       "97",
-      "100",
       "112"
     ],
     "oh": [
+      "100",
       "124",
       "97",
-      "100",
       "112"
     ],
-    "a": 1,
-    "e": "5 × 10 × 15 × ... × 500 = 5^100 × (1 × 2 × ... × 100) = 5^100 × 100!. In 100!, powers of 2 are fewer than powers of 5. Total 5s in the product = 100 (from 5^100) + 5s in 100! (20 + 4 = 24) = 124. Count of 2s in 100! is 50 + 25 + 12 + 6 + 3 + 1 = 97. Since 2s are fewer than 5s, total zeros = 97.",
+    "a": 2,
+    "e": "5 × 10 × 15 × ... × 500 = 5^100 × (1 × 2 × ... × 100) = 5^100 × 100!. In 100!, powers of 2 are fewer than powers of 5. Total 5s in the product = 100 (from 5^100) + 5s in 100! (20 + 4 = 24) = 124. Count of 2s in 100! is 50 + 25 + 12 + 6 + 3 + 1 = 97. Since 2s are fewer than 5s, total zeros = 97. Atah, sahi vikalp '97' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -105,18 +105,18 @@
     "qh": "4 पुरुष और 6 महिलाएँ एक काम 8 दिनों में पूरा कर सकते हैं, जबकि 3 पुरुष और 7 महिलाएँ इसे 10 दिनों में पूरा कर सकते हैं। 10 महिलाएँ इसे कितने दिनों में पूरा करेंगी?",
     "oe": [
       "40 days",
-      "36 days",
       "50 days",
-      "45 days"
+      "45 days",
+      "36 days"
     ],
     "oh": [
       "40 days",
-      "36 days",
       "50 days",
-      "45 days"
+      "45 days",
+      "36 days"
     ],
     "a": 0,
-    "e": "8(4M+6W) = 10(3M+7W) ⇒ 32M+48W = 30M+70W ⇒ 2M = 22W ⇒ 1M = 11W. Total work = 8(4 × 11W + 6W) = 8(50W) = 400W. Time for 10W = 400W / 10W = 40 days.",
+    "e": "8(4M+6W) = 10(3M+7W) ⇒ 32M+48W = 30M+70W ⇒ 2M = 22W ⇒ 1M = 11W. Total work = 8(4 × 11W + 6W) = 8(50W) = 400W. Time for 10W = 400W / 10W = 40 days. Atah, sahi vikalp '40 days' hai.",
     "topic_tag": "maths.time_and_work.time_and_work_problems"
   },
   {
@@ -124,19 +124,19 @@
     "qe": "An article is sold at a certain price. If it is sold at 33(1/3)% of this price, there is a loss of 33(1/3)%. What is the percentage profit when it is sold at 60% of the original selling price?",
     "qh": "एक वस्तु को एक निश्चित मूल्य पर बेचा जाता है। यदि इसे इस मूल्य के 33(1/3)% पर बेचा जाता है, तो 33(1/3)% की हानि होती है। जब इसे मूल विक्रय मूल्य के 60% पर बेचा जाता है, तो प्रतिशत लाभ क्या है?",
     "oe": [
-      "20%",
       "30%",
+      "15%",
       "25%",
-      "15%"
+      "20%"
     ],
     "oh": [
-      "20%",
       "30%",
+      "15%",
       "25%",
-      "15%"
+      "20%"
     ],
-    "a": 0,
-    "e": "Let original SP = 300. New SP = 100. At 100, Loss = 33.33% (1/3). So CP × 2/3 = 100 ⇒ CP = 150. 60% of original SP = 300 × 0.6 = 180. Profit = 180 - 150 = 30. Profit% = (30/150) × 100 = 20%.",
+    "a": 3,
+    "e": "Let original SP = 300. New SP = 100. At 100, Loss = 33.33% (1/3). So CP × 2/3 = 100 ⇒ CP = 150. 60% of original SP = 300 × 0.6 = 180. Profit = 180 - 150 = 30. Profit% = (30/150) × 100 = 20%. Atah, sahi vikalp '20%' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -145,18 +145,18 @@
     "qh": "यदि x^2 + y^2 + z^2 = xy + yz + zx और x = 1 है, तो (x^3 + y^3 + z^3)/(3) का मान ज्ञात कीजिए।",
     "oe": [
       "1",
+      "0",
       "3",
-      "2",
-      "0"
+      "2"
     ],
     "oh": [
       "1",
+      "0",
       "3",
-      "2",
-      "0"
+      "2"
     ],
     "a": 0,
-    "e": "The identity holds true only when x=y=z. Since x=1, then y=1 and z=1. Value = (1^3 + 1^3 + 1^3)/(3) = (3)/(3) = 1.",
+    "e": "The identity holds true only when x=y=z. Since x=1, then y=1 and z=1. Value = (1^3 + 1^3 + 1^3)/(3) = (3)/(3) = 1. Atah, sahi vikalp '1' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -164,19 +164,19 @@
     "qe": "The sides of a triangle are 11 cm, 60 cm and 61 cm. What is the radius of the circle circumscribing the triangle?",
     "qh": "एक त्रिभुज की भुजाएँ 11 सेमी, 60 सेमी और 61 सेमी हैं। त्रिभुज के परिकेंद्रित (circumscribing) वृत्त की त्रिज्या क्या है?",
     "oe": [
+      "11 cm",
       "30.5 cm",
       "30 cm",
-      "31.5 cm",
-      "11 cm"
+      "31.5 cm"
     ],
     "oh": [
+      "11 cm",
       "30.5 cm",
       "30 cm",
-      "31.5 cm",
-      "11 cm"
+      "31.5 cm"
     ],
-    "a": 0,
-    "e": "11^2 + 60^2 = 121 + 3600 = 3721 = 61^2. It's a right-angled triangle. Circumradius = Hypotenuse / 2 = 61/2 = 30.5 cm.",
+    "a": 1,
+    "e": "11^2 + 60^2 = 121 + 3600 = 3721 = 61^2. It's a right-angled triangle. Circumradius = Hypotenuse / 2 = 61/2 = 30.5 cm. Atah, sahi vikalp '30.5 cm' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -185,18 +185,18 @@
     "qh": "एक व्यक्ति दूरी का 40% भाग 40 kmph पर, शेष का 40% भाग 30 kmph पर और बाकी 12 kmph पर तय करता है। पूरी यात्रा के लिए उसकी औसत गति ज्ञात कीजिए।",
     "oe": [
       "20.83 kmph",
+      "20 kmph",
       "21 kmph",
-      "22 kmph",
-      "20 kmph"
+      "22 kmph"
     ],
     "oh": [
       "20.83 kmph",
+      "20 kmph",
       "21 kmph",
-      "22 kmph",
-      "20 kmph"
+      "22 kmph"
     ],
     "a": 0,
-    "e": "Let total distance = 100 km. Time for first 40 km at 40 kmph = 1 h. Remaining distance = 60 km; 40% of it is 24 km at 30 kmph, taking 24/30 = 0.8 h. The last 36 km at 12 kmph takes 36/12 = 3 h. Total time = 1 + 0.8 + 3 = 4.8 h. Average speed = 100/4.8 = 20.83 kmph.",
+    "e": "Let total distance = 100 km. Time for first 40 km at 40 kmph = 1 h. Remaining distance = 60 km; 40% of it is 24 km at 30 kmph, taking 24/30 = 0.8 h. The last 36 km at 12 kmph takes 36/12 = 3 h. Total time = 1 + 0.8 + 3 = 4.8 h. Average speed = 100/4.8 = 20.83 kmph. Atah, sahi vikalp '20.83 kmph' hai.",
     "topic_tag": "maths.train.train_speed_problems"
   },
   {
@@ -204,19 +204,19 @@
     "qe": "How many positive factors of 3600 are there which are perfect squares?",
     "qh": "3600 के कितने धनात्मक गुणनखंड पूर्ण वर्ग (perfect squares) हैं?",
     "oe": [
-      "12",
-      "9",
       "8",
-      "10"
+      "12",
+      "10",
+      "9"
     ],
     "oh": [
-      "12",
-      "9",
       "8",
-      "10"
+      "12",
+      "10",
+      "9"
     ],
-    "a": 0,
-    "e": "3600 = 2^4 × 3^2 × 5^2. Powers of 2 for square: 2^0, 2^2, 2^4 (3 options). Powers of 3 for square: 3^0, 3^2 (2 options). Powers of 5 for square: 5^0, 5^2 (2 options). Total = 3 × 2 × 2 = 12.",
+    "a": 1,
+    "e": "3600 = 2^4 × 3^2 × 5^2. Powers of 2 for square: 2^0, 2^2, 2^4 (3 options). Powers of 3 for square: 3^0, 3^2 (2 options). Powers of 5 for square: 5^0, 5^2 (2 options). Total = 3 × 2 × 2 = 12. Atah, sahi vikalp '12' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -224,19 +224,19 @@
     "qe": "The price of sugar has increased by 18%. A person wants to increase the expenditure by 12% only. By what percentage, correct to one decimal place, should he reduce his consumption?",
     "qh": "चीनी की कीमत में 18% की वृद्धि हुई है। एक व्यक्ति खर्च में केवल 12% की वृद्धि करना चाहता है। उसे अपनी खपत में कितने प्रतिशत (एक दशमलव स्थान तक) की कमी करनी चाहिए?",
     "oe": [
-      "5.1%",
-      "4.8%",
+      "5.6%",
       "6.2%",
-      "5.6%"
+      "4.8%",
+      "5.1%"
     ],
     "oh": [
-      "5.1%",
-      "4.8%",
+      "5.6%",
       "6.2%",
-      "5.6%"
+      "4.8%",
+      "5.1%"
     ],
-    "a": 0,
-    "e": "Consumption Change = (112/118 - 1) × 100 = (-6/118) × 100 = -5.08% ≈ 5.1%.",
+    "a": 3,
+    "e": "Consumption Change = (112/118 - 1) × 100 = (-6/118) × 100 = -5.08% ≈ 5.1%. Atah, sahi vikalp '5.1%' hai.",
     "topic_tag": "maths.percentage.percentage_problems"
   },
   {
@@ -245,18 +245,18 @@
     "qh": "₹10,000 पर 2 वर्षों के लिए 10% वार्षिक दर से CI और SI के बीच का अंतर ज्ञात कीजिए, यदि CI अर्धवार्षिक रूप से संयोजित होता है।",
     "oe": [
       "₹155.06",
-      "₹120.50",
       "₹141.25",
-      "₹160.00"
+      "₹160.00",
+      "₹120.50"
     ],
     "oh": [
       "₹155.06",
-      "₹120.50",
       "₹141.25",
-      "₹160.00"
+      "₹160.00",
+      "₹120.50"
     ],
     "a": 0,
-    "e": "SI = 20% = ₹2000. CI (half-yearly) = 5% for 4 periods = 10000 × (1.05^4 - 1) = 2155.06. Diff = ₹155.06.",
+    "e": "SI = 20% = ₹2000. CI (half-yearly) = 5% for 4 periods = 10000 × (1.05^4 - 1) = 2155.06. Diff = ₹155.06. Atah, sahi vikalp '₹155.06' hai.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
@@ -264,19 +264,19 @@
     "qe": "A spherical ball of lead, 3 cm in diameter, is melted and recast into three spherical balls. The diameters of two of these balls are 1.5 cm and 2 cm. Find the diameter of the third ball.",
     "qh": "सीसे की एक गोलाकार गेंद, जिसका व्यास 3 सेमी है, को पिघलाकर तीन गोलाकार गेंदें बनाई जाती हैं। इनमें से दो गेंदों के व्यास 1.5 सेमी और 2 सेमी हैं। तीसरी गेंद का व्यास ज्ञात कीजिए।",
     "oe": [
-      "2.5 cm",
       "2.2 cm",
       "2.6 cm",
-      "2.8 cm"
+      "2.8 cm",
+      "2.5 cm"
     ],
     "oh": [
-      "2.5 cm",
       "2.2 cm",
       "2.6 cm",
-      "2.8 cm"
+      "2.8 cm",
+      "2.5 cm"
     ],
-    "a": 0,
-    "e": "Volumes are proportional to the cubes of diameters: 3³ = 1.5³ + 2³ + d³ ⇒ 27 = 3.375 + 8 + d³ ⇒ d³ = 15.625. Thus d = ∛15.625 = 2.5 cm.",
+    "a": 3,
+    "e": "Volumes are proportional to the cubes of diameters: 3³ = 1.5³ + 2³ + d³ ⇒ 27 = 3.375 + 8 + d³ ⇒ d³ = 15.625. Thus d = ∛15.625 = 2.5 cm. Atah, sahi vikalp '2.5 cm' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -284,19 +284,19 @@
     "qe": "In a circle with centre O, AD is a diameter and C is a point on the circle. If ∠ADC = 32°, find ∠CAD.",
     "qh": "केंद्र O वाले एक वृत्त में, AD व्यास है और C वृत्त पर एक बिंदु है। यदि ∠ADC = 32° है, तो ∠CAD ज्ञात कीजिए।",
     "oe": [
-      "58°",
-      "64°",
       "116°",
-      "122°"
+      "64°",
+      "122°",
+      "58°"
     ],
     "oh": [
-      "58°",
-      "64°",
       "116°",
-      "122°"
+      "64°",
+      "122°",
+      "58°"
     ],
-    "a": 0,
-    "e": "Angle in a semicircle: ∠ACD = 90°. In triangle ACD, ∠CAD = 180° − 90° − 32° = 58°.",
+    "a": 3,
+    "e": "Angle in a semicircle: ∠ACD = 90°. In triangle ACD, ∠CAD = 180° − 90° − 32° = 58°. Atah, sahi vikalp '58°' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -304,19 +304,19 @@
     "qe": "If a^3 - b^3 = 3552 and a - b = 6, find (a + b)^2 - ab.",
     "qh": "यदि a^3 - b^3 = 3552 और a - b = 6 है, तो (a + b)^2 - ab का मान ज्ञात कीजिए।",
     "oe": [
-      "592",
-      "612",
       "632",
-      "580"
+      "612",
+      "580",
+      "592"
     ],
     "oh": [
-      "592",
-      "612",
       "632",
-      "580"
+      "612",
+      "580",
+      "592"
     ],
-    "a": 0,
-    "e": "a^3 - b^3 = (a - b)(a^2 + ab + b^2) = (a - b)[(a + b)^2 - ab]. 3552 = 6 × [(a + b)^2 - ab] ⇒ Value = 3552 / 6 = 592.",
+    "a": 3,
+    "e": "a^3 - b^3 = (a - b)(a^2 + ab + b^2) = (a - b)[(a + b)^2 - ab]. 3552 = 6 × [(a + b)^2 - ab] ⇒ Value = 3552 / 6 = 592. Atah, sahi vikalp '592' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -324,19 +324,19 @@
     "qe": "Speed of a boat in still water is 18 kmph and speed of stream is 6 kmph. How much distance (in km) will the boat cover in 5 hours 12 minutes going upstream?",
     "qh": "शांत जल में एक नाव की गति 18 kmph है और धारा की गति 6 kmph है। प्रतिकूल दिशा (upstream) में नाव 5 घंटे 12 मिनट में कितनी दूरी (किमी में) तय करेगी?",
     "oe": [
+      "60",
       "62.4",
       "66.5",
-      "60",
       "70.2"
     ],
     "oh": [
+      "60",
       "62.4",
       "66.5",
-      "60",
       "70.2"
     ],
-    "a": 0,
-    "e": "Up speed = 18 - 6 = 12 kmph. Time = 5.2 hours. Distance = 12 × 5.2 = 62.4 km.",
+    "a": 1,
+    "e": "Up speed = 18 - 6 = 12 kmph. Time = 5.2 hours. Distance = 12 × 5.2 = 62.4 km. Atah, sahi vikalp '62.4' hai.",
     "topic_tag": "maths.boats_and_streams.boat_stream_problems"
   },
   {
@@ -344,19 +344,19 @@
     "qe": "If x is 25% more than y and y is 20% less than z, then which of the following is true?",
     "qh": "यदि x, y से 25% अधिक है और y, z से 20% कम है, तो निम्नलिखित में से कौन सा सत्य है?",
     "oe": [
-      "x = z",
-      "x > z",
       "x < z",
-      "x = 1.2z"
+      "x > z",
+      "x = 1.2z",
+      "x = z"
     ],
     "oh": [
-      "x = z",
-      "x > z",
       "x < z",
-      "x = 1.2z"
+      "x > z",
+      "x = 1.2z",
+      "x = z"
     ],
-    "a": 0,
-    "e": "x = 1.25y, y = 0.8z. x = 1.25(0.8z) = 1.0z ⇒ x = z.",
+    "a": 3,
+    "e": "x = 1.25y, y = 0.8z. x = 1.25(0.8z) = 1.0z ⇒ x = z. Atah, sahi vikalp 'x = z' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -364,19 +364,19 @@
     "qe": "Find the value of 1/sin²60° − 1/tan²60°.",
     "qh": "1/sin²60° − 1/tan²60° का मान ज्ञात कीजिए।",
     "oe": [
-      "1",
       "0",
+      "1/3",
       "4/3",
-      "1/3"
+      "1"
     ],
     "oh": [
-      "1",
       "0",
+      "1/3",
       "4/3",
-      "1/3"
+      "1"
     ],
-    "a": 0,
-    "e": "sin 60° = √3/2, so 1/sin²60° = 4/3. tan 60° = √3, so 1/tan²60° = 1/3. Difference = 4/3 − 1/3 = 1.",
+    "a": 3,
+    "e": "sin 60° = √3/2, so 1/sin²60° = 4/3. tan 60° = √3, so 1/tan²60° = 1/3. Difference = 4/3 − 1/3 = 1. Atah, sahi vikalp '1' hai.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
@@ -384,19 +384,19 @@
     "qe": "Average of 13 numbers is 80. Avg of first 5 is 74.5 and next 5 is 82.5. 11th number is 6 more than 12th, and 12th is 6 more than 13th. Find 11th number.",
     "qh": "13 संख्याओं का औसत 80 है। पहली 5 का औसत 74.5 और अगली 5 का 82.5 है। 11वीं संख्या 12वीं से 6 अधिक है, और 12वीं 13वीं से 6 अधिक है। 11वीं संख्या ज्ञात कीजिए।",
     "oe": [
-      "91",
       "85",
-      "87",
-      "89"
+      "91",
+      "89",
+      "87"
     ],
     "oh": [
-      "91",
       "85",
-      "87",
-      "89"
+      "91",
+      "89",
+      "87"
     ],
-    "a": 0,
-    "e": "Total sum = 1040. Sum of 10 = 5(74.5+82.5) = 5(157) = 785. Sum of last 3 = 255. Let 13th=x, 12th=x+6, 11th=x+12. 3x + 18 = 255 ⇒ 3x = 237 ⇒ x = 79. 11th = 79+12 = 91.",
+    "a": 1,
+    "e": "Total sum = 1040. Sum of 10 = 5(74.5+82.5) = 5(157) = 785. Sum of last 3 = 255. Let 13th=x, 12th=x+6, 11th=x+12. 3x + 18 = 255 ⇒ 3x = 237 ⇒ x = 79. 11th = 79+12 = 91. Atah, sahi vikalp '91' hai.",
     "topic_tag": "maths.age.age_problems"
   },
   {
@@ -404,19 +404,19 @@
     "qe": "Find the area of a sector of a circle of radius 21 cm, if the angle at the center is 120°.",
     "qh": "21 सेमी त्रिज्या वाले वृत्त के एक त्रिज्यखंड (sector) का क्षेत्रफल ज्ञात कीजिए, यदि केंद्र पर कोण 120° है।",
     "oe": [
-      "462 cm^2",
       "154 cm^2",
       "308 cm^2",
-      "616 cm^2"
+      "616 cm^2",
+      "462 cm^2"
     ],
     "oh": [
-      "462 cm^2",
       "154 cm^2",
       "308 cm^2",
-      "616 cm^2"
+      "616 cm^2",
+      "462 cm^2"
     ],
-    "a": 0,
-    "e": "(120/360) × π × 21^2 = 1/3 × (22/7) × 441 = 22 × 21 = 462 cm^2.",
+    "a": 3,
+    "e": "(120/360) × π × 21^2 = 1/3 × (22/7) × 441 = 22 × 21 = 462 cm^2. Atah, sahi vikalp '462 cm^2' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -425,18 +425,18 @@
     "qh": "A और B की आय का अनुपात 3:4 है। उनके खर्च का अनुपात 2:3 है। यदि प्रत्येक ₹6000 बचाता है, तो B की आय ज्ञात कीजिए।",
     "oe": [
       "₹24,000",
-      "₹18,000",
       "₹20,000",
+      "₹18,000",
       "₹30,000"
     ],
     "oh": [
       "₹24,000",
-      "₹18,000",
       "₹20,000",
+      "₹18,000",
       "₹30,000"
     ],
     "a": 0,
-    "e": "Diff in units is 1. 1 unit = 6000. B's income = 4 units = ₹24,000.",
+    "e": "Diff in units is 1. 1 unit = 6000. B's income = 4 units = ₹24,000. Atah, sahi vikalp '₹24,000' hai.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
@@ -444,19 +444,19 @@
     "qe": "Find the greatest 4-digit number which is exactly divisible by 15, 18, 21 and 24.",
     "qh": "वह 4-अंकीय सबसे बड़ी संख्या ज्ञात कीजिए जो 15, 18, 21 और 24 से पूर्णतः विभाज्य हो।",
     "oe": [
-      "7560",
       "9840",
       "9660",
-      "9072"
+      "9072",
+      "7560"
     ],
     "oh": [
-      "7560",
       "9840",
       "9660",
-      "9072"
+      "9072",
+      "7560"
     ],
-    "a": 0,
-    "e": "LCM(15,18,21,24) = 2520. Multiples of 2520 are 2520, 5040, 7560, 10080. Greatest 4-digit is 7560.",
+    "a": 3,
+    "e": "LCM(15,18,21,24) = 2520. Multiples of 2520 are 2520, 5040, 7560, 10080. Greatest 4-digit is 7560. Atah, sahi vikalp '7560' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -464,19 +464,19 @@
     "qe": "If x + y = 3 and x^3 + y^3 = 9, find x^4 + y^4.",
     "qh": "यदि x+y=3 और x^3+y^3=9 है, तो x^4+y^4 ज्ञात करें।",
     "oe": [
-      "17",
       "15",
-      "19",
-      "21"
+      "17",
+      "21",
+      "19"
     ],
     "oh": [
-      "17",
       "15",
-      "19",
-      "21"
+      "17",
+      "21",
+      "19"
     ],
-    "a": 0,
-    "e": "x^3+y^3 = (x+y)(x^2-xy+y^2) ⇒ 9 = 3(x^2-xy+y^2) ⇒ x^2-xy+y^2=3. (x+y)^2 = 9 ⇒ x^2+y^2+2xy=9. Subtracting: 3xy=6 ⇒ xy=2. x^2+y^2 = 9-4=5. x^4+y^4 = (x^2+y^2)^2 - 2(xy)^2 = 25 - 8 = 17.",
+    "a": 1,
+    "e": "x^3+y^3 = (x+y)(x^2-xy+y^2) ⇒ 9 = 3(x^2-xy+y^2) ⇒ x^2-xy+y^2=3. (x+y)^2 = 9 ⇒ x^2+y^2+2xy=9. Subtracting: 3xy=6 ⇒ xy=2. x^2+y^2 = 9-4=5. x^4+y^4 = (x^2+y^2)^2 - 2(xy)^2 = 25 - 8 = 17. Atah, sahi vikalp '17' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -485,18 +485,18 @@
     "qh": "दो पाइप एक टंकी को 20 और 30 मिनट में भर सकते हैं। यदि दोनों खोले जाएं पर कुछ समय बाद पहला पाइप बंद कर दिया जाए, तो टंकी 15 मिनट में भर जाती है। पहला पाइप कब बंद हुआ?",
     "oe": [
       "10 min",
-      "12 min",
       "8 min",
-      "9 min"
+      "9 min",
+      "12 min"
     ],
     "oh": [
       "10 min",
-      "12 min",
       "8 min",
-      "9 min"
+      "9 min",
+      "12 min"
     ],
     "a": 0,
-    "e": "Eff A=3, B=2. B worked 15m = 30 units. Rem 30 units by A. Time = 30/3 = 10.",
+    "e": "Eff A=3, B=2. B worked 15m = 30 units. Rem 30 units by A. Time = 30/3 = 10. Atah, sahi vikalp '10 min' hai.",
     "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems"
   },
   {
@@ -504,19 +504,19 @@
     "qe": "A shopkeeper gives 12.5% discount and still makes 20% profit. CP = ₹2100. Find MP.",
     "qh": "एक दुकानदार 12.5% की छूट देता है और फिर भी 20% लाभ कमाता है। CP = ₹2100। MP ज्ञात करें।",
     "oe": [
-      "₹2880",
       "₹2800",
-      "₹2600",
-      "₹3000"
+      "₹2880",
+      "₹3000",
+      "₹2600"
     ],
     "oh": [
-      "₹2880",
       "₹2800",
-      "₹2600",
-      "₹3000"
+      "₹2880",
+      "₹3000",
+      "₹2600"
     ],
-    "a": 0,
-    "e": "CP:MP = (100-D):(100+P) = 87.5 : 120 = 7:9.6. 7 units = 2100 ⇒ 1 unit = 300. MP = 9.6 × 300 = ₹2880.",
+    "a": 1,
+    "e": "CP:MP = (100-D):(100+P) = 87.5 : 120 = 7:9.6. 7 units = 2100 ⇒ 1 unit = 300. MP = 9.6 × 300 = ₹2880. Atah, sahi vikalp '₹2880' hai.",
     "topic_tag": "maths.discount.discount_problems"
   },
   {
@@ -525,18 +525,18 @@
     "qh": "12 सेमी भुजा वाले एक समबाहु त्रिभुज की ऊँचाई (altitude) ज्ञात कीजिए।",
     "oe": [
       "6√3 cm",
+      "12√3 cm",
       "3√3 cm",
-      "4√3 cm",
-      "12√3 cm"
+      "4√3 cm"
     ],
     "oh": [
       "6√3 cm",
+      "12√3 cm",
       "3√3 cm",
-      "4√3 cm",
-      "12√3 cm"
+      "4√3 cm"
     ],
     "a": 0,
-    "e": "(√(3)/2) × 12 = 6√(3).",
+    "e": "(√(3)/2) × 12 = 6√(3). Atah, sahi vikalp '6√3 cm' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -545,14 +545,14 @@
     "qh": "10 वस्तुओं का औसत 15 है। यदि 18, 19, 21 वजन वाली तीन वस्तुएं जोड़ी जाएं, तो नया औसत?",
     "oe": [
       "16",
-      "16.1",
       "15.8",
+      "16.1",
       "16.5"
     ],
     "oh": [
       "16",
-      "16.1",
       "15.8",
+      "16.1",
       "16.5"
     ],
     "a": 0,
@@ -564,19 +564,19 @@
     "qe": "If a+1/a=1, find a^3+1.",
     "qh": "यदि a+1/a=1 है, तो a^3+1 ज्ञात करें।",
     "oe": [
-      "0",
-      "1",
       "2",
-      "-1"
+      "-1",
+      "1",
+      "0"
     ],
     "oh": [
-      "0",
-      "1",
       "2",
-      "-1"
+      "-1",
+      "1",
+      "0"
     ],
-    "a": 0,
-    "e": "a^2-a+1=0. Multiplying by (a+1) gives a^3+1=0.",
+    "a": 3,
+    "e": "a^2-a+1=0. Multiplying by (a+1) gives a^3+1=0. Atah, sahi vikalp '0' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -584,19 +584,19 @@
     "qe": "Remainder of 2^100 divided by 101?",
     "qh": "2^100 को 101 से विभाजित करने पर शेषफल?",
     "oe": [
-      "1",
       "2",
       "100",
-      "10"
+      "10",
+      "1"
     ],
     "oh": [
-      "1",
       "2",
       "100",
-      "10"
+      "10",
+      "1"
     ],
-    "a": 0,
-    "e": "By Fermat's Little Theorem, for prime p = 101 and a = 2, 2^100 ≡ 1 (mod 101). Hence the remainder is 1.",
+    "a": 3,
+    "e": "By Fermat's Little Theorem, for prime p = 101 and a = 2, 2^100 ≡ 1 (mod 101). Hence the remainder is 1. Atah, sahi vikalp '1' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -605,18 +605,18 @@
     "qh": "sin²1° + sin²89° का मान ज्ञात कीजिए।",
     "oe": [
       "1",
-      "0",
       "2",
+      "0",
       "0.5"
     ],
     "oh": [
       "1",
-      "0",
       "2",
+      "0",
       "0.5"
     ],
     "a": 0,
-    "e": "Since sin 89° = cos 1°, the expression becomes sin²1° + cos²1° = 1.",
+    "e": "Since sin 89° = cos 1°, the expression becomes sin²1° + cos²1° = 1. Atah, sahi vikalp '1' hai.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
@@ -624,19 +624,19 @@
     "qe": "Volume of hemisphere of radius 21 cm.",
     "qh": "21 सेमी त्रिज्या वाले अर्धगोले का आयतन।",
     "oe": [
-      "19404 cm^3",
-      "19000 cm^3",
+      "18000 cm^3",
       "20000 cm^3",
-      "18000 cm^3"
+      "19000 cm^3",
+      "19404 cm^3"
     ],
     "oh": [
-      "19404 cm^3",
-      "19000 cm^3",
+      "18000 cm^3",
       "20000 cm^3",
-      "18000 cm^3"
+      "19000 cm^3",
+      "19404 cm^3"
     ],
-    "a": 0,
-    "e": "(2/3) × π × 21^3 = 19404.",
+    "a": 3,
+    "e": "(2/3) × π × 21^3 = 19404. Atah, sahi vikalp '19404 cm^3' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -646,17 +646,17 @@
     "oe": [
       "16.66%",
       "25%",
-      "20%",
-      "15%"
+      "15%",
+      "20%"
     ],
     "oh": [
       "16.66%",
       "25%",
-      "20%",
-      "15%"
+      "15%",
+      "20%"
     ],
     "a": 0,
-    "e": "SP=100, Loss=20 ⇒ CP=120. (20/120)*100 = 16.66%.",
+    "e": "SP=100, Loss=20 ⇒ CP=120. (20/120)*100 = 16.66%. Atah, sahi vikalp '16.66%' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -664,19 +664,19 @@
     "qe": "Speed downstream 11 kmph, stream speed 1.5 kmph. Speed upstream?",
     "qh": "अनुकूल गति 11 kmph, धारा 1.5 kmph। प्रतिकूल गति?",
     "oe": [
-      "8 kmph",
       "9.5 kmph",
       "7 kmph",
-      "10 kmph"
+      "10 kmph",
+      "8 kmph"
     ],
     "oh": [
-      "8 kmph",
       "9.5 kmph",
       "7 kmph",
-      "10 kmph"
+      "10 kmph",
+      "8 kmph"
     ],
-    "a": 0,
-    "e": "Still water = 11-1.5=9.5. Upstream = 9.5-1.5=8.",
+    "a": 3,
+    "e": "Still water = 11-1.5=9.5. Upstream = 9.5-1.5=8. Atah, sahi vikalp '8 kmph' hai.",
     "topic_tag": "maths.boats_and_streams.boat_stream_problems"
   },
   {
@@ -684,19 +684,19 @@
     "qe": "Angle at 8:30?",
     "qh": "8:30 पर कोण?",
     "oe": [
+      "90°",
       "75°",
       "60°",
-      "80°",
-      "90°"
+      "80°"
     ],
     "oh": [
+      "90°",
       "75°",
       "60°",
-      "80°",
-      "90°"
+      "80°"
     ],
-    "a": 0,
-    "e": "|30(8) - 5.5(30)| = |240 - 165| = 75°.",
+    "a": 1,
+    "e": "|30(8) - 5.5(30)| = |240 - 165| = 75°. Atah, sahi vikalp '75°' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   }
 ]

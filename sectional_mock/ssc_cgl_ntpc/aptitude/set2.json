@@ -5,18 +5,18 @@
     "qh": "यदि x^2 - √(5)x + 1 = 0 है, तो x^10 + x^-10 का मान ज्ञात कीजिए।",
     "oe": [
       "123",
-      "125",
       "110",
+      "125",
       "118"
     ],
     "oh": [
       "123",
-      "125",
       "110",
+      "125",
       "118"
     ],
     "a": 0,
-    "e": "Given equation: x^2 - √(5)x + 1 = 0 ⇒ x + (1)/(x) = √(5). Squaring both sides: x^2 + (1)/(x^2) = (√(5))^2 - 2 = 3. Squaring again: x^4 + (1)/(x^4) = 3^2 - 2 = 7. Squaring once more: x^8 + (1)/(x^8) = 7^2 - 2 = 47. Also, finding power 6 identity value: x^6 + (1)/(x^6) = (x^2 + (1)/(x^2))^3 - 3(x^2 + (1)/(x^2)) = 3^3 - 3(3) = 18. Now use the identity: x^10 + 1x^10 = (x^8 + (1)/(x^8))(x^2 + (1)/(x^2)) - (x^6 + (1)/(x^6)) Substituting the values: 47 × 3 - 18 = 141 - 18 = 123.",
+    "e": "Given equation: x^2 - √(5)x + 1 = 0 ⇒ x + (1)/(x) = √(5). Squaring both sides: x^2 + (1)/(x^2) = (√(5))^2 - 2 = 3. Squaring again: x^4 + (1)/(x^4) = 3^2 - 2 = 7. Squaring once more: x^8 + (1)/(x^8) = 7^2 - 2 = 47. Also, finding power 6 identity value: x^6 + (1)/(x^6) = (x^2 + (1)/(x^2))^3 - 3(x^2 + (1)/(x^2)) = 3^3 - 3(3) = 18. Now use the identity: x^10 + 1x^10 = (x^8 + (1)/(x^8))(x^2 + (1)/(x^2)) - (x^6 + (1)/(x^6)) Substituting the values: 47 × 3 - 18 = 141 - 18 = 123. Atah, sahi vikalp '123' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -24,19 +24,19 @@
     "qe": "In a circle with center O, chords AB and CD intersect at P inside the circle. If AP = 8 cm, PB = 6 cm, and CP = 4 cm, find the length of CD.",
     "qh": "केंद्र O वाले एक वृत्त में, जीवाएँ AB और CD वृत्त के अंदर P पर प्रतिच्छेद करती हैं। यदि AP = 8 सेमी, PB = 6 सेमी, और CP = 4 सेमी है, तो CD की लंबाई ज्ञात कीजिए।",
     "oe": [
-      "12 cm",
-      "16 cm",
+      "10 cm",
       "14 cm",
-      "10 cm"
+      "16 cm",
+      "12 cm"
     ],
     "oh": [
-      "12 cm",
-      "16 cm",
+      "10 cm",
       "14 cm",
-      "10 cm"
+      "16 cm",
+      "12 cm"
     ],
-    "a": 1,
-    "e": "By the property of intersecting chords inside a circle: AP × PB = CP × PD. Substituting parameters: 8 × 6 = 4 × PD ⇒ 48 = 4 × PD ⇒ PD = 12 cm. Total length of chord CD = CP + PD = 4 + 12 = 16 cm.",
+    "a": 2,
+    "e": "By the property of intersecting chords inside a circle: AP × PB = CP × PD. Substituting the values: 8 × 6 = 4 × PD ⇒ 48 = 4 × PD ⇒ PD = 12 cm. Total length of chord CD = CP + PD = 4 + 12 = 16 cm. Atah, sahi vikalp '16 cm' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -45,18 +45,18 @@
     "qh": "पाइप A और B एक टैंक को क्रमशः 16 घंटे और 24 घंटे में भर सकते हैं, और पाइप C भरे हुए टैंक को 40 घंटे में खाली कर सकता है। तीनों पाइप एक साथ खोले जाते हैं, लेकिन 8 घंटे बाद पाइप A को बंद कर दिया जाता है। शुरू से कितने घंटों के बाद टैंक पूरा भर जाएगा?",
     "oe": [
       "30 hours",
-      "28 hours",
       "32 hours",
-      "26 hours"
+      "26 hours",
+      "28 hours"
     ],
     "oh": [
       "30 hours",
-      "28 hours",
       "32 hours",
-      "26 hours"
+      "26 hours",
+      "28 hours"
     ],
     "a": 0,
-    "e": "Total work = LCM(16, 24, 40) = 240 units. Efficiencies: A = +15, B = +10, C = −6 units/hour. Combined rate for the first 8 hours = 15 + 10 − 6 = 19 units/hour, so work done = 8 × 19 = 152 units. Remaining work = 240 − 152 = 88 units. After A is closed, B and C work at 10 − 6 = 4 units/hour, taking 88/4 = 22 hours. Total time from the start = 8 + 22 = 30 hours.",
+    "e": "Total work = LCM(16, 24, 40) = 240 units. Efficiencies: A = +15, B = +10, C = −6 units/hour. Combined rate for the first 8 hours = 15 + 10 − 6 = 19 units/hour, so work done = 8 × 19 = 152 units. Remaining work = 240 − 152 = 88 units. After A is closed, B and C work at 10 − 6 = 4 units/hour, taking 88/4 = 22 hours. Total time from the start = 8 + 22 = 30 hours. Atah, sahi vikalp '30 hours' hai.",
     "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems"
   },
   {
@@ -66,17 +66,17 @@
     "oe": [
       "8.5% gain",
       "10% gain",
-      "12% gain",
-      "5% loss"
+      "5% loss",
+      "12% gain"
     ],
     "oh": [
       "8.5% gain",
       "10% gain",
-      "12% gain",
-      "5% loss"
+      "5% loss",
+      "12% gain"
     ],
-    "a": 2,
-    "e": "Let CP per item be ₹1 and total items be 100, so total CP = ₹100. MP = ₹1.40. Revenue = 25 × 1.40 + 50 × (1.40 × 0.80) + 25 × (1.40 × 0.60) = 35 + 56 + 21 = ₹112. Gain = ₹12 on ₹100, i.e. 12% gain.",
+    "a": 3,
+    "e": "Let CP per item be ₹1 and total items be 100, so total CP = ₹100. MP = ₹1.40. Revenue = 25 × 1.40 + 50 × (1.40 × 0.80) + 25 × (1.40 × 0.60) = 35 + 56 + 21 = ₹112. Gain = ₹12 on ₹100, i.e. 12% gain. Atah, sahi vikalp '12% gain' hai.",
     "topic_tag": "maths.discount.discount_problems"
   },
   {
@@ -84,19 +84,19 @@
     "qe": "Find the value of (4/3)tan²60° + 3sin²60° − 2cosec²60° − (3/4)cot²60°.",
     "qh": "(4/3)tan²60° + 3sin²60° − 2cosec²60° − (3/4)cot²60° का मान ज्ञात कीजिए।",
     "oe": [
-      "3.5",
       "10/3",
-      "13/3",
-      "3.25"
+      "3.5",
+      "3.25",
+      "13/3"
     ],
     "oh": [
-      "3.5",
       "10/3",
-      "13/3",
-      "3.25"
+      "3.5",
+      "3.25",
+      "13/3"
     ],
-    "a": 1,
-    "e": "tan 60° = √3, sin 60° = √3/2, cosec 60° = 2/√3, cot 60° = 1/√3. Substitute: (4/3)(3) + 3(3/4) − 2(4/3) − (3/4)(1/3) = 4 + 9/4 − 8/3 − 1/4 = 4 + 2 − 8/3 = 6 − 8/3 = 10/3.",
+    "a": 0,
+    "e": "tan 60° = √3, sin 60° = √3/2, cosec 60° = 2/√3, cot 60° = 1/√3. Substitute: (4/3)(3) + 3(3/4) − 2(4/3) − (3/4)(1/3) = 4 + 9/4 − 8/3 − 1/4 = 4 + 2 − 8/3 = 6 − 8/3 = 10/3. Atah, sahi vikalp '10/3' hai.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
@@ -105,18 +105,18 @@
     "qh": "यदि 8-अंकीय संख्या 179x091y, 88 से विभाज्य है, तो (5x - 8y) का मान क्या है?",
     "oe": [
       "4",
-      "7",
+      "5",
       "9",
-      "5"
+      "7"
     ],
     "oh": [
       "4",
-      "7",
+      "5",
       "9",
-      "5"
+      "7"
     ],
     "a": 0,
-    "e": "A number divisible by 88 must be divisible by both 8 and 11. For divisibility by 8: Last 3 digits '91y' must be divisible by 8. Evaluating 912 ÷ 8 = 114 ⇒ y = 2. For divisibility by 11: Difference of sum of alternate digits must be 0 or a multiple of 11. Sum of odd places: y + 9 + x + 7 = 2 + 9 + x + 7 = 18 + x. Sum of even places: 1 + 0 + 9 + 1 = 11. Difference: (18 + x) - 11 = 7 + x ⇒ 7 + x = 11 ⇒ x = 4. Required value of (5x - 8y) = 5(4) - 8(2) = 20 - 16 = 4.",
+    "e": "A number divisible by 88 must be divisible by both 8 and 11. For divisibility by 8: Last 3 digits '91y' must be divisible by 8. Evaluating 912 ÷ 8 = 114 ⇒ y = 2. For divisibility by 11: Difference of sum of alternate digits must be 0 or a multiple of 11. Sum of odd places: y + 9 + x + 7 = 2 + 9 + x + 7 = 18 + x. Sum of even places: 1 + 0 + 9 + 1 = 11. Difference: (18 + x) - 11 = 7 + x ⇒ 7 + x = 11 ⇒ x = 4. Required value of (5x - 8y) = 5(4) - 8(2) = 20 - 16 = 4. Atah, sahi vikalp '4' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -125,18 +125,18 @@
     "qh": "एक व्यक्ति ने अपनी पूंजी का एक-चौथाई 8% साधारण ब्याज पर, दो-तिहाई 10% पर और शेष 12% पर निवेश किया। यदि ब्याज से उसकी कुल वार्षिक आय ₹638 है, तो पूंजी ज्ञात कीजिए।",
     "oe": [
       "₹6000",
+      "₹6200",
       "₹6500",
-      "₹6600",
-      "₹6200"
+      "₹6600"
     ],
     "oh": [
       "₹6000",
+      "₹6200",
       "₹6500",
-      "₹6600",
-      "₹6200"
+      "₹6600"
     ],
-    "a": 2,
-    "e": "Let total capital = 1200x. First part = 300x at 8%, second = 800x at 10%, remainder = 100x at 12%. Total interest = 24x + 80x + 12x = 116x = 638 ⇒ x = 5.5. Capital = 1200 × 5.5 = ₹6600.",
+    "a": 3,
+    "e": "Let total capital = 1200x. First part = 300x at 8%, second = 800x at 10%, remainder = 100x at 12%. Total interest = 24x + 80x + 12x = 116x = 638 ⇒ x = 5.5. Capital = 1200 × 5.5 = ₹6600. Atah, sahi vikalp '₹6600' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -144,19 +144,19 @@
     "qe": "If a + b + c = 11 and ab + bc + ca = 38, then a^3 + b^3 + c^3 - 3abc is:",
     "qh": "यदि a + b + c = 11 और ab + bc + ca = 38 है, तो a^3 + b^3 + c^3 - 3abc है:",
     "oe": [
-      "77",
-      "88",
       "66",
-      "44"
+      "77",
+      "44",
+      "88"
     ],
     "oh": [
-      "77",
-      "88",
       "66",
-      "44"
+      "77",
+      "44",
+      "88"
     ],
-    "a": 0,
-    "e": "We know that: a^3 + b^3 + c^3 - 3abc = (a + b + c)[(a + b + c)^2 - 3(ab + bc + ca)]. Substituting given values: 11 × [11^2 - 3(38)] = 11 × [121 - 114] = 11 × 7 = 77.",
+    "a": 1,
+    "e": "We know that: a^3 + b^3 + c^3 - 3abc = (a + b + c)[(a + b + c)^2 - 3(ab + bc + ca)]. Substituting given values: 11 × [11^2 - 3(38)] = 11 × [121 - 114] = 11 × 7 = 77. Atah, sahi vikalp '77' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -164,19 +164,19 @@
     "qe": "A train covers a distance of 3584 km in 2 days 8 hours. If it covers 1440 km on the first day and 1608 km on the second day, by how much does the average speed of the remaining part differ from the average speed of the whole journey?",
     "qh": "एक ट्रेन 3584 किमी की दूरी 2 दिन 8 घंटे में तय करती है। यदि वह पहले दिन 1440 किमी और दूसरे दिन 1608 किमी तय करती है, तो शेष भाग की औसत गति पूरी यात्रा की औसत गति से कितनी भिन्न है?",
     "oe": [
-      "12 kmph",
-      "3 kmph",
       "2 kmph",
-      "10 kmph"
+      "12 kmph",
+      "10 kmph",
+      "3 kmph"
     ],
     "oh": [
-      "12 kmph",
-      "3 kmph",
       "2 kmph",
-      "10 kmph"
+      "12 kmph",
+      "10 kmph",
+      "3 kmph"
     ],
-    "a": 1,
-    "e": "Total time = 2 days + 8 hours = 48 + 8 = 56 hours. Average speed of whole journey = (3584)/(56) = 64 kmph. Remaining distance = 3584 - (1440 + 1608) = 3584 - 3048 = 536 km. Remaining time left = 8 hours. Average speed of remaining part = (536)/(8) = 67 kmph. Difference between average speeds = 67 - 64 = 3 kmph.",
+    "a": 3,
+    "e": "Total time = 2 days + 8 hours = 48 + 8 = 56 hours. Average speed of whole journey = (3584)/(56) = 64 kmph. Remaining distance = 3584 - (1440 + 1608) = 3584 - 3048 = 536 km. Remaining time left = 8 hours. Average speed of remaining part = (536)/(8) = 67 kmph. Difference between average speeds = 67 - 64 = 3 kmph. Atah, sahi vikalp '3 kmph' hai.",
     "topic_tag": "maths.train.train_speed_problems"
   },
   {
@@ -184,19 +184,19 @@
     "qe": "The ratio of boys and girls in a school was 5:3. Some new boys and girls were admitted to the school, in the ratio 5:7. At this, the total number of students in the school became 1200, and the ratio of boys and girls became 7:5. The number of students in the school before new admissions was:",
     "qh": "एक स्कूल में लड़कों और लड़कियों का अनुपात 5:3 था। कुछ नए लड़कों और लड़कियों को 5:7 के अनुपात में प्रवेश दिया गया। इससे स्कूल में छात्रों की कुल संख्या 1200 हो गई और लड़कों और लड़कियों का अनुपात 7:5 हो गया। नए प्रवेश से पहले स्कूल में छात्रों की संख्या थी:",
     "oe": [
-      "960",
       "700",
-      "800",
-      "900"
+      "960",
+      "900",
+      "800"
     ],
     "oh": [
-      "960",
       "700",
-      "800",
-      "900"
+      "960",
+      "900",
+      "800"
     ],
-    "a": 0,
-    "e": "Final stats: Total students = 1200, Ratio B:G = 7:5 ⇒ Boys = 700, Girls = 500. Let initial student scale factor be x (Boys=5x, Girls=3x) and new admission factor be y (Boys=5y, Girls=7y). Equations: 5x + 5y = 700 ⇒ x + y = 140 and 3x + 7y = 500. Solving the linear system yields x = 120. Initial total students = 5x + 3x = 8x = 8 × 120 = 960.",
+    "a": 1,
+    "e": "Final stats: Total students = 1200, Ratio B:G = 7:5 ⇒ Boys = 700, Girls = 500. Let initial student scale factor be x (Boys=5x, Girls=3x) and new admission factor be y (Boys=5y, Girls=7y). Equations: 5x + 5y = 700 ⇒ x + y = 140 and 3x + 7y = 500. Solving the linear system yields x = 120. Initial total students = 5x + 3x = 8x = 8 × 120 = 960. Atah, sahi vikalp '960' hai.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
@@ -204,19 +204,19 @@
     "qe": "A sum of money amounts to ₹18,600 after 3 years and to ₹27,900 after 6 years at a certain rate percent p.a., when interest is compounded annually. The sum is:",
     "qh": "कोई राशि एक निश्चित दर पर 3 वर्ष बाद ₹18,600 और 6 वर्ष बाद ₹27,900 हो जाती है। राशि है:",
     "oe": [
-      "₹12,400",
+      "₹13,500",
       "₹14,600",
       "₹15,200",
-      "₹13,500"
+      "₹12,400"
     ],
     "oh": [
-      "₹12,400",
+      "₹13,500",
       "₹14,600",
       "₹15,200",
-      "₹13,500"
+      "₹12,400"
     ],
-    "a": 0,
-    "e": "Since the time intervals are equal (0 to 3 years and 3 to 6 years), the principal and amounts form a geometric progression. (P)/(A_1) = (A_1)/(A_2) ⇒ P = (A_1^2)/(A_2) = (18600 × 18600)/(27900) = ₹12,400.",
+    "a": 3,
+    "e": "Since the time intervals are equal (0 to 3 years and 3 to 6 years), the principal and amounts form a geometric progression. (P)/(A_1) = (A_1)/(A_2) ⇒ P = (A_1^2)/(A_2) = (18600 × 18600)/(27900) = ₹12,400. Atah, sahi vikalp '₹12,400' hai.",
     "topic_tag": "maths.compound_interest.compound_interest_problems"
   },
   {
@@ -224,19 +224,19 @@
     "qe": "In triangle ABC, the bisectors of ∠B and ∠C meet at point I inside the triangle. If ∠BIC = 122°, then the measure of ∠A is:",
     "qh": "triangle ABC में, ∠B और ∠C के द्विभाजक (bisectors) त्रिभुज के अंदर बिंदु I पर मिलते हैं। यदि ∠BIC = 122° है, तो ∠A का मान है:",
     "oe": [
-      "64°",
-      "62°",
+      "60°",
       "58°",
-      "60°"
+      "62°",
+      "64°"
     ],
     "oh": [
-      "64°",
-      "62°",
+      "60°",
       "58°",
-      "60°"
+      "62°",
+      "64°"
     ],
-    "a": 0,
-    "e": "Angle at the incenter is given by the formula: ∠BIC = 90° + (∠A)/(2). Substituting value: 122° = 90° + (∠A)/(2) ⇒ (∠A)/(2) = 32° ⇒ ∠A = 64°.",
+    "a": 3,
+    "e": "Angle at the incenter is given by the formula: ∠BIC = 90° + (∠A)/(2). Substituting value: 122° = 90° + (∠A)/(2) ⇒ (∠A)/(2) = 32° ⇒ ∠A = 64°. Atah, sahi vikalp '64°' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -256,7 +256,7 @@
       "₹1280"
     ],
     "a": 1,
-    "e": "Loss at ₹1170 = CP − 1170. Gain at ₹1450 = 1450 − CP. Since the loss equals the gain: CP − 1170 = 1450 − CP ⇒ 2CP = 2620 ⇒ CP = ₹1310.",
+    "e": "Loss at ₹1170 = CP − 1170. Gain at ₹1450 = 1450 − CP. Since the loss equals the gain: CP − 1170 = 1450 − CP ⇒ 2CP = 2620 ⇒ CP = ₹1310. Atah, sahi vikalp '₹1310' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -264,19 +264,19 @@
     "qe": "The price of oil is increased by 20%. However, its consumption decreased by 8(1)/(3)%. What is the percentage increase or decrease in the expenditure on it?",
     "qh": "तेल की कीमत में 20% की वृद्धि हुई। हालाँकि, इसकी खपत में 8(1)/(3)% की कमी आई। इसके खर्च में कितने प्रतिशत की वृद्धि या कमी हुई?",
     "oe": [
-      "10% increase",
       "12% increase",
       "5% decrease",
-      "8% increase"
+      "8% increase",
+      "10% increase"
     ],
     "oh": [
-      "10% increase",
       "12% increase",
       "5% decrease",
-      "8% increase"
+      "8% increase",
+      "10% increase"
     ],
-    "a": 0,
-    "e": "Price increase of 20% = (1)/(5) ⇒ Price ratio = 5 : 6. Consumption decrease of 8(1)/(3)% = (1)/(12) ⇒ Consumption ratio = 12 : 11. Expenditure ratio = (5 × 12) : (6 × 11) = 60 : 66. Percentage change = (6)/(60) × 100 = 10% increase.",
+    "a": 3,
+    "e": "Price increase of 20% = (1)/(5) ⇒ Price ratio = 5 : 6. Consumption decrease of 8(1)/(3)% = (1)/(12) ⇒ Consumption ratio = 12 : 11. Expenditure ratio = (5 × 12) : (6 × 11) = 60 : 66. Percentage change = (6)/(60) × 100 = 10% increase. Atah, sahi vikalp '10% increase' hai.",
     "topic_tag": "maths.percentage.percentage_problems"
   },
   {
@@ -284,19 +284,19 @@
     "qe": "If x^4 + x^-4 = 194, find one of the values of (x - 2)^2.",
     "qh": "यदि x^4 + x^-4 = 194 है, तो (x - 2)^2 का एक मान ज्ञात कीजिए।",
     "oe": [
-      "3",
-      "1",
       "5",
-      "4"
+      "4",
+      "1",
+      "3"
     ],
     "oh": [
-      "3",
-      "1",
       "5",
-      "4"
+      "4",
+      "1",
+      "3"
     ],
-    "a": 0,
-    "e": "Given: x^4 + (1)/(x^4) = 194 ⇒ (x^2 + (1)/(x^2))^2 - 2 = 194 ⇒ x^2 + (1)/(x^2) = √(196) = 14. Downscaling again: (x + (1)/(x))^2 - 2 = 14 ⇒ x + (1)/(x) = √(16) = 4. Forming equation: x^2 - 4x + 1 = 0 ⇒ x^2 - 4x = -1. Target expression: (x - 2)^2 = x^2 - 4x + 4. Substituting x^2 - 4x = -1 ⇒ -1 + 4 = 3.",
+    "a": 3,
+    "e": "Given: x^4 + (1)/(x^4) = 194 ⇒ (x^2 + (1)/(x^2))^2 - 2 = 194 ⇒ x^2 + (1)/(x^2) = √(196) = 14. Downscaling again: (x + (1)/(x))^2 - 2 = 14 ⇒ x + (1)/(x) = √(16) = 4. Forming equation: x^2 - 4x + 1 = 0 ⇒ x^2 - 4x = -1. Target expression: (x - 2)^2 = x^2 - 4x + 4. Substituting x^2 - 4x = -1 ⇒ -1 + 4 = 3. Atah, sahi vikalp '3' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -304,19 +304,19 @@
     "qe": "A solid metallic sphere of radius 8 cm is melted and drawn into a wire of uniform cross-section. If the length of the wire is 24 m, find its radius.",
     "qh": "8 सेमी त्रिज्या वाले एक ठोस धातु के गोले को पिघलाकर एक समान क्रॉस-सेक्शन के तार में खींचा जाता है। यदि तार की लंबाई 24 मीटर है, तो इसकी त्रिज्या ज्ञात कीजिए।",
     "oe": [
-      "1.06 cm",
+      "1.2 cm",
       "0.53 cm",
-      "0.84 cm",
-      "1.2 cm"
+      "1.06 cm",
+      "0.84 cm"
     ],
     "oh": [
-      "1.06 cm",
+      "1.2 cm",
       "0.53 cm",
-      "0.84 cm",
-      "1.2 cm"
+      "1.06 cm",
+      "0.84 cm"
     ],
     "a": 1,
-    "e": "Volume of sphere = volume of cylindrical wire. (4/3)π(8)³ = πr²(2400) ⇒ (4/3)(512) = 2400r² ⇒ r² = 2048/7200 ≈ 0.2844 ⇒ r ≈ 0.53 cm.",
+    "e": "Volume of sphere = volume of cylindrical wire. (4/3)π(8)³ = πr²(2400) ⇒ (4/3)(512) = 2400r² ⇒ r² = 2048/7200 ≈ 0.2844 ⇒ r ≈ 0.53 cm. Atah, sahi vikalp '0.53 cm' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -324,19 +324,19 @@
     "qe": "If 5sin θ = 3cos θ, then find the value of (5sin θ − 2cos θ)/(5sin θ + 2cos θ).",
     "qh": "यदि 5sin θ = 3cos θ है, तो (5sin θ − 2cos θ)/(5sin θ + 2cos θ) का मान ज्ञात कीजिए।",
     "oe": [
-      "1/5",
+      "2/7",
       "1/8",
-      "3/5",
-      "2/7"
+      "1/5",
+      "3/5"
     ],
     "oh": [
-      "1/5",
+      "2/7",
       "1/8",
-      "3/5",
-      "2/7"
+      "1/5",
+      "3/5"
     ],
-    "a": 0,
-    "e": "5sin θ = 3cos θ ⇒ tan θ = 3/5. Dividing numerator and denominator by cos θ: (5tan θ − 2)/(5tan θ + 2) = (3 − 2)/(3 + 2) = 1/5.",
+    "a": 2,
+    "e": "5sin θ = 3cos θ ⇒ tan θ = 3/5. Dividing numerator and denominator by cos θ: (5tan θ − 2)/(5tan θ + 2) = (3 − 2)/(3 + 2) = 1/5. Atah, sahi vikalp '1/5' hai.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
@@ -344,19 +344,19 @@
     "qe": "The average age of 120 students in a group is 13.56 years. 35% are girls and rest are boys. If the ratio of the average age of boys and girls is 6:5, what is the average age of the girls?",
     "qh": "एक समूह में 120 छात्रों की औसत आयु 13.56 वर्ष है। 35% लड़कियां हैं और शेष लड़के हैं। यदि लड़कों और लड़कियों की औसत आयु का अनुपात 6:5 है, तो लड़कियों की औसत आयु क्या है?",
     "oe": [
-      "12 years",
-      "11.6 years",
       "14.4 years",
-      "12.8 years"
+      "11.6 years",
+      "12.8 years",
+      "12 years"
     ],
     "oh": [
-      "12 years",
-      "11.6 years",
       "14.4 years",
-      "12.8 years"
+      "11.6 years",
+      "12.8 years",
+      "12 years"
     ],
-    "a": 0,
-    "e": "Ratio of count of Girls to Boys = 35% : 65% = 7 : 13. Let average age of girls be 5x and boys be 6x. Weighted average: (7(5x) + 13(6x))/(7 + 13) = 13.56 (35x + 78x)/(20) = 13.56 ⇒ 113x = 271.2 ⇒ x = 2.4. Average age of girls = 5x = 5 × 2.4 = 12 years.",
+    "a": 3,
+    "e": "Ratio of count of Girls to Boys = 35% : 65% = 7 : 13. Let average age of girls be 5x and boys be 6x. Weighted average: (7(5x) + 13(6x))/(7 + 13) = 13.56 (35x + 78x)/(20) = 13.56 ⇒ 113x = 271.2 ⇒ x = 2.4. Average age of girls = 5x = 5 × 2.4 = 12 years. Atah, sahi vikalp '12 years' hai.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
@@ -364,19 +364,19 @@
     "qe": "A boat can go 3 km upstream and 5 km downstream in 55 minutes. It can also go 4 km upstream and 9 km downstream in 1 hour 25 minutes. In how much time will it go 57.6 km downstream?",
     "qh": "एक नाव 3 किमी प्रतिकूल और 5 किमी अनुकूल 55 मिनट में जा सकती है। यह 4 किमी प्रतिकूल और 9 किमी अनुकूल 1 घंटा 25 मिनट में जा सकती है। 57.6 किमी अनुकूल जाने में कितना समय लगेगा?",
     "oe": [
-      "4.4 hours",
-      "4.8 hours",
       "5.2 hours",
-      "5.4 hours"
+      "4.8 hours",
+      "5.4 hours",
+      "4.4 hours"
     ],
     "oh": [
-      "4.4 hours",
-      "4.8 hours",
       "5.2 hours",
-      "5.4 hours"
+      "4.8 hours",
+      "5.4 hours",
+      "4.4 hours"
     ],
     "a": 1,
-    "e": "Let upstream and downstream speeds be u and d km/h. 3/u + 5/d = 55/60 and 4/u + 9/d = 85/60. Solving gives u = 6 km/h and d = 12 km/h. Time for 57.6 km downstream = 57.6/12 = 4.8 hours.",
+    "e": "Let upstream and downstream speeds be u and d km/h. 3/u + 5/d = 55/60 and 4/u + 9/d = 85/60. Solving gives u = 6 km/h and d = 12 km/h. Time for 57.6 km downstream = 57.6/12 = 4.8 hours. Atah, sahi vikalp '4.8 hours' hai.",
     "topic_tag": "maths.boats_and_streams.boat_stream_problems"
   },
   {
@@ -384,19 +384,19 @@
     "qe": "A income is 60% less than B. B income is 20% more than C. If A income is ₹x and C income is ₹y, find x:y.",
     "qh": "A की आय B से 60% कम है। B की आय C से 20% अधिक है। यदि A की आय ₹x और C की आय ₹y है, तो x:y ज्ञात कीजिए।",
     "oe": [
+      "None",
       "12 : 25",
-      "25 : 12",
       "3 : 5",
-      "None"
+      "25 : 12"
     ],
     "oh": [
+      "None",
       "12 : 25",
-      "25 : 12",
       "3 : 5",
-      "None"
+      "25 : 12"
     ],
-    "a": 0,
-    "e": "Let C's income = 100. Then B's income = 120. A's income is 60% less than B ⇒ 120 × 0.40 = 48. Therefore, ratio x:y = A:C = 48 : 100 = 12 : 25.",
+    "a": 1,
+    "e": "Let C's income = 100. Then B's income = 120. A's income is 60% less than B ⇒ 120 × 0.40 = 48. Therefore, ratio x:y = A:C = 48 : 100 = 12 : 25. Atah, sahi vikalp '12 : 25' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -404,19 +404,19 @@
     "qe": "A can do 40% of a work in 12 days, B can do 60% of the same work in 15 days. Both work together for 10 days. C completes the remaining work in 4 days. A, B, C together will complete the same work in:",
     "qh": "A किसी कार्य का 40%, 12 दिनों में कर सकता है, B उसी कार्य का 60%, 15 दिनों में कर सकता है। दोनों 10 दिनों तक साथ काम करते हैं। C शेष कार्य को 4 दिनों में पूरा करता है। A, B, C मिलकर उसी कार्य को कितने समय में पूरा करेंगे?",
     "oe": [
+      "9 days",
       "7.14 days",
       "10 days",
-      "8 days",
-      "9 days"
+      "8 days"
     ],
     "oh": [
+      "9 days",
       "7.14 days",
       "10 days",
-      "8 days",
-      "9 days"
+      "8 days"
     ],
-    "a": 0,
-    "e": "A completes the work in 12/0.40 = 30 days and B in 15/0.60 = 25 days. Take total work = 150 units, so A = 5 and B = 6 units/day. In 10 days they finish 10 × 11 = 110 units. Remaining 40 units are done by C in 4 days, so C = 10 units/day. Combined rate = 5 + 6 + 10 = 21 units/day. Time = 150/21 = 7.14 days.",
+    "a": 1,
+    "e": "A completes the work in 12/0.40 = 30 days and B in 15/0.60 = 25 days. Take total work = 150 units, so A = 5 and B = 6 units/day. In 10 days they finish 10 × 11 = 110 units. Remaining 40 units are done by C in 4 days, so C = 10 units/day. Combined rate = 5 + 6 + 10 = 21 units/day. Time = 150/21 = 7.14 days. Atah, sahi vikalp '7.14 days' hai.",
     "topic_tag": "maths.time_and_work.time_and_work_problems"
   },
   {
@@ -424,19 +424,19 @@
     "qe": "In a trapezium ABCD, AB || CD and the diagonals AC and BD intersect at O. If AB = 3CD, then the ratio of the areas of triangle AOB and triangle COD is:",
     "qh": "एक समलंब ABCD में, AB || CD और विकर्ण AC और BD, O पर प्रतिच्छेद करते हैं। यदि AB = 3CD है, तो triangle AOB और triangle COD के क्षेत्रफल का अनुपात है:",
     "oe": [
-      "9 : 1",
-      "3 : 1",
+      "1 : 9",
       "6 : 1",
-      "1 : 9"
+      "9 : 1",
+      "3 : 1"
     ],
     "oh": [
-      "9 : 1",
-      "3 : 1",
+      "1 : 9",
       "6 : 1",
-      "1 : 9"
+      "9 : 1",
+      "3 : 1"
     ],
-    "a": 0,
-    "e": "triangle AOB is similar to triangle COD by AA similarity criterion (alternate interior angles are equal). By the area similarity theorem: Area(triangle AOB)Area(triangle COD) = ((AB)/(CD))^2 = ((3)/(1))^2 = 9 : 1.",
+    "a": 2,
+    "e": "triangle AOB is similar to triangle COD by AA similarity criterion (alternate interior angles are equal). By the area similarity theorem: Area(triangle AOB)Area(triangle COD) = ((AB)/(CD))^2 = ((3)/(1))^2 = 9 : 1. Atah, sahi vikalp '9 : 1' hai.",
     "topic_tag": "maths.ratio.ratio_and_proportion_problems"
   },
   {
@@ -445,18 +445,18 @@
     "qh": "यदि a+b=5 और ab=3 है, तो a^4+b^4 का मान ज्ञात कीजिए।",
     "oe": [
       "343",
+      "430",
       "361",
-      "427",
-      "430"
+      "427"
     ],
     "oh": [
       "343",
+      "430",
       "361",
-      "427",
-      "430"
+      "427"
     ],
     "a": 0,
-    "e": "Squaring a+b=5 ⇒ a^2 + b^2 + 2ab = 25 ⇒ a^2 + b^2 + 2(3) = 25 ⇒ a^2 + b^2 = 19. Squaring again: (a^2 + b^2)^2 = 19^2 ⇒ a^4 + b^4 + 2(ab)^2 = 361 a^4 + b^4 + 2(3)^2 = 361 ⇒ a^4 + b^4 + 18 = 361 ⇒ a^4 + b^4 = 361 - 18 = 343.",
+    "e": "Squaring a+b=5 ⇒ a^2 + b^2 + 2ab = 25 ⇒ a^2 + b^2 + 2(3) = 25 ⇒ a^2 + b^2 = 19. Squaring again: (a^2 + b^2)^2 = 19^2 ⇒ a^4 + b^4 + 2(ab)^2 = 361 a^4 + b^4 + 2(3)^2 = 361 ⇒ a^4 + b^4 + 18 = 361 ⇒ a^4 + b^4 = 361 - 18 = 343. Atah, sahi vikalp '343' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -464,19 +464,19 @@
     "qe": "The price of an article is cut by 10%. To restore it to its original value, the new price must be increased by:",
     "qh": "एक वस्तु की कीमत में 10% की कटौती की जाती है। इसे इसके मूल मूल्य पर वापस लाने के लिए, नई कीमत में कितनी वृद्धि की जानी चाहिए?",
     "oe": [
-      "11(1)/(9)%",
-      "10%",
       "9(1)/(11)%",
+      "10%",
+      "11(1)/(9)%",
       "12.5%"
     ],
     "oh": [
-      "11(1)/(9)%",
-      "10%",
       "9(1)/(11)%",
+      "10%",
+      "11(1)/(9)%",
       "12.5%"
     ],
-    "a": 0,
-    "e": "Let initial value = 100. New value after 10% cut = 90. Increase needed to reach back to 100 = 10 units on a base of 90. Required percentage = (10)/(90) × 100 = 11(1)/(9)%.",
+    "a": 2,
+    "e": "Let initial value = 100. New value after 10% cut = 90. Increase needed to reach back to 100 = 10 units on a base of 90. Required percentage = (10)/(90) × 100 = 11(1)/(9)%. Atah, sahi vikalp '11(1)/(9)%' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -485,18 +485,18 @@
     "qh": "एक बेलन का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए यदि इसका आयतन 1540 cm^3 और ऊँचाई 10 cm है।",
     "oe": [
       "440 cm^2",
-      "220 cm^2",
       "616 cm^2",
+      "220 cm^2",
       "308 cm^2"
     ],
     "oh": [
       "440 cm^2",
-      "220 cm^2",
       "616 cm^2",
+      "220 cm^2",
       "308 cm^2"
     ],
     "a": 0,
-    "e": "Volume of a cylinder = π r^2 h = 1540. (22)/(7) × r^2 × 10 = 1540 ⇒ 220 r^2 = 10780 ⇒ r^2 = 49 ⇒ r = 7 cm. Curved Surface Area (CSA) = 2π rh = 2 × (22)/(7) × 7 × 10 = 440 cm^2.",
+    "e": "Volume of a cylinder = π r^2 h = 1540. (22)/(7) × r^2 × 10 = 1540 ⇒ 220 r^2 = 10780 ⇒ r^2 = 49 ⇒ r = 7 cm. Curved Surface Area (CSA) = 2π rh = 2 × (22)/(7) × 7 × 10 = 440 cm^2. Atah, sahi vikalp '440 cm^2' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -516,7 +516,7 @@
       "₹3,90,000"
     ],
     "a": 0,
-    "e": "Let CP for A be x. Successive transaction: x × 1.10 × 1.05 = 462000 1.155 x = 462000 ⇒ x = (462000)/(1.155) = ₹4,00,000.",
+    "e": "Let CP for A be x. Successive transaction: x × 1.10 × 1.05 = 462000 1.155 x = 462000 ⇒ x = (462000)/(1.155) = ₹4,00,000. Atah, sahi vikalp '₹4,00,000' hai.",
     "topic_tag": "maths.profit_and_loss.profit_loss_problems"
   },
   {
@@ -525,18 +525,18 @@
     "qh": "यदि sin θ + cos θ = p और sec θ + cosec θ = q है, तो q(p² − 1) का मान क्या है?",
     "oe": [
       "2p",
-      "p",
       "2",
+      "p",
       "p^2"
     ],
     "oh": [
       "2p",
-      "p",
       "2",
+      "p",
       "p^2"
     ],
     "a": 0,
-    "e": "p² − 1 = (sin θ + cos θ)² − 1 = 1 + 2sin θ cos θ − 1 = 2sin θ cos θ. Also q = sec θ + cosec θ = (sin θ + cos θ)/(sin θ cos θ) = p/(sin θ cos θ). Therefore q(p² − 1) = [p/(sin θ cos θ)] × 2sin θ cos θ = 2p.",
+    "e": "p² − 1 = (sin θ + cos θ)² − 1 = 1 + 2sin θ cos θ − 1 = 2sin θ cos θ. Also q = sec θ + cosec θ = (sin θ + cos θ)/(sin θ cos θ) = p/(sin θ cos θ). Therefore q(p² − 1) = [p/(sin θ cos θ)] × 2sin θ cos θ = 2p. Atah, sahi vikalp '2p' hai.",
     "topic_tag": "maths.trigonometry.trigonometry_problems"
   },
   {
@@ -544,19 +544,19 @@
     "qe": "The HCF of two numbers is 23 and other two factors of their LCM are 13 and 14. The larger of the two numbers is:",
     "qh": "दो संख्याओं का HCF 23 है और उनके LCM के अन्य दो गुणनखंड 13 और 14 हैं। दो संख्याओं में से बड़ी संख्या है:",
     "oe": [
-      "322",
       "299",
+      "322",
       "345",
       "None"
     ],
     "oh": [
-      "322",
       "299",
+      "322",
       "345",
       "None"
     ],
-    "a": 0,
-    "e": "Since the numbers share an HCF of 23, they can be expressed as 23a and 23b, where a and b are co-prime factors of the LCM. Given factors are 13 and 14. The numbers are 23 × 13 = 299 and 23 × 14 = 322. The larger number is 322.",
+    "a": 1,
+    "e": "Since the numbers share an HCF of 23, they can be expressed as 23a and 23b, where a and b are co-prime factors of the LCM. Given factors are 13 and 14. The numbers are 23 × 13 = 299 and 23 × 14 = 322. The larger number is 322. Atah, sahi vikalp '322' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -564,19 +564,19 @@
     "qe": "If a:b = 2:3 and b:c = 4:5, find a^2:b^2:bc.",
     "qh": "यदि a:b=2:3 और b:c=4:5 है, तो a^2:b^2:bc ज्ञात कीजिए।",
     "oe": [
+      "4 : 9 : 15",
       "64 : 144 : 180",
       "16 : 36 : 45",
-      "4 : 9 : 15",
       "None"
     ],
     "oh": [
+      "4 : 9 : 15",
       "64 : 144 : 180",
       "16 : 36 : 45",
-      "4 : 9 : 15",
       "None"
     ],
-    "a": 1,
-    "e": "Combine the ratios making B equal: a:b = 8:12 and b:c = 12:15 ⇒ a:b:c = 8:12:15. Target ratio: a^2 : b^2 : bc = 8^2 : 12^2 : (12 × 15) = 64 : 144 : 180. Simplifying by dividing by 4: 16 : 36 : 45.",
+    "a": 2,
+    "e": "Combine the ratios making B equal: a:b = 8:12 and b:c = 12:15 ⇒ a:b:c = 8:12:15. Target ratio: a^2 : b^2 : bc = 8^2 : 12^2 : (12 × 15) = 64 : 144 : 180. Simplifying by dividing by 4: 16 : 36 : 45. Atah, sahi vikalp '16 : 36 : 45' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -596,7 +596,7 @@
       "2"
     ],
     "a": 0,
-    "e": "Powers of 3 modulo 5: 3¹ ≡ 3, 3² ≡ 4, 3³ ≡ 2, 3⁴ ≡ 1. Cyclicity is 4. Since 21 ÷ 4 leaves remainder 1, 3^21 ≡ 3¹ ≡ 3 (mod 5).",
+    "e": "Powers of 3 modulo 5: 3¹ ≡ 3, 3² ≡ 4, 3³ ≡ 2, 3⁴ ≡ 1. Cyclicity is 4. Since 21 ÷ 4 leaves remainder 1, 3^21 ≡ 3¹ ≡ 3 (mod 5). Atah, sahi vikalp '3' hai.",
     "topic_tag": "maths.number_system.number_system_problems"
   },
   {
@@ -605,18 +605,18 @@
     "qh": "5 पुरुष किसी कार्य को 20 दिन में कर सकते हैं। 10 महिलाएँ उसी कार्य को 15 दिन में कर सकती हैं। यदि 2 पुरुष और 6 महिलाएँ मिलकर काम शुरू करते हैं, तो काम कितने दिन में खत्म होगा?",
     "oe": [
       "16.67 days",
-      "15 days",
       "18 days",
+      "15 days",
       "12.5 days"
     ],
     "oh": [
       "16.67 days",
-      "15 days",
       "18 days",
+      "15 days",
       "12.5 days"
     ],
     "a": 0,
-    "e": "5 men complete the work in 20 days, so total work = 100 man-days. 10 women complete it in 15 days, so 150 woman-days = 100 man-days ⇒ 1 man = 1.5 women. The crew 2 men + 6 women = 3 women + 6 women = 9 women. Total work = 150 woman-days, so time = 150/9 = 16.67 days.",
+    "e": "5 men complete the work in 20 days, so total work = 100 man-days. 10 women complete it in 15 days, so 150 woman-days = 100 man-days ⇒ 1 man = 1.5 women. The crew 2 men + 6 women = 3 women + 6 women = 9 women. Total work = 150 woman-days, so time = 150/9 = 16.67 days. Atah, sahi vikalp '16.67 days' hai.",
     "topic_tag": "maths.time_and_work.time_and_work_problems"
   },
   {
@@ -624,19 +624,19 @@
     "qe": "If x^2 - 3x + 1 = 0, find the value of x^3 + (1)/(x^3).",
     "qh": "यदि x^2 - 3x + 1 = 0 है, तो x^3 + (1)/(x^3) का मान ज्ञात कीजिए।",
     "oe": [
-      "18",
       "21",
-      "27",
-      "15"
+      "15",
+      "18",
+      "27"
     ],
     "oh": [
-      "18",
       "21",
-      "27",
-      "15"
+      "15",
+      "18",
+      "27"
     ],
-    "a": 0,
-    "e": "Divide equation by x ⇒ x - 3 + (1)/(x) = 0 ⇒ x + (1)/(x) = 3. Cubing identity: x^3 + (1)/(x^3) = (x + (1)/(x))^3 - 3(x + (1)/(x)) = 3^3 - 3(3) = 27 - 9 = 18.",
+    "a": 2,
+    "e": "Divide equation by x ⇒ x - 3 + (1)/(x) = 0 ⇒ x + (1)/(x) = 3. Cubing identity: x^3 + (1)/(x^3) = (x + (1)/(x))^3 - 3(x + (1)/(x)) = 3^3 - 3(3) = 27 - 9 = 18. Atah, sahi vikalp '18' hai.",
     "topic_tag": "maths.arithmetic.arithmetic_problems"
   },
   {
@@ -645,18 +645,18 @@
     "qh": "5 सेमी त्रिज्या वाले वृत्त पर केंद्र से 13 सेमी दूर एक बिंदु से खींची गई स्पर्श रेखा की लंबाई ज्ञात कीजिए।",
     "oe": [
       "12 cm",
-      "10 cm",
       "8 cm",
-      "14 cm"
+      "14 cm",
+      "10 cm"
     ],
     "oh": [
       "12 cm",
-      "10 cm",
       "8 cm",
-      "14 cm"
+      "14 cm",
+      "10 cm"
     ],
     "a": 0,
-    "e": "The radius is perpendicular to the tangent at the point of contact, forming a right-angled triangle. By Pythagoras theorem: Tangent length = √(13^2 - 5^2) = √(169 - 25) = √(144) = 12 cm.",
+    "e": "The radius is perpendicular to the tangent at the point of contact, forming a right-angled triangle. By Pythagoras theorem: Tangent length = √(13^2 - 5^2) = √(169 - 25) = √(144) = 12 cm. Atah, sahi vikalp '12 cm' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
   {
@@ -664,19 +664,19 @@
     "qe": "The average of 10 numbers is 20. If every number is multiplied by 1.5, what will be the new average?",
     "qh": "10 संख्याओं का औसत 20 है। यदि प्रत्येक संख्या को 1.5 से गुणा किया जाए, तो नया औसत क्या होगा?",
     "oe": [
-      "30",
-      "20",
       "25",
-      "35"
+      "30",
+      "35",
+      "20"
     ],
     "oh": [
-      "30",
-      "20",
       "25",
-      "35"
+      "30",
+      "35",
+      "20"
     ],
-    "a": 0,
-    "e": "By linear transformation property of statistics: If every element in a data set is multiplied by a constant factor k, the average also gets multiplied by k. New Average = 20 × 1.5 = 30.",
+    "a": 1,
+    "e": "By linear transformation property of statistics: If every element in a data set is multiplied by a constant factor k, the average also gets multiplied by k. New Average = 20 × 1.5 = 30. Atah, sahi vikalp '30' hai.",
     "topic_tag": "maths.age.age_problems"
   },
   {
@@ -684,19 +684,19 @@
     "qe": "Evaluate the expression: 25% of 120 + 40% of 380.",
     "qh": "व्यंजक का मान ज्ञात कीजिए: 120 का 25% + 380 का 40%.",
     "oe": [
-      "182",
-      "190",
       "172",
-      "160"
+      "182",
+      "160",
+      "190"
     ],
     "oh": [
-      "182",
-      "190",
       "172",
-      "160"
+      "182",
+      "160",
+      "190"
     ],
-    "a": 0,
-    "e": "Step 1: 25% of 120 = (1)/(4) × 120 = 30. Step 2: 40% of 380 = 0.40 × 380 = 152. Sum = 30 + 152 = 182.",
+    "a": 1,
+    "e": "Step 1: 25% of 120 = (1)/(4) × 120 = 30. Step 2: 40% of 380 = 0.40 × 380 = 152. Sum = 30 + 152 = 182. Atah, sahi vikalp '182' hai.",
     "topic_tag": "maths.percentage.percentage_problems"
   }
 ]

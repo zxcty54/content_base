@@ -1,122 +1,122 @@
 [
   {
     "p_id": "ssc_eng_s3_01",
-    "qe": "Select the part that contains an error: 'The environment (A) / of the city (B) / is much more (C) / healthier than before (D).'",
-    "qh": "उस भाग का चयन करें जिसमें त्रुटि है: 'The environment (A) / of the city (B) / is much more (C) / healthier than before (D).'",
+    "qe": "Select the part that contains an error: 'One of my friends (A) / have gone (B) / to Delhi (C) / for a competition (D).'",
+    "qh": "उस भाग का चयन कीजिए जिसमें त्रुटि है: 'One of my friends (A) / have gone (B) / to Delhi (C) / for a competition (D).'",
     "oe": [
+      "D",
       "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
     "oh": [
+      "D",
       "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
     "a": 2,
-    "e": "Avoid Double Comparatives. 'Healthier' is already a comparative degree, so 'more' is redundant. Use 'much' for emphasis, but not 'more healthier'.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "'One of my friends' is singular, so the verb must be 'has gone'. Part B has the error. Atah, sahi vikalp 'B' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_02",
-    "qe": "The doctor said to the patient, 'Take these medicines twice a day for a week and come for a follow-up next Monday.'",
-    "qh": "The doctor said to the patient, 'Take these medicines twice a day for a week and come for a follow-up next Monday.'",
+    "qe": "She said, 'I am busy now.'",
+    "qh": "उसने कहा, 'I am busy now.'",
     "oe": [
-      "The doctor advised the patient to take those medicines twice a day for a week and go for a follow-up the following Monday",
-      "The doctor told the patient take these medicines",
-      "The doctor asked the patient to take those medicines",
-      "The doctor advised the patient to take these medicines"
+      "She said that she is busy now",
+      "She said that she had been busy now",
+      "She says that she was busy then",
+      "She said that she was busy then"
     ],
     "oh": [
-      "The doctor advised the patient to take those medicines twice a day for a week and go for a follow-up the following Monday",
-      "The doctor told the patient take these medicines",
-      "The doctor asked the patient to take those medicines",
-      "The doctor advised the patient to take these medicines"
+      "She said that she is busy now",
+      "She said that she had been busy now",
+      "She says that she was busy then",
+      "She said that she was busy then"
     ],
-    "a": 0,
-    "e": "'Advised' is appropriate for doctors. 'These' changes to 'those', 'come' changes to 'go', and 'next Monday' changes to 'the following Monday'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "In indirect speech, present tense 'am' changes to past 'was', and 'now' changes to 'then'. Atah, sahi vikalp 'She said that she was busy then' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_03",
-    "qe": "'In spite of the heavy rains, the match ______ to its logical conclusion.'",
-    "qh": "'In spite of the heavy rains, the match ______ to its logical conclusion.'",
+    "qe": "What is the meaning of the idiom 'To let the cat out of the bag'?",
+    "qh": "मुहावरे 'To let the cat out of the bag' का अर्थ क्या है?",
     "oe": [
-      "went on",
-      "went off",
-      "went through",
-      "went over"
+      "To escape danger",
+      "To act foolishly",
+      "To reveal a secret",
+      "To buy a cat"
     ],
     "oh": [
-      "went on",
-      "went off",
-      "went through",
-      "went over"
+      "To escape danger",
+      "To act foolishly",
+      "To reveal a secret",
+      "To buy a cat"
     ],
-    "a": 0,
-    "e": "'Went on' means continued. The match continued despite the weather.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 2,
+    "e": "'To let the cat out of the bag' means to reveal a secret, usually by mistake. Atah, sahi vikalp 'To reveal a secret' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_04",
-    "qe": "'A small room in a big house, hotel, or ship where glasses, dishes, and food are kept.'",
-    "qh": "'बड़े घर, होटल या जहाज का वह छोटा कमरा जहाँ बर्तन और भोजन रखा जाता है।'",
+    "qe": "One word for 'a person who speaks many languages':",
+    "qh": "'एक व्यक्ति जो कई भाषाएँ बोलता है' के लिए एक शब्द:",
     "oe": [
-      "Pantry",
-      "Larder",
-      "Attic",
-      "Mezzanine"
+      "Bilingual",
+      "Polyglot",
+      "Linguist",
+      "Orator"
     ],
     "oh": [
-      "Pantry",
-      "Larder",
-      "Attic",
-      "Mezzanine"
+      "Bilingual",
+      "Polyglot",
+      "Linguist",
+      "Orator"
     ],
-    "a": 0,
-    "e": "Pantry is the specific word for a room where provisions and kitchenware are stored.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 1,
+    "e": "A polyglot is a person who knows and can use several languages. Atah, sahi vikalp 'Polyglot' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_05",
-    "qe": "'If I had realized that the road was so slippery, I would not have driven so fast.'",
-    "qh": "'If I had realized that the road was so slippery, I would not have driven so fast.'",
+    "qe": "Improve the sentence: 'He is used to smoke.'",
+    "qh": "वाक्य सुधारिए: 'He is used to smoke.'",
     "oe": [
-      "had I realized",
-      "if I realized",
       "No improvement",
-      "if I have realized"
+      "He is used to smoking",
+      "He use to smoking",
+      "He is used to smoke"
     ],
     "oh": [
-      "had I realized",
-      "if I realized",
       "No improvement",
-      "if I have realized"
+      "He is used to smoking",
+      "He use to smoking",
+      "He is used to smoke"
     ],
-    "a": 2,
-    "e": "This is a Third Conditional sentence (If + had + V3, would have + V3). The sentence is grammatically correct.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 1,
+    "e": "'Used to' in the sense of being accustomed to is followed by a gerund, so 'smoking' is correct. Atah, sahi vikalp 'He is used to smoking' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_06",
     "qe": "Select the synonym of the word: EPHEMERAL",
     "qh": "EPHEMERAL का समानार्थी शब्द चुनिए:",
     "oe": [
+      "Constant",
       "Transitory",
       "Eternal",
-      "Durable",
-      "Constant"
+      "Durable"
     ],
     "oh": [
+      "Constant",
       "Transitory",
       "Eternal",
-      "Durable",
-      "Constant"
+      "Durable"
     ],
-    "a": 0,
-    "e": "Ephemeral means lasting for a very short time. Transitory (क्षणभंगुर) is the synonym.",
+    "a": 1,
+    "e": "Ephemeral means lasting for a very short time. Transitory (क्षणभंगुर) is the synonym. Atah, sahi vikalp 'Transitory' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   },
   {
@@ -124,300 +124,280 @@
     "qe": "Select the antonym of the word: GREGARIOUS",
     "qh": "GREGARIOUS का विलोम शब्द चुनिए:",
     "oe": [
-      "Sociable",
-      "Reserved",
       "Friendly",
-      "Talkative"
+      "Talkative",
+      "Sociable",
+      "Reserved"
     ],
     "oh": [
-      "Sociable",
-      "Reserved",
       "Friendly",
-      "Talkative"
+      "Talkative",
+      "Sociable",
+      "Reserved"
     ],
-    "a": 1,
-    "e": "Gregarious means fond of company; sociable. Reserved (अंतर्मुखी) is the opposite.",
+    "a": 3,
+    "e": "Gregarious means fond of company; sociable. Reserved (अंतर्मुखी) is the opposite. Atah, sahi vikalp 'Reserved' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_08",
-    "qe": "'To spill the beans.'",
-    "qh": "'To spill the beans.'",
+    "qe": "Change into passive voice: 'The teacher is explaining the lesson.'",
+    "qh": "निष्क्रिय वाच्य में बदलिए: 'The teacher is explaining the lesson.'",
     "oe": [
-      "To reveal a secret",
-      "To cook food",
-      "To waste money",
-      "To be clumsy"
+      "The lesson is being explained by the teacher",
+      "The lesson has been explained by the teacher",
+      "The lesson was being explained by the teacher",
+      "The lesson is explained by the teacher"
     ],
     "oh": [
-      "To reveal a secret",
-      "To cook food",
-      "To waste money",
-      "To be clumsy"
+      "The lesson is being explained by the teacher",
+      "The lesson has been explained by the teacher",
+      "The lesson was being explained by the teacher",
+      "The lesson is explained by the teacher"
     ],
     "a": 0,
-    "e": "To accidentally or prematurely reveal a secret.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "Present continuous passive is formed with 'is/are being + past participle'. Atah, sahi vikalp 'The lesson is being explained by the teacher' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_09",
-    "qe": "'The storm has severely damaged the coastal villages.'",
-    "qh": "'The storm has severely damaged the coastal villages.'",
+    "qe": "Which word is spelled correctly?",
+    "qh": "कौन-सा शब्द सही वर्तनी में है?",
     "oe": [
-      "The coastal villages have been severely damaged by the storm",
-      "The coastal villages were severely damaged",
-      "The coastal villages are being damaged",
-      "The coastal villages had been damaged"
+      "Occurence",
+      "Occurrance",
+      "Occurrence",
+      "Ocurrence"
     ],
     "oh": [
-      "The coastal villages have been severely damaged by the storm",
-      "The coastal villages were severely damaged",
-      "The coastal villages are being damaged",
-      "The coastal villages had been damaged"
+      "Occurence",
+      "Occurrance",
+      "Occurrence",
+      "Ocurrence"
     ],
-    "a": 0,
-    "e": "Present Perfect (has/have + V3) changes to 'has/have + been + V3'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 2,
+    "e": "The correct spelling is 'occurrence' — double c, double r, and 'ence' at the end. Atah, sahi vikalp 'Occurrence' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_10",
-    "qe": "'The reason (A) / why he failed (B) / was because (C) / he didn't study (D).'",
-    "qh": "'The reason (A) / why he failed (B) / was because (C) / he didn't study (D).'",
+    "qe": "Select the synonym of CANDID.",
+    "qh": "CANDID का समानार्थी शब्द चुनिए:",
     "oe": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "Secretive",
+      "Rude",
+      "Shy",
+      "Frank"
     ],
     "oh": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "Secretive",
+      "Rude",
+      "Shy",
+      "Frank"
     ],
-    "a": 2,
-    "e": "Avoid redundancy. 'The reason why' should be followed by 'that', not 'because'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "Candid means honest and direct; 'frank' is its synonym. Atah, sahi vikalp 'Frank' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_11",
-    "qe": "Select the incorrectly spelled word.",
-    "qh": "गलत वर्तनी वाले शब्द का चयन करें।",
+    "qe": "Select the antonym of METICULOUS.",
+    "qh": "METICULOUS का विलोम शब्द चुनिए:",
     "oe": [
-      "Accommodate",
-      "Aggressive",
-      "Acquaintance",
-      "Millenium"
+      "Precise",
+      "Careful",
+      "Thorough",
+      "Careless"
     ],
     "oh": [
-      "Accommodate",
-      "Aggressive",
-      "Acquaintance",
-      "Millenium"
+      "Precise",
+      "Careful",
+      "Thorough",
+      "Careless"
     ],
     "a": 3,
-    "e": "The correct spelling is Millennium (double 'n').",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "Meticulous means extremely careful about detail, so its opposite is 'careless'. Atah, sahi vikalp 'Careless' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_12",
-    "qe": "'The prisoner was ______ for his crimes.'",
-    "qh": "'The prisoner was ______ for his crimes.'",
+    "qe": "Fill in the blank: 'She is good ___ mathematics.'",
+    "qh": "रिक्त स्थान भरिए: 'She is good ___ mathematics.'",
     "oe": [
-      "hanged",
-      "hung",
-      "hanging",
-      "hang"
+      "at",
+      "on",
+      "with",
+      "in"
     ],
     "oh": [
-      "hanged",
-      "hung",
-      "hanging",
-      "hang"
+      "at",
+      "on",
+      "with",
+      "in"
     ],
     "a": 0,
-    "e": "For execution (legal death), the past participle is 'hanged'. 'Hung' is used for objects like pictures.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "The correct collocation is 'good at' a subject or skill. Atah, sahi vikalp 'at' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_13",
-    "qe": "'To drive someone up the wall.'",
-    "qh": "'To drive someone up the wall.'",
+    "qe": "Fill in the blank: 'He is ___ honest man.'",
+    "qh": "रिक्त स्थान भरिए: 'He is ___ honest man.'",
     "oe": [
-      "To annoy someone very much",
-      "To help someone",
-      "To drive fast",
-      "To build a wall"
+      "the",
+      "No article",
+      "a",
+      "an"
     ],
     "oh": [
-      "To annoy someone very much",
-      "To help someone",
-      "To drive fast",
-      "To build a wall"
+      "the",
+      "No article",
+      "a",
+      "an"
     ],
-    "a": 0,
-    "e": "To make someone extremely irritated or angry.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "'Honest' begins with a vowel sound, so the article 'an' is used. Atah, sahi vikalp 'an' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_14",
-    "qe": "'Either of the (A) / two paths (B) / lead to (C) / the same destination (D).'",
-    "qh": "'Either of the (A) / two paths (B) / lead to (C) / the same destination (D).'",
+    "qe": "Select the part that contains an error: 'Each of the boys (A) / were given (B) / a prize (C) / by the principal (D).'",
+    "qh": "उस भाग का चयन कीजिए जिसमें त्रुटि है: 'Each of the boys (A) / were given (B) / a prize (C) / by the principal (D).'",
     "oe": [
-      "A",
-      "B",
       "C",
-      "D"
+      "D",
+      "A",
+      "B"
     ],
     "oh": [
-      "A",
-      "B",
       "C",
-      "D"
+      "D",
+      "A",
+      "B"
     ],
-    "a": 2,
-    "e": "'Either of', 'Neither of', 'Each of' always take a singular verb. Correct: 'leads to'.",
-    "topic_tag": "english.grammar.error_detection"
-  },
-  {
-    "p_id": "ssc_eng_s3_15",
-    "qe": "'She is reading a novel.'",
-    "qh": "'She is reading a novel.'",
-    "oe": [
-      "A novel is being read by her",
-      "A novel was read by her",
-      "A novel is read by her",
-      "None"
-    ],
-    "oh": [
-      "A novel is being read by her",
-      "A novel was read by her",
-      "A novel is read by her",
-      "None"
-    ],
-    "a": 0,
-    "e": "Continuous tense adds 'being'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "'Each' is singular, so it takes 'was given'. The error is in part B. Atah, sahi vikalp 'B' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_16",
     "qe": "Which word is opposite in meaning to EXODUS?",
     "qh": "EXODUS का विपरीत अर्थ वाला शब्द कौन-सा है?",
     "oe": [
-      "Arrival",
       "Departure",
-      "Exit",
-      "Escape"
+      "Arrival",
+      "Escape",
+      "Exit"
     ],
     "oh": [
-      "Arrival",
       "Departure",
-      "Exit",
-      "Escape"
+      "Arrival",
+      "Escape",
+      "Exit"
     ],
-    "a": 0,
-    "e": "Exodus means a mass departure. Arrival (आगमन) is the opposite.",
+    "a": 1,
+    "e": "Exodus means a mass departure. Arrival (आगमन) is the opposite. Atah, sahi vikalp 'Arrival' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_17",
-    "qe": "'A person who is recoverning from an illness.'",
-    "qh": "'वह व्यक्ति जो बीमारी से ठीक हो रहा हो।'",
+    "qe": "Change into passive voice: 'They will complete the project by Friday.'",
+    "qh": "निष्क्रिय वाच्य में बदलिए: 'They will complete the project by Friday.'",
     "oe": [
-      "Convalescent",
-      "Invalid",
-      "Patient",
-      "Senile"
+      "The project will completed by them by Friday",
+      "The project is completed by them by Friday",
+      "The project has been completed by them by Friday",
+      "The project will be completed by them by Friday"
     ],
     "oh": [
-      "Convalescent",
-      "Invalid",
-      "Patient",
-      "Senile"
+      "The project will completed by them by Friday",
+      "The project is completed by them by Friday",
+      "The project has been completed by them by Friday",
+      "The project will be completed by them by Friday"
     ],
-    "a": 0,
-    "e": "Convalescent is the correct term for recovery phase.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "Future simple passive is formed with 'will be + past participle'. Atah, sahi vikalp 'The project will be completed by them by Friday' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_18",
-    "qe": "'I prefer coffee than tea.'",
-    "qh": "'I prefer coffee than tea.'",
+    "qe": "One word for 'a place where bees are kept':",
+    "qh": "'वह स्थान जहाँ मधुमक्खियाँ पाली जाती हैं' के लिए एक शब्द:",
     "oe": [
-      "prefer coffee to",
-      "prefer coffee over",
-      "like coffee more than",
-      "No improvement"
+      "Aviary",
+      "Kennel",
+      "Apiary",
+      "Aquarium"
     ],
     "oh": [
-      "prefer coffee to",
-      "prefer coffee over",
-      "like coffee more than",
-      "No improvement"
+      "Aviary",
+      "Kennel",
+      "Apiary",
+      "Aquarium"
     ],
-    "a": 0,
-    "e": "'Prefer' is followed by the preposition 'to'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 2,
+    "e": "An apiary is a place where bee colonies are kept. Atah, sahi vikalp 'Apiary' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_19",
-    "qe": "He said, 'I have been working since morning.'",
-    "qh": "He said, 'I have been working since morning.'",
+    "qe": "Improve the sentence: 'I look forward to meet you.'",
+    "qh": "वाक्य सुधारिए: 'I look forward to meet you.'",
     "oe": [
-      "He said that he had been working since morning",
-      "He said that he has been working",
-      "He said he was working",
-      "None"
+      "I look forward to meet you",
+      "I look forward to meeting you",
+      "No improvement",
+      "I look forward for meeting you"
     ],
     "oh": [
-      "He said that he had been working since morning",
-      "He said that he has been working",
-      "He said he was working",
-      "None"
+      "I look forward to meet you",
+      "I look forward to meeting you",
+      "No improvement",
+      "I look forward for meeting you"
     ],
-    "a": 0,
-    "e": "Present Perfect Continuous changes to Past Perfect Continuous.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 1,
+    "e": "Here 'to' is a preposition, so it is followed by the gerund 'meeting'. Atah, sahi vikalp 'I look forward to meeting you' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_20",
-    "qe": "'The old man is ______ weak to walk.'",
-    "qh": "'The old man is ______ weak to walk.'",
+    "qe": "He said to me, 'Please help me.'",
+    "qh": "उसने मुझसे कहा, 'Please help me.'",
     "oe": [
-      "too",
-      "very",
-      "so",
-      "much"
+      "He ordered me to help him",
+      "He asked me that help him",
+      "He said me to help him",
+      "He requested me to help him"
     ],
     "oh": [
-      "too",
-      "very",
-      "so",
-      "much"
+      "He ordered me to help him",
+      "He asked me that help him",
+      "He said me to help him",
+      "He requested me to help him"
     ],
-    "a": 0,
-    "e": "'Too...to' structure indicates inability.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "A polite request in indirect speech uses 'requested + object + to + verb'. Atah, sahi vikalp 'He requested me to help him' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_21",
-    "qe": "'Open the window.'",
-    "qh": "'Open the window.'",
+    "qe": "Fill in the blank: 'He was ill, ___ he attended the meeting.'",
+    "qh": "रिक्त स्थान भरिए: 'He was ill, ___ he attended the meeting.'",
     "oe": [
-      "Let the window be opened",
-      "The window should opened",
-      "You are ordered open",
-      "None"
+      "yet",
+      "or",
+      "because",
+      "so"
     ],
     "oh": [
-      "Let the window be opened",
-      "The window should opened",
-      "You are ordered open",
-      "None"
+      "yet",
+      "or",
+      "because",
+      "so"
     ],
     "a": 0,
-    "e": "Imperative passive: 'Let + obj + be + V3'.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "'Yet' introduces contrast: he was ill, but he still attended the meeting. Atah, sahi vikalp 'yet' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_22",
@@ -425,78 +405,78 @@
     "qh": "MEAGER के निकटतम अर्थ वाला शब्द कौन-सा है?",
     "oe": [
       "Scanty",
-      "Plentiful",
       "Vast",
-      "Huge"
+      "Huge",
+      "Plentiful"
     ],
     "oh": [
       "Scanty",
-      "Plentiful",
       "Vast",
-      "Huge"
+      "Huge",
+      "Plentiful"
     ],
     "a": 0,
-    "e": "Meager means very small amount. Scanty is the synonym.",
+    "e": "Meager means very small amount. Scanty is the synonym. Atah, sahi vikalp 'Scanty' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_23",
-    "qe": "'He was (A) / very tired (B) / so he (C) / laid down (D).'",
-    "qh": "'He was (A) / very tired (B) / so he (C) / laid down (D).'",
+    "qe": "Select the synonym of PRUDENT.",
+    "qh": "PRUDENT का समानार्थी शब्द चुनिए:",
     "oe": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "Wise",
+      "Lazy",
+      "Harsh",
+      "Reckless"
     ],
     "oh": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "Wise",
+      "Lazy",
+      "Harsh",
+      "Reckless"
     ],
-    "a": 3,
-    "e": "Confusing verbs. Past of 'Lie' (recline) is 'lay'. 'Laid' is the past of 'Lay' (put something down). Correct: 'lay down'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 0,
+    "e": "Prudent means showing good judgment; 'wise' is the closest synonym. Atah, sahi vikalp 'Wise' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_24",
-    "qe": "'A piece of cake.'",
-    "qh": "'A piece of cake.'",
+    "qe": "Select the antonym of TRANSPARENT.",
+    "qh": "TRANSPARENT का विलोम शब्द चुनिए:",
     "oe": [
-      "Very easy",
-      "Delicious",
-      "Short part",
-      "Expensive"
+      "Clear",
+      "Honest",
+      "Opaque",
+      "Visible"
     ],
     "oh": [
-      "Very easy",
-      "Delicious",
-      "Short part",
-      "Expensive"
+      "Clear",
+      "Honest",
+      "Opaque",
+      "Visible"
     ],
-    "a": 0,
-    "e": "A task that is very easy to accomplish.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 2,
+    "e": "Transparent means allowing light through; 'opaque' means not allowing light through. Atah, sahi vikalp 'Opaque' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_25",
     "qe": "Which is the correct spelling of 'Jewellery'?",
     "qh": "'Jewellery' की सही वर्तनी कौन-सी है?",
     "oe": [
-      "Jewellery",
-      "Jewelery",
       "Jewelary",
-      "Jewellry"
+      "Jewellry",
+      "Jewelery",
+      "Jewellery"
     ],
     "oh": [
-      "Jewellery",
-      "Jewelery",
       "Jewelary",
-      "Jewellry"
+      "Jewellry",
+      "Jewelery",
+      "Jewellery"
     ],
-    "a": 0,
-    "e": "Jewellery is the British English standard (Double L).",
+    "a": 3,
+    "e": "Jewellery is the British English standard (Double L). Atah, sahi vikalp 'Jewellery' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   },
   {
@@ -504,199 +484,199 @@
     "qe": "Pick the word that means the opposite of VIGILANT.",
     "qh": "वह शब्द चुनिए जिसका अर्थ VIGILANT के विपरीत है।",
     "oe": [
+      "Wary",
       "Careless",
-      "Watchful",
       "Alert",
-      "Wary"
+      "Watchful"
     ],
     "oh": [
+      "Wary",
       "Careless",
-      "Watchful",
       "Alert",
-      "Wary"
+      "Watchful"
     ],
-    "a": 0,
-    "e": "Vigilant means alert/watchful. Careless is the opposite.",
+    "a": 1,
+    "e": "Vigilant means alert/watchful. Careless is the opposite. Atah, sahi vikalp 'Careless' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_27",
-    "qe": "'She takes pride ______ her beauty.'",
-    "qh": "'She takes pride ______ her beauty.'",
+    "qe": "Select the part that contains an error: 'The news (A) / are (B) / very disturbing (C) / today (D).'",
+    "qh": "उस भाग का चयन कीजिए जिसमें त्रुटि है: 'The news (A) / are (B) / very disturbing (C) / today (D).'",
     "oe": [
-      "in",
-      "on",
-      "at",
-      "for"
+      "B",
+      "C",
+      "A",
+      "D"
     ],
     "oh": [
-      "in",
-      "on",
-      "at",
-      "for"
+      "B",
+      "C",
+      "A",
+      "D"
     ],
     "a": 0,
-    "e": "'Take pride in' is a fixed idiom. (However, 'proud of' is used).",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "'News' is an uncountable singular noun, so it takes 'is', not 'are'. The error is in part B. Atah, sahi vikalp 'B' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_28",
-    "qe": "'A handwriting that cannot be read.'",
-    "qh": "'लिखावट जिसे पढ़ा न जा सके।'",
+    "qe": "What is the meaning of the idiom 'Once in a blue moon'?",
+    "qh": "मुहावरे 'Once in a blue moon' का अर्थ क्या है?",
     "oe": [
-      "Illegible",
-      "Ineligible",
-      "Illiterate",
-      "Edible"
+      "Very rarely",
+      "At night",
+      "Regularly",
+      "Immediately"
     ],
     "oh": [
-      "Illegible",
-      "Ineligible",
-      "Illiterate",
-      "Edible"
+      "Very rarely",
+      "At night",
+      "Regularly",
+      "Immediately"
     ],
     "a": 0,
-    "e": "Illegible is the term for unreadable writing.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "'Once in a blue moon' means something that happens very rarely. Atah, sahi vikalp 'Very rarely' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_29",
-    "qe": "'No sooner had he arrived when it started raining.'",
-    "qh": "'No sooner had he arrived when it started raining.'",
+    "qe": "Fill in the blank: 'He has been living here ___ 2015.'",
+    "qh": "रिक्त स्थान भरिए: 'He has been living here ___ 2015.'",
     "oe": [
-      "than",
-      "then",
-      "that",
-      "No improvement"
+      "since",
+      "for",
+      "in",
+      "from"
     ],
     "oh": [
-      "than",
-      "then",
-      "that",
-      "No improvement"
+      "since",
+      "for",
+      "in",
+      "from"
     ],
     "a": 0,
-    "e": "The pair for 'No sooner' is always 'than'.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "'Since' is used with a point of time, while 'for' is used with a duration. Atah, sahi vikalp 'since' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_30",
-    "qe": "'If I was him (A) / I would not (B) / accept (C) / the gift (D).'",
-    "qh": "'If I was him (A) / I would not (B) / accept (C) / the gift (D).'",
+    "qe": "Choose the correct spelling of the word for a place to live or stay.",
+    "qh": "रहने या ठहरने के स्थान के शब्द की सही वर्तनी चुनिए।",
     "oe": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "Accommodation",
+      "Acommodation",
+      "Accommodattion",
+      "Accomodation"
     ],
     "oh": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "Accommodation",
+      "Acommodation",
+      "Accommodattion",
+      "Accomodation"
     ],
     "a": 0,
-    "e": "Subjunctive mood for hypothetical cases. Use 'If I were he'.",
-    "topic_tag": "english.grammar.error_detection"
+    "e": "The correct spelling is 'accommodation' — double c and double m. Atah, sahi vikalp 'Accommodation' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_31",
-    "qe": "He said to me, 'What are you doing?'",
-    "qh": "He said to me, 'What are you doing?'",
+    "qe": "Change into passive voice: 'Someone has stolen my bicycle.'",
+    "qh": "निष्क्रिय वाच्य में बदलिए: 'Someone has stolen my bicycle.'",
     "oe": [
-      "He asked me what I was doing",
-      "He asked me what was I doing",
-      "He told me what am I doing",
-      "None"
+      "My bicycle had stolen",
+      "My bicycle has been stolen",
+      "My bicycle is stolen",
+      "My bicycle was stolen"
     ],
     "oh": [
-      "He asked me what I was doing",
-      "He asked me what was I doing",
-      "He told me what am I doing",
-      "None"
+      "My bicycle had stolen",
+      "My bicycle has been stolen",
+      "My bicycle is stolen",
+      "My bicycle was stolen"
     ],
-    "a": 0,
-    "e": "Indirect question becomes assertive. 'Are doing' changes to 'was doing'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 1,
+    "e": "Present perfect passive is formed with 'has/have been + past participle'. Atah, sahi vikalp 'My bicycle has been stolen' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage"
   },
   {
     "p_id": "ssc_eng_s3_32",
-    "qe": "'He is ______ M.A. in English.'",
-    "qh": "'He is ______ M.A. in English.'",
+    "qe": "One word for 'a speech made without preparation':",
+    "qh": "'बिना तैयारी के दिया गया भाषण' के लिए एक शब्द:",
     "oe": [
-      "an",
-      "a",
-      "the",
-      "No article"
+      "Elegy",
+      "Prologue",
+      "Extempore",
+      "Epilogue"
     ],
     "oh": [
-      "an",
-      "a",
-      "the",
-      "No article"
+      "Elegy",
+      "Prologue",
+      "Extempore",
+      "Epilogue"
     ],
-    "a": 0,
-    "e": "'M.A.' starts with a vowel sound ('Em'), so use 'an'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 2,
+    "e": "An extempore speech is delivered without prior preparation. Atah, sahi vikalp 'Extempore' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_33",
-    "qe": "'To be under the weather.'",
-    "qh": "'To be under the weather.'",
+    "qe": "Select the synonym of BENEVOLENT.",
+    "qh": "BENEVOLENT का समानार्थी शब्द चुनिए:",
     "oe": [
-      "To feel unwell",
-      "To be in rain",
-      "To be happy",
-      "To be lucky"
+      "Greedy",
+      "Cruel",
+      "Strict",
+      "Kind"
     ],
     "oh": [
-      "To feel unwell",
-      "To be in rain",
-      "To be happy",
-      "To be lucky"
+      "Greedy",
+      "Cruel",
+      "Strict",
+      "Kind"
     ],
-    "a": 0,
-    "e": "To feel slightly sick or ill.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "Benevolent means kind and generous. Atah, sahi vikalp 'Kind' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_34",
-    "qe": "'They have won the match.'",
-    "qh": "'They have won the match.'",
+    "qe": "Select the antonym of SCARCE.",
+    "qh": "SCARCE का विलोम शब्द चुनिए:",
     "oe": [
-      "The match has been won by them",
-      "The match was won",
-      "The match is won",
-      "None"
+      "Few",
+      "Rare",
+      "Limited",
+      "Abundant"
     ],
     "oh": [
-      "The match has been won by them",
-      "The match was won",
-      "The match is won",
-      "None"
+      "Few",
+      "Rare",
+      "Limited",
+      "Abundant"
     ],
-    "a": 0,
-    "e": "Present Perfect passive: 'has been + V3'.",
-    "topic_tag": "english.grammar.error_detection"
+    "a": 3,
+    "e": "Scarce means insufficient or rare; its opposite is 'abundant'. Atah, sahi vikalp 'Abundant' hai.",
+    "topic_tag": "english.vocabulary.word_meaning"
   },
   {
     "p_id": "ssc_eng_s3_35",
     "qe": "Pick the word that means the same as ABUNDANT.",
     "qh": "वह शब्द चुनिए जिसका अर्थ ABUNDANT के समान है।",
     "oe": [
-      "Plentiful",
-      "Scarce",
       "Small",
+      "Scarce",
+      "Plentiful",
       "Brief"
     ],
     "oh": [
-      "Plentiful",
-      "Scarce",
       "Small",
+      "Scarce",
+      "Plentiful",
       "Brief"
     ],
-    "a": 0,
-    "e": "Abundant means existing in large quantities. Plentiful is the synonym.",
+    "a": 2,
+    "e": "Abundant means existing in large quantities. Plentiful is the synonym. Atah, sahi vikalp 'Plentiful' hai.",
     "topic_tag": "english.vocabulary.word_meaning"
   }
 ]
