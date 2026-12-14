@@ -1,27 +1,17 @@
 {
   "bpsc": {
-    "title": "🏛️ BPSC PCS Special Zone",
-    "total_sets": 15,
-    "path_prefix": "sectional_mock/bpsc/cce/set",
+    "title": "🏛️ BPSC CCE — Full Prelims Mocks",
+    "total_sets": 5,
+    "path_prefix": "sectional_mock/bpsc/cce/full/set",
     "set_numbers": [
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      14,
-      18,
-      19,
-      22,
-      23,
-      26,
-      28
+      5
     ],
     "sub_exam": "CCE",
-    "sub_exam_badge": "PRELIMS + MAINS"
+    "sub_exam_badge": "PRELIMS"
   },
   "bpsc_aedo": [
     {
@@ -231,15 +221,13 @@
       "folder": "sectional_mock/bihar_amin"
     }
   ],
-  "bihar_si": [
-    {
-      "title": "🎯 Bihar SI Practice Sets",
-      "sets": 2,
-      "folder": "sectional_mock/bihar_si",
-      "upcoming_sets": 3,
-      "upcoming_text": "Live Tomorrow 8 PM"
-    }
-  ],
+  "bihar_si": {
+    "title": "🎯 Bihar SI — Full Prelims Mocks",
+    "sets": 5,
+    "folder": "sectional_mock/bihar_si/full",
+    "sub_exam": "SI",
+    "sub_exam_badge": "SUB INSPECTOR"
+  },
   "bihar_constable": [
     {
       "title": "🚓 Bihar Police Constable Mock Sets",
