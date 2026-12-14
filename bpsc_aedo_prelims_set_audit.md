@@ -111,7 +111,7 @@ The 15 match and 10 Assertion–Reason questions were also authored, with keys c
 4. **History/geography remain over-weight at tag level.** History is 179 and Geography 97, while the blueprint’s subject table implies a smaller combined share. Much of the surplus is Bihar history/art, which also serves the 30-question Bihar requirement; a further trim should be planned with the Bihar count in view.
 5. **Science is now at blueprint (75), but a few items are still harder than BPSC asks.** The worst NEET-style / AI-worded items were filtered out; the remainder are marked Moderate/Hard, not Easy.
 6. **Nine explanations are under 50 characters.** These are all quick math/reasoning one-liners. They are correct, but shorter than the rest.
-7. **Registry now exposes Prelims only.** `sectional_data.json` lists the `prelims` folder, corrects `AEO` → `AEDO` and the badge to **ASSISTANT EDUCATION DEVELOPMENT OFFICER**, and deliberately does not list the old English/Hindi/aptitude/reasoning sections. Those files remain on disk for the Mains pass, but the app-side render still needs a smoke test.
+7. **Registry now exposes Prelims only.** `sectional_data.json` lists the `prelims` folder, corrects `AEO` → `AEDO` and the badge to **ASSISTANT EDUCATION DEVELOPMENT OFFICER**, and deliberately does not list the old skill sections. The old 30-question English sets have been deleted; the Hindi/aptitude/reasoning files remain on disk for a later Mains pass. The app-side render still needs a smoke test.
 
 ---
 
