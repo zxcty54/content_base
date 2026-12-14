@@ -19,8 +19,8 @@
 | **RRB NTPC Graduate CBT-1** | 1 | 100 | 4 | +1, −1/3 | Maths 30 + Reasoning 30 + GA 40, 90 min |
 | **RRB ALP CBT-1** | 1 | 75 | 4 | +1, −1/3 | Maths 20 + Reasoning 25 + GS 20 + GA 10, 60 min |
 | **RRB Group D CBT** | 1 | 100 | 4 | +1, −1/3 | GS 25 + Maths 25 + Reasoning 30 + GA 20, 90 min |
-| **SSC GD Constable CBE** | 1 | 80 | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
-| **SSC CGL Tier 1** | 1 | 100 | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
+| **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
+| **SSC CGL Tier 1** | 2 | 100 each | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
 
 Files:
 
@@ -34,8 +34,8 @@ Files:
 - `sectional_mock/rrb/ntpc_graduate/full/set1.json`
 - `sectional_mock/rrb/alp/full/set1.json`
 - `sectional_mock/rrb/group_d/full/set1.json`
-- `sectional_mock/ssc/gd/full/set1.json`
-- `sectional_mock/ssc/cgl/full/set1.json`
+- `sectional_mock/ssc/gd/full/set1–2.json`
+- `sectional_mock/ssc/cgl/full/set1–2.json`
 
 Registry:
 
@@ -49,8 +49,8 @@ Registry:
 - `rrb_ntpc_graduate` → full (1 set) + maths/reasoning sectionals
 - `rrb_alp` → full (1 set) + maths/reasoning/general-science sectionals
 - `rrb_group_d` → full (1 set) + maths/reasoning/general-science sectionals
-- `ssc_gd` → full (1 set) + maths/reasoning sectionals
-- `ssc` → full CGL Tier 1 (1 set) + reasoning/aptitude/english sectionals
+- `ssc_gd` → full (2 sets) + maths/reasoning sectionals
+- `ssc` → full CGL Tier 1 (2 sets) + reasoning/aptitude/english sectionals
 
 ### BPSC CCE sectional sets removed
 
@@ -130,11 +130,13 @@ clustered in one section.
 
 ### RRB and SSC full mocks
 
-The four RRB papers and the two SSC papers now each have a complete full-length
-set, assembled in the exact section order of the exam. The subject blocks come
-from the existing RRB/SSC sectional banks; the missing General Awareness blocks
-were written fresh (155 bilingual GA questions), and the SSC GD English block
-(20 questions) was written at matric level.
+The four RRB papers and the two SSC exams now have complete full-length sets,
+assembled in the exact section order of the exam; SSC GD and SSC CGL have two
+sets each. The subject blocks come from the existing RRB/SSC sectional banks.
+The missing General Awareness blocks were written fresh: 155 bilingual GA
+questions for the first batch and 45 for the second SSC sets. The first SSC GD
+English block (20 questions) was written at matric level; the second set draws
+its English block from the existing SSC English bank.
 
 - **RRB NTPC UG:** Maths 30 → GA 40 → Reasoning 30.
 - **RRB NTPC Graduate:** Maths 30 → Reasoning 30 → GA 40.
@@ -156,26 +158,26 @@ do in the original sectional banks.
 - 2 × 150 CGL + 2 × 150 Inter full sets: exactly **GS 50 / Science+Maths 50 / Reasoning 50**.
 - 1 × 50 LDC full set: GS 15, Science+Maths 15, English 10, Computer 10.
 - 1 × 100 NTPC UG, 1 × 100 NTPC Graduate, 1 × 75 ALP, 1 × 100 Group D,
-  1 × 80 SSC GD and 1 × 100 SSC CGL, with the section counts shown above.
+  2 × 80 SSC GD and 2 × 100 SSC CGL, with the section counts shown above.
 - No duplicate stem inside an exam or across the full-mock set.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
 - Every item has a non-empty explanation, a topic tag, a `qh` and a `difficulty`
   tag.
-- `len(oh) == len(oe)` for all 2,155 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
-- **0 exact duplicate stems across all 2,155 full-mock questions.** The only
+- `len(oh) == len(oe)` for all 2,335 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
+- **0 exact duplicate stems across all 2,335 full-mock questions.** The only
   remaining cross-exam near-match is a CCE item (“first woman President of the
   INC”) against an SI item (“first President of the INC”) — different questions
   with different answers.
 - Answer keys are balanced per paper within ±2 items per option: 37–39 on each
-  150-question paper, 18–20 on the 75-question ALP paper, 20 on the 80-question
-  SSC GD paper and 24–26 on each 100-question paper.
+  150-question paper, 18–20 on the 75-question ALP paper, 19–21 on each
+  80-question SSC GD paper and 24–26 on each 100-question paper.
 - JSON is `indent=2` with a trailing newline.
 
 ### Language
 
-All 2,155 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
-and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 555 RRB/SSC). CCE's fifth
+All 2,335 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
+and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 735 RRB/SSC). CCE's fifth
 option is `प्रयास नहीं किया` (E), which scores 0 and is not a wrong answer. SI and
 BSSC use four options per their patterns.
 
@@ -224,7 +226,7 @@ Pattern status checked on 13 October 2026:
 
 1. **Bihar state exams** — Constable and Amin still need full papers. BSSC is complete.
 2. **BTSC Hostel Manager** — niche pattern; verify subject weights before building.
-3. **Additional sets** — second/third full papers for RRB NTPC UG/Graduate, Group D, SSC GD and SSC CGL after the first set is reviewed.
+3. **Additional sets** — second/third full papers for RRB NTPC UG/Graduate and Group D; SSC GD and SSC CGL now have two sets each.
 
 Each exam needs its official pattern locked first (question count, sections, marks,
 negative marking, option count) before generation. Building without that would

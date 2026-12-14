@@ -1,0 +1,2102 @@
+[
+  {
+    "qe": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. All red things are flowers.",
+    "qh": "कथन: सभी गुलाब फूल हैं। कुछ फूल लाल हैं। निष्कर्ष: I. कुछ गुलाब लाल हैं। II. सभी लाल चीज़ें फूल हैं।",
+    "oe": [
+      "Only II follows",
+      "Only I follows",
+      "Neither follows",
+      "Both follow"
+    ],
+    "oh": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता",
+      "दोनों अनुसरण करते हैं"
+    ],
+    "a": 2,
+    "e": "Step 1: Kuch flowers red hain, lekin wo roses hain ya nahi — pakka nahi, isliye I definite nahi. Step 2: Red flowers ka subset hai, poori red duniya flowers nahi (II galat). Atah Neither.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_001",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statements: All Rain are Water. No Water is Blue. Some Blue are Clouds. Conclusions: I. Some Rain are definitely not Blue. II. Some Clouds are Water.",
+    "qh": "कथन: सभी वर्षा पानी हैं। कोई पानी नीला नहीं है। कुछ नीले बादल हैं। निष्कर्ष: I. कुछ वर्षा निश्चित रूप से नीली नहीं हैं। II. कुछ बादल पानी हैं।",
+    "oe": [
+      "Neither follows",
+      "Both follow",
+      "Only II follows",
+      "Only I follows"
+    ],
+    "oh": [
+      "Neither follows",
+      "Both follow",
+      "Only II follows",
+      "Only I follows"
+    ],
+    "a": 3,
+    "e": "Since all Rain is Water and no Water is Blue, no Rain can be Blue (I True). Clouds and Water have no direct link (II False). Atah, sahi vikalp 'Only I follows' hai.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_002",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statements: Some books are novels. No novel is a magazine. Conclusions: I. Some books are not magazines. II. No book is a magazine.",
+    "qh": "कथन: कुछ पुस्तकें उपन्यास हैं। कोई उपन्यास पत्रिका नहीं है। निष्कर्ष: I. कुछ पुस्तकें पत्रिका नहीं हैं। II. कोई पुस्तक पत्रिका नहीं है।",
+    "oe": [
+      "Neither follows",
+      "Only II follows",
+      "Both follow",
+      "Only I follows"
+    ],
+    "oh": [
+      "कोई भी अनुसरण नहीं करता",
+      "केवल II अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है"
+    ],
+    "a": 3,
+    "e": "Step 1: Jo books novels hain wo magazines nahi hain, isliye kuch books magazines nahi (I). Step 2: Sab books ke liye II kehna galat hai. Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_003",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statement: Please don't use the elevator while there is a fire. Assumptions: I. The elevator may stop due to fire. II. There are stairs available as an alternative.",
+    "qh": "कथन: आग लगने के दौरान कृपया लिफ्ट का उपयोग न करें। पूर्वधारणा: I. आग के कारण लिफ्ट रुक सकती है। II. विकल्प के रूप में सीढ़ियां उपलब्ध हैं।",
+    "oe": [
+      "Only I",
+      "Neither",
+      "Both are implicit",
+      "Only II"
+    ],
+    "oh": [
+      "Only I",
+      "Neither",
+      "Both are implicit",
+      "Only II"
+    ],
+    "a": 2,
+    "e": "A warning assumes a risk (I) and the possibility of following the instruction (II). Atah, sahi vikalp 'Both are implicit' hai.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "p_id": "ssc_cgl_full_s2_004",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a class of 50 students, A is 21st from the top and B is 25th from the bottom. How many students are between A and B?",
+    "qh": "50 छात्रों की कक्षा में A ऊपर से 21वें और B नीचे से 25वें स्थान पर है। A और B के बीच कितने छात्र हैं?",
+    "oe": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "oh": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "a": 2,
+    "e": "Step 1: A from bottom = 50−21+1=30. Step 2: B from bottom=25, beech mein 26–29 = 4. Atah 4.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "p_id": "ssc_cgl_full_s2_005",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statements: All cars are vehicles. Some vehicles are electric. Conclusions: I. Some vehicles are cars. II. Some electric vehicles are cars.",
+    "qh": "कथन: सभी कारें वाहन हैं। कुछ वाहन इलेक्ट्रिक हैं। निष्कर्ष: I. कुछ वाहन कारें हैं। II. कुछ इलेक्ट्रिक वाहन कारें हैं।",
+    "oe": [
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "oh": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 1,
+    "e": "Step 1: All cars vehicles hain, isliye kuch vehicles cars honge (I). Step 2: Electric vehicles cars hain ya nahi, ye pakka nahi (II). Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_006",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statements: Some doctors are engineers. All engineers are graduates. Conclusions: I. Some doctors are graduates. II. All graduates are engineers.",
+    "qh": "कथन: कुछ डॉक्टर इंजीनियर हैं। सभी इंजीनियर स्नातक हैं। निष्कर्ष: I. कुछ डॉक्टर स्नातक हैं। II. सभी स्नातक इंजीनियर हैं।",
+    "oe": [
+      "Both follow",
+      "Only II follows",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 2,
+    "e": "Step 1: Jo doctors engineers hain, wo sab graduates bhi hain, isliye kuch doctors graduates hain (I). Step 2: All graduates engineers hain — ye ulta statement hai, valid nahi (II). Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_007",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statements: All flowers are plants. Some plants are weeds. Conclusions: I. Some flowers are weeds. II. Some plants are flowers.",
+    "qh": "कथन: सभी फूल पौधे हैं। कुछ पौधे खरपतवार हैं। निष्कर्ष: I. कुछ फूल खरपतवार हैं। II. कुछ पौधे फूल हैं।",
+    "oe": [
+      "Both follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 2,
+    "e": "Step 1: All flowers plants hain, isliye kuch plants flowers honge (II). Step 2: Weeds flowers hain ya nahi, pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_008",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Five friends P, Q, R, S and T sit in a row facing north. P is at the extreme left. Q sits immediately to the right of P. R is at the extreme right. S sits between Q and T. Who sits in the middle?",
+    "qh": "पाँच मित्र P, Q, R, S और T उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P सबसे बाएँ है। Q, P के ठीक दाएँ है। R सबसे दाएँ है। S, Q और T के बीच है। बीच में कौन बैठा है?",
+    "oe": [
+      "Q",
+      "S",
+      "T",
+      "R"
+    ],
+    "oh": [
+      "Q",
+      "S",
+      "T",
+      "R"
+    ],
+    "a": 1,
+    "e": "Step 1: Order P, Q, S, T, R banta hai. Step 2: Beech ka sthan S ka hai. Atah S.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "p_id": "ssc_cgl_full_s2_009",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statement: Several students failed in mathematics in the school. Course of Action: I. The school should arrange remedial classes in mathematics. II. Mathematics should be removed from the syllabus.",
+    "qh": "कथन: स्कूल में कई छात्र गणित में फेल हुए। कार्यवाही: I. स्कूल को गणित में उपचारात्मक कक्षाएँ आयोजित करनी चाहिए। II. गणित को पाठ्यक्रम से हटा देना चाहिए।",
+    "oe": [
+      "Both follow",
+      "Only II follows",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों उचित हैं",
+      "केवल II उचित है",
+      "केवल I उचित है",
+      "कोई भी उचित नहीं है"
+    ],
+    "a": 2,
+    "e": "Step 1: Remedial classes se kamzori door hoti hai (I). Step 2: Subject hatana samasya ka samadhan nahi (II). Atah Only I.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_cgl_full_s2_010",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a certain code, 'rain comes here' is written as 'ja na ta' and 'here we go' as 'na pa da'. Which word stands for 'here'?",
+    "qh": "एक कोड में 'rain comes here' को 'ja na ta' और 'here we go' को 'na pa da' लिखा जाता है। 'here' किस शब्द से दर्शाया जाता है?",
+    "oe": [
+      "pa",
+      "ja",
+      "ta",
+      "na"
+    ],
+    "oh": [
+      "pa",
+      "ja",
+      "ta",
+      "na"
+    ],
+    "a": 3,
+    "e": "Step 1: Dono sentences mein common word 'here' aur common code 'na' hai. Atah here = na.",
+    "topic_tag": "reasoning.coding.mixed_coding",
+    "p_id": "ssc_cgl_full_s2_011",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statement: Several people fell ill after eating at a community feast. Course of Action: I. The health department should inspect the food served. II. Community feasts should be permanently banned.",
+    "qh": "कथन: सामूहिक भोज में खाने के बाद कई लोग बीमार पड़ गए। कार्यवाही: I. स्वास्थ्य विभाग को परोसे गए भोजन की जाँच करनी चाहिए। II. सामूहिक भोज पर स्थायी रूप से प्रतिबंध लगाना चाहिए।",
+    "oe": [
+      "Both follow",
+      "Only II follows",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों उचित हैं",
+      "केवल II उचित है",
+      "केवल I उचित है",
+      "कोई भी उचित नहीं है"
+    ],
+    "a": 2,
+    "e": "Step 1: Food inspection samasya ki jad tak jaati hai (I). Step 2: Permanent ban extreme aur impractical hai (II). Atah Only I.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_cgl_full_s2_012",
+    "difficulty": "M"
+  },
+  {
+    "qe": "'A + B' means A is the brother of B. 'A - B' means A is the mother of B. 'A * B' means A is the wife of B. Which expression means 'M is the maternal uncle of N'?",
+    "qh": "'A + B' भाई, 'A - B' माँ, 'A * B' पत्नी। कौन सा समीकरण दर्शाता है कि 'M, N का मामा है'?",
+    "oe": [
+      "N + P - M",
+      "M - P + N",
+      "None",
+      "M + P - N"
+    ],
+    "oh": [
+      "N + P - M",
+      "M - P + N",
+      "None",
+      "M + P - N"
+    ],
+    "a": 3,
+    "e": "M + P (M is brother of P). P - N (P is mother of N). Mother's brother is Maternal Uncle. Atah, sahi vikalp 'M + P - N' hai.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "p_id": "ssc_cgl_full_s2_013",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statement: The number of road accidents in the city has increased sharply. Course of Action: I. Traffic police should increase patrolling at accident-prone spots. II. All private vehicles should be banned.",
+    "qh": "कथन: शहर में सड़क दुर्घटनाओं की संख्या तेज़ी से बढ़ी है। कार्यवाही: I. यातायात पुलिस को दुर्घटना-प्रवण स्थानों पर गश्त बढ़ानी चाहिए। II. सभी निजी वाहनों पर प्रतिबंध लगाना चाहिए।",
+    "oe": [
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "oh": [
+      "केवल II उचित है",
+      "केवल I उचित है",
+      "दोनों उचित हैं",
+      "कोई भी उचित नहीं है"
+    ],
+    "a": 1,
+    "e": "Step 1: Targeted patrolling samasya ko kam kar sakti hai (I). Step 2: Sab private vehicles ban karna extreme hai (II). Atah Only I.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_cgl_full_s2_014",
+    "difficulty": "M"
+  },
+  {
+    "qe": "8 persons (A-H) sit around a circle. Four face center and four face outside. * A faces center and sits 3rd to the left of B. * G sits 3rd to the right of B. * H faces center and sits 2nd to the left of G. * E faces outside and sits 2nd to the left of A. Question: What is the position of G with respect to A?",
+    "qh": "8 व्यक्ति (A-H) एक वृत्त में बैठे हैं। चार केंद्र की ओर और चार बाहर की ओर मुख किए हैं। * A का मुख केंद्र की ओर है और वह B के बाएं से तीसरे स्थान पर बैठा है। * G, B के दाएं से तीसरे स्थान पर बैठा है। * H का मुख केंद्र की ओर है और वह G के बाएं से दूसरे स्थान पर बैठा है। * E का मुख बाहर की ओर है और वह A के बाएं से दूसरे स्थान पर बैठा है। प्रश्न: A के सापेक्ष G की स्थिति क्या है?",
+    "oe": [
+      "Immediate left",
+      "Immediate right",
+      "Opposite",
+      "2nd to the left"
+    ],
+    "oh": [
+      "Immediate left",
+      "Immediate right",
+      "Opposite",
+      "2nd to the left"
+    ],
+    "a": 1,
+    "e": "Following the conditions, B faces outside. G sits to the immediate right of A. Atah, sahi vikalp 'Immediate right' hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems",
+    "p_id": "ssc_cgl_full_s2_015",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Five friends A, B, C, D and E sit in a row facing north. A sits second to the left of B. C sits immediately to the right of B. D sits at the extreme left. Who sits in the middle?",
+    "qh": "पाँच मित्र A, B, C, D और E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A, B के बाएँ दूसरे स्थान पर है। C, B के ठीक दाएँ है। D सबसे बाएँ है। बीच में कौन बैठा है?",
+    "oe": [
+      "A",
+      "E",
+      "B",
+      "C"
+    ],
+    "oh": [
+      "A",
+      "E",
+      "B",
+      "C"
+    ],
+    "a": 1,
+    "e": "Step 1: D=1, B=3, A=1? A do left of B → A=1 conflict. Isliye B=4, A=2, C=5, D=1, E=3. Step 2: Middle E. Atah E.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "p_id": "ssc_cgl_full_s2_016",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a code, 'red blue green' is 'ki mi ni', 'blue yellow' is 'mi pa' and 'green is fresh' is 'ni ta ha'. What is the code for 'red'?",
+    "qh": "एक कोड में 'red blue green' को 'ki mi ni', 'blue yellow' को 'mi pa' और 'green is fresh' को 'ni ta ha' लिखा जाता है। 'red' का कोड क्या है?",
+    "oe": [
+      "ni",
+      "mi",
+      "ki",
+      "pa"
+    ],
+    "oh": [
+      "ni",
+      "mi",
+      "ki",
+      "pa"
+    ],
+    "a": 2,
+    "e": "Step 1: blue = mi, green = ni. Step 2: red ke liye bacha code ki. Atah ki.",
+    "topic_tag": "reasoning.coding.mixed_coding",
+    "p_id": "ssc_cgl_full_s2_017",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a row, A is 9th from the left and B is 15th from the left. After they interchange, A becomes 15th from the left. What is the total number of people in the row?",
+    "qh": "एक पंक्ति में A बाएँ से 9वें और B बाएँ से 15वें स्थान पर है। स्थान बदलने के बाद A बाएँ से 15वें स्थान पर आ जाता है। पंक्ति में कुल कितने लोग हैं?",
+    "oe": [
+      "22",
+      "24",
+      "23",
+      "25"
+    ],
+    "oh": [
+      "22",
+      "24",
+      "23",
+      "25"
+    ],
+    "a": 2,
+    "e": "Step 1: Interchange ke baad A, B ke purane sthan 15 par aa gaya. Step 2: Total = 15 + 9 − 1 = 23. Atah 23.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "p_id": "ssc_cgl_full_s2_018",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A lives on an even-numbered floor above B. B lives on the 3rd floor. C lives immediately above A. Who lives on the 4th floor?",
+    "qh": "A, B के ऊपर किसी सम संख्या वाली मंज़िल पर रहता है। B तीसरी मंज़िल पर रहता है। C, A के ठीक ऊपर रहता है। चौथी मंज़िल पर कौन रहता है?",
+    "oe": [
+      "B",
+      "A",
+      "C",
+      "Cannot be determined"
+    ],
+    "oh": [
+      "B",
+      "A",
+      "C",
+      "निर्धारित नहीं किया जा सकता"
+    ],
+    "a": 1,
+    "e": "Step 1: B=3, A even aur 3 se upar → A=4. Step 2: 4th floor par A. Atah A.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "p_id": "ssc_cgl_full_s2_019",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statement: All the winners of the tournament were given cash prizes. Conclusions: I. Some cash prize recipients were winners. II. All cash prize recipients were winners.",
+    "qh": "कथन: टूर्नामेंट के सभी विजेताओं को नकद पुरस्कार दिए गए। निष्कर्ष: I. कुछ नकद पुरस्कार प्राप्तकर्ता विजेता थे। II. सभी नकद पुरस्कार प्राप्तकर्ता विजेता थे।",
+    "oe": [
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "oh": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 1,
+    "e": "Step 1: Har winner ko prize mila, isliye kuch prize recipients winners hain (I). Step 2: Har prize recipient winner ho, ye zaroori nahi (II). Atah Only I.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_cgl_full_s2_020",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A man walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. How far and in which direction is he from the starting point?",
+    "qh": "एक व्यक्ति 5 किमी उत्तर चलता है, दाएँ मुड़कर 3 किमी चलता है, फिर दाएँ मुड़कर 5 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?",
+    "oe": [
+      "5 km south",
+      "3 km west",
+      "5 km east",
+      "3 km east"
+    ],
+    "oh": [
+      "5 किमी दक्षिण",
+      "3 किमी पश्चिम",
+      "5 किमी पूर्व",
+      "3 किमी पूर्व"
+    ],
+    "a": 3,
+    "e": "Step 1: North 5 se (0,5), right se (3,5), right se (3,0). Step 2: Starting point se 3 km east. Atah 3 km east.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "p_id": "ssc_cgl_full_s2_021",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A man walks 10 km north, turns right and walks 4 km, turns right and walks 10 km, then turns left and walks 2 km. How far is he from the starting point?",
+    "qh": "एक व्यक्ति 10 किमी उत्तर चलता है, दाएँ मुड़कर 4 किमी, फिर दाएँ मुड़कर 10 किमी, फिर बाएँ मुड़कर 2 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+    "oe": [
+      "8 km",
+      "4 km",
+      "6 km",
+      "10 km"
+    ],
+    "oh": [
+      "8 किमी",
+      "4 किमी",
+      "6 किमी",
+      "10 किमी"
+    ],
+    "a": 2,
+    "e": "Step 1: Path (0,0)→(0,10)→(4,10)→(4,0)→(6,0). Step 2: Starting point se 6 km. Atah 6 km.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "p_id": "ssc_cgl_full_s2_022",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A person walks 6 km south, turns left and walks 8 km, then turns left and walks 6 km. How far is he from the starting point?",
+    "qh": "एक व्यक्ति 6 किमी दक्षिण चलता है, बाएँ मुड़कर 8 किमी चलता है, फिर बाएँ मुड़कर 6 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+    "oe": [
+      "14 km",
+      "6 km",
+      "8 km",
+      "10 km"
+    ],
+    "oh": [
+      "14 किमी",
+      "6 किमी",
+      "8 किमी",
+      "10 किमी"
+    ],
+    "a": 2,
+    "e": "Step 1: South 6 se (0,−6), left (east) 8 se (8,−6), left (north) 6 se (8,0). Step 2: Starting point se 8 km. Atah 8 km.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "p_id": "ssc_cgl_full_s2_023",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statement: Many students are moving to foreign countries for higher studies. Course of Action: I. The government should improve the quality of education in Indian universities. II. Student loans for foreign studies should be completely banned.",
+    "qh": "कथन: कई छात्र उच्च शिक्षा के लिए विदेशों में जा रहे हैं। कार्यवाही: I. सरकार को भारतीय विश्वविद्यालयों में शिक्षा की गुणवत्ता में सुधार करना चाहिए। II. विदेशी अध्ययन के लिए छात्र ऋण पर पूरी तरह प्रतिबंध लगा दिया जाना चाहिए।",
+    "oe": [
+      "Both are logical",
+      "Only II is logical",
+      "Neither is logical",
+      "Only I is logical"
+    ],
+    "oh": [
+      "Both are logical",
+      "Only II is logical",
+      "Neither is logical",
+      "Only I is logical"
+    ],
+    "a": 3,
+    "e": "Improving local quality is a constructive solution (I). Banning loans (II) is an extreme and negative step that doesn't solve the core issue. Atah, sahi vikalp 'Only I is logical' hai.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "p_id": "ssc_cgl_full_s2_024",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Statements: No pen is a pencil. All pencils are erasers. Conclusions: I. No pen is an eraser. II. Some erasers are pencils.",
+    "qh": "कथन: कोई पेन पेंसिल नहीं है। सभी पेंसिल इरेज़र हैं। निष्कर्ष: I. कोई पेन इरेज़र नहीं है। II. कुछ इरेज़र पेंसिल हैं।",
+    "oe": [
+      "Neither follows",
+      "Only I follows",
+      "Both follow",
+      "Only II follows"
+    ],
+    "oh": [
+      "कोई भी अनुसरण नहीं करता",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है"
+    ],
+    "a": 3,
+    "e": "Step 1: All pencils erasers hain, isliye kuch erasers pencils honge (II). Step 2: Pen aur eraser ka sambandh diya nahi hai, isliye I pakka nahi. Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_cgl_full_s2_025",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Which is the longest river of peninsular India?",
+    "qh": "प्रायद्वीपीय भारत की सबसे लंबी नदी कौन है?",
+    "oe": [
+      "Narmada",
+      "Krishna",
+      "Godavari",
+      "Kaveri"
+    ],
+    "oh": [
+      "नर्मदा",
+      "कृष्णा",
+      "गोदावरी",
+      "कावेरी"
+    ],
+    "a": 2,
+    "e": "Step 1: Godavari dakshin Bharat ki sabse lambi nadi hai. Step 2: Isliye ise Dakshin Ganga bhi kehte hain. Atah Godavari.",
+    "topic_tag": "geography.indian_geography.regions_and_features",
+    "p_id": "ssc_cgl_full_s2_026",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Narmada river flows mainly through which type of landform?",
+    "qh": "नर्मदा नदी मुख्य रूप से किस प्रकार की भू-आकृति से बहती है?",
+    "oe": [
+      "Plateau top",
+      "Delta",
+      "Glacier",
+      "Rift valley"
+    ],
+    "oh": [
+      "पठार शिखर",
+      "डेल्टा",
+      "हिमनद",
+      "भ्रंश घाटी"
+    ],
+    "a": 3,
+    "e": "Step 1: Narmada Vindhya aur Satpura ke beech rift valley mein bahti hai. Step 2: Isliye iska path seedha aur gehri ghati wala hai. Atah Rift valley.",
+    "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+    "p_id": "ssc_cgl_full_s2_027",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Chilika Lake, a famous brackish-water lagoon, is located in which state?",
+    "qh": "चिल्का झील, जो एक प्रसिद्ध खारे पानी का लैगून है, किस राज्य में है?",
+    "oe": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Odisha",
+      "West Bengal"
+    ],
+    "oh": [
+      "तमिलनाडु",
+      "आंध्र प्रदेश",
+      "ओडिशा",
+      "पश्चिम बंगाल"
+    ],
+    "a": 2,
+    "e": "Step 1: Chilika Odisha ke Puri-Ganjam ilake mein hai. Step 2: Ye Asia ke bade coastal lagoons mein se hai. Atah Odisha.",
+    "topic_tag": "geography.indian_geography.regions_and_features",
+    "p_id": "ssc_cgl_full_s2_028",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Suez Canal connects the Mediterranean Sea with which sea?",
+    "qh": "स्वेज नहर भूमध्य सागर को किस सागर से जोड़ती है?",
+    "oe": [
+      "Arabian Sea",
+      "Black Sea",
+      "Caspian Sea",
+      "Red Sea"
+    ],
+    "oh": [
+      "अरब सागर",
+      "काला सागर",
+      "कैस्पियन सागर",
+      "लाल सागर"
+    ],
+    "a": 3,
+    "e": "Step 1: Suez Canal Mediterranean aur Red Sea ko jodti hai. Step 2: Isse Europe-Asia jahaz yatra chhoti hoti hai. Atah Red Sea.",
+    "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+    "p_id": "ssc_cgl_full_s2_029",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Panama Canal connects the Atlantic Ocean with which ocean?",
+    "qh": "पनामा नहर अटलांटिक महासागर को किस महासागर से जोड़ती है?",
+    "oe": [
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean",
+      "Southern Ocean"
+    ],
+    "oh": [
+      "हिंद महासागर",
+      "प्रशांत महासागर",
+      "आर्कटिक महासागर",
+      "दक्षिणी महासागर"
+    ],
+    "a": 1,
+    "e": "Step 1: Panama Canal Atlantic aur Pacific ko jodti hai. Step 2: Ye Central America se guzarti hai. Atah Pacific Ocean.",
+    "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+    "p_id": "ssc_cgl_full_s2_030",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The 'Ring of Fire', known for frequent earthquakes and volcanoes, surrounds which ocean?",
+    "qh": "'रिंग ऑफ फायर' जहाँ बार-बार भूकंप और ज्वालामुखी आते हैं, किस महासागर के चारों ओर है?",
+    "oe": [
+      "Indian Ocean",
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "oh": [
+      "हिंद महासागर",
+      "अटलांटिक महासागर",
+      "प्रशांत महासागर",
+      "आर्कटिक महासागर"
+    ],
+    "a": 2,
+    "e": "Step 1: Ring of Fire Pacific Ocean ke kinare par hai. Step 2: Yahan tectonic plates ki hadd hai. Atah Pacific Ocean.",
+    "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+    "p_id": "ssc_cgl_full_s2_031",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Which gas is most abundant in the Earth's atmosphere?",
+    "qh": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में कौन-सी गैस है?",
+    "oe": [
+      "Argon",
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "oh": [
+      "आर्गन",
+      "ऑक्सीजन",
+      "कार्बन डाइऑक्साइड",
+      "नाइट्रोजन"
+    ],
+    "a": 3,
+    "e": "Step 1: Atmosphere mein nitrogen lagbhag 78% hai. Step 2: Oxygen lagbhag 21% hai. Atah Nitrogen.",
+    "topic_tag": "geography.physical_geography.climate_and_atmosphere",
+    "p_id": "ssc_cgl_full_s2_032",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Dry ice is the solid form of which substance?",
+    "qh": "सूखी बर्फ (dry ice) किस पदार्थ का ठोस रूप है?",
+    "oe": [
+      "Carbon dioxide",
+      "Water",
+      "Nitrogen",
+      "Ammonia"
+    ],
+    "oh": [
+      "कार्बन डाइऑक्साइड",
+      "पानी",
+      "नाइट्रोजन",
+      "अमोनिया"
+    ],
+    "a": 0,
+    "e": "Step 1: Dry ice solid CO2 hoti hai. Step 2: Ye bina pighle seedha gas banti hai. Atah Carbon dioxide.",
+    "topic_tag": "chemistry.matter.states_and_mixtures",
+    "p_id": "ssc_cgl_full_s2_033",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The normal pH of human blood is closest to which value?",
+    "qh": "मानव रक्त का सामान्य pH किस मान के सबसे निकट है?",
+    "oe": [
+      "7.4",
+      "5.5",
+      "9.0",
+      "6.0"
+    ],
+    "oh": [
+      "7.4",
+      "5.5",
+      "9.0",
+      "6.0"
+    ],
+    "a": 0,
+    "e": "Step 1: Human blood halka basic hota hai. Step 2: Iska pH lagbhag 7.4 hai. Atah 7.4.",
+    "topic_tag": "bio.biology.biology_basics",
+    "p_id": "ssc_cgl_full_s2_034",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Insulin is secreted by which organ of the human body?",
+    "qh": "मानव शरीर का कौन-सा अंग इंसुलिन स्रावित करता है?",
+    "oe": [
+      "Pancreas",
+      "Liver",
+      "Kidney",
+      "Spleen"
+    ],
+    "oh": [
+      "अग्न्याशय",
+      "यकृत",
+      "गुर्दा",
+      "प्लीहा"
+    ],
+    "a": 0,
+    "e": "Step 1: Insulin pancreas ki beta cells se nikalta hai. Step 2: Ye blood sugar control karta hai. Atah Pancreas.",
+    "topic_tag": "bio.biology.biology_basics",
+    "p_id": "ssc_cgl_full_s2_035",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Rowlatt Act was passed in which year?",
+    "qh": "रॉलेट अधिनियम किस वर्ष पारित हुआ था?",
+    "oe": [
+      "1919",
+      "1909",
+      "1935",
+      "1929"
+    ],
+    "oh": [
+      "1919",
+      "1909",
+      "1935",
+      "1929"
+    ],
+    "a": 0,
+    "e": "Step 1: Rowlatt Act 1919 mein aaya. Step 2: Iske khilaf Gandhi ji ne satyagraha shuru kiya. Atah 1919.",
+    "topic_tag": "history.freedom_movement.early_nationalism",
+    "p_id": "ssc_cgl_full_s2_036",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Simon Commission was appointed in which year?",
+    "qh": "साइमन कमीशन किस वर्ष नियुक्त हुआ था?",
+    "oe": [
+      "1928",
+      "1919",
+      "1930",
+      "1935"
+    ],
+    "oh": [
+      "1928",
+      "1919",
+      "1930",
+      "1935"
+    ],
+    "a": 0,
+    "e": "Step 1: Simon Commission 1928 mein aayi. Step 2: Isme koi Indian member nahi tha, isliye boycott hua. Atah 1928.",
+    "topic_tag": "history.freedom_movement.early_nationalism",
+    "p_id": "ssc_cgl_full_s2_037",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Poorna Swaraj resolution was adopted at which session of the Indian National Congress?",
+    "qh": "भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में पूर्ण स्वराज प्रस्ताव पारित हुआ?",
+    "oe": [
+      "Lahore session, 1929",
+      "Nagpur session, 1920",
+      "Karachi session, 1931",
+      "Lucknow session, 1916"
+    ],
+    "oh": [
+      "लाहौर अधिवेशन, 1929",
+      "नागपुर अधिवेशन, 1920",
+      "कराची अधिवेशन, 1931",
+      "लखनऊ अधिवेशन, 1916"
+    ],
+    "a": 0,
+    "e": "Step 1: 1929 Lahore session mein Poorna Swaraj ka prastav pasa. Step 2: 26 January 1930 ko pehla Independence Day manaya gaya. Atah Lahore session, 1929.",
+    "topic_tag": "history.freedom_movement.early_nationalism",
+    "p_id": "ssc_cgl_full_s2_038",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The first meeting of the Constituent Assembly of India was held on which date?",
+    "qh": "भारत की संविधान सभा की पहली बैठक किस तिथि को हुई थी?",
+    "oe": [
+      "9 December 1946",
+      "26 November 1949",
+      "15 August 1947",
+      "26 January 1950"
+    ],
+    "oh": [
+      "9 दिसंबर 1946",
+      "26 नवंबर 1949",
+      "15 अगस्त 1947",
+      "26 जनवरी 1950"
+    ],
+    "a": 0,
+    "e": "Step 1: Constituent Assembly ki pehli baithak 9 December 1946 ko hui. Step 2: 26 November 1949 ko samvidhan adopt hua. Atah 9 December 1946.",
+    "topic_tag": "polity.constitutional_history.constitution_making",
+    "p_id": "ssc_cgl_full_s2_039",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Who was the first Indian Governor-General of independent India?",
+    "qh": "स्वतंत्र भारत के पहले भारतीय गवर्नर-जनरल कौन थे?",
+    "oe": [
+      "C. Rajagopalachari",
+      "Lord Mountbatten",
+      "Rajendra Prasad",
+      "Sardar Patel"
+    ],
+    "oh": [
+      "सी. राजगोपालाचारी",
+      "लॉर्ड माउंटबेटन",
+      "राजेंद्र प्रसाद",
+      "सरदार पटेल"
+    ],
+    "a": 0,
+    "e": "Step 1: Lord Mountbatten pehle Governor-General the. Step 2: C. Rajagopalachari pehle Indian Governor-General bane. Atah C. Rajagopalachari.",
+    "topic_tag": "history.freedom_movement.constitutional_reforms",
+    "p_id": "ssc_cgl_full_s2_040",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Which Article did Dr. B. R. Ambedkar call the 'heart and soul' of the Constitution?",
+    "qh": "डॉ. बी. आर. अंबेडकर ने संविधान का 'हृदय और आत्मा' किस अनुच्छेद को कहा था?",
+    "oe": [
+      "Article 32",
+      "Article 14",
+      "Article 21",
+      "Article 44"
+    ],
+    "oh": [
+      "अनुच्छेद 32",
+      "अनुच्छेद 14",
+      "अनुच्छेद 21",
+      "अनुच्छेद 44"
+    ],
+    "a": 0,
+    "e": "Step 1: Article 32 constitutional remedies deta hai. Step 2: Ambedkar ne ise heart and soul kaha. Atah Article 32.",
+    "topic_tag": "polity.constitutional_framework.rights_directives_and_amendments",
+    "p_id": "ssc_cgl_full_s2_041",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Directive Principles of State Policy were inspired by the Constitution of which country?",
+    "qh": "राज्य के नीति निदेशक तत्व किस देश के संविधान से प्रेरित हैं?",
+    "oe": [
+      "Ireland",
+      "United States",
+      "United Kingdom",
+      "Canada"
+    ],
+    "oh": [
+      "आयरलैंड",
+      "संयुक्त राज्य अमेरिका",
+      "यूनाइटेड किंगडम",
+      "कनाडा"
+    ],
+    "a": 0,
+    "e": "Step 1: DPSP Ireland ke constitution se liye gaye. Step 2: Fundamental Rights USA se liye gaye. Atah Ireland.",
+    "topic_tag": "polity.constitutional_framework.preamble_and_values",
+    "p_id": "ssc_cgl_full_s2_042",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Fundamental Rights in the Indian Constitution were inspired by which country's constitution?",
+    "qh": "भारतीय संविधान के मूल अधिकार किस देश के संविधान से प्रेरित हैं?",
+    "oe": [
+      "United States",
+      "Ireland",
+      "United Kingdom",
+      "Australia"
+    ],
+    "oh": [
+      "संयुक्त राज्य अमेरिका",
+      "आयरलैंड",
+      "यूनाइटेड किंगडम",
+      "ऑस्ट्रेलिया"
+    ],
+    "a": 0,
+    "e": "Step 1: Fundamental Rights USA ke Bill of Rights se aaye. Step 2: DPSP Ireland se aaye. Atah United States.",
+    "topic_tag": "polity.constitutional_framework.preamble_and_values",
+    "p_id": "ssc_cgl_full_s2_043",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Vice-President of India is the ex-officio Chairman of which body?",
+    "qh": "भारत के उपराष्ट्रपति किस सदन के पदेन सभापति होते हैं?",
+    "oe": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Supreme Court",
+      "NITI Aayog"
+    ],
+    "oh": [
+      "राज्यसभा",
+      "लोकसभा",
+      "सर्वोच्च न्यायालय",
+      "नीति आयोग"
+    ],
+    "a": 0,
+    "e": "Step 1: Vice-President Rajya Sabha ka ex-officio Chairman hota hai. Step 2: Lok Sabha ka Speaker alag hota hai. Atah Rajya Sabha.",
+    "topic_tag": "polity.governance.constitutional_basics",
+    "p_id": "ssc_cgl_full_s2_044",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Which is the smallest continent by area?",
+    "qh": "क्षेत्रफल की दृष्टि से सबसे छोटा महाद्वीप कौन है?",
+    "oe": [
+      "Australia",
+      "Europe",
+      "Antarctica",
+      "South America"
+    ],
+    "oh": [
+      "ऑस्ट्रेलिया",
+      "यूरोप",
+      "अंटार्कटिका",
+      "दक्षिण अमेरिका"
+    ],
+    "a": 0,
+    "e": "Step 1: Australia sabse chhota continent hai. Step 2: Iska area Europe se bhi kam hai. Atah Australia.",
+    "topic_tag": "geography.astronomy.earth_and_universe",
+    "p_id": "ssc_cgl_full_s2_045",
+    "difficulty": "E"
+  },
+  {
+    "qe": "What is the chemical formula of methane?",
+    "qh": "मीथेन का रासायनिक सूत्र क्या है?",
+    "oe": [
+      "CH4",
+      "C2H6",
+      "CO2",
+      "C2H4"
+    ],
+    "oh": [
+      "CH4",
+      "C2H6",
+      "CO2",
+      "C2H4"
+    ],
+    "a": 0,
+    "e": "Step 1: Methane mein ek carbon aur char hydrogen hote hain. Step 2: Iska formula CH4 hai. Atah CH4.",
+    "topic_tag": "chemistry.chemical_bonding.chemical_bonds",
+    "p_id": "ssc_cgl_full_s2_046",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The Taj Mahal is located in which city?",
+    "qh": "ताजमहल किस शहर में स्थित है?",
+    "oe": [
+      "Agra",
+      "Delhi",
+      "Jaipur",
+      "Lucknow"
+    ],
+    "oh": [
+      "आगरा",
+      "दिल्ली",
+      "जयपुर",
+      "लखनऊ"
+    ],
+    "a": 0,
+    "e": "Step 1: Taj Mahal Yamuna ke kinare Agra mein hai. Step 2: Isse Shah Jahan ne banwaya tha. Atah Agra.",
+    "topic_tag": "history.culture.arts_and_culture",
+    "p_id": "ssc_cgl_full_s2_047",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Delhi is situated on the bank of which river?",
+    "qh": "दिल्ली किस नदी के किनारे बसी है?",
+    "oe": [
+      "Yamuna",
+      "Ganga",
+      "Gandak",
+      "Son"
+    ],
+    "oh": [
+      "यमुना",
+      "गंगा",
+      "गंडक",
+      "सोन"
+    ],
+    "a": 0,
+    "e": "Step 1: Delhi Yamuna nadi ke kinare hai. Step 2: Yamuna Ganga ki sahayak nadi hai. Atah Yamuna.",
+    "topic_tag": "geography.indian_geography.regions_and_features",
+    "p_id": "ssc_cgl_full_s2_048",
+    "difficulty": "E"
+  },
+  {
+    "qe": "How many bones are there in the adult human body?",
+    "qh": "वयस्क मानव शरीर में कितनी हड्डियाँ होती हैं?",
+    "oe": [
+      "206",
+      "201",
+      "210",
+      "212"
+    ],
+    "oh": [
+      "206",
+      "201",
+      "210",
+      "212"
+    ],
+    "a": 0,
+    "e": "Step 1: Adult human body mein 206 bones hoti hain. Step 2: Bachpan mein ye sankhya zyada hoti hai, jo baad mein jud jaati hain. Atah 206.",
+    "topic_tag": "bio.biology.biology_basics",
+    "p_id": "ssc_cgl_full_s2_049",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Which is the largest living bird?",
+    "qh": "सबसे बड़ा जीवित पक्षी कौन है?",
+    "oe": [
+      "Ostrich",
+      "Emu",
+      "Penguin",
+      "Eagle"
+    ],
+    "oh": [
+      "शुतुरमुर्ग",
+      "एमू",
+      "पेंगुइन",
+      "चील"
+    ],
+    "a": 0,
+    "e": "Step 1: Ostrich sabse bada aur bhaari udne wala na hone wala pachhi hai. Step 2: Emu size mein usse chhota hai. Atah Ostrich.",
+    "topic_tag": "bio.biology.biology_basics",
+    "p_id": "ssc_cgl_full_s2_050",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The volume of a right circular cone is 1232 cubic cm and its slant height is 25 cm. Find its radius.",
+    "qh": "6. एक लंब वृत्तीय शंकु का आयतन 1232 घन सेमी है और इसकी तिरछी ऊंचाई 25 सेमी है। इसकी त्रिज्या ज्ञात कीजिए।",
+    "oe": [
+      "14 सेमी",
+      "10 सेमी",
+      "21 सेमी",
+      "7 सेमी"
+    ],
+    "oh": [
+      "14 सेमी",
+      "10 सेमी",
+      "21 सेमी",
+      "7 सेमी"
+    ],
+    "a": 3,
+    "e": "Volume = 1/3 * π * r^2 * h = 1232. Using r=7, h=√(25^2-7^2)=24. Vol = 1/3 * 22/7 * 49 * 24 = 1232. So r=7 cm. Atah, sahi vikalp '7 सेमी' hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems",
+    "p_id": "ssc_cgl_full_s2_051",
+    "difficulty": "H"
+  },
+  {
+    "qe": "Find the volume of a right circular cone whose base radius is 7 cm and height is 9 cm.",
+    "qh": "एक लंब वृत्तीय शंकु का आयतन ज्ञात कीजिए जिसके आधार की त्रिज्या 7 सेमी और ऊंचाई 9 सेमी है।",
+    "oe": [
+      "616 cm^3",
+      "154 cm^3",
+      "308 cm^3",
+      "462 cm^3"
+    ],
+    "oh": [
+      "616 cm^3",
+      "154 cm^3",
+      "308 cm^3",
+      "462 cm^3"
+    ],
+    "a": 3,
+    "e": "Volume of a cone = (1)/(3)π r^2 h. Substituting the values: (1)/(3) × (22)/(7) × 7 × 7 × 9 = 22 × 7 × 3 = 462 cm^3. Atah, sahi vikalp '462 cm^3' hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems",
+    "p_id": "ssc_cgl_full_s2_052",
+    "difficulty": "H"
+  },
+  {
+    "qe": "Two runners are running on a 400m circular track at speeds of 18 km/h and 27 km/h respectively. If they run in the same direction, when will they meet for the first time at the starting point?",
+    "qh": "12. दो धावक एक 400 मीटर के वृत्ताकार पथ पर क्रमशः 18 किमी/घंटा और 27 किमी/घंटा की गति से दौड़ रहे हैं। यदि वे एक ही दिशा में दौड़ते हैं, तो वे पहली बार शुरुआती बिंदु पर कब मिलेंगे?",
+    "oe": [
+      "240 सेकंड",
+      "160 सेकंड",
+      "120 सेकंड",
+      "80 सेकंड"
+    ],
+    "oh": [
+      "240 सेकंड",
+      "160 सेकंड",
+      "120 सेकंड",
+      "80 सेकंड"
+    ],
+    "a": 1,
+    "e": "Speed 1 = 5 m/s, Speed 2 = 7.5 m/s. Time for 1 = 400/5 = 80s. Time for 2 = 400/7.5 = 53.33s. LCM of 80 and 160/3 = 160 seconds. Atah, sahi vikalp '160 सेकंड' hai.",
+    "topic_tag": "maths.train.train_speed_problems",
+    "p_id": "ssc_cgl_full_s2_053",
+    "difficulty": "H"
+  },
+  {
+    "qe": "An automated packaging unit has two lines, L1 and L2. Line L1 packages 60% of the total output and L2 packages 40%. The probability of a defective package from L1 is 3% and from L2 is 5%. If a package is picked at random and found to be defective, what is the probability it was packaged by line L1?",
+    "qh": "एक स्वचालित पैकेजिंग इकाई में दो लाइनें, L1 और L2 हैं। लाइन L1 कुल आउटपुट का 60% पैकेज करती है और L2 40% पैकेज करती है। L1 से एक दोषपूर्ण (defective) पैकेज की संभावना 3% है और L2 से 5% है। यदि यादृच्छिक (at random) रूप से एक पैकेज चुना जाता है और वह दोषपूर्ण पाया जाता है, तो इसके लाइन L1 द्वारा पैकेज किए जाने की प्रायिकता क्या है?",
+    "oe": [
+      "10/19",
+      "3/8",
+      "5/8",
+      "9/19"
+    ],
+    "oh": [
+      "10/19",
+      "3/8",
+      "5/8",
+      "9/19"
+    ],
+    "a": 3,
+    "e": "Let total packages produced by both lines together be 100. Number of packages from L1 = 60. Number of packages from L2 = 40. Defective packages from Line L1 = 60 × 3% = 1.8. Defective packages from Line L2 = 40 × 5% = 2.0. Total number of defective packages = 1.8 + 2.0 = 3.8. Required probability that it came from L1 = Defective from L1Total Defective = (1.8)/(3.8) = (9)/(19). Atah, sahi vikalp '9/19' hai.",
+    "topic_tag": "maths.percentage.percentage_problems",
+    "p_id": "ssc_cgl_full_s2_054",
+    "difficulty": "H"
+  },
+  {
+    "qe": "A box contains 3 red, 5 blue, and 4 green balls. If a ball is drawn at random, what is the probability that it is NOT a blue ball?",
+    "qh": "एक डिब्बे में 3 लाल, 5 नीली और 4 हरी गेंदें हैं। यदि यादृच्छिक रूप से एक गेंद निकाली जाती है, तो इसकी क्या प्रायिकता है कि वह नीली गेंद नहीं (NOT blue) है?",
+    "oe": [
+      "7/12",
+      "2/3",
+      "1/2",
+      "5/12"
+    ],
+    "oh": [
+      "7/12",
+      "2/3",
+      "1/2",
+      "5/12"
+    ],
+    "a": 0,
+    "e": "Total number of balls in the box = 3 + 5 + 4 = 12. Number of balls that are NOT blue (Red + Green) = 3 + 4 = 7. Required Probability = Favourable outcomes / Total outcomes = 7/12. Atah, sahi vikalp '7/12' hai.",
+    "topic_tag": "maths.probability.probability_problems",
+    "p_id": "ssc_cgl_full_s2_055",
+    "difficulty": "H"
+  },
+  {
+    "qe": "A person invested one-fourth of his capital at 8% SI, two-third at 10% and the remainder at 12%. If his total annual income from interest is ₹638, the capital is:",
+    "qh": "एक व्यक्ति ने अपनी पूंजी का एक-चौथाई 8% साधारण ब्याज पर, दो-तिहाई 10% पर और शेष 12% पर निवेश किया। यदि ब्याज से उसकी कुल वार्षिक आय ₹638 है, तो पूंजी ज्ञात कीजिए।",
+    "oe": [
+      "₹6000",
+      "₹6200",
+      "₹6500",
+      "₹6600"
+    ],
+    "oh": [
+      "₹6000",
+      "₹6200",
+      "₹6500",
+      "₹6600"
+    ],
+    "a": 3,
+    "e": "Let total capital = 1200x. First part = 300x at 8%, second = 800x at 10%, remainder = 100x at 12%. Total interest = 24x + 80x + 12x = 116x = 638 ⇒ x = 5.5. Capital = 1200 × 5.5 = ₹6600. Atah, sahi vikalp '₹6600' hai.",
+    "topic_tag": "maths.number_system.number_system_problems",
+    "p_id": "ssc_cgl_full_s2_056",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A shopkeeper marks his goods at 40% above the cost price. He sells 25% of the goods at the marked price, 50% at a discount of 20%, and the remaining at a discount of 40%. Find his overall gain or loss percentage.",
+    "qh": "एक दुकानदार अपनी वस्तुओं पर क्रय मूल्य से 40% अधिक अंकित करता है। वह 25% वस्तुओं को अंकित मूल्य पर, 50% को 20% की छूट पर और शेष को 40% की छूट पर बेचता है। उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+    "oe": [
+      "8.5% gain",
+      "10% gain",
+      "5% loss",
+      "12% gain"
+    ],
+    "oh": [
+      "8.5% gain",
+      "10% gain",
+      "5% loss",
+      "12% gain"
+    ],
+    "a": 3,
+    "e": "Let CP per item be ₹1 and total items be 100, so total CP = ₹100. MP = ₹1.40. Revenue = 25 × 1.40 + 50 × (1.40 × 0.80) + 25 × (1.40 × 0.60) = 35 + 56 + 21 = ₹112. Gain = ₹12 on ₹100, i.e. 12% gain. Atah, sahi vikalp '12% gain' hai.",
+    "topic_tag": "maths.discount.discount_problems",
+    "p_id": "ssc_cgl_full_s2_057",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Pipes A and B can fill a tank in 16 hours and 24 hours respectively, and pipe C can empty the full tank in 40 hours. All three pipes are opened together, but pipe A is closed after 8 hours. After how many hours (from the start) will the tank be full?",
+    "qh": "पाइप A और B एक टैंक को क्रमशः 16 घंटे और 24 घंटे में भर सकते हैं, और पाइप C भरे हुए टैंक को 40 घंटे में खाली कर सकता है। तीनों पाइप एक साथ खोले जाते हैं, लेकिन 8 घंटे बाद पाइप A को बंद कर दिया जाता है। शुरू से कितने घंटों के बाद टैंक पूरा भर जाएगा?",
+    "oe": [
+      "30 hours",
+      "32 hours",
+      "26 hours",
+      "28 hours"
+    ],
+    "oh": [
+      "30 hours",
+      "32 hours",
+      "26 hours",
+      "28 hours"
+    ],
+    "a": 0,
+    "e": "Total work = LCM(16, 24, 40) = 240 units. Efficiencies: A = +15, B = +10, C = −6 units/hour. Combined rate for the first 8 hours = 15 + 10 − 6 = 19 units/hour, so work done = 8 × 19 = 152 units. Remaining work = 240 − 152 = 88 units. After A is closed, B and C work at 10 − 6 = 4 units/hour, taking 88/4 = 22 hours. Total time from the start = 8 + 22 = 30 hours. Atah, sahi vikalp '30 hours' hai.",
+    "topic_tag": "maths.pipes_and_cisterns.pipes_and_cisterns_problems",
+    "p_id": "ssc_cgl_full_s2_058",
+    "difficulty": "M"
+  },
+  {
+    "qe": "The ratio of boys and girls in a school was 5:3. Some new boys and girls were admitted to the school, in the ratio 5:7. At this, the total number of students in the school became 1200, and the ratio of boys and girls became 7:5. The number of students in the school before new admissions was:",
+    "qh": "एक स्कूल में लड़कों और लड़कियों का अनुपात 5:3 था। कुछ नए लड़कों और लड़कियों को 5:7 के अनुपात में प्रवेश दिया गया। इससे स्कूल में छात्रों की कुल संख्या 1200 हो गई और लड़कों और लड़कियों का अनुपात 7:5 हो गया। नए प्रवेश से पहले स्कूल में छात्रों की संख्या थी:",
+    "oe": [
+      "700",
+      "960",
+      "900",
+      "800"
+    ],
+    "oh": [
+      "700",
+      "960",
+      "900",
+      "800"
+    ],
+    "a": 1,
+    "e": "Final stats: Total students = 1200, Ratio B:G = 7:5 ⇒ Boys = 700, Girls = 500. Let initial student scale factor be x (Boys=5x, Girls=3x) and new admission factor be y (Boys=5y, Girls=7y). Equations: 5x + 5y = 700 ⇒ x + y = 140 and 3x + 7y = 500. Solving the linear system yields x = 120. Initial total students = 5x + 3x = 8x = 8 × 120 = 960. Atah, sahi vikalp '960' hai.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems",
+    "p_id": "ssc_cgl_full_s2_059",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A can do a work in 20 days and B in 30 days. They work together for some time and then B leaves. If A completes the remaining work in 10 days, for how many days did they work together?",
+    "qh": "A एक काम 20 दिन में और B 30 दिन में कर सकता है। वे कुछ समय साथ काम करते हैं फिर B छोड़ देता है। यदि A शेष काम 10 दिन में पूरा करता है, तो उन्होंने साथ में कितने दिन काम किया?",
+    "oe": [
+      "4 days",
+      "8 days",
+      "5 days",
+      "6 days"
+    ],
+    "oh": [
+      "4 days",
+      "8 days",
+      "5 days",
+      "6 days"
+    ],
+    "a": 3,
+    "e": "Total work = 60 units. A's efficiency = 3, B's = 2. A works alone for the last 10 days and completes 30 units. The remaining 30 units were done together at 5 units/day, so they worked together for 30/5 = 6 days. Atah, sahi vikalp '6 days' hai.",
+    "topic_tag": "maths.time_and_work.time_and_work_problems",
+    "p_id": "ssc_cgl_full_s2_060",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A mixture contains 80% milk. What part of the mixture should be replaced with water so that the ratio of milk and water becomes 1:1?",
+    "qh": "17. दूध और पानी के एक मिश्रण में 80% दूध है। मिश्रण का कितना भाग निकालकर पानी से बदल दिया जाए कि दूध और पानी का अनुपात 1:1 हो जाए?",
+    "oe": [
+      "1/4",
+      "3/8",
+      "1/3",
+      "3/5"
+    ],
+    "oh": [
+      "1/4",
+      "3/8",
+      "1/3",
+      "3/5"
+    ],
+    "a": 1,
+    "e": "Initial Milk 4/5, Water 1/5. Final Milk 1/2, Water 1/2. Using replacement formula: Replacement = (Change in fraction) / (Fraction in replacement liquid or pure logic). Milk drops from 0.8 to 0.5. 0.3/0.8 = 3/8. Atah, sahi vikalp '3/8' hai.",
+    "topic_tag": "maths.mixture.mixture_problems",
+    "p_id": "ssc_cgl_full_s2_061",
+    "difficulty": "M"
+  },
+  {
+    "qe": "The average age of 120 students in a group is 13.56 years. 35% are girls and rest are boys. If the ratio of the average age of boys and girls is 6:5, what is the average age of the girls?",
+    "qh": "एक समूह में 120 छात्रों की औसत आयु 13.56 वर्ष है। 35% लड़कियां हैं और शेष लड़के हैं। यदि लड़कों और लड़कियों की औसत आयु का अनुपात 6:5 है, तो लड़कियों की औसत आयु क्या है?",
+    "oe": [
+      "14.4 years",
+      "11.6 years",
+      "12.8 years",
+      "12 years"
+    ],
+    "oh": [
+      "14.4 years",
+      "11.6 years",
+      "12.8 years",
+      "12 years"
+    ],
+    "a": 3,
+    "e": "Ratio of count of Girls to Boys = 35% : 65% = 7 : 13. Let average age of girls be 5x and boys be 6x. Weighted average: (7(5x) + 13(6x))/(7 + 13) = 13.56 (35x + 78x)/(20) = 13.56 ⇒ 113x = 271.2 ⇒ x = 2.4. Average age of girls = 5x = 5 × 2.4 = 12 years. Atah, sahi vikalp '12 years' hai.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems",
+    "p_id": "ssc_cgl_full_s2_062",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A and B started a business and invested in the ratio 3:5. After 6 months, C joined by investing an amount equal to B's. What will be the ratio of profit at the end of the year?",
+    "qh": "14. A और B ने एक व्यापार शुरू किया और 3:5 के अनुपात में निवेश किया। 6 महीने बाद C भी B के बराबर राशि निवेश करके जुड़ गया। वर्ष के अंत में लाभ का अनुपात क्या होगा?",
+    "oe": [
+      "3 : 5 : 2.5",
+      "3 : 5 : 5",
+      "6 : 10 : 5",
+      "6 : 5 : 10"
+    ],
+    "oh": [
+      "3 : 5 : 2.5",
+      "3 : 5 : 5",
+      "6 : 10 : 5",
+      "6 : 5 : 10"
+    ],
+    "a": 2,
+    "e": "A: 3 * 12 = 36. B: 5 * 12 = 60. C: 5 * 6 = 30. Ratio 36:60:30 = 6:10:5. Atah, sahi vikalp '6 : 10 : 5' hai.",
+    "topic_tag": "maths.profit_and_loss.profit_loss_problems",
+    "p_id": "ssc_cgl_full_s2_063",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a trapezium ABCD, AB || CD and the diagonals AC and BD intersect at O. If AB = 3CD, then the ratio of the areas of triangle AOB and triangle COD is:",
+    "qh": "एक समलंब ABCD में, AB || CD और विकर्ण AC और BD, O पर प्रतिच्छेद करते हैं। यदि AB = 3CD है, तो triangle AOB और triangle COD के क्षेत्रफल का अनुपात है:",
+    "oe": [
+      "1 : 9",
+      "6 : 1",
+      "9 : 1",
+      "3 : 1"
+    ],
+    "oh": [
+      "1 : 9",
+      "6 : 1",
+      "9 : 1",
+      "3 : 1"
+    ],
+    "a": 2,
+    "e": "Triangle AOB is similar to triangle COD by AA similarity criterion (alternate interior angles are equal). By the area similarity theorem: Area(triangle AOB)Area(triangle COD) = ((AB)/(CD))^2 = ((3)/(1))^2 = 9 : 1. Atah, sahi vikalp '9 : 1' hai.",
+    "topic_tag": "maths.ratio.ratio_and_proportion_problems",
+    "p_id": "ssc_cgl_full_s2_064",
+    "difficulty": "M"
+  },
+  {
+    "qe": "The parallel sides of a trapezium are 15 cm and 25 cm. If the perpendicular distance between them is 12 cm, find its area.",
+    "qh": "15. एक समलम्ब चतुर्भुज की समांतर भुजाएँ 15 सेमी और 25 सेमी हैं। यदि इनके बीच की लंबवत दूरी 12 सेमी है, तो इसका क्षेत्रफल क्या होगा?",
+    "oe": [
+      "480 सेमी²",
+      "300 सेमी²",
+      "200 सेमी²",
+      "240 सेमी²"
+    ],
+    "oh": [
+      "480 सेमी²",
+      "300 सेमी²",
+      "200 सेमी²",
+      "240 सेमी²"
+    ],
+    "a": 3,
+    "e": "Area = 0.5 * (15 + 25) * 12 = 0.5 * 40 * 12 = 240. Atah, sahi vikalp '240 सेमी²' hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems",
+    "p_id": "ssc_cgl_full_s2_065",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A and B invest in a business in the ratio 4 : 5. At the end of 10 months, A withdraws his capital. If they receive profits in the ratio 2 : 3, for how long was B's capital invested?",
+    "qh": "A और B 4 : 5 के अनुपात में एक व्यवसाय में निवेश करते हैं। 10 महीने के अंत में, A अपनी पूंजी वापस ले लेता है। यदि वे 2 : 3 के अनुपात में लाभ प्राप्त करते हैं, तो B की पूंजी कितने समय के लिए निवेश की गई थी?",
+    "oe": [
+      "15 months",
+      "10 months",
+      "11 months",
+      "12 months"
+    ],
+    "oh": [
+      "15 months",
+      "10 months",
+      "11 months",
+      "12 months"
+    ],
+    "a": 3,
+    "e": "We know the profit distribution relation: (P_A)/(P_B) = (I_A × T_A)/(I_B × T_B). Given: (I_A)/(I_B) = (4)/(5), T_A = 10 months, and (P_A)/(P_B) = (2)/(3). Substituting these variables: (2)/(3) = (4 × 10)/(5 × T_B) ⇒ (2)/(3) = (40)/(5T_B) ⇒ (2)/(3) = (8)/(T_B) 2T_B = 24 ⇒ T_B = 12 months. Atah, sahi vikalp '12 months' hai.",
+    "topic_tag": "maths.profit_and_loss.profit_loss_problems",
+    "p_id": "ssc_cgl_full_s2_066",
+    "difficulty": "M"
+  },
+  {
+    "qe": "5 men can do a work in 20 days. 10 women can do same in 15 days. If 2 men and 6 women start the work, how many days will they take to finish it?",
+    "qh": "5 पुरुष किसी कार्य को 20 दिन में कर सकते हैं। 10 महिलाएँ उसी कार्य को 15 दिन में कर सकती हैं। यदि 2 पुरुष और 6 महिलाएँ मिलकर काम शुरू करते हैं, तो काम कितने दिन में खत्म होगा?",
+    "oe": [
+      "16.67 days",
+      "18 days",
+      "15 days",
+      "12.5 days"
+    ],
+    "oh": [
+      "16.67 days",
+      "18 days",
+      "15 days",
+      "12.5 days"
+    ],
+    "a": 0,
+    "e": "5 men complete the work in 20 days, so total work = 100 man-days. 10 women complete it in 15 days, so 150 woman-days = 100 man-days ⇒ 1 man = 1.5 women. The crew 2 men + 6 women = 3 women + 6 women = 9 women. Total work = 150 woman-days, so time = 150/9 = 16.67 days. Atah, sahi vikalp '16.67 days' hai.",
+    "topic_tag": "maths.time_and_work.time_and_work_problems",
+    "p_id": "ssc_cgl_full_s2_067",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In triangle ABC, the bisectors of ∠B and ∠C meet at point I inside the triangle. If ∠BIC = 122°, then the measure of ∠A is:",
+    "qh": "triangle ABC में, ∠B और ∠C के द्विभाजक (bisectors) त्रिभुज के अंदर बिंदु I पर मिलते हैं। यदि ∠BIC = 122° है, तो ∠A का मान है:",
+    "oe": [
+      "60°",
+      "58°",
+      "62°",
+      "64°"
+    ],
+    "oh": [
+      "60°",
+      "58°",
+      "62°",
+      "64°"
+    ],
+    "a": 3,
+    "e": "Angle at the incenter is given by the formula: ∠BIC = 90° + (∠A)/(2). Substituting value: 122° = 90° + (∠A)/(2) ⇒ (∠A)/(2) = 32° ⇒ ∠A = 64°. Atah, sahi vikalp '64°' hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems",
+    "p_id": "ssc_cgl_full_s2_068",
+    "difficulty": "M"
+  },
+  {
+    "qe": "By selling an article for ₹1,170, Elisa suffers as much loss as she would have gained by selling it at a profit of 22% for ₹1,450. Find the CP.",
+    "qh": "₹1,170 में एक वस्तु बेचने पर, एलिसा को उतनी ही हानि होती है जितना उसे ₹1,450 में 22% लाभ पर बेचने से होता। CP ज्ञात करें।",
+    "oe": [
+      "₹1250",
+      "₹1310",
+      "₹1200",
+      "₹1280"
+    ],
+    "oh": [
+      "₹1250",
+      "₹1310",
+      "₹1200",
+      "₹1280"
+    ],
+    "a": 1,
+    "e": "Loss at ₹1170 = CP − 1170. Gain at ₹1450 = 1450 − CP. Since the loss equals the gain: CP − 1170 = 1450 − CP ⇒ 2CP = 2620 ⇒ CP = ₹1310. Atah, sahi vikalp '₹1310' hai.",
+    "topic_tag": "maths.profit_and_loss.profit_loss_problems",
+    "p_id": "ssc_cgl_full_s2_069",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a town, 45% of the population reads newspaper A and 55% reads newspaper B. 15% read both newspapers. What percentage of the population reads neither newspaper?",
+    "qh": "एक शहर में, 45% आबादी समाचार पत्र A पढ़ती है और 55% समाचार पत्र B पढ़ती है। 15% दोनों समाचार पत्र पढ़ते हैं। आबादी का कितना प्रतिशत कोई भी समाचार पत्र नहीं पढ़ता है?",
+    "oe": [
+      "25%",
+      "20%",
+      "15%",
+      "10%"
+    ],
+    "oh": [
+      "25%",
+      "20%",
+      "15%",
+      "10%"
+    ],
+    "a": 2,
+    "e": "Using Venn Diagram layout properties: Percentage of people reading at least one newspaper = %A + %B - %(A B) Total reading = 45% + 55% - 15% = 100% - 15% = 85%. Percentage of people reading neither = 100% - 85% = 15%. Atah, sahi vikalp '15%' hai.",
+    "topic_tag": "maths.percentage.percentage_problems",
+    "p_id": "ssc_cgl_full_s2_070",
+    "difficulty": "M"
+  },
+  {
+    "qe": "An article is listed at ₹5000. Two successive discounts of x% and x% are given, reducing the price to ₹4050. Find the value of x.",
+    "qh": "एक वस्तु की सूची कीमत ₹5000 है। x% और x% की दो क्रमिक छूट दी जाती हैं, जिससे कीमत घटकर ₹4050 हो जाती है। x का मान ज्ञात कीजिए।",
+    "oe": [
+      "15%",
+      "12%",
+      "10%",
+      "5%"
+    ],
+    "oh": [
+      "15%",
+      "12%",
+      "10%",
+      "5%"
+    ],
+    "a": 2,
+    "e": "(1 - x/100)^2 = 4050/5000 = 81/100 = (9/10)^2. So, 1 - x/100 = 0.9 ⇒ x = 10. Atah, sahi vikalp '10%' hai.",
+    "topic_tag": "maths.discount.discount_problems",
+    "p_id": "ssc_cgl_full_s2_071",
+    "difficulty": "M"
+  },
+  {
+    "qe": "The average weight of 24 students in a class is 52 kg. If the weight of the teacher is included, the average weight increases by 1 kg. Find the weight of the teacher.",
+    "qh": "एक कक्षा में 24 छात्रों का औसत वजन 52 किग्रा है। यदि शिक्षक का वजन शामिल किया जाए, तो औसत वजन 1 किग्रा बढ़ जाता है। शिक्षक का वजन ज्ञात कीजिए।",
+    "oe": [
+      "78 kg",
+      "75 kg",
+      "76 kg",
+      "77 kg"
+    ],
+    "oh": [
+      "78 kg",
+      "75 kg",
+      "76 kg",
+      "77 kg"
+    ],
+    "a": 3,
+    "e": "Initial total weight = 24 × 52 = 1248 kg. New number of people including teacher = 24 + 1 = 25. New average weight = 52 + 1 = 53 kg. New total weight = 25 × 53 = 1325 kg. Weight of the teacher = New total - Initial total = 1325 - 1248 = 77 kg. Shortcut: Teacher's weight = Old Average + (New Count × Increase in Average) = 52 + (25 × 1) = 77 kg. Atah, sahi vikalp '77 kg' hai.",
+    "topic_tag": "maths.average.average_problems",
+    "p_id": "ssc_cgl_full_s2_072",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A solid metallic sphere of radius 8 cm is melted and drawn into a wire of uniform cross-section. If the length of the wire is 24 m, find its radius.",
+    "qh": "8 सेमी त्रिज्या वाले एक ठोस धातु के गोले को पिघलाकर एक समान क्रॉस-सेक्शन के तार में खींचा जाता है। यदि तार की लंबाई 24 मीटर है, तो इसकी त्रिज्या ज्ञात कीजिए।",
+    "oe": [
+      "1.2 cm",
+      "0.53 cm",
+      "1.06 cm",
+      "0.84 cm"
+    ],
+    "oh": [
+      "1.2 cm",
+      "0.53 cm",
+      "1.06 cm",
+      "0.84 cm"
+    ],
+    "a": 1,
+    "e": "Volume of sphere = volume of cylindrical wire. (4/3)π(8)³ = πr²(2400) ⇒ (4/3)(512) = 2400r² ⇒ r² = 2048/7200 ≈ 0.2844 ⇒ r ≈ 0.53 cm. Atah, sahi vikalp '0.53 cm' hai.",
+    "topic_tag": "maths.arithmetic.arithmetic_problems",
+    "p_id": "ssc_cgl_full_s2_073",
+    "difficulty": "M"
+  },
+  {
+    "qe": "In a circle with center O, a chord AB of length 24 cm is drawn at a distance of 5 cm from the center. Find the radius of the circle.",
+    "qh": "केंद्र O वाले एक वृत्त में, केंद्र से 5 सेमी की दूरी पर 24 सेमी लंबाई की एक जीवा AB खींची जाती. है। वृत्त की त्रिज्या ज्ञात कीजिए।",
+    "oe": [
+      "14 cm",
+      "13 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "oh": [
+      "14 cm",
+      "13 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "a": 1,
+    "e": "The perpendicular drawn from the center of a circle to a chord bisects the chord. Therefore, half of the chord length = (24)/(2) = 12 cm. The perpendicular distance from the center is 5 cm. These lines form a right-angled triangle with the radius as the hypotenuse. By Pythagoras theorem: Radius = √(5^2 + 12^2) = √(25 + 144) = √(169) = 13 cm. Atah, sahi vikalp '13 cm' hai.",
+    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems",
+    "p_id": "ssc_cgl_full_s2_074",
+    "difficulty": "M"
+  },
+  {
+    "qe": "A and B invest ₹4000 and ₹5000. After 6 months A doubles his investment. If the total annual profit is ₹6600, find A's share.",
+    "qh": "A और B ने ₹4000 और ₹5000 निवेश किए। 6 महीने बाद A अपना निवेश दोगुना कर देता है। यदि वार्षिक लाभ ₹6600 है, तो A का हिस्सा ज्ञात कीजिए।",
+    "oe": [
+      "₹2700",
+      "₹3300",
+      "₹3600",
+      "₹3000"
+    ],
+    "oh": [
+      "₹2700",
+      "₹3300",
+      "₹3600",
+      "₹3000"
+    ],
+    "a": 2,
+    "e": "A's capital-time = 4000×6 + 8000×6 = 24000 + 48000 = 72000. B's = 5000×12 = 60000. Ratio = 72 : 60 = 6 : 5. A's share = (6/11) × 6600 = ₹3600. Atah, sahi vikalp '₹3600' hai.",
+    "topic_tag": "maths.profit_and_loss.profit_loss_problems",
+    "p_id": "ssc_cgl_full_s2_075",
+    "difficulty": "M"
+  },
+  {
+    "qe": "'The storm has severely damaged the coastal villages.'",
+    "qh": "'The storm has severely damaged the coastal villages.'",
+    "oe": [
+      "The coastal villages are being damaged",
+      "The coastal villages were severely damaged",
+      "The coastal villages have been severely damaged by the storm",
+      "The coastal villages had been damaged"
+    ],
+    "oh": [
+      "The coastal villages are being damaged",
+      "The coastal villages were severely damaged",
+      "The coastal villages have been severely damaged by the storm",
+      "The coastal villages had been damaged"
+    ],
+    "a": 2,
+    "e": "Present Perfect (has/have + V3) changes to 'has/have + been + V3'. Atah, sahi vikalp 'The coastal villages have been severely damaged by the storm' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_076",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Change into passive voice: 'They will complete the project by Friday.'",
+    "qh": "निष्क्रिय वाच्य में बदलिए: 'They will complete the project by Friday.'",
+    "oe": [
+      "The project will completed by them by Friday",
+      "The project is completed by them by Friday",
+      "The project has been completed by them by Friday",
+      "The project will be completed by them by Friday"
+    ],
+    "oh": [
+      "The project will completed by them by Friday",
+      "The project is completed by them by Friday",
+      "The project has been completed by them by Friday",
+      "The project will be completed by them by Friday"
+    ],
+    "a": 3,
+    "e": "Future simple passive is formed with 'will be + past participle'. Atah, sahi vikalp 'The project will be completed by them by Friday' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage",
+    "p_id": "ssc_cgl_full_s2_077",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Select the part that contains an error: 'One of my friends (A) / have gone (B) / to Delhi (C) / for a competition (D).'",
+    "qh": "उस भाग का चयन कीजिए जिसमें त्रुटि है: 'One of my friends (A) / have gone (B) / to Delhi (C) / for a competition (D).'",
+    "oe": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "oh": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "a": 2,
+    "e": "'One of my friends' is singular, so the verb must be 'has gone'. Part B has the error. Atah, sahi vikalp 'B' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage",
+    "p_id": "ssc_cgl_full_s2_078",
+    "difficulty": "M"
+  },
+  {
+    "qe": "'A small boy was flying a colorful kite.'",
+    "qh": "'A small boy was flying a colorful kite.'",
+    "oe": [
+      "A kite is being flown",
+      "A kite was flown",
+      "A colorful kite was being flown by a small boy",
+      "None"
+    ],
+    "oh": [
+      "A kite is being flown",
+      "A kite was flown",
+      "A colorful kite was being flown by a small boy",
+      "None"
+    ],
+    "a": 2,
+    "e": "Past Continuous changes to 'was/were + being + V3' (Fly-Flew-Flown). Atah, sahi vikalp 'A colorful kite was being flown by a small boy' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_079",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Change into passive voice: 'The teacher is explaining the lesson.'",
+    "qh": "निष्क्रिय वाच्य में बदलिए: 'The teacher is explaining the lesson.'",
+    "oe": [
+      "The lesson is being explained by the teacher",
+      "The lesson has been explained by the teacher",
+      "The lesson was being explained by the teacher",
+      "The lesson is explained by the teacher"
+    ],
+    "oh": [
+      "The lesson is being explained by the teacher",
+      "The lesson has been explained by the teacher",
+      "The lesson was being explained by the teacher",
+      "The lesson is explained by the teacher"
+    ],
+    "a": 0,
+    "e": "Present continuous passive is formed with 'is/are being + past participle'. Atah, sahi vikalp 'The lesson is being explained by the teacher' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage",
+    "p_id": "ssc_cgl_full_s2_080",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Select the part that contains an error: 'The environment (A) / of the city (B) / is much more (C) / healthier than before (D).'",
+    "qh": "उस भाग का चयन करें जिसमें त्रुटि है: 'The environment (A) / of the city (B) / is much more (C) / healthier than before (D).'",
+    "oe": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "oh": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "a": 1,
+    "e": "Avoid Double Comparatives. 'Healthier' is already a comparative degree, so 'more' is redundant. Use 'much' for emphasis, but not 'more healthier'. Atah, sahi vikalp 'C' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_081",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Select the part that contains an error: 'Each of the boys (A) / were given (B) / a prize (C) / by the principal (D).'",
+    "qh": "उस भाग का चयन कीजिए जिसमें त्रुटि है: 'Each of the boys (A) / were given (B) / a prize (C) / by the principal (D).'",
+    "oe": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "oh": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "a": 3,
+    "e": "'Each' is singular, so it takes 'was given'. The error is in part B. Atah, sahi vikalp 'B' hai.",
+    "topic_tag": "english.grammar.grammar_and_usage",
+    "p_id": "ssc_cgl_full_s2_082",
+    "difficulty": "M"
+  },
+  {
+    "qe": "The doctor said to the patient, 'Take these medicines twice a day for a week and come for a follow-up next Monday.'",
+    "qh": "The doctor said to the patient, 'Take these medicines twice a day for a week and come for a follow-up next Monday.'",
+    "oe": [
+      "The doctor told the patient take these medicines",
+      "The doctor asked the patient to take those medicines",
+      "The doctor advised the patient to take those medicines twice a day for a week and go for a follow-up the following Monday",
+      "The doctor advised the patient to take these medicines"
+    ],
+    "oh": [
+      "The doctor told the patient take these medicines",
+      "The doctor asked the patient to take those medicines",
+      "The doctor advised the patient to take those medicines twice a day for a week and go for a follow-up the following Monday",
+      "The doctor advised the patient to take these medicines"
+    ],
+    "a": 2,
+    "e": "'Advised' is appropriate for doctors. 'These' changes to 'those', 'come' changes to 'go', and 'next Monday' changes to 'the following Monday'. Atah, sahi vikalp 'The doctor advised the patient to take those medicines twice a day for a week and go for a follow-up the following Monday' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_083",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Choose the correct word for Blank No. 2. 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "qh": "रिक्त स्थान 2 के लिए सही शब्द चुनिए। 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "oe": [
+      "opacity",
+      "vulnerability",
+      "strength",
+      "resilience"
+    ],
+    "oh": [
+      "opacity",
+      "vulnerability",
+      "strength",
+      "resilience"
+    ],
+    "a": 1,
+    "e": "Blank 2: 'Vulnerability' (भेद्यता/कमजोरी) का अर्थ है डिजिटल ढांचे की कमजोरियां उजागर होना। Atah, sahi vikalp 'vulnerability' hai.",
+    "topic_tag": "english.vocabulary.cloze_test",
+    "p_id": "ssc_cgl_full_s2_084",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Which option fits Blank No. 3 best? 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "qh": "रिक्त स्थान 3 में कौन-सा विकल्प सबसे अच्छा फिट होता है? 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "oe": [
+      "fragmented",
+      "holistic",
+      "casual",
+      "isolated"
+    ],
+    "oh": [
+      "fragmented",
+      "holistic",
+      "casual",
+      "isolated"
+    ],
+    "a": 1,
+    "e": "Blank 3: 'Holistic' (समग्र/पूर्ण) दृष्टिकोण का अर्थ है सभी पहलुओं को ध्यान में रखना। Atah, sahi vikalp 'holistic' hai.",
+    "topic_tag": "english.vocabulary.cloze_test",
+    "p_id": "ssc_cgl_full_s2_085",
+    "difficulty": "M"
+  },
+  {
+    "qe": "The Captain said to the soldiers, 'Don't move from your posts.'",
+    "qh": "The Captain said to the soldiers, 'Don't move from your posts.'",
+    "oe": [
+      "The Captain commanded the soldiers to not move",
+      "The Captain ordered the soldiers not to move from their posts",
+      "The Captain asked the soldiers no moving",
+      "The Captain told the soldiers that don't move"
+    ],
+    "oh": [
+      "The Captain commanded the soldiers to not move",
+      "The Captain ordered the soldiers not to move from their posts",
+      "The Captain asked the soldiers no moving",
+      "The Captain told the soldiers that don't move"
+    ],
+    "a": 1,
+    "e": "Negative imperative sentences use 'ordered/commanded + not to + V1'. 'Your' changes to 'their' to match the object. Atah, sahi vikalp 'The Captain ordered the soldiers not to move from their posts' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_086",
+    "difficulty": "M"
+  },
+  {
+    "qe": "He said, 'I have been working since morning.'",
+    "qh": "He said, 'I have been working since morning.'",
+    "oe": [
+      "He said he was working",
+      "He said that he had been working since morning",
+      "He said that he has been working",
+      "None"
+    ],
+    "oh": [
+      "He said he was working",
+      "He said that he had been working since morning",
+      "He said that he has been working",
+      "None"
+    ],
+    "a": 1,
+    "e": "Present Perfect Continuous changes to Past Perfect Continuous. Atah, sahi vikalp 'He said that he had been working since morning' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_087",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Fill Blank No. 4 with the most appropriate option. 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "qh": "रिक्त स्थान 4 को सर्वाधिक उपयुक्त विकल्प से भरिए। 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "oe": [
+      "ignoring",
+      "fostering",
+      "hindering",
+      "abolishing"
+    ],
+    "oh": [
+      "ignoring",
+      "fostering",
+      "hindering",
+      "abolishing"
+    ],
+    "a": 1,
+    "e": "Blank 4: 'Fostering' (बढ़ावा देना/पालना) सुरक्षा की संस्कृति को विकसित करने के लिए सही शब्द है। Atah, sahi vikalp 'fostering' hai.",
+    "topic_tag": "english.vocabulary.cloze_test",
+    "p_id": "ssc_cgl_full_s2_088",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Select the most appropriate option for Blank No. 1. 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "qh": "रिक्त स्थान 1 के लिए सर्वाधिक उपयुक्त विकल्प चुनिए। 'The recent (1)______ in cyber-attacks has highlighted the (2)______ of our digital infrastructure. Experts believe that a (3)______ approach is needed to combat these threats. It is not just about installing software; it is about (4)______ a culture of security. Failure to do so could lead to (5)______ consequences for global trade.'",
+    "oe": [
+      "surge",
+      "decline",
+      "stability",
+      "recession"
+    ],
+    "oh": [
+      "surge",
+      "decline",
+      "stability",
+      "recession"
+    ],
+    "a": 0,
+    "e": "Blank 1: 'Surge' (तेजी से वृद्धि) यहाँ सबसे सटीक है क्योंकि हमलों के बढ़ने का उल्लेख है। Atah, sahi vikalp 'surge' hai.",
+    "topic_tag": "english.vocabulary.cloze_test",
+    "p_id": "ssc_cgl_full_s2_089",
+    "difficulty": "M"
+  },
+  {
+    "qe": "My mother said, 'Honesty is the best policy.'",
+    "qh": "My mother said, 'Honesty is the best policy.'",
+    "oe": [
+      "My mother said that honesty was the best policy",
+      "My mother told honesty is the best policy",
+      "None",
+      "My mother said that honesty is the best policy"
+    ],
+    "oh": [
+      "My mother said that honesty was the best policy",
+      "My mother told honesty is the best policy",
+      "None",
+      "My mother said that honesty is the best policy"
+    ],
+    "a": 3,
+    "e": "Tense does not change for Proverbs/Universal Truths. Atah, sahi vikalp 'My mother said that honesty is the best policy' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_090",
+    "difficulty": "M"
+  },
+  {
+    "qe": "Select the part that contains an error: 'The performance (A) / of our players (B) / was worst than (C) / I had expected (D).'",
+    "qh": "उस भाग का चयन करें जिसमें त्रुटि है: 'The performance (A) / of our players (B) / was worst than (C) / I had expected (D).'",
+    "oe": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "oh": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "a": 2,
+    "e": "For comparison between two states (expected vs actual), we use the comparative degree 'worse' instead of the superlative 'worst'. Atah, sahi vikalp 'C' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_091",
+    "difficulty": "M"
+  },
+  {
+    "qe": "'A piece of cake.'",
+    "qh": "'A piece of cake.'",
+    "oe": [
+      "Expensive",
+      "Very easy",
+      "Delicious",
+      "Short part"
+    ],
+    "oh": [
+      "Expensive",
+      "Very easy",
+      "Delicious",
+      "Short part"
+    ],
+    "a": 1,
+    "e": "A task that is very easy to accomplish. Atah, sahi vikalp 'Very easy' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_092",
+    "difficulty": "E"
+  },
+  {
+    "qe": "'In spite of the heavy rains, the match ______ to its logical conclusion.'",
+    "qh": "'In spite of the heavy rains, the match ______ to its logical conclusion.'",
+    "oe": [
+      "went off",
+      "went on",
+      "went over",
+      "went through"
+    ],
+    "oh": [
+      "went off",
+      "went on",
+      "went over",
+      "went through"
+    ],
+    "a": 1,
+    "e": "'Went on' means continued. The match continued despite the weather. Atah, sahi vikalp 'went on' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_093",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Select the synonym of the word: ZEALOUS",
+    "qh": "ZEALOUS शब्द का समानार्थी चुनिए:",
+    "oe": [
+      "Indifferent",
+      "Enthusiastic",
+      "Lethargic",
+      "Doubtful"
+    ],
+    "oh": [
+      "Indifferent",
+      "Enthusiastic",
+      "Lethargic",
+      "Doubtful"
+    ],
+    "a": 1,
+    "e": "Zealous means showing great energy and enthusiasm for a cause; 'enthusiastic' is the synonym. Atah, sahi vikalp 'Enthusiastic' hai.",
+    "topic_tag": "english.vocabulary.word_meaning",
+    "p_id": "ssc_cgl_full_s2_094",
+    "difficulty": "E"
+  },
+  {
+    "qe": "'Open the window.'",
+    "qh": "'Open the window.'",
+    "oe": [
+      "Let the window be opened",
+      "You are ordered open",
+      "The window should opened",
+      "None"
+    ],
+    "oh": [
+      "Let the window be opened",
+      "You are ordered open",
+      "The window should opened",
+      "None"
+    ],
+    "a": 0,
+    "e": "Imperative passive: 'Let + obj + be + V3'. Atah, sahi vikalp 'Let the window be opened' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_095",
+    "difficulty": "E"
+  },
+  {
+    "qe": "'The reason (A) / why he failed (B) / was because (C) / he didn't study (D).'",
+    "qh": "'The reason (A) / why he failed (B) / was because (C) / he didn't study (D).'",
+    "oe": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "oh": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "a": 3,
+    "e": "Avoid redundancy. 'The reason why' should be followed by 'that', not 'because'. Atah, sahi vikalp 'C' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_096",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Find the synonym of MEAGER.",
+    "qh": "MEAGER का समानार्थी शब्द ज्ञात कीजिए।",
+    "oe": [
+      "Scanty",
+      "Huge",
+      "Vast",
+      "Plentiful"
+    ],
+    "oh": [
+      "Scanty",
+      "Huge",
+      "Vast",
+      "Plentiful"
+    ],
+    "a": 0,
+    "e": "Meager means very small amount. Scanty is the synonym. Atah, sahi vikalp 'Scanty' hai.",
+    "topic_tag": "english.vocabulary.word_meaning",
+    "p_id": "ssc_cgl_full_s2_097",
+    "difficulty": "E"
+  },
+  {
+    "qe": "Select correctly spelt word:",
+    "qh": "Select correctly spelt word:",
+    "oe": [
+      "Maintenence",
+      "Maintinance",
+      "Maintenance",
+      "Maintanance"
+    ],
+    "oh": [
+      "Maintenence",
+      "Maintinance",
+      "Maintenance",
+      "Maintanance"
+    ],
+    "a": 2,
+    "e": "सही स्पेलिंग 'Maintenance' (रखरखाव) है। Atah, sahi vikalp 'Maintenance' hai.",
+    "topic_tag": "english.vocabulary.cloze_test",
+    "p_id": "ssc_cgl_full_s2_098",
+    "difficulty": "E"
+  },
+  {
+    "qe": "'To hold one's tongue.'",
+    "qh": "'To hold one's tongue.'",
+    "oe": [
+      "To speak loudly",
+      "To keep quiet",
+      "To be very angry",
+      "To be rude"
+    ],
+    "oh": [
+      "To speak loudly",
+      "To keep quiet",
+      "To be very angry",
+      "To be rude"
+    ],
+    "a": 1,
+    "e": "To refrain from speaking or to stay silent. Atah, sahi vikalp 'To keep quiet' hai.",
+    "topic_tag": "english.grammar.error_detection",
+    "p_id": "ssc_cgl_full_s2_099",
+    "difficulty": "E"
+  },
+  {
+    "qe": "The climate of Patna is better than *Gaya*.",
+    "qh": "The climate of Patna is better than *Gaya*.",
+    "oe": [
+      "that of Gaya",
+      "Gaya's climate",
+      "those of Gaya",
+      "No improvement"
+    ],
+    "oh": [
+      "that of Gaya",
+      "Gaya's climate",
+      "those of Gaya",
+      "No improvement"
+    ],
+    "a": 0,
+    "e": "Rule of Comparison: तुलना दो शहरों की नहीं, उनकी जलवायु की हो रही है। 'that of' लगाना ज़रूरी है। Atah, sahi vikalp 'that of Gaya' hai.",
+    "topic_tag": "english.vocabulary.cloze_test",
+    "p_id": "ssc_cgl_full_s2_100",
+    "difficulty": "E"
+  }
+]
