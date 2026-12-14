@@ -192,6 +192,20 @@ BSSC use four options per their patterns.
 These are still section-wise sets only. BSSC, RRB and SSC have now moved to the
 table above with full papers, while their subject-wise sets remain live.
 
+Pattern status checked on 13 October 2026:
+
+- **Bihar Police Constable (CSBC):** 100 questions / 100 marks / 2 hours, +1 per
+  correct answer and no negative marking; Hindi, English, Mathematics, Social
+  Science, Science and GK/Current Affairs. The existing 150-question bank covers
+  these subjects but is almost entirely easy, so a full paper is held back until
+  a moderate/hard top-up is added.
+- **Bihar Amin:** sources for the current cycle disagree (75 questions / 75 marks
+  with no negative marking in the 2025 BCECE cycle, versus 100 questions / 400
+  marks at +4/−1 in a later revision). The official notification must be locked
+  before a full paper is generated.
+- **BTSC Hostel Manager:** subject weights are not published in a stable form;
+  the four sectional folders remain the safe deliverable.
+
 
 ### Sectional cleanup (October 2026)
 
