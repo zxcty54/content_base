@@ -16,8 +16,10 @@
 | **BSSC Inter Prelims** | 2 | 150 each | 4 | +4, −1 | GS 50 + Science/Maths 50 + Mental Ability 50, 135 min |
 | **BSSC LDC** | 1 | 50 | 4 | +4, no negative | GS + Science/Maths + English + Computer, 60 min |
 | **Bihar Police Constable (CSBC)** | 1 | 100 | 4 | +1, no negative | Hindi 15 + English 15 + Maths 20 + Social Science 20 + Science 15 + GK/CA 15, 120 min |
-| **RRB NTPC UG CBT-1** | 1 | 100 | 4 | +1, −1/3 | Maths 30 + GA 40 + Reasoning 30, 90 min |
-| **RRB NTPC Graduate CBT-1** | 1 | 100 | 4 | +1, −1/3 | Maths 30 + Reasoning 30 + GA 40, 90 min |
+| **Bihar Amin (BCECE)** | 1 | 75 | 4 | +1, no negative | GK/CA/GS 25 + Hindi 25 + Maths 25, 135 min |
+| **BTSC Hostel Manager** | 1 | 100 | 4 | +2, −0.50 | GK/GS/CA 25 + Reasoning/Quant 15 + ICT 5 + Hindi 8 + English 5 + Admin 5 + Hotel Mgmt 37, 120 min |
+| **RRB NTPC UG CBT-1** | 2 | 100 each | 4 | +1, −1/3 | Maths 30 + GA 40 + Reasoning 30, 90 min |
+| **RRB NTPC Graduate CBT-1** | 2 | 100 each | 4 | +1, −1/3 | Maths 30 + Reasoning 30 + GA 40, 90 min |
 | **RRB ALP CBT-1** | 2 | 75 each | 4 | +1, −1/3 | Maths 20 + Reasoning 25 + GS 20 + GA 10, 60 min |
 | **RRB Group D CBT** | 2 | 100 each | 4 | +1, −1/3 | GS 25 + Maths 25 + Reasoning 30 + GA 20, 90 min |
 | **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
@@ -31,11 +33,13 @@ Files:
 - `sectional_mock/bssc/cgl/full/set1–2.json`
 - `sectional_mock/bssc/inter/full/set1–2.json`
 - `sectional_mock/bssc/ldc/full/set1.json`
-- `sectional_mock/rrb/ntpc/full/set1.json`
-- `sectional_mock/rrb/ntpc_graduate/full/set1.json`
+- `sectional_mock/rrb/ntpc/full/set1–2.json`
+- `sectional_mock/rrb/ntpc_graduate/full/set1–2.json`
 - `sectional_mock/rrb/alp/full/set1–2.json`
 - `sectional_mock/rrb/group_d/full/set1–2.json`
 - `sectional_mock/bihar_constable/full/set1.json`
+- `sectional_mock/bihar_amin/full/set1.json`
+- `sectional_mock/btsc/hostel_manager/full/set1.json`
 - `sectional_mock/ssc/gd/full/set1–2.json`
 - `sectional_mock/ssc/cgl/full/set1–2.json`
 
@@ -47,11 +51,13 @@ Registry:
 - `bssc_cgl` → full (2 sets) + reasoning/aptitude sectionals
 - `bssc_inter` → full (2 sets) + reasoning/aptitude sectionals
 - `bssc_ldc` → full (1 set) + mathematics/computer/english sectionals
-- `rrb_ntpc` → full (1 set) + maths/reasoning sectionals
-- `rrb_ntpc_graduate` → full (1 set) + maths/reasoning sectionals
+- `rrb_ntpc` → full (2 sets) + maths/reasoning sectionals
+- `rrb_ntpc_graduate` → full (2 sets) + maths/reasoning sectionals
 - `rrb_alp` → full (2 sets) + maths/reasoning/general-science sectionals
 - `rrb_group_d` → full (2 sets) + maths/reasoning/general-science sectionals
 - `bihar_constable` → full (1 set) + 5 sectional sets
+- `bihar_amin` → full (1 set) + 5 sectional sets
+- `btsc` → full (1 set) + hotel-management/reasoning/ICT/Hindi-English sectionals
 - `ssc_gd` → full (2 sets) + maths/reasoning sectionals
 - `ssc` → full CGL Tier 1 (2 sets) + reasoning/aptitude/english sectionals
 
@@ -135,7 +141,7 @@ clustered in one section.
 
 The four RRB papers and the two SSC exams now have complete full-length sets,
 assembled in the exact section order of the exam. ALP, Group D, SSC GD and
-SSC CGL have two sets each; NTPC UG and NTPC Graduate have one each. The subject blocks come from the existing RRB/SSC sectional banks.
+SSC CGL have two sets each; NTPC UG and NTPC Graduate also have two each. The subject blocks come from the existing RRB/SSC sectional banks.
 The missing General Awareness blocks were written fresh: 155 bilingual GA
 questions for the first batch and 45 for the second SSC sets. The first SSC GD
 English block (20 questions) was written at matric level; the second set draws
@@ -162,15 +168,18 @@ do in the original sectional banks.
 - 1 × 50 LDC full set: GS 15, Science+Maths 15, English 10, Computer 10.
 - 1 × 100 Bihar Police Constable full set: Hindi 15, English 15, Maths 20,
   Social Science 20, Science 15, GK/CA 15.
-- 1 × 100 NTPC UG, 1 × 100 NTPC Graduate, 2 × 75 ALP, 2 × 100 Group D,
+- 1 × 75 Bihar Amin full set: GK/GS/CA 25, Hindi 25, Maths 25.
+- 1 × 100 BTSC Hostel Manager full set: GK/GS/CA 25, Reasoning/Quant 15, ICT 5,
+  Hindi 8, English 5, Admin 5, Hotel Management 37.
+- 2 × 100 NTPC UG, 2 × 100 NTPC Graduate, 2 × 75 ALP, 2 × 100 Group D,
   2 × 80 SSC GD and 2 × 100 SSC CGL, with the section counts shown above.
 - No duplicate stem inside an exam or across the full-mock set.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
 - Every item has a non-empty explanation, a topic tag, a `qh` and a `difficulty`
   tag.
-- `len(oh) == len(oe)` for all 2,610 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
-- **0 exact duplicate stems across all 2,610 full-mock questions.** The only
+- `len(oh) == len(oe)` for all 2,985 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
+- **0 exact duplicate stems across all 2,985 full-mock questions.** The only
   remaining cross-exam near-match is a CCE item (“first woman President of the
   INC”) against an SI item (“first President of the INC”) — different questions
   with different answers.
@@ -181,37 +190,30 @@ do in the original sectional banks.
 
 ### Language
 
-All 2,610 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
-and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 910 RRB/SSC + 100 Bihar Constable). CCE's fifth
+All 2,985 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
+and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 1,110 RRB/SSC + 100 Bihar Constable + 75 Bihar Amin + 100 BTSC). CCE's fifth
 option is `प्रयास नहीं किया` (E), which scores 0 and is not a wrong answer. SI and
 BSSC use four options per their patterns.
 
 ---
 
-## 2. Remaining exams — current state
+## 2. Coverage — all bundled exams
 
-| Exam group | Existing content | Full mock status |
-|---|---|---|
-| Bihar Amin | 5 × 30 sectional | **Pending** |
-| BTSC Hostel Manager | 20 × 30/35 sectional | **Pending** |
+Every bundled exam now has at least one full-length paper, and every RRB/SSC
+exam has two. The old Bihar Amin and BTSC gap is closed.
 
-The two exams below are still section-wise sets only. BSSC, RRB, SSC and Bihar
-Constable have now moved to the table above with full papers, while their
-subject-wise sets remain live.
+Pattern notes:
 
-Pattern status checked on 13 October 2026:
-
-- **Bihar Police Constable (CSBC):** 100 questions / 100 marks / 2 hours, +1 per
-  correct answer and no negative marking; Hindi, English, Mathematics, Social
-  Science, Science and GK/Current Affairs. The full paper uses 20 freshly written
-  moderate questions on top of the matric-level bank (79 easy / 21 moderate).
-- **Bihar Amin:** sources for the current cycle disagree (75 questions / 75 marks
-  with no negative marking in the 2025 BCECE cycle, versus 100 questions / 400
-  marks at +4/−1 in a later revision). The official notification must be locked
-  before a full paper is generated.
-- **BTSC Hostel Manager:** subject weights are not published in a stable form;
-  the four sectional folders remain the safe deliverable.
-
+- **Bihar Police Constable (CSBC):** 100 questions / 100 marks / 2 hours, +1,
+  no negative marking. Matric-level bank plus 20 fresh moderate questions
+  (79 easy / 21 moderate).
+- **Bihar Amin (BCECE):** 75 questions / 75 marks / 2 hours 15 minutes, +1, no
+  negative marking. Built on the 2025 BCECE cycle: GK/CA/GS 25, Hindi 25,
+  Maths 25. A later revision (100 questions / 400 marks at +4/−1) is noted but
+  not used.
+- **BTSC Hostel Manager:** 100 questions / 200 marks / 2 hours, +2/−0.50, with
+  the official section split: GK/GS/CA 25, Reasoning/Quant 15, ICT 5, Hindi 8,
+  English 5, Administrative Aptitude 5, Hotel Management 37.
 
 ### Sectional cleanup (October 2026)
 
@@ -228,9 +230,9 @@ Pattern status checked on 13 October 2026:
 
 ## 3. Build order
 
-1. **Bihar state exams** — Amin still needs a full paper; BSSC and Constable are complete.
-2. **BTSC Hostel Manager** — niche pattern; verify subject weights before building.
-3. **Additional sets** — second/third full papers for RRB NTPC UG and NTPC Graduate; ALP, Group D, SSC GD and SSC CGL now have two sets each.
+1. **Bihar state exams** — BSSC, Constable, Amin and BTSC are complete.
+2. **Additional sets** — every bundled RRB/SSC exam now has two full papers; third sets can be added after review.
+3. **Bilingual cleanup** — AEDO still has text-only options without `oh` in its older items.
 
 Each exam needs its official pattern locked first (question count, sections, marks,
 negative marking, option count) before generation. Building without that would
