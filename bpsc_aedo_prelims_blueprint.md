@@ -2,6 +2,8 @@
 
 **Purpose:** 150-question Prelims sets banane se pehle ka design document — kitne basic, kitne moderate, kitne tough; kaunse subject se; setter ka difficulty ceiling kya; student ko kitna attempt karna chahiye.
 
+> **Update (13 October 2026):** current-affairs questions have been removed from the live mocks on request. Is blueprint me diya CA weightage historical design hai; live sets me CA section nahi hai.
+
 ---
 
 ## 1. Design ka goal

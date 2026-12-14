@@ -1,7 +1,8 @@
 # Full-Length Mock Rollout — All Exams
 
 **Updated:** 13 October 2026  
-**Rule:** one “full mock” = one complete exam-pattern paper, not a 30/35-question sectional set.
+**Rule:** one “full mock” = one complete exam paper, not a 30/35-question sectional set.  
+**Current-affairs removal:** all current-affairs questions were removed on request on 13 October 2026. Papers are therefore shorter than the official pattern; the counts below are the current file counts, not the original targets.
 
 ---
 
@@ -9,21 +10,23 @@
 
 | Exam | Sets | Questions | Options | Marking | Pattern |
 |---|---:|---:|---:|---|---|
-| **BPSC CCE Prelims** | 3 | 150 each | 5 (A–E, E = Not Attempted) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
-| **BPSC AEDO Prelims** | 5 | 150 each | 5 (A–E) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
-| **Bihar SI Prelims** | 5 | 100 each | 4 | +2, −0.2 | GS/CA only, 120 min |
+| **BPSC CCE Prelims** | 3 | 113 / 113 / 119 | 5 (A–E, E = Not Attempted) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
+| **BPSC AEDO Prelims** | 5 | 128 / 127 / 131 / 128 / 131 | 5 (A–E) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
+| **Bihar SI Prelims** | 5 | 77 / 93 / 89 / 88 / 87 | 4 | +2, −0.2 | GS only, 120 min |
 | **BSSC CGL Prelims** | 2 | 150 each | 4 | +4, −1 | GS 50 + Science/Maths 50 + Reasoning 50, 135 min |
 | **BSSC Inter Prelims** | 2 | 150 each | 4 | +4, −1 | GS 50 + Science/Maths 50 + Mental Ability 50, 135 min |
 | **BSSC LDC** | 1 | 50 | 4 | +4, no negative | GS + Science/Maths + English + Computer, 60 min |
-| **Bihar Police Constable (CSBC)** | 1 | 100 | 4 | +1, no negative | Hindi 15 + English 15 + Maths 20 + Social Science 20 + Science 15 + GK/CA 15, 120 min |
-| **Bihar Amin (BCECE)** | 1 | 75 | 4 | +1, no negative | GK/CA/GS 25 + Hindi 25 + Maths 25, 135 min |
-| **BTSC Hostel Manager** | 1 | 100 | 4 | +2, −0.50 | GK/GS/CA 25 + Reasoning/Quant 15 + ICT 5 + Hindi 8 + English 5 + Admin 5 + Hotel Mgmt 37, 120 min |
-| **RRB NTPC UG CBT-1** | 2 | 100 each | 4 | +1, −1/3 | Maths 30 + GA 40 + Reasoning 30, 90 min |
-| **RRB NTPC Graduate CBT-1** | 2 | 100 each | 4 | +1, −1/3 | Maths 30 + Reasoning 30 + GA 40, 90 min |
+| **Bihar Police Constable (CSBC)** | 1 | 100 | 4 | +1, no negative | Hindi 15 + English 15 + Maths 20 + Social Science 20 + Science 15 + GK 15, 120 min |
+| **Bihar Amin (BCECE)** | 1 | 75 | 4 | +1, no negative | GK/GS 25 + Hindi 25 + Maths 25, 135 min |
+| **BTSC Hostel Manager** | 1 | 100 | 4 | +2, −0.50 | GK/GS 25 + Reasoning/Quant 15 + ICT 5 + Hindi 8 + English 5 + Admin 5 + Hotel Mgmt 37, 120 min |
+| **RRB NTPC UG CBT-1** | 2 | 94 + 100 | 4 | +1, −1/3 | Maths 30 + GA 40 + Reasoning 30, 90 min |
+| **RRB NTPC Graduate CBT-1** | 2 | 92 + 100 | 4 | +1, −1/3 | Maths 30 + Reasoning 30 + GA 40, 90 min |
 | **RRB ALP CBT-1** | 2 | 75 each | 4 | +1, −1/3 | Maths 20 + Reasoning 25 + GS 20 + GA 10, 60 min |
 | **RRB Group D CBT** | 2 | 100 each | 4 | +1, −1/3 | GS 25 + Maths 25 + Reasoning 30 + GA 20, 90 min |
 | **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
 | **SSC CGL Tier 1** | 2 | 100 each | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
+
+Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 645 questions**. Combined = **3,445 questions in 33 paper files**. The other 142 mock files are sectional banks.
 
 Files:
 
@@ -66,7 +69,7 @@ Registry:
 CCE Prelims has no separate reasoning or mathematics paper — only about 9–10
 mental-ability questions inside the 150-question GS paper. The old 27–50
 question subject-wise CCE files were therefore removed. Only the three
-full-length CCE mocks remain under `sectional_mock/bpsc/cce/`.
+full CCE mocks remain under `sectional_mock/bpsc/cce/`.
 
 BSSC papers do test reasoning and mathematics (50 questions each in CGL and
 Inter), so their 30/35-question subject-wise folders are retained alongside the
@@ -79,15 +82,15 @@ new full mocks.
 - CCE is built from **65th–71st BPSC CCE Prelims** questions, with the 71st
   official final key and the 70th bilingual paper used for cross-checking.
 - SI is built from **2021 Prelims, 2021 Main and 2025 Main** SI papers, using only
-  their GS/CA questions. The BPSSC prelims paper is 100 GS/CA questions; there is
-  no separate maths or reasoning section. The earlier 60 GS + 20 MA + 20 CA
-  pattern was wrong and has been dropped.
+  their GS questions. The BPSSC prelims paper is 100 GS questions; there is no
+  separate maths or reasoning section. The earlier 60 GS + 20 MA + 20 CA pattern
+  was wrong and has been dropped.
 - No stem repeats inside an exam or between CCE and SI.
 - Explanations come from the tagged BPSC bank only where the explanation matches
   the verified answer; unmatched items were replaced, not given a template line.
 - Subject mix per CCE paper follows the 70th CCE weightage: Bihar 28, History 26,
-  Science 29, Current Affairs 27, Polity 11, Geography 14, Mental Ability 9,
-  Economy 6.
+  Science 29, Polity 11, Geography 14, Mental Ability 9, Economy 6; the
+  current-affairs block was removed on 13 October 2026.
 
 ### Why CCE has 3 sets, not 5
 
@@ -102,7 +105,7 @@ imported.
 Bihar SI now has five sets. Sets 1–2 use the 2021 Prelims, 2021 Main and 2025
 Main papers. Sets 3–5 are **new questions written at the same difficulty level**
 after studying those papers and the 2019/2023 prelims pattern; no PYQ stem is
-copied into them. All five sets stay GS/CA-only, four options, +2 / −0.2.
+copied into them. All five sets stay GS-only after the current-affairs removal, with four options and +2 / −0.2.
 
 ### BSSC difficulty calibration
 
@@ -139,7 +142,7 @@ clustered in one section.
 
 ### RRB and SSC full mocks
 
-The four RRB papers and the two SSC exams now have complete full-length sets,
+The four RRB papers and the two SSC exams now have complete full sets,
 assembled in the exact section order of the exam. ALP, Group D, SSC GD and
 SSC CGL have two sets each; NTPC UG and NTPC Graduate also have two each. The subject blocks come from the existing RRB/SSC sectional banks.
 The missing General Awareness blocks were written fresh: 155 bilingual GA
@@ -154,44 +157,46 @@ its English block from the existing SSC English bank.
 - **SSC GD:** Reasoning 20 → GK 20 → Maths 20 → English 20.
 - **SSC CGL Tier 1:** Reasoning 25 → GA 25 → Maths 25 → English 25.
 
-No question stem from the RRB/SSC PYQ audits is reproduced. The full papers use
-four options each and the marking shown in the table above. GA questions are
+No question stem from the RRB/SSC PYQ audits is reproduced. The section order
+shown above is the original exam order; current-affairs slots inside GA/GK are
+empty now, so the papers are shorter. The full papers use four options each and
+the marking shown in the table above. GA questions are
 fully bilingual. In maths, reasoning and general-science blocks, symbols,
 numbers and standard technical terms may read the same in `oe` and `oh`, as they
 do in the original sectional banks.
 
 ### Validation
 
-- 3 × 150 CCE questions, 5 options, `a ∈ 0–3`, `skip_index = 4`.
-- 5 × 100 SI questions, 4 options, `a ∈ 0–3`, GS/CA only.
+- 3 CCE papers (113, 113, 119), 5 options, `a ∈ 0–3`, `skip_index = 4`.
+- 5 SI papers (77, 93, 89, 88, 87), 4 options, `a ∈ 0–3`, GS only after CA removal.
 - 2 × 150 CGL + 2 × 150 Inter full sets: exactly **GS 50 / Science+Maths 50 / Reasoning 50**.
 - 1 × 50 LDC full set: GS 15, Science+Maths 15, English 10, Computer 10.
 - 1 × 100 Bihar Police Constable full set: Hindi 15, English 15, Maths 20,
-  Social Science 20, Science 15, GK/CA 15.
-- 1 × 75 Bihar Amin full set: GK/GS/CA 25, Hindi 25, Maths 25.
-- 1 × 100 BTSC Hostel Manager full set: GK/GS/CA 25, Reasoning/Quant 15, ICT 5,
+  Social Science 20, Science 15, GK 15.
+- 1 × 75 Bihar Amin full set: GK/GS 25, Hindi 25, Maths 25.
+- 1 × 100 BTSC Hostel Manager full set: GK/GS 25, Reasoning/Quant 15, ICT 5,
   Hindi 8, English 5, Admin 5, Hotel Management 37.
-- 2 × 100 NTPC UG, 2 × 100 NTPC Graduate, 2 × 75 ALP, 2 × 100 Group D,
+- 2 NTPC UG (94 + 100), 2 NTPC Graduate (92 + 100), 2 × 75 ALP, 2 × 100 Group D,
   2 × 80 SSC GD and 2 × 100 SSC CGL, with the section counts shown above.
 - No duplicate stem inside an exam or across the full-mock set.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
-- Every item has a non-empty explanation, a topic tag, a `qh` and a `difficulty`
-  tag.
-- `len(oh) == len(oe)` for all 2,985 items. Authored GA/English options are translated; static-GK items adapted from the revision pool may keep English proper nouns, and symbols, numbers and technical terms can be identical in both languages.
-- **0 exact duplicate stems across all 2,985 full-mock questions.** The only
+- Every `full/` item has a non-empty explanation, a topic tag, a `qh` and a
+  `difficulty` tag. The AEDO prelims files retain 93 older static items with an
+  empty `qh` and 11 untagged static items; their options are bilingual.
+- `len(oh) == len(oe)` for all 2,800 `full/` items. Authored GA/English options are translated; static-GK items adapted from the revision pool may keep English proper nouns, and symbols, numbers and technical terms can be identical in both languages.
+- **0 exact duplicate stems across all 2,800 `full/` questions.** The only
   remaining cross-exam near-match is a CCE item (“first woman President of the
   INC”) against an SI item (“first President of the INC”) — different questions
   with different answers.
-- Answer keys are balanced per paper within ±2 items per option: 37–39 on each
-  150-question paper, 18–20 on the 75-question ALP paper, 19–21 on each
-  80-question SSC GD paper and 24–26 on each 100-question paper.
+- Answer keys are balanced per paper within ±2 items per option, including the
+  papers shortened by the current-affairs removal.
 - JSON is `indent=2` with a trailing newline.
 
 ### Language
 
-All 2,985 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
-and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 1,110 RRB/SSC + 100 Bihar Constable + 75 Bihar Amin + 100 BTSC). CCE's fifth
+All 2,800 `full/` questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
+and a Hinglish explanation in `e` (345 CCE + 434 SI + 650 BSSC + 1,096 RRB/SSC + 100 Bihar Constable + 75 Bihar Amin + 100 BTSC). CCE's fifth
 option is `प्रयास नहीं किया` (E), which scores 0 and is not a wrong answer. SI and
 BSSC use four options per their patterns.
 
@@ -199,7 +204,7 @@ BSSC use four options per their patterns.
 
 ## 2. Coverage — all bundled exams
 
-Every bundled exam now has at least one full-length paper, and every RRB/SSC
+Every bundled exam now has at least one full paper, and every RRB/SSC
 exam has two. The old Bihar Amin and BTSC gap is closed.
 
 Pattern notes:
@@ -208,11 +213,10 @@ Pattern notes:
   no negative marking. Matric-level bank plus 20 fresh moderate questions
   (79 easy / 21 moderate).
 - **Bihar Amin (BCECE):** 75 questions / 75 marks / 2 hours 15 minutes, +1, no
-  negative marking. Built on the 2025 BCECE cycle: GK/CA/GS 25, Hindi 25,
-  Maths 25. A later revision (100 questions / 400 marks at +4/−1) is noted but
+  negative marking. Built on the 2025 BCECE cycle: GK/GS 25, Hindi 25, Maths 25. A later revision (100 questions / 400 marks at +4/−1) is noted but
   not used.
 - **BTSC Hostel Manager:** 100 questions / 200 marks / 2 hours, +2/−0.50, with
-  the official section split: GK/GS/CA 25, Reasoning/Quant 15, ICT 5, Hindi 8,
+  the official section split, with the CA block removed: GK/GS 25, Reasoning/Quant 15, ICT 5, Hindi 8,
   English 5, Administrative Aptitude 5, Hotel Management 37.
 
 ### Sectional cleanup (October 2026)
@@ -232,7 +236,7 @@ Pattern notes:
 
 1. **Bihar state exams** — BSSC, Constable, Amin and BTSC are complete.
 2. **Additional sets** — every bundled RRB/SSC exam now has two full papers; third sets can be added after review.
-3. **Bilingual cleanup** — AEDO still has text-only options without `oh` in its older items.
+3. **Bilingual cleanup** — 93 older AEDO items still have an empty `qh` stem; their options are already bilingual.
 
 Each exam needs its official pattern locked first (question count, sections, marks,
 negative marking, option count) before generation. Building without that would

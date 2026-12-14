@@ -2,7 +2,8 @@
 
 **Date:** 13 October 2026  
 **Files:** `sectional_mock/bpsc/aedo/prelims/set1.json` … `set5.json`  
-**Pattern used:** BPSC Assistant Education Development Officer (AEDO) Prelims, General Studies (including General Mental Ability), 150 marks, 2 hours, screening stage.  
+**Original pattern:** BPSC Assistant Education Development Officer (AEDO) Prelims, General Studies (including General Mental Ability), 150 marks, 2 hours, screening stage.  
+**Current status (13 October 2026):** all current-affairs / recent-event questions were removed on request. The five papers are now shorter than the official 150-question pattern.  
 **Marking:** 5 options A–E; **E = Not Attempted** (compulsory for a deliberate skip); `−1/3` for a wrong answer.
 
 ---
@@ -12,43 +13,43 @@
 | Item | Result |
 |---|---|
 | Sets | 5 |
-| Questions per set | 150 |
-| Total questions | **750** |
+| Questions per set | **128 / 127 / 131 / 128 / 131** |
+| Total questions | **645** |
+| Current-affairs / recent-event items removed | **105** |
 | Format gap-fill pass | **+15 statement, +10 match, +4 A–R, +10 data/case** (39 authored items) |
 | Bihar restore pass | **10 accidentally dropped Bihar originals re-inserted** |
 | Bihar economy / science rebalance | **28 replacements: 14 general-finance placeholders → Bihar economy; 14 surplus history/geography → science** |
 | Options per question | 5 (A–E) |
-| Bilingual options (`oe` + `oh`) | **750 / 750 questions; 5 options each** |
-| Missing `oh` before the option-translation pass | 398 questions |
+| Bilingual options (`oe` + `oh`) | **645 / 645 questions; 5 options each** |
+| Missing `oh` before the option-translation pass | 398 questions (all filled) |
 | Correct key on E | **0** |
-| `skip_index` | 4 in all 750 |
+| `skip_index` | 4 in all 645 |
 | Duplicate stems across all 5 sets | **0** |
 | Duplicate options within a question | **0** |
 | Empty explanations | **0** |
 | Template / solution-walkthrough leftovers (`Method 1`, `Step 1`, `Atah, sahi vikalp`, `Concept:`) | **0** |
 | LaTeX / `cdot` / underscore formula leftovers | **0** |
-| Difficulty split per set | **50 Easy + 70 Moderate + 30 Hard** |
-| Bihar content per set | **30 questions** |
+| Difficulty split | Varies by set after CA removal; every item is tagged E/M/H |
 
 Difficulty is stored per item as `difficulty: "E" | "M" | "H"`, so the app can filter or re-balance later.
 
 **Option-translation pass (13 October 2026):** all 398 questions that had only English options now carry a parallel `oh` array. A 1,215-string option glossary was built for the five papers, with reusable coverage from the repo's existing bilingual banks; numbers, dates, codes and chemical formulae stay identical where the value is language-neutral, and `Not Attempted` is rendered as `प्रयास नहीं किया गया`. Every question now has exactly five Hindi options in the same order as `oe`, and no question repeats an option after translation.
 
-The last three passes were content-preserving for the paper structure. The Bihar restore re-inserted ten originals; mental-ability and current-affairs balances were then topped back to **20 per set**. The economy/science pass replaced exactly 14 economy and 14 science items, keeping each set at 150 and preserving every difficulty bucket. Every shuffle was followed by a fresh duplicate scan.
+The last three passes were content-preserving for the paper structure. The Bihar restore re-inserted ten originals; mental-ability and current-affairs balances had then been topped back to **20 per set**. The economy/science pass replaced exactly 14 economy and 14 science items, keeping each set at 150 at that time and preserving every difficulty bucket. Every shuffle was followed by a fresh duplicate scan.
 
 ---
 
 ## 2. Per-set audit
 
-| Set | Questions | Easy | Moderate | Hard | Statement | Match | A–R | Data/case | Direct |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| set1 | 150 | 50 | 70 | 30 | 7 | 3 | 2 | 2 | 116 |
-| set2 | 150 | 50 | 70 | 30 | 7 | 3 | 3 | 2 | 115 |
-| set3 | 150 | 50 | 70 | 30 | 7 | 3 | 2 | 2 | 116 |
-| set4 | 150 | 50 | 70 | 30 | 7 | 3 | 2 | 2 | 116 |
-| set5 | 150 | 50 | 70 | 30 | 7 | 3 | 1 | 2 | 117 |
+| Set | Questions | Easy | Moderate | Hard |
+|---|---:|---:|---:|---:|
+| set1 | 128 | 40 | 62 | 26 |
+| set2 | 127 | 43 | 58 | 26 |
+| set3 | 131 | 42 | 60 | 29 |
+| set4 | 128 | 38 | 65 | 25 |
+| set5 | 131 | 43 | 60 | 28 |
 
-Set-level difficulty was balanced by constrained swapping, not by adding easy filler at the end. Every set is exactly 50/70/30.
+Answer keys were rebalanced after removal; each paper is within ±2 per option.
 
 ---
 
@@ -58,22 +59,24 @@ Tag-level view (Bihar history/art/polity/geography/economy/society questions are
 
 | Block | Total | Per set (approx.) |
 |---|---:|---:|
-| History (ancient + medieval + modern + Bihar history/art + National Movement) | 179 | 35.8 |
+| History (ancient + medieval + modern + Bihar history/art + National Movement) | 178 | 35.6 |
 | Polity (Union + State + Bihar polity) | 99 | 19.8 |
-| Geography (physical + India + Bihar + data) | 97 | 19.4 |
-| Economy (Indian + Bihar economy) | 84 | 16.8 |
+| Geography (physical + India + Bihar + data) | 95 | 19.0 |
+| Economy (Indian + Bihar economy) | 72 | 14.4 |
 | Science (biology + chemistry + physics) | 75 | 15.0 |
 | Society (Census + Bihar society) | 15 | 3.0 |
-| Current Affairs (national + Bihar) | 100 | 20.0 |
+| Current Affairs | **0** | **0** |
 | Mental Ability (reasoning + quantitative) | 100 | 20.0 |
-| Misc. Bihar-special tag | 1 | 0.2 |
-| **Total** | **750** | **150** |
+| Untagged static items retained | 11 | 2.2 |
+| **Total** | **645** | **129** |
 
-Bihar content is **30 questions per set**, audited by content rather than by tag alone. Fourteen general-finance items that had been carried in the Bihar source pool were removed; fourteen genuine Bihar-economy items replaced them. Current Affairs is 20 per set and Mental Ability is 20 per set.
+Current affairs is now zero. The 11 untagged items are static history, polity, geography and culture questions that were kept because they are not current events.
 
 The Bihar-economy block now has **19 items** across the five sets, covering GI-tagged agro-products (Mithila makhana, Katarni rice, Jardalu mango), sugar and ethanol, Barauni refinery, BIADA and JEEVIKA, the 2025 industrial investment policy, the sugarcane mechanisation scheme, makhana exports and tourism connectivity.
 
 ---
+
+> **Historical note:** sections 4 onward describe the original pre-removal 750-question build. They are kept for provenance; the current counts are the ones in sections 1–3 above.
 
 ## 4. Format mix
 
