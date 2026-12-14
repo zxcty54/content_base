@@ -1,15 +1,16 @@
 # PYQ corpus — BPSC CCE & Bihar SI
 
-This folder records the previous-year questions used to rebuild the BPSC CCE and
-Bihar SI full-length mocks. The mocks are generated from this corpus, not from the
-BPSC AEDO bank.
+This folder records the previous-year questions used as the **level and pattern
+reference** for the BPSC CCE and Bihar SI full-length mocks. The shipped mocks are
+new questions written at that level, not verbatim copies of these papers, so a
+student who has already read the PYQ still gets fresh practice.
 
 ## Files
 
 | File | Records | What it contains |
 |---|---:|---|
-| `bpsc_cce_pyq.json` | 450 | The 450 BPSC CCE previous-year questions used in `sectional_mock/bpsc/cce/full/set1–3.json`. Each record has exam, question number, stem, four options and the verified answer. |
-| `bihar_si_pyq.json` | 200 | The 200 Bihar SI preliminary GS/CA questions used in `sectional_mock/bihar_si/full/set1–2.json`. All are from published SI papers; none is authored. |
+| `bpsc_cce_pyq.json` | 450 | BPSC CCE previous-year questions used as the level reference for `sectional_mock/bpsc/cce/full/set1–3.json`. Each record has exam, question number, stem, four options and the verified answer. |
+| `bihar_si_pyq.json` | 200 | Bihar SI preliminary GS/CA questions used in `sectional_mock/bihar_si/full/set1–2.json`. All are from published SI papers. Sets 3–5 are new items at the same level, not copies. |
 
 ## Sources
 
