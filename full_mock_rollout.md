@@ -17,7 +17,7 @@
 | **BSSC LDC** | 1 | 50 | 4 | +4, no negative | GS + Science/Maths + English + Computer, 60 min |
 | **RRB NTPC UG CBT-1** | 1 | 100 | 4 | +1, −1/3 | Maths 30 + GA 40 + Reasoning 30, 90 min |
 | **RRB NTPC Graduate CBT-1** | 1 | 100 | 4 | +1, −1/3 | Maths 30 + Reasoning 30 + GA 40, 90 min |
-| **RRB ALP CBT-1** | 1 | 75 | 4 | +1, −1/3 | Maths 20 + Reasoning 25 + GS 20 + GA 10, 60 min |
+| **RRB ALP CBT-1** | 2 | 75 each | 4 | +1, −1/3 | Maths 20 + Reasoning 25 + GS 20 + GA 10, 60 min |
 | **RRB Group D CBT** | 2 | 100 each | 4 | +1, −1/3 | GS 25 + Maths 25 + Reasoning 30 + GA 20, 90 min |
 | **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
 | **SSC CGL Tier 1** | 2 | 100 each | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
@@ -32,7 +32,7 @@ Files:
 - `sectional_mock/bssc/ldc/full/set1.json`
 - `sectional_mock/rrb/ntpc/full/set1.json`
 - `sectional_mock/rrb/ntpc_graduate/full/set1.json`
-- `sectional_mock/rrb/alp/full/set1.json`
+- `sectional_mock/rrb/alp/full/set1–2.json`
 - `sectional_mock/rrb/group_d/full/set1–2.json`
 - `sectional_mock/ssc/gd/full/set1–2.json`
 - `sectional_mock/ssc/cgl/full/set1–2.json`
@@ -47,7 +47,7 @@ Registry:
 - `bssc_ldc` → full (1 set) + mathematics/computer/english sectionals
 - `rrb_ntpc` → full (1 set) + maths/reasoning sectionals
 - `rrb_ntpc_graduate` → full (1 set) + maths/reasoning sectionals
-- `rrb_alp` → full (1 set) + maths/reasoning/general-science sectionals
+- `rrb_alp` → full (2 sets) + maths/reasoning/general-science sectionals
 - `rrb_group_d` → full (2 sets) + maths/reasoning/general-science sectionals
 - `ssc_gd` → full (2 sets) + maths/reasoning sectionals
 - `ssc` → full CGL Tier 1 (2 sets) + reasoning/aptitude/english sectionals
@@ -157,15 +157,15 @@ do in the original sectional banks.
 - 5 × 100 SI questions, 4 options, `a ∈ 0–3`, GS/CA only.
 - 2 × 150 CGL + 2 × 150 Inter full sets: exactly **GS 50 / Science+Maths 50 / Reasoning 50**.
 - 1 × 50 LDC full set: GS 15, Science+Maths 15, English 10, Computer 10.
-- 1 × 100 NTPC UG, 1 × 100 NTPC Graduate, 1 × 75 ALP, 2 × 100 Group D,
+- 1 × 100 NTPC UG, 1 × 100 NTPC Graduate, 2 × 75 ALP, 2 × 100 Group D,
   2 × 80 SSC GD and 2 × 100 SSC CGL, with the section counts shown above.
 - No duplicate stem inside an exam or across the full-mock set.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
 - Every item has a non-empty explanation, a topic tag, a `qh` and a `difficulty`
   tag.
-- `len(oh) == len(oe)` for all 2,435 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
-- **0 exact duplicate stems across all 2,435 full-mock questions.** The only
+- `len(oh) == len(oe)` for all 2,510 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
+- **0 exact duplicate stems across all 2,510 full-mock questions.** The only
   remaining cross-exam near-match is a CCE item (“first woman President of the
   INC”) against an SI item (“first President of the INC”) — different questions
   with different answers.
@@ -176,8 +176,8 @@ do in the original sectional banks.
 
 ### Language
 
-All 2,435 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
-and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 835 RRB/SSC). CCE's fifth
+All 2,510 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options
+and a Hinglish explanation in `e` (450 CCE + 500 SI + 650 BSSC + 910 RRB/SSC). CCE's fifth
 option is `प्रयास नहीं किया` (E), which scores 0 and is not a wrong answer. SI and
 BSSC use four options per their patterns.
 
@@ -226,7 +226,7 @@ Pattern status checked on 13 October 2026:
 
 1. **Bihar state exams** — Constable and Amin still need full papers. BSSC is complete.
 2. **BTSC Hostel Manager** — niche pattern; verify subject weights before building.
-3. **Additional sets** — second/third full papers for RRB NTPC UG/Graduate; ALP, Group D, SSC GD and SSC CGL now have two sets where noted.
+3. **Additional sets** — second/third full papers for RRB NTPC UG and NTPC Graduate; ALP, Group D, SSC GD and SSC CGL now have two sets each.
 
 Each exam needs its official pattern locked first (question count, sections, marks,
 negative marking, option count) before generation. Building without that would
