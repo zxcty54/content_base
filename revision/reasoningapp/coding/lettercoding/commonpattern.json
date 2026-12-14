@@ -1,8 +1,8 @@
 [
   {
     "p_id": "commonpattern_1",
-    "qe": "If in a certain code language, ORANGE is written as ZYXUTV and GRAPES is written as TYXRVL, then how APPLE will be written in the same language?",
-    "qh": "यदि किसी निश्चित कूट भाषा में ORANGE को ZYXUTV और GRAPES को TYXRVL लिखा जाता है, तो उसी भाषा में APPLE को क्या लिखा जाएगा?",
+    "qe": "If in a certain code language, ORANGE is written as ZYXUTV, GRAPES as TYXRVL and LEAP as SVXR, then how will APPLE be written in the same language?",
+    "qh": "यदि किसी निश्चित कूट भाषा में ORANGE को ZYXUTV, GRAPES को TYXRVL और LEAP को SVXR लिखा जाता है, तो उसी कूट भाषा में APPLE को क्या लिखा जाएगा?",
     "oe": [
       "XRRSV",
       "XRRYV",
@@ -16,7 +16,7 @@
       "EDEFG"
     ],
     "a": 0,
-    "e": "Method 1 (Common Letter Direct Substitution Shortcut):\nStep 1: Dono words me common letters ke codes compare karein:\n- ORANGE = Z Y X U T V\n- GRAPES = T Y X R V L\nCommon letters check karein:\n- R = Y, A = X, G = T, E = V (dono shabdon me same code hain, arthath yeh Common Pattern hai).\nStep 2: 'APPLE' ke har akshar ka direct code chunen:\n- A → X\n- P → R (GRAPES me 4th letter P = R)\n- P → R\n- L → S (New consonant assignment ya option verification)\n- E → V (ORANGE aur GRAPES dono me E = V)\nCode: XRRSV.\nCorrect option  XRRSV hai.\n\nMethod 2 (Option Elimination Method):\n- 'A' ka code 'X' hai, isliye options 'BQQMF' and 'EDEFG' seedhe eliminate ho gaye.\n- 'APPLE' me double P hai, isliye 2nd aur 3rd letter same hone chahiye (RR).\n- 'XRRYV' me 4th letter 'Y' diya hai jabki 'Y', 'R' ka code hai (L ka nahi). Isliye 'XRRSV' sahi uttar hai.\nSahi uttar 'XRRSV' hai.\n\nExam point: code bhasha ka pattern - ise yaad rakhein; isi tarah ke prashn pariksha mein doharaaye jaate hain.",
+    "e": "Method 1 (Common Letter Direct Substitution Shortcut):\nStep 1: Dono words me common letters ke codes compare karein:\n- ORANGE = Z Y X U T V\n- GRAPES = T Y X R V L\nCommon letters check karein:\n- R = Y, A = X, G = T, E = V (dono shabdon me same code hain, arthath yeh Common Pattern hai).\nStep 2: 'APPLE' ke har akshar ka direct code chunen:\n- A → X\n- P → R (GRAPES me 4th letter P = R)\n- P → R\n- L → S (LEAP me L ka code S hai)\n- E → V (ORANGE aur GRAPES dono me E = V)\nCode: XRRSV.\nCorrect option  XRRSV hai.\n\nMethod 2 (Option Elimination Method):\n- 'A' ka code 'X' hai, isliye options 'BQQMF' and 'EDEFG' seedhe eliminate ho gaye.\n- 'APPLE' me double P hai, isliye 2nd aur 3rd letter same hone chahiye (RR).\n- 'XRRYV' me 4th letter 'Y' diya hai jabki 'Y', 'R' ka code hai (L ka nahi). Isliye 'XRRSV' sahi uttar hai.\nSahi uttar 'XRRSV' hai.\n\nExam point: code bhasha ka pattern - ise yaad rakhein; isi tarah ke prashn pariksha mein doharaaye jaate hain.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
   {
