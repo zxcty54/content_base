@@ -9,7 +9,33 @@
       3
     ],
     "sub_exam": "CCE",
-    "sub_exam_badge": "PRELIMS"
+    "sub_exam_badge": "PRELIMS",
+    "folders": {
+      "cce": {
+        "name": "BPSC CCE",
+        "badge": "PRELIMS",
+        "icon": "🏛️",
+        "color": "#9D174D"
+      },
+      "cce/full": {
+        "name": "BPSC CCE",
+        "badge": "PRELIMS",
+        "icon": "🏛️",
+        "color": "#9D174D"
+      },
+      "aedo": {
+        "name": "BPSC AEDO",
+        "badge": "PRELIMS",
+        "icon": "📜",
+        "color": "#BE123C"
+      },
+      "aedo/prelims": {
+        "name": "BPSC AEDO",
+        "badge": "PRELIMS",
+        "icon": "📜",
+        "color": "#BE123C"
+      }
+    }
   },
   "bpsc_aedo": [
     {
@@ -20,15 +46,58 @@
       "sub_exam_badge": "ASSISTANT EDUCATION DEVELOPMENT OFFICER"
     }
   ],
-  "ssc": [
-    {
-      "title": "📝 SSC CGL — Full Tier 1 Mocks",
-      "sets": 2,
-      "folder": "sectional_mock/ssc/cgl/full",
-      "sub_exam": "CGL",
-      "sub_exam_badge": "TIER 1"
-    }
-  ],
+  "ssc": {
+    "display_name": "SSC / NTPC",
+    "badge": "TCS PATTERN",
+    "icon": "🚂",
+    "folders": {
+      "cgl": {
+        "name": "SSC CGL",
+        "badge": "TIER 1",
+        "icon": "📝",
+        "color": "#166534"
+      },
+      "cgl/full": {
+        "name": "SSC CGL",
+        "badge": "TIER 1",
+        "icon": "📝",
+        "color": "#166534"
+      },
+      "gd": {
+        "name": "SSC GD",
+        "badge": "CONSTABLE",
+        "icon": "👮",
+        "color": "#0D9488"
+      },
+      "gd/full": {
+        "name": "SSC GD — Full Mocks",
+        "badge": "CBE",
+        "icon": "📝",
+        "color": "#0D9488"
+      },
+      "gd/mathematics": {
+        "name": "SSC GD — Mathematics",
+        "badge": "SECTIONAL",
+        "icon": "📐",
+        "color": "#0D9488"
+      },
+      "gd/reasoning": {
+        "name": "SSC GD — Reasoning",
+        "badge": "SECTIONAL",
+        "icon": "🧠",
+        "color": "#0D9488"
+      }
+    },
+    "items": [
+      {
+        "title": "📝 SSC CGL — Full Tier 1 Mocks",
+        "sets": 2,
+        "folder": "sectional_mock/ssc/cgl/full",
+        "sub_exam": "CGL",
+        "sub_exam_badge": "TIER 1"
+      }
+    ]
+  },
   "ssc_gd": [
     {
       "title": "📝 SSC GD — Full CBE Mocks",
@@ -283,7 +352,24 @@
     "sets": 5,
     "folder": "sectional_mock/bihar_si/full",
     "sub_exam": "SI",
-    "sub_exam_badge": "SUB INSPECTOR"
+    "sub_exam_badge": "SUB INSPECTOR",
+    "total_sets": 5,
+    "path_prefix": "sectional_mock/bihar_si/full/set",
+    "set_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "folders": {
+      "full": {
+        "name": "Bihar SI Prelims",
+        "badge": "SUB INSPECTOR",
+        "icon": "🎯",
+        "color": "#D97706"
+      }
+    }
   },
   "bihar_constable": [
     {

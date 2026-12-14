@@ -26,7 +26,7 @@
 | **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
 | **SSC CGL Tier 1** | 2 | 100 each | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
 
-Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 644 questions**. Combined = **3,444 questions in 33 paper files**. The other 145 mock files are sectional banks.
+Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 644 questions**. Combined = **3,444 questions in 33 paper files**. The other 130 mock files are sectional banks.
 
 Files:
 
@@ -62,7 +62,7 @@ Registry:
 - `bihar_amin` → full (1 set) + 5 practice sets under `practice/`
 - `btsc` → full (1 set) + hotel-management/reasoning/ICT/Hindi-English sectionals
 - `ssc_gd` → full (2 sets) + maths/reasoning sectionals
-- `ssc` → full CGL Tier 1 (2 sets) + reasoning/aptitude/english sectionals
+- `ssc` → full CGL Tier 1 (2 sets)
 
 ### BPSC CCE sectional sets removed
 
@@ -227,8 +227,8 @@ Pattern notes:
 
 ### Sectional cleanup (October 2026)
 
-- **SSC CGL reasoning** is now complete: 5 sets × 35 questions. Sets 2–4, which
-  earlier held only an unused puzzle-library stub, were rebuilt as full papers.
+- The legacy `ssc_cgl_ntpc` shared bank was deleted: 15 files / 524 questions, of which 149 duplicated CGL full-mock stems. Its three registry entries were removed with it. SSC CGL now keeps only its two full Tier-1 mocks.
+- Registry formats were aligned with the app loader: BPSC and Bihar SI carry both `total_sets` and `path_prefix`, and SSC uses an `items` wrapper with `folders` metadata so CGL, GD, CCE and AEDO folder tiles keep their names.
 - All Venn-diagram, paper-folding, cube-net, mirror/water-image and
   figure-counting questions were removed from the SSC CGL, BSSC CGL, BPSC AEDO,
   Bihar SI and BTSC banks and replaced with text-only syllogism, series, blood
