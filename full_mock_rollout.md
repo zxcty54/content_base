@@ -77,18 +77,57 @@ Main papers. Sets 3–5 are **new questions written at the same difficulty level
 after studying those papers and the 2019/2023 prelims pattern; no PYQ stem is
 copied into them. All five sets stay GS/CA-only, four options, +2 / −0.2.
 
+### BSSC difficulty calibration
+
+A 150-question paper is not written at one uniform level. Every BSSC full item
+now carries a `difficulty` tag (`E` easy, `M` moderate, `H` hard), and the papers
+are assembled so that a serious candidate can realistically reach **60–70%**
+rather than facing an all-advanced paper.
+
+The pass replaced 52 advanced science questions (ecology, soil science,
+molecular biology), 39 verbose “laboratory/ledger” geography items that did not
+read like an exam paper, and 13 items that repeated a Bihar SI question. Easy
+and moderate factual questions from the class-6–10 science/geography syllabus
+were used instead. CGL also had 21 extra maths questions in its reasoning
+section; those were swapped for reasoning items so every paper is exactly
+**GS 50 / Science+Maths 50 / Reasoning 50**. Hard items are concentrated where
+the exam actually sets them — quadratic equations, probability, permutations,
+circular arrangements and long reasoning puzzles.
+
+Current mix (heuristic classification, per 150-question paper):
+
+| Paper | Easy | Moderate | Hard |
+|---|---:|---:|---:|
+| BSSC CGL set 1 | 64 | 74 | 12 |
+| BSSC CGL set 2 | 32 | 106 | 12 |
+| BSSC Inter set 1 | 97 | 52 | 1 |
+| BSSC Inter set 2 | 90 | 59 | 1 |
+| BSSC LDC (50 Q) | 31 | 19 | 0 |
+
+The Inter paper is deliberately easier than CGL, matching the 12th-level
+candidate pool; CGL keeps a larger block of application maths and reasoning.
+With +4/−1 marking, this mix puts a well-prepared candidate at roughly 60–70%
+and leaves the cutoff-sensitive questions spread across the paper instead of
+clustered in one section.
+
 ### Validation
 
 - 3 × 150 CCE questions, 5 options, `a ∈ 0–3`, `skip_index = 4`.
 - 5 × 100 SI questions, 4 options, `a ∈ 0–3`, GS/CA only.
-- 2 × 150 CGL + 2 × 150 Inter full sets: GS 50, Science/Maths 50, Reasoning 50.
-- 1 × 50 LDC full set: GS 15, Science/Maths 15, English 10, Computer 10.
-- No duplicate stem inside either exam.
+- 2 × 150 CGL + 2 × 150 Inter full sets: exactly **GS 50 / Science+Maths 50 / Reasoning 50**.
+- 1 × 50 LDC full set: GS 15, Science+Maths 15, English 10, Computer 10.
+- No duplicate stem inside an exam or across the full-mock set.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
-- Every item has a non-empty explanation, a topic tag and a non-empty `qh`.
+- Every item has a non-empty explanation, a topic tag, a `qh` and (for BSSC) a
+  `difficulty` tag.
 - `len(oh) == len(oe)` for all 1,600 items; option text is translated, not copied.
-- No exact duplicate stem across all 1,600 full-mock questions.
+- **0 exact duplicate stems across all 1,600 full-mock questions** after the BSSC
+  cleanup. The only remaining near-match is a CCE item (“first woman President
+  of the INC”) against an SI item (“first President of the INC”) — different
+  questions with different answers.
+- Answer keys are balanced per paper: 37–39 items per option on each 150-question
+  paper and 11–13 per option on the 50-question LDC paper.
 - JSON is `indent=2` with a trailing newline.
 
 ### Language
