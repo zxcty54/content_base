@@ -66,14 +66,15 @@ visibly wrong on multiple items.
 - No duplicate stem inside either exam.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
-- Every item has a non-empty explanation and a topic tag.
+- Every item has a non-empty explanation, a topic tag and a non-empty `qh`.
+- `len(oh) == len(oe)` for all 650 items; option text is translated, not copied.
 - JSON is `indent=2` with a trailing newline.
 
-### Known gap
+### Language
 
-`qh` (Hindi stem) is empty in both exams. The English stems and keys are final;
-Hindi is a separate translation-and-review pass, so machine output is not being
-shipped as final Hindi content.
+All 650 full-mock questions are bilingual: `qe`/`qh` stems, `oe`/`oh` options and
+a Hinglish explanation in `e`. CCE's fifth option is `प्रयास नहीं किया` (E), which
+scores 0 and is not a wrong answer. SI keeps four options per the BPSSC pattern.
 
 ---
 

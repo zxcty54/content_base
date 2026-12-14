@@ -51,8 +51,9 @@ BPSC AEDO bank.
    matches the verified answer; otherwise the item was replaced. No empty or
    template-only explanation remains.
 
-## Known gap
+## Language
 
-The `qh` (Hindi stem) field is currently empty. The English stems are final and
-verified; Hindi translation is a separate pass so that machine-translated output
-is not shipped as final content.
+Every mock item carries a bilingual stem (`qe` / `qh`), bilingual options
+(`oe` / `oh`) and a Hinglish explanation (`e`). The English stems come from the
+PYQ papers above; the Hindi text is a reviewed translation, not machine output.
+CCE items use five options (A–E, E = `प्रयास नहीं किया`); SI items use four.
