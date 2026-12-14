@@ -25,17 +25,17 @@
     "qh": "कथन: M < N ≤ O; P > O = Q. निष्कर्ष: I. P > M II. Q ≥ N",
     "oe": [
       "Neither follows",
-      "Only I follows",
       "Both I and II follow",
+      "Only I follows",
       "Only II follows"
     ],
     "oh": [
       "Neither follows",
-      "Only I follows",
       "Both I and II follow",
+      "Only I follows",
       "Only II follows"
     ],
-    "a": 2,
+    "a": 1,
     "e": "For I: P > O ≥ N > M, so P > M is True. For II: Q = O ≥ N, so Q ≥ N is True. Both follow. Atah, sahi vikalp 'Both I and II follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -45,17 +45,17 @@
     "qh": "8 व्यक्ति (A-H) एक वृत्त में बैठे हैं। चार केंद्र की ओर और चार बाहर की ओर मुख किए हैं। * A का मुख केंद्र की ओर है और वह B के बाएं से तीसरे स्थान पर बैठा है। * G, B के दाएं से तीसरे स्थान पर बैठा है। * H का मुख केंद्र की ओर है और वह G के बाएं से दूसरे स्थान पर बैठा है। * E का मुख बाहर की ओर है और वह A के बाएं से दूसरे स्थान पर बैठा है। प्रश्न: A के सापेक्ष G की स्थिति क्या है?",
     "oe": [
       "Immediate left",
-      "Opposite",
       "Immediate right",
+      "Opposite",
       "2nd to the left"
     ],
     "oh": [
       "Immediate left",
-      "Opposite",
       "Immediate right",
+      "Opposite",
       "2nd to the left"
     ],
-    "a": 2,
+    "a": 1,
     "e": "Following the conditions, B faces outside. G sits to the immediate right of A. Atah, sahi vikalp 'Immediate right' hai.",
     "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
   },
@@ -165,17 +165,17 @@
     "qh": "विषम जोड़ा चुनें: [13, 171], [11, 123], [5, 27], [7, 51].",
     "oe": [
       "11, 123",
-      "5, 27",
       "7, 53",
+      "5, 27",
       "13, 171"
     ],
     "oh": [
       "11, 123",
-      "5, 27",
       "7, 53",
+      "5, 27",
       "13, 171"
     ],
-    "a": 2,
+    "a": 1,
     "e": "13^2+2=171, 11^2+2=123 and 5^2+2=27, but 7^2+2=51, not 53. Hence (7, 53) is the odd pair. Atah, sahi vikalp '7, 53' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -221,23 +221,23 @@
   },
   {
     "p_id": "ssc_reason_s5_12",
-    "qe": "A mirror is placed on the right side of the number 2475. Which sequence of digits will appear in the mirror?",
-    "qh": "संख्या 2475 के दाईं ओर एक दर्पण रखा गया है। दर्पण में अंकों का कौन-सा क्रम दिखाई देगा?",
+    "qe": "Complete the series: B, E, J, Q, ?",
+    "qh": "श्रृंखला पूरी करें: B, E, J, Q, ?",
     "oe": [
-      "5247",
-      "2475",
-      "7425",
-      "5742"
+      "X",
+      "Y",
+      "W",
+      "Z"
     ],
     "oh": [
-      "5247",
-      "2475",
-      "7425",
-      "5742"
+      "X",
+      "Y",
+      "W",
+      "Z"
     ],
     "a": 3,
-    "e": "A mirror placed on the right reverses the left-right order of the digits, so 2475 appears as 5742. Atah, sahi vikalp '5742' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: Gaps +3, +5, +7 hain. Step 2: Agla gap +9, Q+9=Z. Atah Z.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
   {
     "p_id": "ssc_reason_s5_13",
@@ -401,23 +401,23 @@
   },
   {
     "p_id": "ssc_reason_s5_21",
-    "qe": "Engineers, Doctors, Lawyers.",
-    "qh": "इंजीनियर, डॉक्टर, वकील।",
+    "qe": "Statements: All keys are metal. No metal is plastic. Conclusions: I. No key is plastic. II. Some plastics are keys.",
+    "qh": "कथन: सभी चाबियाँ धातु हैं। कोई धातु प्लास्टिक नहीं है। निष्कर्ष: I. कोई चाबी प्लास्टिक नहीं है। II. कुछ प्लास्टिक चाबियाँ हैं।",
     "oe": [
-      "Concentric",
-      "Three intersecting",
-      "None",
-      "Three separate circles"
+      "Only II follows",
+      "Both follow",
+      "Neither follows",
+      "Only I follows"
     ],
     "oh": [
-      "Concentric",
-      "Three intersecting",
-      "None",
-      "Three separate circles"
+      "केवल II अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता",
+      "केवल I अनुसरण करता है"
     ],
     "a": 3,
-    "e": "These are three distinct professions. Atah, sahi vikalp 'Three separate circles' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: Keys metal ka subset hain aur metal plastic nahi, isliye keys bhi plastic nahi (I). Step 2: II pehle nateeje ka ulta hai. Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
     "p_id": "ssc_reason_s5_22",
@@ -661,23 +661,23 @@
   },
   {
     "p_id": "ssc_reason_s5_34",
-    "qe": "Mirror image of '9:45'?",
-    "qh": "'9:45' की दर्पण छवि?",
+    "qe": "What is the angle between the hour and minute hands at 4:40?",
+    "qh": "4:40 पर घंटे और मिनट की सुइयों के बीच का कोण कितना है?",
     "oe": [
-      "3:15",
-      "2:15",
-      "None",
-      "2:45"
+      "90°",
+      "100°",
+      "110°",
+      "80°"
     ],
     "oh": [
-      "3:15",
-      "2:15",
-      "None",
-      "2:45"
+      "90°",
+      "100°",
+      "110°",
+      "80°"
     ],
     "a": 1,
-    "e": "11:60 - 9:45 = 2:15. Atah, sahi vikalp '2:15' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: Hour hand = 4×30 + 40×0.5 = 140°. Step 2: Minute hand = 40×6 = 240°. Difference 100°. Atah 100°.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
   },
   {
     "p_id": "ssc_reason_s5_35",

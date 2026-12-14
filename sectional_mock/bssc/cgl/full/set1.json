@@ -780,18 +780,18 @@
     "qe": "Which Indian state has the largest population?",
     "qh": "भारत में किस राज्य की जनसंख्या सबसे अधिक है?",
     "oe": [
-      "Uttar Pradesh",
       "Maharashtra",
+      "Uttar Pradesh",
       "Bihar",
       "West Bengal"
     ],
     "oh": [
-      "उत्तर प्रदेश",
       "महाराष्ट्र",
+      "उत्तर प्रदेश",
       "बिहार",
       "पश्चिम बंगाल"
     ],
-    "a": 0,
+    "a": 1,
     "e": "सही उत्तर उत्तर प्रदेश है।",
     "topic_tag": "geography.general",
     "p_id": "bssc_cgl_full_s1_038",
@@ -2373,23 +2373,23 @@
     "difficulty": "M"
   },
   {
-    "qe": "Which of the following Venn diagram layouts best illustrates the logical relationship between the three classes: 'Government Employees, Technical Professionals, Humans'?",
-    "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना तीन वर्गों: 'सरकारी कर्मचारी, तकनीकी पेशेवर, मानव' के बीच के संबंध को सबसे अच्छा दर्शाता है?",
+    "qe": "Statements: All engineers are graduates. Some graduates are managers. Conclusions: I. Some engineers are managers. II. Some graduates are engineers.",
+    "qh": "कथन: सभी इंजीनियर स्नातक हैं। कुछ स्नातक प्रबंधक हैं। निष्कर्ष: I. कुछ इंजीनियर प्रबंधक हैं। II. कुछ स्नातक इंजीनियर हैं।",
     "oe": [
-      "Two partially intersecting circles enclosed inside one larger circle",
-      "Three mutually intersecting circles",
-      "Three separate independent circles",
-      "Two separate non-intersecting circles inside a larger circle"
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
     ],
     "oh": [
-      "Two partially intersecting circles enclosed inside one larger circle",
-      "Three mutually intersecting circles",
-      "Three separate independent circles",
-      "Two separate non-intersecting circles inside a larger circle"
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
     ],
     "a": 0,
-    "e": "Both Government Employees and Technical Professionals are entirely subsets of the 'Humans' category (outer large enclosing circle). Some Government Employees can also be Technical Professionals simultaneously (such as government software engineers, creating a partial intersection between the two inner circles). This matches the structure of two intersecting circles inside a larger circle. Atah, sahi vikalp 'Two partially intersecting circles enclosed inside one larger circle' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "e": "Step 1: All engineers graduates hain, isliye kuch graduates engineers honge (II). Step 2: Managers engineers hain ya nahi, pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
     "p_id": "bssc_cgl_full_s1_114",
     "difficulty": "M"
   },
@@ -2436,23 +2436,23 @@
     "difficulty": "E"
   },
   {
-    "qe": "A sheet of paper is folded to form a cube. If the faces are marked with characters A, B, C, D, E, and F, where A is opposite to D, B is opposite to E, and C is opposite to F, which of the following visual dice configurations is mathematically possible to form?",
-    "qh": "कागज की एक शीट को मोड़कर एक घन बनाया जाता है। यदि फलकों पर A, B, C, D, E, और F अंकित हैं, जहाँ A, D के विपरीत है; B, E के विपरीत है; और C, F के विपरीत है, तो निम्नलिखित में से कौन सा पासा विन्यास बनना गणितीय रूप से संभव है?",
+    "qe": "Find the next term: 3, 10, 24, 52, ?",
+    "qh": "अगला पद ज्ञात करें: 3, 10, 24, 52, ?",
     "oe": [
-      "A dice showing faces B, C, and E together",
-      "A dice showing faces A, B, and C together",
-      "A dice showing faces C, D, and F together",
-      "A dice showing faces A, B, and D together"
+      "108",
+      "106",
+      "110",
+      "104"
     ],
     "oh": [
-      "A dice showing faces B, C, and E together",
-      "A dice showing faces A, B, and C together",
-      "A dice showing faces C, D, and F together",
-      "A dice showing faces A, B, and D together"
+      "108",
+      "106",
+      "110",
+      "104"
     ],
-    "a": 1,
-    "e": "According to the rules of folding a cube, no two opposite faces can ever be visible or adjacent to each other at the same time on a solid dice. Option 1 shows A and D together (opposites - impossible). Option 2 shows B and E together (opposites - impossible). Option 4 shows C and F together (opposites - impossible). Option 3 shows A, B, and C, none of which are opposite to each other. Hence, it is possible. Atah, sahi vikalp 'A dice showing faces A, B, and C together' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "a": 0,
+    "e": "Step 1: Har term 2×previous+4 hai: 3→10, 10→24, 24→52. Step 2: 2×52+4=108. Atah 108.",
+    "topic_tag": "reasoning.number_series.number_series",
     "p_id": "bssc_cgl_full_s1_117",
     "difficulty": "M"
   },
@@ -2709,23 +2709,23 @@
     "difficulty": "E"
   },
   {
-    "qe": "Which of the following Venn diagram structures best represents the group: 'Doctors, Lawyers, Professionals'?",
-    "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना समूह: 'डॉक्टर, वकील, पेशेवर' को सबसे अच्छा दर्शाती है?",
+    "qe": "A is the son of B. C is B's sister. How is A related to C?",
+    "qh": "A, B का पुत्र है। C, B की बहन है। A, C से कैसे संबंधित है?",
     "oe": [
-      "Two partially intersecting circles inside a larger circle",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Three mutually intersecting circles",
-      "Three separate independent circles"
+      "Nephew",
+      "Son",
+      "Brother",
+      "Uncle"
     ],
     "oh": [
-      "Two partially intersecting circles inside a larger circle",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Three mutually intersecting circles",
-      "Three separate independent circles"
+      "भतीजा",
+      "पुत्र",
+      "भाई",
+      "चाचा"
     ],
-    "a": 1,
-    "e": "Both Doctors and Lawyers are entirely separate sub-categories belonging underneath the larger 'Professionals' enclosing circle. A person registered as a practicing lawyer cannot simultaneously act as a practicing medical doctor under standard classification logic. This forms a structure of two separate, non-intersecting circles completely inside a larger circle. Atah, sahi vikalp 'Two separate non-intersecting circles inside a larger circle' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "a": 0,
+    "e": "Step 1: C, B ki behen hai, isliye C, A ki bua hai. Step 2: Bua ke liye A nephew (bhatija) hai. Atah Nephew.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
     "p_id": "bssc_cgl_full_s1_130",
     "difficulty": "M"
   },

@@ -5,17 +5,17 @@
     "qh": "कथनों को पढ़ें और निष्कर्षों की वैधता की जांच करें। कथन: G ≥ H > I = J; J ≤ K < L; M > L। निष्कर्ष: I. G > L, II. M > I।",
     "oe": [
       "Neither conclusion I nor II is true",
-      "Both conclusions I and II are true",
       "Only conclusion II is true",
+      "Both conclusions I and II are true",
       "Only conclusion I is true"
     ],
     "oh": [
       "Neither conclusion I nor II is true",
-      "Both conclusions I and II are true",
       "Only conclusion II is true",
+      "Both conclusions I and II are true",
       "Only conclusion I is true"
     ],
-    "a": 2,
+    "a": 1,
     "e": "From G ≥ H > I = J and J ≤ K < L < M, no definite relation links G and L, so I is false. But I = J ≤ K < L < M gives M > I, so II is true. Atah, sahi vikalp 'Only conclusion II is true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -24,18 +24,18 @@
     "qe": "Statements: Only a few Phones are Smart. All Smart are Digits. No Digit is Analog. Conclusions: I. Some Phones are definitely not Analogs. II. All Phones being Smart is a possibility.",
     "qh": "कथन: केवल कुछ फोन स्मार्ट हैं। सभी स्मार्ट डिजिट हैं। कोई डिजिट एनालॉग नहीं है। निष्कर्ष: I. कुछ फोन निश्चित रूप से एनालॉग नहीं हैं। II. सभी फोन के स्मार्ट होने की एक संभावना है।",
     "oe": [
-      "Neither conclusion I nor II follows",
-      "Both conclusions I and II follow",
       "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
       "Only conclusion II follows"
     ],
     "oh": [
-      "Neither conclusion I nor II follows",
-      "Both conclusions I and II follow",
       "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
       "Only conclusion II follows"
     ],
-    "a": 2,
+    "a": 0,
     "e": "'Only a few Phones are Smart' means Some Phones are Smart AND Some Phones are NOT Smart. Because of this restriction, all Phones can never enter the Smart circle, making Conclusion II completely false. All Smart items are inside Digits, and no Digit can touch Analog. This means no Smart item can touch Analog either. The specific part of Phones that overlaps with Smart/Digits can never touch Analog. Hence, those Phones are definitely not Analogs. Only conclusion I follows. Atah, sahi vikalp 'Only conclusion I follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -441,23 +441,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_163",
-    "qe": "Calculate the total number of distinct squares present in a geometric grid square consisting of 4 rows and 4 columns (a 4x4 square block grid).",
-    "qh": "4 पंक्तियों और 4 कॉलम वाले एक ज्यामितीय वर्ग ग्रिड (एक 4x4 वर्ग ग्रिड) में मौजूद वर्गों की कुल संख्या की गणना कीजिए।",
+    "qe": "If 5 September 2024 was a Thursday, what day was 5 October 2024?",
+    "qh": "यदि 5 सितंबर 2024 को गुरुवार था, तो 5 अक्टूबर 2024 को कौन-सा दिन था?",
     "oe": [
-      "30",
-      "28",
-      "32",
-      "26"
+      "Saturday",
+      "Friday",
+      "Sunday",
+      "Thursday"
     ],
     "oh": [
-      "30",
-      "28",
-      "32",
-      "26"
+      "शनिवार",
+      "शुक्रवार",
+      "रविवार",
+      "गुरुवार"
     ],
     "a": 0,
-    "e": "Use the standard square grid summation formula for an n x n grid: Total Squares = 1^2 + 2^2 + 3^2 + + n^2. Substitute n = 4 for a 4x4 grid: Total Squares = 1^2 + 2^2 + 3^2 + 4^2. Calculate values: 1 + 4 + 9 + 16 = 30 squares. Atah, sahi vikalp '30' hai.",
-    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+    "e": "Step 1: September mein 30 din hote hain, 30 mod 7 = 2. Step 2: Thursday+2=Saturday. Atah Saturday.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
   },
   {
     "p_id": "bssc_cgl_adv_reason_164",
@@ -521,23 +521,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_167",
-    "qe": "A wooden cube has numbers from 1 to 6 written on its faces. If the net template of this cube is unfolded such that 1 is opposite to 4, 2 is opposite to 5, and 3 is opposite to 6, which of the following standard adjacent combinations is possible?",
-    "qh": "एक लकड़ी के पासे के फलकों पर 1 से 6 तक की संख्याएँ लिखी हैं। यदि इस पासे के फलकों को इस प्रकार खोला जाता है कि 1, 4 के विपरीत हो; 2, 5 के विपरीत हो; और 3, 6 के विपरीत हो, तो निम्नलिखित में से कौन सा आसन्न संयोजन संभव है?",
+    "qe": "If 10 July 2024 was a Wednesday, what day was 10 August 2024?",
+    "qh": "यदि 10 जुलाई 2024 को बुधवार था, तो 10 अगस्त 2024 को कौन-सा दिन था?",
     "oe": [
-      "A face showing 1, 2, and 3 together",
-      "A face showing 1, 2, and 4 together",
-      "A face showing 2, 3, and 5 together",
-      "A face showing 3, 5, and 6 together"
+      "Saturday",
+      "Friday",
+      "Sunday",
+      "Thursday"
     ],
     "oh": [
-      "A face showing 1, 2, and 3 together",
-      "A face showing 1, 2, and 4 together",
-      "A face showing 2, 3, and 5 together",
-      "A face showing 3, 5, and 6 together"
+      "शनिवार",
+      "शुक्रवार",
+      "रविवार",
+      "गुरुवार"
     ],
     "a": 0,
-    "e": "According to cube dice logic, no two opposite faces can ever appear adjacent or visible together on a single view of a solid dice. Option 2 has 1 and 4 (opposites - impossible). Option 3 has 2 and 5 (opposites - impossible). Option 4 has 3 and 6 (opposites - impossible). Option 1 contains 1, 2, and 3, none of which are opposite to each other. Hence, it is possible. Atah, sahi vikalp 'A face showing 1, 2, and 3 together' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: July mein 31 din hote hain, 31 mod 7 = 3. Step 2: Wednesday+3=Saturday. Atah Saturday.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar"
   },
   {
     "p_id": "bssc_cgl_adv_reason_168",

@@ -24,18 +24,18 @@
     "qe": "Statements: Only a few Pens are Pencils. All Pencils are Erasers. No Eraser is a Sharpener. Conclusions: I. All Pens being Pencils is a possibility. II. Some Pens are definitely not Sharpeners.",
     "qh": "कथन: केवल कुछ पेन पेंसिल हैं। सभी पेंसिल इरेज़र हैं। कोई इरेज़र शार्पनर नहीं है। निष्कर्ष: I. सभी पेन के पेंसिल होने की एक संभावना है। II. कुछ पेन निश्चित रूप से शार्पनर नहीं हैं।",
     "oe": [
-      "Only conclusion II follows",
       "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
       "Only conclusion I follows",
       "Both conclusions I and II follow"
     ],
     "oh": [
-      "Only conclusion II follows",
       "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
       "Only conclusion I follows",
       "Both conclusions I and II follow"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The phrase 'Only a few Pens are Pencils' indicates that Some Pens are Pencils AND Some Pens are NOT Pencils. Because of this restriction, all Pens can never enter the Pencil circle, making Conclusion I false. All Pencils are inside Erasers, and no Eraser can touch Sharpener. This means no Pencil can touch Sharpener either. The specific part of Pens that overlaps with Pencils/Erasers can never touch Sharpener. Hence, those Pens are definitely not Sharpeners. Only conclusion II follows. Atah, sahi vikalp 'Only conclusion II follows' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -64,18 +64,18 @@
     "qe": "Four friends A, B, C, and D are sitting around a square table. The corner seats face outward away from the center, while the middle side seats face inside towards the center. A sits at a corner facing outward. B sits to the immediate right of A. C sits opposite to B. Where is C sitting exactly?",
     "qh": "चार मित्र A, B, C, और D एक वर्गाकार मेज के चारों ओर बैठे हैं। कोनों की सीटें केंद्र से बाहर की ओर उन्मुख हैं, जबकि पक्षों के मध्य की सीटें केंद्र की ओर उन्मुख हैं। A एक कोने पर बाहर की ओर मुख करके बैठा है। B, A के ठीक दाईं ओर बैठता है। C, B के विपरीत बैठा है। C ठीक कहाँ बैठा है?",
     "oe": [
-      "At the middle of a side facing inside",
       "Opposite to A",
+      "At the middle of a side facing inside",
       "At a corner facing outward",
       "Data insufficient to determine direction"
     ],
     "oh": [
-      "At the middle of a side facing inside",
       "Opposite to A",
+      "At the middle of a side facing inside",
       "At a corner facing outward",
       "Data insufficient to determine direction"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Place A at a corner facing outward. Facing outward, 'immediate right' means moving in a clockwise direction. This places B at the adjacent middle side seat. B faces inside. C sits directly opposite to B. On a square table arrangement, the position opposite to a side middle seat is another side middle seat. Therefore, C is sitting at the middle of a side facing inside. Atah, sahi vikalp 'At the middle of a side facing inside' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
   },
@@ -104,18 +104,18 @@
     "qe": "In a vertical row of 50 students facing North, Amit is ranked 26th from the extreme left end, while Sumit is ranked 28th from the extreme right end. How many total students are sitting exactly between Amit and Sumit in that row?",
     "qh": "उत्तर की ओर मुख किए हुए 50 छात्रों की एक सीधी पंक्ति में, अमित बाएं छोर से 26वें स्थान पर है, जबकि सुमित दाएं छोर से 28वें स्थान पर है। उस पंक्ति में अमित और सुमित के ठीक बीच में कुल कितने छात्र बैठे हैं?",
     "oe": [
-      "2",
       "4",
+      "2",
       "5",
       "3"
     ],
     "oh": [
-      "2",
       "4",
+      "2",
       "5",
       "3"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Total students (N) = 50. Left position of Amit (L) = 26. Right position of Sumit (R) = 28. Calculate the sum of individual ranks from both ends: L + R = 26 + 28 = 54. Since (L + R) > Total (54 > 50), this is an explicit case of Overlapping. Use the overlapping formula: Number of students between = (L + R) - Total - 2. Students between = 54 - 50 - 2 = 4 - 2 = 2. Atah, sahi vikalp '2' hai.",
     "topic_tag": "reasoning.ranking.position_and_order"
   },
@@ -126,16 +126,16 @@
     "oe": [
       "90",
       "82",
-      "68",
-      "74"
+      "74",
+      "68"
     ],
     "oh": [
       "90",
       "82",
-      "68",
-      "74"
+      "74",
+      "68"
     ],
-    "a": 3,
+    "a": 2,
     "e": "Analyze the pattern across the columns. Let the rows be represented by C1, C2, and C3. Row 1: C1^2 + C2^2 = 3^2 + 5^2 = 9 + 25 = 34. This matches C3. Row 2: C1^2 + C2^2 = 4^2 + 6^2 = 16 + 36 = 52. This matches C3. Apply the identical squared rule to Row 3: 5^2 + 7^2 = 25 + 49 = 74. Atah, sahi vikalp '74' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -146,16 +146,16 @@
     "oe": [
       "1962",
       "1845",
-      "1956",
-      "1957"
+      "1957",
+      "1956"
     ],
     "oh": [
       "1962",
       "1845",
-      "1956",
-      "1957"
+      "1957",
+      "1956"
     ],
-    "a": 3,
+    "a": 2,
     "e": "Identify the increasing multiplication scale and constant addition factor between consecutive elements. (2 × 2) + 1 = 5. (5 × 3) + 1 = 16. (16 × 4) + 1 = 65. (65 × 5) + 1 = 326. Follow the pattern for the next target term: (326 × 6) + 1 = 1956 + 1 = 1957. Atah, sahi vikalp '1957' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -206,16 +206,16 @@
     "oe": [
       "(7, 50)",
       "(5, 26)",
-      "(9, 82)",
-      "(11, 120)"
+      "(11, 120)",
+      "(9, 82)"
     ],
     "oh": [
       "(7, 50)",
       "(5, 26)",
-      "(9, 82)",
-      "(11, 120)"
+      "(11, 120)",
+      "(9, 82)"
     ],
-    "a": 3,
+    "a": 2,
     "e": "Evaluate the mathematical function inside each pair: Pair 1: 5^2 + 1 = 25 + 1 = 26. Pair 2: 7^2 + 1 = 49 + 1 = 50. Pair 3: 9^2 + 1 = 81 + 1 = 82. The common pattern is (n, n^2 + 1). Check Pair 4: 11^2 + 1 = 121 + 1 = 122, but the given value is 120 (11^2 - 1). Hence, it breaks the group rule and is the odd pair. Atah, sahi vikalp '(11, 120)' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -241,23 +241,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_118",
-    "qe": "Which of the following geometric layouts best illustrates the logical relationship between the three classes: 'Singers, Dancers, Artists'?",
-    "qh": "निम्नलिखित में से कौन सा ज्यामितीय लेआउट तीन वर्गों: 'गायक, नर्तक, कलाकार' के बीच के संबंध को सबसे अच्छा दर्शाता है?",
+    "qe": "Statements: A ≥ B = C; D < C. Conclusions: I. A > D. II. B > D.",
+    "qh": "कथन: A ≥ B = C; D < C. निष्कर्ष: I. A > D. II. B > D.",
     "oe": [
-      "Three mutually intersecting circles",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Three separate independent circles",
-      "Two partially intersecting circles enclosed inside a larger circle"
+      "Both follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither follows"
     ],
     "oh": [
-      "Three mutually intersecting circles",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Three separate independent circles",
-      "Two partially intersecting circles enclosed inside a larger circle"
+      "दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता"
     ],
     "a": 0,
-    "e": "Both Singers and Dancers are sub-categories of 'Artists' since singing and dancing are forms of art. Some Singers can also be Dancers simultaneously (overlapping professional domains). This creates a layout where the two intersecting circles of Singers and Dancers are fully enclosed inside the larger Artist circle, which is structured best via the overlapping intersecting logic options. Atah, sahi vikalp 'Three mutually intersecting circles' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: A ≥ B = C > D. Step 2: A > D aur B > D dono sach hain. Atah Both.",
+    "topic_tag": "reasoning.inequality.coded_inequalities"
   },
   {
     "p_id": "bssc_cgl_adv_reason_119",
@@ -338,6 +338,26 @@
     "a": 0,
     "e": "Set up the 4 columns for both rows. Row 1 (South facing): [D, C, B, A]. Row 2 (North facing): [Q, S, P, R]. Verify match constraints: A faces R, B is to the immediate right of A (on paper left since facing south). P faces B. C faces S. The only remaining unfilled column pairs D with Q. Therefore, D faces Q. Atah, sahi vikalp 'D' hai.",
     "topic_tag": "reasoning.puzzles.arrangement_puzzles"
+  },
+  {
+    "p_id": "bssc_cgl_adv_reason_123",
+    "qe": "Find the next term: 8, 17, 35, 71, ?",
+    "qh": "अगला पद ज्ञात करें: 8, 17, 35, 71, ?",
+    "oe": [
+      "141",
+      "143",
+      "145",
+      "139"
+    ],
+    "oh": [
+      "141",
+      "143",
+      "145",
+      "139"
+    ],
+    "a": 1,
+    "e": "Step 1: Har term 2×previous+1 hai: 8→17, 17→35, 35→71. Step 2: 2×71+1=143. Atah 143.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
     "p_id": "bssc_cgl_adv_reason_124",
@@ -601,23 +621,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_137",
-    "qe": "Which of the following Venn diagram structures best represents the group: 'Humans, Teachers, Engineers'?",
-    "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना समूह: 'मानव, शिक्षक, इंजीनियर' को सबसे अच्छा दर्शाता है?",
+    "qe": "In a row of 52 students, Meera is 18th from the left. What is her rank from the right?",
+    "qh": "52 छात्रों की पंक्ति में मीरा बाएँ से 18वें स्थान पर है। दाएँ से उसका स्थान क्या है?",
     "oe": [
-      "Two partially intersecting circles inside a larger circle",
-      "Three separate independent circles",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Three mutually intersecting circles"
+      "35th",
+      "34th",
+      "36th",
+      "33rd"
     ],
     "oh": [
-      "Two partially intersecting circles inside a larger circle",
-      "Three separate independent circles",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Three mutually intersecting circles"
+      "35वाँ",
+      "34वाँ",
+      "36वाँ",
+      "33वाँ"
     ],
     "a": 0,
-    "e": "Both Teachers and Engineers are entirely subsets belonging underneath the larger 'Humans' enclosing circle. Some Teachers can also be Engineers simultaneously (such as engineering professors, creating a partial intersection between the two inner circles). This forms a structure of two intersecting circles inside a larger circle. Atah, sahi vikalp 'Two partially intersecting circles inside a larger circle' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: Rank from right = total − left rank + 1. Step 2: 52−18+1=35. Atah 35th.",
+    "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
     "p_id": "bssc_cgl_adv_reason_138",

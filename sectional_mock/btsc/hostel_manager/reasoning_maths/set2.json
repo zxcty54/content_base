@@ -5,17 +5,17 @@
     "qh": "लुप्त संख्या ज्ञात कीजिए: 2, 5, 12, 27, 58, ?",
     "oe": [
       "116",
-      "119",
+      "121",
       "124",
-      "121"
+      "119"
     ],
     "oh": [
       "116",
-      "119",
+      "121",
       "124",
-      "121"
+      "119"
     ],
-    "a": 3,
+    "a": 1,
     "e": "Pattern: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5 ⇒ 58×2 + 5 = 121. Atah, sahi vikalp '121' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
@@ -44,18 +44,18 @@
     "qe": "Find the next term in the letter series: BDF, HJL, NPR, ?",
     "qh": "अक्षर श्रृंखला में अगला पद ज्ञात कीजिए: BDF, HJL, NPR, ?",
     "oe": [
-      "TVW",
+      "TVX",
       "UVW",
       "SUV",
-      "TVX"
+      "TVW"
     ],
     "oh": [
-      "TVW",
+      "TVX",
       "UVW",
       "SUV",
-      "TVX"
+      "TVW"
     ],
-    "a": 3,
+    "a": 0,
     "e": "Each letter advances by +6: B+6=H, H+6=N, N+6=T; similarly D→J→P→V and F→L→R→X ⇒ TVX. Atah, sahi vikalp 'TVX' hai.",
     "topic_tag": "reasoning.alphabetical_series.letter_patterns"
   },
@@ -85,17 +85,17 @@
     "qh": "मीरा पूर्व दिशा की ओर मुख करके खड़ी है। वह 90° दक्षिणावर्त घूमती है, फिर 180° वामावर्त और अंत में 90° दक्षिणावर्त घूमती है। अब उसका मुख किस दिशा में है?",
     "oe": [
       "West",
-      "North",
       "East",
+      "North",
       "South"
     ],
     "oh": [
       "पश्चिम",
-      "उत्तर",
       "पूर्व",
+      "उत्तर",
       "दक्षिण"
     ],
-    "a": 2,
+    "a": 1,
     "e": "Net rotation = +90° − 180° + 90° = 0°, so she still faces East. Atah, sahi vikalp 'East' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -121,23 +121,23 @@
   },
   {
     "p_id": "btsc_hm_rm_s2_07",
-    "qe": "Which Venn diagram represents: Doctor, Female, Mother?",
-    "qh": "कौन-सा वेन आरेख 'डॉक्टर, महिला, माता' को दर्शाता है?",
+    "qe": "A is the daughter of B. B is the son of C. How is A related to C?",
+    "qh": "A, B की पुत्री है। B, C का पुत्र है। A, C से कैसे संबंधित है?",
     "oe": [
-      "Doctor inside Mother inside Female",
-      "Mother circle inside Female circle, and Doctor overlapping both",
-      "Female inside Mother",
-      "Three separate circles"
+      "Granddaughter",
+      "Daughter",
+      "Niece",
+      "Sister"
     ],
     "oh": [
-      "महिला के अंदर माता के अंदर डॉक्टर",
-      "माता का वृत्त पूर्णतः महिला के वृत्त के भीतर, और डॉक्टर का वृत्त दोनों को आंशिक रूप से काटते हुए",
-      "माता के अंदर महिला",
-      "तीन पूर्णतः अलग वृत्त"
+      "पोती",
+      "पुत्री",
+      "भतीजी",
+      "बहन"
     ],
-    "a": 1,
-    "e": "Every mother is female, while doctors can be male, female, or mothers. Atah, sahi vikalp 'Mother circle inside Female circle, and Doctor overlapping both' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: B, C ka beta hai aur A, B ki beti. Step 2: Isliye A, C ki granddaughter hai. Atah Granddaughter.",
+    "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
     "p_id": "btsc_hm_rm_s2_08",
@@ -281,23 +281,23 @@
   },
   {
     "p_id": "btsc_hm_rm_s2_15",
-    "qe": "How many triangles are there in a square with both its diagonals drawn?",
-    "qh": "एक वर्ग में उसके दोनों विकर्ण खींचे जाने पर कुल कितने त्रिभुज बनते हैं?",
+    "qe": "Find the next term: 4, 9, 19, 39, ?",
+    "qh": "अगला पद ज्ञात करें: 4, 9, 19, 39, ?",
     "oe": [
-      "10",
-      "8",
-      "6",
-      "4"
+      "79",
+      "77",
+      "81",
+      "75"
     ],
     "oh": [
-      "10",
-      "8",
-      "6",
-      "4"
+      "79",
+      "77",
+      "81",
+      "75"
     ],
-    "a": 1,
-    "e": "4 small right triangles + 4 larger triangles formed by pairs of adjacent small triangles = 8 triangles. Atah, sahi vikalp '8' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: Har term 2×previous+1 hai: 4→9, 9→19, 19→39. Step 2: 2×39+1=79. Atah 79.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
     "p_id": "btsc_hm_rm_s2_16",

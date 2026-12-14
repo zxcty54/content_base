@@ -105,39 +105,39 @@
     "qh": "100 छात्रों के एक छात्रावास में 60 क्रिकेट खेलते हैं, 55 फुटबॉल खेलते हैं और 25 दोनों खेलते हैं। कितने छात्र कोई भी खेल नहीं खेलते हैं?",
     "oe": [
       "5",
-      "20",
+      "10",
       "15",
-      "10"
+      "20"
     ],
     "oh": [
       "5",
-      "20",
+      "10",
       "15",
-      "10"
+      "20"
     ],
-    "a": 3,
+    "a": 1,
     "e": "At least one = 60 + 55 − 25 = 90. Neither = 100 − 90 = 10. Atah, sahi vikalp '10' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
   {
     "p_id": "btsc_hm_rm_s3_07",
-    "qe": "Identify the Venn diagram for: Milk, Water, Liquid.",
-    "qh": "'दूध, पानी, द्रव (Liquid)' के लिए सही वेन आरेख पहचानिए।",
+    "qe": "Statements: All milk is liquid. Some liquids are water. Conclusions: I. Some milk is water. II. Some liquids are milk.",
+    "qh": "कथन: सभी दूध तरल हैं। कुछ तरल पानी हैं। निष्कर्ष: I. कुछ दूध पानी हैं। II. कुछ तरल दूध हैं।",
     "oe": [
-      "Three disjoint circles",
-      "Three overlapping circles",
-      "Liquid inside Milk",
-      "Two separate circles (Milk, Water) inside one big circle (Liquid)"
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
     ],
     "oh": [
-      "तीन अलग-अलग वृत्त",
-      "तीन परस्पर काटते वृत्त",
-      "दूध के अंदर द्रव",
-      "एक बड़े वृत्त (द्रव) के भीतर दो अलग वृत्त (दूध और पानी)"
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
     ],
-    "a": 3,
-    "e": "Both milk and water are distinct liquids. Atah, sahi vikalp 'Two separate circles (Milk, Water) inside one big circle (Liquid)' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: All milk liquid hai, isliye kuch liquids milk honge (II). Step 2: Water milk hai ya nahi, pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
     "p_id": "btsc_hm_rm_s3_08",
@@ -185,17 +185,17 @@
     "qh": "यदि 1 जनवरी 2026 को गुरुवार था, तो 1 फरवरी 2026 को सप्ताह का कौन-सा दिन था?",
     "oe": [
       "Saturday",
-      "Monday",
+      "Sunday",
       "Friday",
-      "Sunday"
+      "Monday"
     ],
     "oh": [
       "शनिवार",
-      "सोमवार",
+      "रविवार",
       "शुक्रवार",
-      "रविवार"
+      "सोमवार"
     ],
-    "a": 3,
+    "a": 1,
     "e": "January has 31 days (31 ≡ 3 mod 7). Thursday + 3 days = Sunday. Atah, sahi vikalp 'Sunday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -281,23 +281,23 @@
   },
   {
     "p_id": "btsc_hm_rm_s3_15",
-    "qe": "Find the mirror image of the word 'HOSTEL' when a mirror is placed vertically to its RIGHT.",
-    "qh": "जब 'HOSTEL' शब्द के ठीक दाईं ओर एक ऊर्ध्वाधर दर्पण रखा जाए, तो इसका दर्पण प्रतिबिंब (Mirror Image) कैसा दिखेगा (अक्षर क्रम)?",
+    "qe": "Which letter is 5th to the right of the 12th letter from the left in the English alphabet?",
+    "qh": "अंग्रेज़ी वर्णमाला में बाएँ से 12वें अक्षर के दाएँ पाँचवाँ अक्षर कौन-सा है?",
     "oe": [
-      "Upside down starting with H",
-      "Same order H O S T E L",
-      "Reversed letter order starting with mirrored L, E, T, S, O, H",
-      "Mirrored H at the left"
+      "Q",
+      "P",
+      "R",
+      "O"
     ],
     "oh": [
-      "H से शुरू होकर ऊपर-नीचे उल्टा",
-      "समान क्रम H O S T E L",
-      "दाएँ से बाएँ उल्टे क्रम में दर्पणित L, E, T, S, O, H",
-      "बाईं ओर दर्पणित H"
+      "Q",
+      "P",
+      "R",
+      "O"
     ],
-    "a": 2,
-    "e": "A vertical mirror reverses left-to-right order and horizontally flips asymmetric letters (L, E, S). Atah, sahi vikalp 'Reversed letter order starting with mirrored L, E, T, S, O, H' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: Left se 12th letter L hai. Step 2: L se 5 right = Q. Atah Q.",
+    "topic_tag": "reasoning.letter_pairing.alphabetical_pairs"
   },
   {
     "p_id": "btsc_hm_rm_s3_16",

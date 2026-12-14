@@ -4,18 +4,18 @@
     "qe": "Find the next number in the series: 5, 11, 23, 41, 65, ?",
     "qh": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 5, 11, 23, 41, 65, ?",
     "oe": [
-      "99",
-      "89",
       "95",
+      "89",
+      "99",
       "91"
     ],
     "oh": [
-      "99",
-      "89",
       "95",
+      "89",
+      "99",
       "91"
     ],
-    "a": 2,
+    "a": 0,
     "e": "Differences are +6, +12, +18, +24, +30 ⇒ 65 + 30 = 95. Atah, sahi vikalp '95' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
@@ -44,18 +44,18 @@
     "qe": "25 : 625 :: 16 : ?",
     "qh": "25 : 625 :: 16 : ?",
     "oe": [
-      "216",
-      "196",
       "256",
+      "196",
+      "216",
       "225"
     ],
     "oh": [
-      "216",
-      "196",
       "256",
+      "196",
+      "216",
       "225"
     ],
-    "a": 2,
+    "a": 0,
     "e": "25² = 625; 16² = 256. Atah, sahi vikalp '256' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },
@@ -121,23 +121,23 @@
   },
   {
     "p_id": "btsc_hm_rm_s5_07",
-    "qe": "Select the Venn diagram that shows: Vegetable, Potato, Brinjal.",
-    "qh": "'सब्जी, आलू, बैंगन' को दर्शाने वाला वेन आरेख चुनिए।",
+    "qe": "Statements: All potatoes are vegetables. Some vegetables are brinjals. Conclusions: I. Some potatoes are brinjals. II. Some vegetables are potatoes.",
+    "qh": "कथन: सभी आलू सब्ज़ियाँ हैं। कुछ सब्ज़ियाँ बैंगन हैं। निष्कर्ष: I. कुछ आलू बैंगन हैं। II. कुछ सब्ज़ियाँ आलू हैं।",
     "oe": [
-      "Two separate circles (Potato, Brinjal) inside one larger circle (Vegetable)",
-      "Three disjoint circles",
-      "Three concentric circles",
-      "Overlapping Potato and Brinjal outside Vegetable"
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
     ],
     "oh": [
-      "एक बड़े वृत्त (सब्जी) के भीतर दो अलग वृत्त (आलू और बैंगन)",
-      "तीन पूर्णतः अलग वृत्त",
-      "तीन संकेंद्रित वृत्त",
-      "सब्जी के बाहर आलू और बैंगन"
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
     ],
     "a": 0,
-    "e": "Both potato and brinjal are distinct types of vegetables. Atah, sahi vikalp 'Two separate circles (Potato, Brinjal) inside one larger circle (Vegetable)' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: All potatoes vegetables hain, isliye kuch vegetables potatoes honge (II). Step 2: Brinjal-potato relation pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
     "p_id": "btsc_hm_rm_s5_08",
@@ -224,18 +224,18 @@
     "qe": "Pointing to a boy, Neha said, 'He is the son of my husband's mother.' If Neha's husband has no brothers, how is the boy related to Neha?",
     "qh": "एक लड़के की ओर इशारा करते हुए नेहा ने कहा, 'वह मेरे पति की माँ का पुत्र है।' यदि नेहा के पति का कोई भाई नहीं है, तो वह लड़का नेहा से किस प्रकार संबंधित है?",
     "oe": [
-      "Brother-in-law",
+      "Husband",
       "Father",
       "Son",
-      "Husband"
+      "Brother-in-law"
     ],
     "oh": [
-      "देवर",
+      "पति (Husband)",
       "पिता",
       "पुत्र",
-      "पति (Husband)"
+      "देवर"
     ],
-    "a": 3,
+    "a": 0,
     "e": "Since her husband is the only son of his mother, the boy is Neha's husband. Atah, sahi vikalp 'Husband' hai.",
     "topic_tag": "reasoning.blood_relations.family_relationships"
   },
@@ -264,18 +264,18 @@
     "qe": "Which number replaces '?' in the matrix: Row 1: [4, 5, 20]; Row 2: [6, 7, 42]; Row 3: [8, 9, ?]",
     "qh": "मैट्रिक्स में '?' के स्थान पर कौन-सी संख्या आएगी: पंक्ति 1: [4, 5, 20]; पंक्ति 2: [6, 7, 42]; पंक्ति 3: [8, 9, ?]",
     "oe": [
-      "81",
+      "72",
       "64",
       "68",
-      "72"
+      "81"
     ],
     "oh": [
-      "81",
+      "72",
       "64",
       "68",
-      "72"
+      "81"
     ],
-    "a": 3,
+    "a": 0,
     "e": "Third column = first × second: 4×5=20, 6×7=42, 8×9=72. Atah, sahi vikalp '72' hai.",
     "topic_tag": "reasoning.numeric_analogy.number_relationships"
   },

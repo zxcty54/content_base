@@ -192,6 +192,18 @@ BSSC use four options per their patterns.
 These are still section-wise sets only. BSSC, RRB and SSC have now moved to the
 table above with full papers, while their subject-wise sets remain live.
 
+
+### Sectional cleanup (October 2026)
+
+- **SSC CGL reasoning** is now complete: 5 sets × 35 questions. Sets 2–4, which
+  earlier held only an unused puzzle-library stub, were rebuilt as full papers.
+- All Venn-diagram, paper-folding, cube-net, mirror/water-image and
+  figure-counting questions were removed from the SSC CGL, BSSC CGL, BPSC AEDO,
+  Bihar SI and BTSC banks and replaced with text-only syllogism, series, blood
+  relation, ranking, coding, calendar and inequality items.
+- GA/GK sectionals stay removed on request and are **not** being re-added. GA
+  appears only inside full mocks where the exam pattern itself has a GA section.
+
 ---
 
 ## 3. Build order

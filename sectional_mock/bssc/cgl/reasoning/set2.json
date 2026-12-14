@@ -184,18 +184,18 @@
     "qe": "There is a specific relation between the first two terms. Find the correct option to replace the question mark (?) which will maintain the same relation with the third term: EV : CX :: HS : ?",
     "qh": "पहले दो पदों के बीच एक विशिष्ट संबंध है। प्रश्न चिह्न (?) को बदलने के लिए सही विकल्प ज्ञात कीजिए जो तीसरे पद के साथ समान संबंध बनाए रखेगा: EV : CX :: HS : ?",
     "oe": [
-      "FU",
+      "GT",
       "IR",
       "KP",
-      "GT"
+      "FU"
     ],
     "oh": [
-      "FU",
+      "GT",
       "IR",
       "KP",
-      "GT"
+      "FU"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Analyze the pair EV : CX. E and V are opposite letters of the alphabet, and C and X are also opposite letters. The first letter E (-2 positions) drops to C. Apply the identical logic to HS. H and S are opposites. Moving the first letter H backward by 2 positions (H - 2) gives F. Find the opposite letter for F, which is U. Combining them gives 'FU'. Atah, sahi vikalp 'FU' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -264,18 +264,18 @@
     "qe": "A wall clock gains exactly 10 minutes every 24 hours. The clock is set correctly at 8:00 AM on Monday morning. What will be the true correct time when this faulty clock indicates 6:00 PM on the subsequent Wednesday evening?",
     "qh": "एक दीवार घड़ी प्रत्येक 24 घंटे में ठीक 10 मिनट तेज (Gain) हो जाती है। घड़ी को सोमवार की सुबह 8:00 बजे सही समय पर सेट किया जाता है। जब यह खराब घड़ी आगामी बुधवार की शाम 6:00 बजे का समय दिखाएगी, तो वास्तविक सही समय क्या होगा?",
     "oe": [
-      "5:36 PM Wednesday",
-      "5:45 PM Wednesday",
       "6:00 PM Wednesday",
+      "5:45 PM Wednesday",
+      "5:36 PM Wednesday",
       "5:30 PM Wednesday"
     ],
     "oh": [
-      "5:36 PM Wednesday",
-      "5:45 PM Wednesday",
       "6:00 PM Wednesday",
+      "5:45 PM Wednesday",
+      "5:36 PM Wednesday",
       "5:30 PM Wednesday"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Faulty clock runs 1450 minutes for every 1440 true minutes. Faulty elapsed = 58 hours = 3480 minutes. True time = 3480 × 1440/1450 = 3456 minutes = 57 h 36 min. From Monday 8:00 AM this gives Wednesday 5:36 PM. Atah, sahi vikalp '5:36 PM Wednesday' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -341,23 +341,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_53",
-    "qe": "Calculate the total number of straight lines required to construct a standard overlapping star shape structure enclosed inside a square box with both diagonals drawn.",
-    "qh": "दोनों विकर्णों के साथ एक वर्गाकार बॉक्स के भीतर संलग्न एक मानक अतिव्यापी तारा आकृति (Star Shape) संरचना का निर्माण करने के लिए आवश्यक सीधी रेखाओं की कुल संख्या की गणना कीजिए।",
+    "qe": "Statements: No chair is a table. All tables are furniture. Conclusions: I. Some furniture are not chairs. II. No chair is furniture.",
+    "qh": "कथन: कोई कुर्सी मेज नहीं है। सभी मेज फर्नीचर हैं। निष्कर्ष: I. कुछ फर्नीचर कुर्सियाँ नहीं हैं। II. कोई कुर्सी फर्नीचर नहीं है।",
     "oe": [
-      "16",
-      "12",
-      "14",
-      "10"
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
     ],
     "oh": [
-      "16",
-      "12",
-      "14",
-      "10"
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
     ],
-    "a": 1,
-    "e": "Count lines for the outer square box = 4 lines. Count the 2 full internal diagonal lines passing through center = 2 lines. A standard star (two intersecting triangles) requires 3 + 3 = 6 lines. Total straight lines required = 4 + 2 + 6 = 12 lines. Atah, sahi vikalp '12' hai.",
-    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+    "a": 0,
+    "e": "Step 1: Tables furniture hain aur chairs tables nahi, isliye kuch furniture chairs nahi (I). Step 2: Chairs furniture ho sakti hain, II pakka nahi. Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
     "p_id": "bssc_cgl_adv_reason_54",
@@ -621,23 +621,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_67",
-    "qe": "Which of the following geometric layouts best illustrates the group: 'Mammals, Tigers, Carnivores'?",
-    "qh": "निम्नलिखित में से कौन सा ज्यामितीय लेआउट समूह: 'स्तनधारी, बाघ, मांसाहारी' को सबसे अच्छा दर्शाता है?",
+    "qe": "X is the brother of Y. Y is the daughter of Z. How is X related to Z?",
+    "qh": "X, Y का भाई है। Y, Z की पुत्री है। X, Z से कैसे संबंधित है?",
     "oe": [
-      "One circle inside another circle, which partially intersects a third circle",
-      "Three completely concentric circles enclosed inside each other",
-      "Three mutually intersecting circles",
-      "Two separate non-intersecting circles inside a larger circle"
+      "Son",
+      "Daughter",
+      "Nephew",
+      "Father"
     ],
     "oh": [
-      "One circle inside another circle, which partially intersects a third circle",
-      "Three completely concentric circles enclosed inside each other",
-      "Three mutually intersecting circles",
-      "Two separate non-intersecting circles inside a larger circle"
+      "पुत्र",
+      "पुत्री",
+      "भतीजा",
+      "पिता"
     ],
     "a": 0,
-    "e": "All Tigers are completely inside the 'Mammals' category circle. Some Mammals are Carnivores, and all Tigers are Carnivores (or vice-versa under dietary taxonomy). Under logic groups, Tigers sit inside the intersection of Mammals and Carnivores, represented best by option 1. Atah, sahi vikalp 'One circle inside another circle, which partially intersects a third circle' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "e": "Step 1: Y, Z ki beti hai aur X, Y ka bhai, isliye X bhi Z ka child hai. Step 2: X male hai, atah Son.",
+    "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
     "p_id": "bssc_cgl_adv_reason_68",
@@ -661,23 +661,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_69",
-    "qe": "Find the total number of identical cubes present in a solid square block stack consisting of 3 horizontal tiers structured as a pyramid base layout (3 cubes wide, 2 wide on tier 2, 1 on top).",
-    "qh": "पिरामिड आधार लेआउट के रूप में संरचित 3 क्षैतिज स्तरों वाले एक ठोस ब्लॉक स्टैक में मौजूद समान घनों की कुल संख्या ज्ञात कीजिए।",
+    "qe": "In a row of 60 students, Anil is 24th from the left. What is his rank from the right?",
+    "qh": "60 छात्रों की पंक्ति में अनिल बाएँ से 24वें स्थान पर है। दाएँ से उसका स्थान क्या है?",
     "oe": [
-      "8",
-      "14",
-      "12",
-      "10"
+      "37th",
+      "36th",
+      "38th",
+      "39th"
     ],
     "oh": [
-      "8",
-      "14",
-      "12",
-      "10"
+      "37वाँ",
+      "36वाँ",
+      "38वाँ",
+      "39वाँ"
     ],
-    "a": 3,
-    "e": "Count cubes visible and hidden layer by layer from top to bottom. Layer 1 (top): 1 cube. Layer 2: 3 cubes (2 visible + 1 hidden underneath top). Layer 3 (bottom): 6 cubes. Total number of cubes = 1 + 3 + 6 = 10 cubes. Atah, sahi vikalp '10' hai.",
-    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+    "a": 0,
+    "e": "Step 1: Rank from right = 60−24+1. Step 2: =37. Atah 37th.",
+    "topic_tag": "reasoning.ranking.position_and_order"
   },
   {
     "p_id": "bssc_cgl_adv_reason_70",

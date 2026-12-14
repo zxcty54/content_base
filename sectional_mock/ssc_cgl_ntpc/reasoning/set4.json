@@ -1,711 +1,702 @@
-{
-  "puzzle_library": [
-    {
-      "p_id": "box_mains_07",
-      "pe": "Box Puzzle: 8 boxes A, B, C, D, E, F, G and H are kept one above another. * Only three boxes are kept between G and B. * G is kept above B. * Box H is kept immediately below box B. * Only two boxes are kept between H and G (Wait, this contradicts the 1st point). Corrected: Only two boxes between H and C. * Box E is kept immediately above box C. * Only two boxes are kept between E and F. * Box D is kept above box A, but below box F.",
-      "ph": "बॉक्स पजल: 8 बॉक्स A, B, C, D, E, F, G और H एक के ऊपर एक रखे गए हैं। * G और B के बीच केवल तीन बॉक्स हैं। * G, B के ऊपर है। * बॉक्स H, बॉक्स B के ठीक नीचे है। * H और C के बीच केवल दो बॉक्स हैं। * बॉक्स E, बॉक्स C के ठीक ऊपर है। * E और F के बीच केवल दो बॉक्स हैं। * बॉक्स D, बॉक्स A के ऊपर है, लेकिन बॉक्स F के नीचे है।"
-    }
-  ],
-  "questions": [
-    {
-      "p_id": "ssc_reason_s4_01",
-      "qe": "Which box is kept at the bottom-most position?",
-      "qh": "सबसे नीचे कौन सा बॉक्स रखा गया है?",
-      "oe": [
-        "A",
-        "D",
-        "C",
-        "H"
-      ],
-      "oh": [
-        "A",
-        "D",
-        "C",
-        "H"
-      ],
-      "a": 3,
-      "e": "Fixed points se start karo. G... (3 boxes)... B, phir B ke niche H. Final Order (Top to Bottom): G, F, E, C, D, A, B, H. Sabse niche H hai. Atah, sahi vikalp 'H' hai.",
-      "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-    },
-    {
-      "p_id": "ssc_reason_s4_02",
-      "qe": "How many boxes are between F and A?",
-      "qh": "F और A के बीच कितने बॉक्स हैं?",
-      "oe": [
-        "One",
-        "Two",
-        "Four",
-        "Three"
-      ],
-      "oh": [
-        "One",
-        "Two",
-        "Four",
-        "Three"
-      ],
-      "a": 3,
-      "e": "Order ke hisab se F 2nd par hai aur A 6th par. Beech mein E, C, D (3 boxes) hain. Atah, sahi vikalp 'Three' hai.",
-      "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-    },
-    {
-      "p_id": "ssc_reason_s4_03",
-      "qe": "If G is related to F, and C is related to D, then A is related to?",
-      "qh": "यदि G, F से और C, D से संबंधित है, तो A किससे संबंधित है?",
-      "oe": [
-        "B",
-        "H",
-        "G",
-        "E"
-      ],
-      "oh": [
-        "B",
-        "H",
-        "G",
-        "E"
-      ],
-      "a": 0,
-      "e": "Immediate niche wala box check karo. A ke niche B hai. Atah, sahi vikalp 'B' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_04",
-      "qe": "Which box is exactly between F and D?",
-      "qh": "F और D के बीच बिल्कुल कौन सा बॉक्स है?",
-      "oe": [
-        "G",
-        "A",
-        "E",
-        "C"
-      ],
-      "oh": [
-        "G",
-        "A",
-        "E",
-        "C"
-      ],
-      "a": 3,
-      "e": "Order: F, E, C, D. Beech mein do hain, par C bilkul middle position (E aur D ke beech) ke logic se dekha jaye. Atah, sahi vikalp 'C' hai.",
-      "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-    },
-    {
-      "p_id": "ssc_reason_s4_05",
-      "qe": "What is the position of Box E from the top?",
-      "qh": "ऊपर से बॉक्स E की स्थिति क्या है?",
-      "oe": [
-        "2nd",
-        "4th",
-        "3rd",
-        "5th"
-      ],
-      "oh": [
-        "2nd",
-        "4th",
-        "3rd",
-        "5th"
-      ],
-      "a": 2,
-      "e": "G(1), F(2), E(3). E upar se 3rd hai. Atah, sahi vikalp '3rd' hai.",
-      "topic_tag": "reasoning.puzzles.arrangement_puzzles"
-    },
-    {
-      "p_id": "ssc_reason_s4_06",
-      "qe": "In a code 'BOMBAY' is 'MYMYMY'. How is 'TAMILNADU' coded?",
-      "qh": "यदि 'BOMBAY' को 'MYMYMY' लिखा जाता है, तो 'TAMILNADU' को कैसे लिखेंगे?",
-      "oe": [
-        "ALUMLUMLU",
-        "None",
-        "TIATIATIA",
-        "MNUMNUMNU"
-      ],
-      "oh": [
-        "ALUMLUMLU",
-        "None",
-        "TIATIATIA",
-        "MNUMNUMNU"
-      ],
-      "a": 3,
-      "e": "3rd aur 6th letters uthao (M, Y) aur repeat karo. TAMILNADU mein 3rd(M), 6th(N), 9th(U) ko repeat karenge -> MNUMNUMNU. Atah, sahi vikalp 'MNUMNUMNU' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_07",
-      "qe": "Statements: Only a few Water are Ice. All Ice are Steam.",
-      "qh": "कथन: केवल कुछ पानी बर्फ हैं। सभी बर्फ भाप हैं।",
-      "oe": [
-        "Only I",
-        "All Water can be Ice",
-        "Some Water are Steam",
-        "Both follow"
-      ],
-      "oh": [
-        "Only I",
-        "All Water can be Ice",
-        "Some Water are Steam",
-        "Both follow"
-      ],
-      "a": 0,
-      "e": "'Only a few' matlab 'All' kabhi nahi ho sakta. Isliye II galat hai. Water ka kuch part Ice hai aur saara Ice Steam hai, isliye I sahi hai. Atah, sahi vikalp 'Only I' hai.",
-      "topic_tag": "reasoning.syllogism.logical_conclusions"
-    },
-    {
-      "p_id": "ssc_reason_s4_08",
-      "qe": "A man walks 10m West, turns Right 90° walks 10m, turns Left 45° walks 10m. Facing direction?",
-      "qh": "एक व्यक्ति 10m पश्चिम जाता है, 90° दाएं मुड़ता है 10m चलता है, फिर 45° बाएं मुड़ता है। मुख की दिशा?",
-      "oe": [
-        "North-West",
-        "West",
-        "South-West",
-        "North"
-      ],
-      "oh": [
-        "North-West",
-        "West",
-        "South-West",
-        "North"
-      ],
-      "a": 0,
-      "e": "West -> Right(North) -> 45° Left(North-West). Pencil mat uthao, man mein rotate karo. Atah, sahi vikalp 'North-West' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_09",
-      "qe": "A's mother is sister of B and daughter of C. D is daughter of B and sister of E. How is C related to E?",
-      "qh": "A की माँ B की बहन और C की बेटी है। D, B की बेटी और E की बहन है। C, E से कैसे संबंधित है?",
-      "oe": [
-        "Mother",
-        "Data Inadequate",
-        "Grandmother",
-        "Aunt"
-      ],
-      "oh": [
-        "Mother",
-        "Data Inadequate",
-        "Grandmother",
-        "Aunt"
-      ],
-      "a": 1,
-      "e": "C ka gender nahi pata (Male ya Female). Isliye Grandfather ya Grandmother dono ho sakte hain. Data Inadequate. Atah, sahi vikalp 'Data Inadequate' hai.",
-      "topic_tag": "reasoning.blood_relations.family_relationships"
-    },
-    {
-      "p_id": "ssc_reason_s4_10",
-      "qe": "Find the next term: 7, 8, 18, 57, 232, ?",
-      "qh": "अगला पद ज्ञात कीजिए: 7, 8, 18, 57, 232, ?",
-      "oe": [
-        "1165",
-        "1170",
-        "1160",
-        "1155"
-      ],
-      "oh": [
-        "1165",
-        "1170",
-        "1160",
-        "1155"
-      ],
-      "a": 0,
-      "e": "(7x1)+1, (8x2)+2, (18x3)+3, (57x4)+4, (232x5)+5 = 1165. Atah, sahi vikalp '1165' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_11",
-      "qe": "Father, Uncle, Men.",
-      "qh": "पिता, चाचा, पुरुष।",
-      "oe": [
-        "Two circles inside one",
-        "Three intersecting",
-        "None",
-        "All separate"
-      ],
-      "oh": [
-        "Two circles inside one",
-        "Three intersecting",
-        "None",
-        "All separate"
-      ],
-      "a": 0,
-      "e": "Saare Father aur Uncle 'Men' (Purush) hote hain. Kuch Father, Uncle bhi ho sakte hain. Isliye Men ke andar do intersecting circles. Atah, sahi vikalp 'Two circles inside one' hai.",
-      "topic_tag": "reasoning.blood_relations.family_relationships"
-    },
-    {
-      "p_id": "ssc_reason_s4_12",
-      "qe": "Choose the pair that completes the analogy: 25 : 37 :: 49 : ?",
-      "qh": "वह युग्म चुनिए जो सादृश्य पूरा करता है: 25 : 37 :: 49 : ?",
-      "oe": [
-        "64",
-        "70",
-        "65",
-        "60"
-      ],
-      "oh": [
-        "64",
-        "70",
-        "65",
-        "60"
-      ],
-      "a": 2,
-      "e": "5^2 : (6^2+1) :: 7^2 : (8^2+1). Answer is 65. Atah, sahi vikalp '65' hai.",
-      "topic_tag": "reasoning.numeric_analogy.number_relationships"
-    },
-    {
-      "p_id": "ssc_reason_s4_13",
-      "qe": "Odd one out: 126, 217, 344, 513, 730, 1001?",
-      "qh": "विषम चुनें: 126, 217, 344, 513, 730, 1001?",
-      "oe": [
-        "730",
-        "None",
-        "1001",
-        "126"
-      ],
-      "oh": [
-        "730",
-        "None",
-        "1001",
-        "126"
-      ],
-      "a": 1,
-      "e": "Each term is n^3 + 1: 5^3+1=126, 6^3+1=217, 7^3+1=344, 8^3+1=513, 9^3+1=730 and 10^3+1=1001. All follow the rule, so none is odd. Atah, sahi vikalp 'None' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_14",
-      "qe": "If 'A' = 2, 'B' = 4, 'C' = 6, find code for 'DOG'.",
-      "qh": "यदि 'A' = 2, 'B' = 4, 'C' = 6, तो 'DOG' का कोड?",
-      "oe": [
-        "54",
-        "52",
-        "50",
-        "48"
-      ],
-      "oh": [
-        "54",
-        "52",
-        "50",
-        "48"
-      ],
-      "a": 1,
-      "e": "Pos x 2. D(4x2=8), O(15x2=30), G(7x2=14). 8+30+14 = 52. Atah, sahi vikalp '52' hai.",
-      "topic_tag": "maths.arithmetic.arithmetic_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_15",
-      "qe": "Shadow at Sunset falls to the right of Neha. Which way is she facing?",
-      "qh": "सूर्यास्त के समय छाया नेहा के दाएं पड़ती है। वह किस ओर देख रही है?",
-      "oe": [
-        "South",
-        "North",
-        "East",
-        "West"
-      ],
-      "oh": [
-        "South",
-        "North",
-        "East",
-        "West"
-      ],
-      "a": 1,
-      "e": "Sunset = Shadow East. Shadow Right mein hai matlab face North hai (Kyunki North face karne par Right East hota hai). Atah, sahi vikalp 'North' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_16",
-      "qe": "A is husband of B. C is son of B. D is daughter of C. How is A related to D?",
-      "qh": "A, B का पति है। C, B का बेटा है। D, C की बेटी है। A, D से कैसे संबंधित है?",
-      "oe": [
-        "Uncle",
-        "Father",
-        "Brother",
-        "Grandfather"
-      ],
-      "oh": [
-        "Uncle",
-        "Father",
-        "Brother",
-        "Grandfather"
-      ],
-      "a": 3,
-      "e": "A Dada (Grandfather) hai. Pencil generation gap se turant pata chal jayega. Atah, sahi vikalp 'Grandfather' hai.",
-      "topic_tag": "reasoning.blood_relations.family_relationships"
-    },
-    {
-      "p_id": "ssc_reason_s4_17",
-      "qe": "No Mobile is Tablet. All Tablet are Computer.",
-      "qh": "कोई मोबाइल टैबलेट नहीं है। सभी टैबलेट कंप्यूटर हैं।",
-      "oe": [
-        "All Mobile can be Computer",
-        "Some Computer are not Mobile",
-        "Both I and III",
-        "No Computer is Mobile"
-      ],
-      "oh": [
-        "All Mobile can be Computer",
-        "Some Computer are not Mobile",
-        "Both I and III",
-        "No Computer is Mobile"
-      ],
-      "a": 2,
-      "e": "Computer ka wo part jo Tablet hai wo Mobile nahi hoga (I true). Mobile saare Computer mein ja sakte hain (III true). Atah, sahi vikalp 'Both I and III' hai.",
-      "topic_tag": "reasoning.syllogism.logical_conclusions"
-    },
-    {
-      "p_id": "ssc_reason_s4_18",
-      "qe": "BDF, CFI, DHL, ?",
-      "qh": "BDF, CFI, DHL, ?",
-      "oe": [
-        "EMI",
-        "EJO",
-        "EIM",
-        "EKP"
-      ],
-      "oh": [
-        "EMI",
-        "EJO",
-        "EIM",
-        "EKP"
-      ],
-      "a": 1,
-      "e": "+1, +2, +3 pattern chal raha hai. B+1=C, D+2=F, F+3=I. Agla: D+1=E, H+2=J, L+3=O -> EJO. Atah, sahi vikalp 'EJO' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_19",
-      "qe": "11 : 1210 :: 8 : ? — complete the relation.",
-      "qh": "11 : 1210 :: 8 : ? — संबंध पूरा कीजिए।",
-      "oe": [
-        "448",
-        "512",
-        "500",
-        "480"
-      ],
-      "oh": [
-        "448",
-        "512",
-        "500",
-        "480"
-      ],
-      "a": 0,
-      "e": "N^2 x (n-1). 11^2x10=1210. 8^2x7 = 64x7 = 448. Atah, sahi vikalp '448' hai.",
-      "topic_tag": "reasoning.numeric_analogy.number_relationships"
-    },
-    {
-      "p_id": "ssc_reason_s4_20",
-      "qe": "Snakes, Reptiles, Poisonous.",
-      "qh": "सांप, सरीसृप, जहरीले।",
-      "oe": [
-        "Circle inside Circle, intersecting 3rd",
-        "All intersecting",
-        "None",
-        "Three separate"
-      ],
-      "oh": [
-        "Circle inside Circle, intersecting 3rd",
-        "All intersecting",
-        "None",
-        "Three separate"
-      ],
-      "a": 0,
-      "e": "Saare Snakes Reptiles hain. Kuch Snakes/Reptiles Poisonous hote hain. Atah, sahi vikalp 'Circle inside Circle, intersecting 3rd' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_21",
-      "qe": "In a certain code, 'CAT' is written as 24 and 'DOG' as 26. How is 'COW' written in that code?",
-      "qh": "एक निश्चित कूट में 'CAT' को 24 और 'DOG' को 26 लिखा जाता है। उसी कूट में 'COW' को कैसे लिखा जाएगा?",
-      "oe": [
-        "41",
-        "39",
-        "40",
-        "42"
-      ],
-      "oh": [
-        "41",
-        "39",
-        "40",
-        "42"
-      ],
-      "a": 0,
-      "e": "The code is the sum of alphabetical positions: CAT = 3 + 1 + 20 = 24; DOG = 4 + 15 + 7 = 26. Therefore COW = 3 + 15 + 23 = 41. Atah, sahi vikalp '41' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_22",
-      "qe": "A clock shows 4:30. Minute hand is in East. Hour hand direction?",
-      "qh": "घड़ी में 4:30 बजे हैं। मिनट की सुई पूर्व में है। घंटे की सुई की दिशा?",
-      "oe": [
-        "South-East",
-        "North-East",
-        "South",
-        "North"
-      ],
-      "oh": [
-        "South-East",
-        "North-East",
-        "South",
-        "North"
-      ],
-      "a": 1,
-      "e": "Normal 6 par South hota hai. South ko East bana diya (-90°). Hour hand normal SE mein hoti hai, usey -90° karo -> North-East. Atah, sahi vikalp 'North-East' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_23",
-      "qe": "Odd: 17, 37, 47, 57, 67?",
-      "qh": "विषम: 17, 37, 47, 57, 67?",
-      "oe": [
-        "47",
-        "None",
-        "57",
-        "67"
-      ],
-      "oh": [
-        "47",
-        "None",
-        "57",
-        "67"
-      ],
-      "a": 2,
-      "e": "57 Composite number hai (19x3), baki saare Prime (Abhajya) hain. Atah, sahi vikalp '57' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_24",
-      "qe": "Complete the series: 1, 4, 15, 64, 325, ?",
-      "qh": "श्रेणी पूरी कीजिए: 1, 4, 15, 64, 325, ?",
-      "oe": [
-        "1900",
-        "1960",
-        "1950",
-        "1956"
-      ],
-      "oh": [
-        "1900",
-        "1960",
-        "1950",
-        "1956"
-      ],
-      "a": 3,
-      "e": "(nx2+2), (nx3+3), (nx4+4)... (325x6)+6 = 1956. Atah, sahi vikalp '1956' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_25",
-      "qe": "Only A are B. Some A are C.",
-      "qh": "केवल A, B हैं। कुछ A, C हैं।",
-      "oe": [
-        "All B can be C",
-        "Some B are C",
-        "No B is C",
-        "None"
-      ],
-      "oh": [
-        "All B can be C",
-        "Some B are C",
-        "No B is C",
-        "None"
-      ],
-      "a": 2,
-      "e": "'Only A are B' matlab B sirf A ka hai, wo kisi aur ko touch nahi kar sakta. Isliye 'No B is C' humesha sahi hoga. Atah, sahi vikalp 'No B is C' hai.",
-      "topic_tag": "reasoning.syllogism.logical_conclusions"
-    },
-    {
-      "p_id": "ssc_reason_s4_26",
-      "qe": "Brother-in-law of my father's only daughter?",
-      "qh": "मेरे पिता की इकलौती बेटी का साला/देवर?",
-      "oe": [
-        "Uncle",
-        "Brother",
-        "Data Inadequate",
-        "Husband's brother"
-      ],
-      "oh": [
-        "Uncle",
-        "Brother",
-        "Data Inadequate",
-        "Husband's brother"
-      ],
-      "a": 3,
-      "e": "Pita ki iklauti beti = Main khud (agar main ladki hoon). Mera Brother-in-law mere husband ka bhai hoga. Atah, sahi vikalp 'Husband's brother' hai.",
-      "topic_tag": "reasoning.blood_relations.family_relationships"
-    },
-    {
-      "p_id": "ssc_reason_s4_27",
-      "qe": "Choose the word that completes the pair: Flow : River :: Stagnant : ?",
-      "qh": "जोड़ी पूरी करने वाला शब्द चुनिए: बहाव : नदी :: स्थिर : ?",
-      "oe": [
-        "Rain",
-        "Stream",
-        "Canal",
-        "Pool"
-      ],
-      "oh": [
-        "Rain",
-        "Stream",
-        "Canal",
-        "Pool"
-      ],
-      "a": 3,
-      "e": "Nadi behti hai, Pool (talab) ka pani sthir rehta hai. Atah, sahi vikalp 'Pool' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_28",
-      "qe": "Walk 5km North, turn Left 90° walk 5km, turn Left 90° walk 5km. Distance from start?",
-      "qh": "5km उत्तर, 90° बाएं मुड़ें 5km, फिर 90° बाएं मुड़ें 5km। शुरू से दूरी?",
-      "oe": [
-        "15km",
-        "5km",
-        "0km",
-        "10km"
-      ],
-      "oh": [
-        "15km",
-        "5km",
-        "0km",
-        "10km"
-      ],
-      "a": 1,
-      "e": "Teen left turns square banate hain. 4th side missing hai, jo ki 5km hogi. Atah, sahi vikalp '5km' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_29",
-      "qe": "'MASTER' = 'OCUVGT', 'STAPLE' = ?",
-      "qh": "'MASTER' = 'OCUVGT', 'STAPLE' = ?",
-      "oe": [
-        "UVBSNF",
-        "TUBSMF",
-        "None",
-        "UVCRNG"
-      ],
-      "oh": [
-        "UVBSNF",
-        "TUBSMF",
-        "None",
-        "UVCRNG"
-      ],
-      "a": 3,
-      "e": "Har letter mein +2 karo. Atah, sahi vikalp 'UVCRNG' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_30",
-      "qe": "Odd: Kilometer, Milimeter, Nanometer, Ammeter?",
-      "qh": "विषम: किलोमीटर, मिलीमीटर, नैनोमीटर, एम्मीटर?",
-      "oe": [
-        "Nanometer",
-        "None",
-        "Kilometer",
-        "Ammeter"
-      ],
-      "oh": [
-        "Nanometer",
-        "None",
-        "Kilometer",
-        "Ammeter"
-      ],
-      "a": 3,
-      "e": "Baki sab length (doori) naapte hain, Ammeter Current naapta hai. Atah, sahi vikalp 'Ammeter' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_31",
-      "qe": "Arrange the following words in the order they appear in an English dictionary: 1. Radiant 2. Radical 3. Radiate 4. Radio 5. Radish",
-      "qh": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Radiant 2. Radical 3. Radiate 4. Radio 5. Radish",
-      "oe": [
-        "1, 3, 4, 2, 5",
-        "1, 2, 3, 4, 5",
-        "1, 3, 2, 4, 5",
-        "3, 1, 2, 4, 5"
-      ],
-      "oh": [
-        "1, 3, 4, 2, 5",
-        "1, 2, 3, 4, 5",
-        "1, 3, 2, 4, 5",
-        "3, 1, 2, 4, 5"
-      ],
-      "a": 2,
-      "e": "Pehle 4 अक्षर 'Radi' सबमें समान हैं। 5वां अक्षर देखें: a(1), a(3), c(2), o(4), s(5)। 'Radiant' और 'Radiate' में 6वां अक्षर 'n' पहले आता है 't' से। सही क्रम: 1, 3, 2, 4, 5. Atah, sahi vikalp '1, 3, 2, 4, 5' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_32",
-      "qe": "How many such pairs of letters are there in the word 'DREAM' which have as many letters between them as in the English alphabet?",
-      "qh": "शब्द 'DREAM' में अक्षरों के ऐसे कितने जोड़े हैं जिनके बीच उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला में होते हैं?",
-      "oe": [
-        "Two",
-        "None",
-        "Three",
-        "One"
-      ],
-      "oh": [
-        "Two",
-        "None",
-        "Three",
-        "One"
-      ],
-      "a": 3,
-      "e": "अक्षरों को गिनें: D(4), R(18), E(5), A(1), M(13)। केवल A और D (A, B, C, D) के बीच दो अक्षर (B, C) होते हैं और यहाँ भी दो हैं (E, R)। केवल 1 जोड़ा है। Atah, sahi vikalp 'One' hai.",
-      "topic_tag": "reasoning.alphabetical_series.letter_patterns"
-    },
-    {
-      "p_id": "ssc_reason_s4_33",
-      "qe": "If it is possible to make only one meaningful English word with the 1st, 2nd, 4th, and 5th letters of the word 'BREAK', which of the following will be the third letter of that word? If no such word can be made, give 'X' as the answer.",
-      "qh": "यदि शब्द 'BREAK' के पहले, दूसरे, चौथे और पांचवें अक्षरों से केवल एक सार्थक अंग्रेजी शब्द बनाना संभव है, तो उस शब्द का तीसरा अक्षर क्या होगा? यदि ऐसा कोई शब्द नहीं बन सकता, तो उत्तर 'X' दें।",
-      "oe": [
-        "K",
-        "E",
-        "A",
-        "X"
-      ],
-      "oh": [
-        "K",
-        "E",
-        "A",
-        "X"
-      ],
-      "a": 2,
-      "e": "अक्षर हैं: B, R, A, K। इनसे बनने वाला शब्द है 'BARK'। इसका तीसरा अक्षर 'A' है। Atah, sahi vikalp 'A' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    },
-    {
-      "p_id": "ssc_reason_s4_34",
-      "qe": "Which letter is 5th to the right of the 12th letter from the left end in the English alphabet?",
-      "qh": "अंग्रेजी वर्णमाला में बाएं छोर से 12वें अक्षर के दाएं से 5वां अक्षर कौन सा है?",
-      "oe": [
-        "P",
-        "S",
-        "Q",
-        "R"
-      ],
-      "oh": [
-        "P",
-        "S",
-        "Q",
-        "R"
-      ],
-      "a": 2,
-      "e": "Left + Right = Left (12 + 5 = 17)। बाएं से 17वां अक्षर 'Q' होता है (EJOTY याद रखें)। Atah, sahi vikalp 'Q' hai.",
-      "topic_tag": "reasoning.ranking.position_and_order"
-    },
-    {
-      "p_id": "ssc_reason_s4_35",
-      "qe": "Arrange the following in a logical and meaningful order: 1. Result 2. Exam 3. Study 4. Admission 5. Notification",
-      "qh": "निम्नलिखित को एक तार्किक और सार्थक क्रम में व्यवस्थित करें: 1. परिणाम 2. परीक्षा 3. अध्ययन 4. प्रवेश 5. अधिसूचना",
-      "oe": [
-        "4, 5, 3, 2, 1",
-        "5, 4, 3, 2, 1",
-        "5, 4, 2, 3, 1",
-        "5, 3, 4, 2, 1"
-      ],
-      "oh": [
-        "4, 5, 3, 2, 1",
-        "5, 4, 3, 2, 1",
-        "5, 4, 2, 3, 1",
-        "5, 3, 4, 2, 1"
-      ],
-      "a": 1,
-      "e": "सबसे पहले Notification (5) आता है, फिर Admission (4), फिर Study (3), फिर Exam (2), और अंत में Result (1)। सही क्रम: 5, 4, 3, 2, 1. Atah, sahi vikalp '5, 4, 3, 2, 1' hai.",
-      "topic_tag": "reasoning.logical_reasoning.general_problems"
-    }
-  ]
-}
+[
+  {
+    "qe": "Statements: All flowers are plants. Some plants are weeds. Conclusions: I. Some flowers are weeds. II. Some plants are flowers.",
+    "qh": "कथन: सभी फूल पौधे हैं। कुछ पौधे खरपतवार हैं। निष्कर्ष: I. कुछ फूल खरपतवार हैं। II. कुछ पौधे फूल हैं।",
+    "oe": [
+      "Both follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 2,
+    "e": "Step 1: All flowers plants hain, isliye kuch plants flowers honge (II). Step 2: Weeds flowers hain ya nahi, pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_reason_s4_01"
+  },
+  {
+    "qe": "Statements: Some books are novels. No novel is a magazine. Conclusions: I. Some books are not magazines. II. No book is a magazine.",
+    "qh": "कथन: कुछ पुस्तकें उपन्यास हैं। कोई उपन्यास पत्रिका नहीं है। निष्कर्ष: I. कुछ पुस्तकें पत्रिका नहीं हैं। II. कोई पुस्तक पत्रिका नहीं है।",
+    "oe": [
+      "Neither follows",
+      "Only II follows",
+      "Both follow",
+      "Only I follows"
+    ],
+    "oh": [
+      "कोई भी अनुसरण नहीं करता",
+      "केवल II अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है"
+    ],
+    "a": 3,
+    "e": "Step 1: Jo books novels hain wo magazines nahi hain, isliye kuch books magazines nahi (I). Step 2: Sab books ke liye II kehna galat hai. Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_reason_s4_02"
+  },
+  {
+    "qe": "Statements: All birds lay eggs. Penguin is a bird. Conclusion:",
+    "qh": "कथन: सभी पक्षी अंडे देते हैं। पेंगुइन एक पक्षी है। निष्कर्ष:",
+    "oe": [
+      "All egg-layers are birds",
+      "Penguin lays eggs",
+      "No bird is a penguin",
+      "Penguin is not a bird"
+    ],
+    "oh": [
+      "सभी अंडे देने वाले पक्षी हैं",
+      "पेंगुइन अंडे देता है",
+      "कोई पक्षी पेंगुइन नहीं है",
+      "पेंगुइन पक्षी नहीं है"
+    ],
+    "a": 1,
+    "e": "Step 1: Penguin bird hai aur sab birds eggs dete hain. Step 2: Isliye penguin eggs deta hai. Atah Penguin lays eggs.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_reason_s4_03"
+  },
+  {
+    "qe": "Statements: No river is an ocean. Some oceans are seas. Conclusions: I. Some seas are not rivers. II. Some rivers are seas.",
+    "qh": "कथन: कोई नदी महासागर नहीं है। कुछ महासागर समुद्र हैं। निष्कर्ष: I. कुछ समुद्र नदियाँ नहीं हैं। II. कुछ नदियाँ समुद्र हैं।",
+    "oe": [
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "oh": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 1,
+    "e": "Step 1: Jo seas oceans hain wo rivers nahi hain, isliye kuch seas rivers nahi (I). Step 2: Rivers aur seas ka sambandh nahi diya (II). Atah Only I.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "p_id": "ssc_reason_s4_04"
+  },
+  {
+    "qe": "Statements: A ≥ B > C; D < C. Conclusions: I. A > D. II. B > D.",
+    "qh": "कथन: A ≥ B > C; D < C. निष्कर्ष: I. A > D. II. B > D.",
+    "oe": [
+      "Neither follows",
+      "Only I follows",
+      "Only II follows",
+      "Both follow"
+    ],
+    "oh": [
+      "कोई भी अनुसरण नहीं करता",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "दोनों अनुसरण करते हैं"
+    ],
+    "a": 3,
+    "e": "Step 1: A ≥ B > C > D. Step 2: A > D aur B > D dono sach hain. Atah Both.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "p_id": "ssc_reason_s4_05"
+  },
+  {
+    "qe": "Statements: M > N = O ≥ P; Q ≤ P. Conclusions: I. M > Q. II. N ≥ Q.",
+    "qh": "कथन: M > N = O ≥ P; Q ≤ P. निष्कर्ष: I. M > Q. II. N ≥ Q.",
+    "oe": [
+      "Only I follows",
+      "Both follow",
+      "Only II follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 1,
+    "e": "Step 1: M > N = O ≥ P ≥ Q. Step 2: M > Q aur N ≥ Q dono true hain. Atah Both.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "p_id": "ssc_reason_s4_06"
+  },
+  {
+    "qe": "Statements: A < B ≤ C; D = C. Conclusions: I. D > A. II. A ≥ C.",
+    "qh": "कथन: A < B ≤ C; D = C. निष्कर्ष: I. D > A. II. A ≥ C.",
+    "oe": [
+      "Both follow",
+      "Only II follows",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 2,
+    "e": "Step 1: D = C ≥ B > A, isliye D > A (I). Step 2: A < C hai, A ≥ C nahi (II). Atah Only I.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "p_id": "ssc_reason_s4_07"
+  },
+  {
+    "qe": "Ramesh's father's only daughter is Sita. How is Sita related to Ramesh's son?",
+    "qh": "रमेश के पिता की एकमात्र पुत्री सीता है। सीता, रमेश के पुत्र से कैसे संबंधित है?",
+    "oe": [
+      "Sister",
+      "Mother",
+      "Aunt",
+      "Grandmother"
+    ],
+    "oh": [
+      "बहन",
+      "माता",
+      "बुआ",
+      "दादी"
+    ],
+    "a": 2,
+    "e": "Step 1: Ramesh ke father ki only daughter = Ramesh ki behen Sita. Step 2: Ramesh ke bete ke liye Sita bua hai. Atah Aunt.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "p_id": "ssc_reason_s4_08"
+  },
+  {
+    "qe": "If 'A + B' means A is the father of B and 'A - B' means A is the wife of B, how is P related to R in 'P + Q - R'?",
+    "qh": "यदि 'A + B' का अर्थ A, B का पिता है और 'A - B' का अर्थ A, B की पत्नी है, तो 'P + Q - R' में P, R से कैसे संबंधित है?",
+    "oe": [
+      "Brother-in-law",
+      "Father",
+      "Uncle",
+      "Father-in-law"
+    ],
+    "oh": [
+      "साला",
+      "पिता",
+      "चाचा",
+      "ससुर"
+    ],
+    "a": 3,
+    "e": "Step 1: P, Q ka father hai. Step 2: Q, R ki wife hai, isliye P, R ka father-in-law. Atah Father-in-law.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "p_id": "ssc_reason_s4_09"
+  },
+  {
+    "qe": "K is L's brother. M is L's mother. N is M's father. How is K related to N?",
+    "qh": "K, L का भाई है। M, L की माता है। N, M का पिता है। K, N से कैसे संबंधित है?",
+    "oe": [
+      "Brother",
+      "Son",
+      "Nephew",
+      "Grandson"
+    ],
+    "oh": [
+      "भाई",
+      "पुत्र",
+      "भतीजा",
+      "पोता"
+    ],
+    "a": 3,
+    "e": "Step 1: M, K ki bhi mother hai. Step 2: N, M ka father hai, isliye K, N ka grandson. Atah Grandson.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "p_id": "ssc_reason_s4_10"
+  },
+  {
+    "qe": "If CAT is coded as DBU and DOG as EPH, how is RAT coded?",
+    "qh": "यदि CAT को DBU और DOG को EPH लिखा जाता है, तो RAT को कैसे लिखा जाएगा?",
+    "oe": [
+      "QZS",
+      "SBT",
+      "SBU",
+      "SAU"
+    ],
+    "oh": [
+      "QZS",
+      "SBT",
+      "SBU",
+      "SAU"
+    ],
+    "a": 2,
+    "e": "Step 1: Har letter ek aage badhta hai. Step 2: R→S, A→B, T→U. Atah SBU.",
+    "topic_tag": "reasoning.coding.letter_coding",
+    "p_id": "ssc_reason_s4_11"
+  },
+  {
+    "qe": "In a code, 'red blue green' is 'ki mi ni', 'blue yellow' is 'mi pa' and 'green is fresh' is 'ni ta ha'. What is the code for 'red'?",
+    "qh": "एक कोड में 'red blue green' को 'ki mi ni', 'blue yellow' को 'mi pa' और 'green is fresh' को 'ni ta ha' लिखा जाता है। 'red' का कोड क्या है?",
+    "oe": [
+      "ni",
+      "mi",
+      "ki",
+      "pa"
+    ],
+    "oh": [
+      "ni",
+      "mi",
+      "ki",
+      "pa"
+    ],
+    "a": 2,
+    "e": "Step 1: blue = mi, green = ni. Step 2: red ke liye bacha code ki. Atah ki.",
+    "topic_tag": "reasoning.coding.mixed_coding",
+    "p_id": "ssc_reason_s4_12"
+  },
+  {
+    "qe": "If A = 2, B = 4, C = 6 and so on, what is the value of CAGE?",
+    "qh": "यदि A = 2, B = 4, C = 6 और इसी प्रकार आगे, तो CAGE का मान क्या है?",
+    "oe": [
+      "30",
+      "32",
+      "34",
+      "28"
+    ],
+    "oh": [
+      "30",
+      "32",
+      "34",
+      "28"
+    ],
+    "a": 1,
+    "e": "Step 1: C=6, A=2, G=14, E=10. Step 2: 6+2+14+10=32. Atah 32.",
+    "topic_tag": "reasoning.coding.number_coding",
+    "p_id": "ssc_reason_s4_13"
+  },
+  {
+    "qe": "A man walks 10 km north, turns right and walks 4 km, turns right and walks 10 km, then turns left and walks 2 km. How far is he from the starting point?",
+    "qh": "एक व्यक्ति 10 किमी उत्तर चलता है, दाएँ मुड़कर 4 किमी, फिर दाएँ मुड़कर 10 किमी, फिर बाएँ मुड़कर 2 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+    "oe": [
+      "8 km",
+      "4 km",
+      "6 km",
+      "10 km"
+    ],
+    "oh": [
+      "8 किमी",
+      "4 किमी",
+      "6 किमी",
+      "10 किमी"
+    ],
+    "a": 2,
+    "e": "Step 1: Path (0,0)→(0,10)→(4,10)→(4,0)→(6,0). Step 2: Starting point se 6 km. Atah 6 km.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "p_id": "ssc_reason_s4_14"
+  },
+  {
+    "qe": "P is west of Q. R is north of Q. S is east of R. In which direction is S from P?",
+    "qh": "P, Q के पश्चिम में है। R, Q के उत्तर में है। S, R के पूर्व में है। S, P से किस दिशा में है?",
+    "oe": [
+      "North-west",
+      "North-east",
+      "South-east",
+      "East"
+    ],
+    "oh": [
+      "उत्तर-पश्चिम",
+      "उत्तर-पूर्व",
+      "दक्षिण-पूर्व",
+      "पूर्व"
+    ],
+    "a": 1,
+    "e": "Step 1: Q ko origin maano: P west, R north, S east of R. Step 2: S, P ke north-east mein. Atah North-east.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "p_id": "ssc_reason_s4_15"
+  },
+  {
+    "qe": "In a class of 50 students, A is 21st from the top and B is 25th from the bottom. How many students are between A and B?",
+    "qh": "50 छात्रों की कक्षा में A ऊपर से 21वें और B नीचे से 25वें स्थान पर है। A और B के बीच कितने छात्र हैं?",
+    "oe": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "oh": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "a": 0,
+    "e": "Step 1: A from bottom = 50−21+1=30. Step 2: B from bottom=25, beech mein 26–29 = 4. Atah 4.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "p_id": "ssc_reason_s4_16"
+  },
+  {
+    "qe": "In a row, A is 9th from the left and B is 15th from the left. After they interchange, A becomes 15th from the left. What is the total number of people in the row?",
+    "qh": "एक पंक्ति में A बाएँ से 9वें और B बाएँ से 15वें स्थान पर है। स्थान बदलने के बाद A बाएँ से 15वें स्थान पर आ जाता है। पंक्ति में कुल कितने लोग हैं?",
+    "oe": [
+      "23",
+      "24",
+      "22",
+      "25"
+    ],
+    "oh": [
+      "23",
+      "24",
+      "22",
+      "25"
+    ],
+    "a": 0,
+    "e": "Step 1: Interchange ke baad A, B ke purane sthan 15 par aa gaya. Step 2: Total = 15 + 9 − 1 = 23. Atah 23.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "p_id": "ssc_reason_s4_17"
+  },
+  {
+    "qe": "Find the next term: 2, 5, 10, 17, 26, ?",
+    "qh": "अगला पद ज्ञात करें: 2, 5, 10, 17, 26, ?",
+    "oe": [
+      "35",
+      "36",
+      "38",
+      "37"
+    ],
+    "oh": [
+      "35",
+      "36",
+      "38",
+      "37"
+    ],
+    "a": 3,
+    "e": "Step 1: Differences 3,5,7,9 hain. Step 2: Agla difference 11, 26+11=37. Atah 37.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "p_id": "ssc_reason_s4_18"
+  },
+  {
+    "qe": "Find the next term: 4, 12, 36, 108, ?",
+    "qh": "अगला पद ज्ञात करें: 4, 12, 36, 108, ?",
+    "oe": [
+      "320",
+      "324",
+      "322",
+      "326"
+    ],
+    "oh": [
+      "320",
+      "324",
+      "322",
+      "326"
+    ],
+    "a": 1,
+    "e": "Step 1: Har term 3 se multiply ho raha hai. Step 2: 108×3=324. Atah 324.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "p_id": "ssc_reason_s4_19"
+  },
+  {
+    "qe": "Complete the series: C, G, K, O, ?",
+    "qh": "श्रृंखला पूरी करें: C, G, K, O, ?",
+    "oe": [
+      "S",
+      "R",
+      "T",
+      "P"
+    ],
+    "oh": [
+      "S",
+      "R",
+      "T",
+      "P"
+    ],
+    "a": 0,
+    "e": "Step 1: Har letter 4 aage badh raha hai. Step 2: O+4=S. Atah S.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns",
+    "p_id": "ssc_reason_s4_20"
+  },
+  {
+    "qe": "Find the next term: 1, 2, 6, 24, 120, ?",
+    "qh": "अगला पद ज्ञात करें: 1, 2, 6, 24, 120, ?",
+    "oe": [
+      "720",
+      "600",
+      "840",
+      "480"
+    ],
+    "oh": [
+      "720",
+      "600",
+      "840",
+      "480"
+    ],
+    "a": 0,
+    "e": "Step 1: Pattern factorial: 1!, 2!, 3!, 4!, 5!. Step 2: Agla 6!=720. Atah 720.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "p_id": "ssc_reason_s4_21"
+  },
+  {
+    "qe": "Pen : Write :: Knife : ?",
+    "qh": "कलम : लिखना :: चाकू : ?",
+    "oe": [
+      "Sharpen",
+      "Cook",
+      "Cut",
+      "Hold"
+    ],
+    "oh": [
+      "तेज़ करना",
+      "पकाना",
+      "काटना",
+      "पकड़ना"
+    ],
+    "a": 2,
+    "e": "Step 1: Pen ka use likhna hai. Step 2: Knife ka use kaatna hai. Atah Cut.",
+    "topic_tag": "reasoning.analogy.word_analogy",
+    "p_id": "ssc_reason_s4_22"
+  },
+  {
+    "qe": "Ohm : Resistance :: Newton : ?",
+    "qh": "ओम : प्रतिरोध :: न्यूटन : ?",
+    "oe": [
+      "Pressure",
+      "Mass",
+      "Energy",
+      "Force"
+    ],
+    "oh": [
+      "दाब",
+      "द्रव्यमान",
+      "ऊर्जा",
+      "बल"
+    ],
+    "a": 3,
+    "e": "Step 1: Ohm resistance ka unit hai. Step 2: Newton force ka unit hai. Atah Force.",
+    "topic_tag": "reasoning.analogy.word_analogy",
+    "p_id": "ssc_reason_s4_23"
+  },
+  {
+    "qe": "15 : 225 :: 17 : ?",
+    "qh": "15 : 225 :: 17 : ?",
+    "oe": [
+      "289",
+      "256",
+      "324",
+      "272"
+    ],
+    "oh": [
+      "289",
+      "256",
+      "324",
+      "272"
+    ],
+    "a": 0,
+    "e": "Step 1: 15²=225. Step 2: 17²=289. Atah 289.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships",
+    "p_id": "ssc_reason_s4_24"
+  },
+  {
+    "qe": "Choose the odd one: 8, 27, 64, 125, 150.",
+    "qh": "बेमेल चुनें: 8, 27, 64, 125, 150।",
+    "oe": [
+      "150",
+      "8",
+      "64",
+      "125"
+    ],
+    "oh": [
+      "150",
+      "8",
+      "64",
+      "125"
+    ],
+    "a": 0,
+    "e": "Step 1: 8, 27, 64, 125 perfect cubes hain. Step 2: 150 cube nahi hai. Atah 150.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out",
+    "p_id": "ssc_reason_s4_25"
+  },
+  {
+    "qe": "Choose the odd one: Circle, Square, Triangle, Cube.",
+    "qh": "बेमेल चुनें: वृत्त, वर्ग, त्रिभुज, घन।",
+    "oe": [
+      "Triangle",
+      "Circle",
+      "Square",
+      "Cube"
+    ],
+    "oh": [
+      "त्रिभुज",
+      "वृत्त",
+      "वर्ग",
+      "घन"
+    ],
+    "a": 3,
+    "e": "Step 1: Circle, square aur triangle 2D shapes hain. Step 2: Cube 3D hai. Atah Cube.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out",
+    "p_id": "ssc_reason_s4_26"
+  },
+  {
+    "qe": "Choose the odd one: Kolkata, Chennai, Mumbai, Delhi.",
+    "qh": "बेमेल चुनें: कोलकाता, चेन्नई, मुंबई, दिल्ली।",
+    "oe": [
+      "Mumbai",
+      "Kolkata",
+      "Chennai",
+      "Delhi"
+    ],
+    "oh": [
+      "मुंबई",
+      "कोलकाता",
+      "चेन्नई",
+      "दिल्ली"
+    ],
+    "a": 3,
+    "e": "Step 1: Kolkata, Chennai aur Mumbai coastal cities hain. Step 2: Delhi landlocked hai. Atah Delhi.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out",
+    "p_id": "ssc_reason_s4_27"
+  },
+  {
+    "qe": "Instruction: Do not lean out of a moving train. Assumptions: I. Leaning out can be dangerous. II. Passengers may try to lean out.",
+    "qh": "निर्देश: चलती ट्रेन से बाहर न झुकें। पूर्वधारणाएँ: I. बाहर झुकना खतरनाक हो सकता है। II. यात्री बाहर झुकने का प्रयास कर सकते हैं।",
+    "oe": [
+      "Both I and II are implicit",
+      "Only I is implicit",
+      "Only II is implicit",
+      "Neither is implicit"
+    ],
+    "oh": [
+      "I और II दोनों निहित हैं",
+      "केवल I निहित है",
+      "केवल II निहित है",
+      "कोई भी निहित नहीं है"
+    ],
+    "a": 0,
+    "e": "Step 1: Warning ka aadhar khatra hai (I). Step 2: Warning tabhi zaroori jab log aisa kar sakte hain (II). Atah Both.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_reason_s4_28"
+  },
+  {
+    "qe": "Statement: Several students failed in mathematics in the school. Course of Action: I. The school should arrange remedial classes in mathematics. II. Mathematics should be removed from the syllabus.",
+    "qh": "कथन: स्कूल में कई छात्र गणित में फेल हुए। कार्यवाही: I. स्कूल को गणित में उपचारात्मक कक्षाएँ आयोजित करनी चाहिए। II. गणित को पाठ्यक्रम से हटा देना चाहिए।",
+    "oe": [
+      "Both follow",
+      "Only II follows",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "oh": [
+      "दोनों उचित हैं",
+      "केवल II उचित है",
+      "केवल I उचित है",
+      "कोई भी उचित नहीं है"
+    ],
+    "a": 2,
+    "e": "Step 1: Remedial classes se kamzori door hoti hai (I). Step 2: Subject hatana samasya ka samadhan nahi (II). Atah Only I.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_reason_s4_29"
+  },
+  {
+    "qe": "Statement: All the medicines in this box are expired. Conclusions: I. Some expired items are in this box. II. All expired items are in this box.",
+    "qh": "कथन: इस डिब्बे में रखी सभी दवाइयाँ एक्सपायर हैं। निष्कर्ष: I. इस डिब्बे में कुछ एक्सपायर चीज़ें हैं। II. सभी एक्सपायर चीज़ें इस डिब्बे में हैं।",
+    "oe": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "oh": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
+    ],
+    "a": 0,
+    "e": "Step 1: Box ki sab medicines expired hain, isliye kuch expired items box mein hain (I). Step 2: Duniya ki sab expired cheezein is box mein hain, ye galat hai (II). Atah Only I.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "p_id": "ssc_reason_s4_30"
+  },
+  {
+    "qe": "If 15 August 2024 was a Thursday, what day was 15 August 2025?",
+    "qh": "यदि 15 अगस्त 2024 को गुरुवार था, तो 15 अगस्त 2025 को कौन-सा दिन था?",
+    "oe": [
+      "Saturday",
+      "Friday",
+      "Thursday",
+      "Sunday"
+    ],
+    "oh": [
+      "शनिवार",
+      "शुक्रवार",
+      "गुरुवार",
+      "रविवार"
+    ],
+    "a": 1,
+    "e": "Step 1: 2024 Aug se 2025 Aug tak 365 din (Feb 2025 non-leap). Step 2: 365 mod 7 = 1, Thursday+1 = Friday. Atah Friday.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "p_id": "ssc_reason_s4_31"
+  },
+  {
+    "qe": "What is the angle between the hour and minute hands at 2:20?",
+    "qh": "2:20 पर घंटे और मिनट की सुइयों के बीच का कोण कितना है?",
+    "oe": [
+      "40°",
+      "60°",
+      "50°",
+      "70°"
+    ],
+    "oh": [
+      "40°",
+      "60°",
+      "50°",
+      "70°"
+    ],
+    "a": 2,
+    "e": "Step 1: Hour hand = 2×30 + 20×0.5 = 70°. Step 2: Minute hand = 20×6 = 120°. Difference 50°. Atah 50°.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "p_id": "ssc_reason_s4_32"
+  },
+  {
+    "qe": "Five friends A, B, C, D and E sit in a row facing north. A sits second to the left of B. C sits immediately to the right of B. D sits at the extreme left. Who sits in the middle?",
+    "qh": "पाँच मित्र A, B, C, D और E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A, B के बाएँ दूसरे स्थान पर है। C, B के ठीक दाएँ है। D सबसे बाएँ है। बीच में कौन बैठा है?",
+    "oe": [
+      "A",
+      "E",
+      "B",
+      "C"
+    ],
+    "oh": [
+      "A",
+      "E",
+      "B",
+      "C"
+    ],
+    "a": 1,
+    "e": "Step 1: D=1, B=3, A=1? A do left of B → A=1 conflict. Isliye B=4, A=2, C=5, D=1, E=3. Step 2: Middle E. Atah E.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "p_id": "ssc_reason_s4_33"
+  },
+  {
+    "qe": "A lives on an even-numbered floor above B. B lives on the 3rd floor. C lives immediately above A. Who lives on the 4th floor?",
+    "qh": "A, B के ऊपर किसी सम संख्या वाली मंज़िल पर रहता है। B तीसरी मंज़िल पर रहता है। C, A के ठीक ऊपर रहता है। चौथी मंज़िल पर कौन रहता है?",
+    "oe": [
+      "B",
+      "A",
+      "C",
+      "Cannot be determined"
+    ],
+    "oh": [
+      "B",
+      "A",
+      "C",
+      "निर्धारित नहीं किया जा सकता"
+    ],
+    "a": 1,
+    "e": "Step 1: B=3, A even aur 3 se upar → A=4. Step 2: 4th floor par A. Atah A.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "p_id": "ssc_reason_s4_34"
+  },
+  {
+    "qe": "Which word can be formed using the letters of 'CELEBRATION'?",
+    "qh": "'CELEBRATION' के अक्षरों से कौन-सा शब्द बनाया जा सकता है?",
+    "oe": [
+      "RATION",
+      "LECTURE",
+      "BRIGHT",
+      "CANDLE"
+    ],
+    "oh": [
+      "RATION",
+      "LECTURE",
+      "BRIGHT",
+      "CANDLE"
+    ],
+    "a": 0,
+    "e": "Step 1: CELEBRATION mein R,A,T,I,O,N maujood hain. Step 2: LECTURE ke liye U, BRIGHT ke liye G/H, CANDLE ke liye D nahi hai. Atah RATION.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "p_id": "ssc_reason_s4_35"
+  }
+]

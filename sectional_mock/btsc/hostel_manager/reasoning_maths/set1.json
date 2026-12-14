@@ -25,17 +25,17 @@
     "qh": "एक निश्चित कूट भाषा में HOSTEL को IQVXJT लिखा जाता है। उसी कूट में WARDEN को कैसे लिखा जाएगा?",
     "oe": [
       "XCTHJT",
-      "XCUHJU",
+      "XCUHJT",
       "XCUHJS",
-      "XCUHJT"
+      "XCUHJU"
     ],
     "oh": [
       "XCTHJT",
-      "XCUHJU",
+      "XCUHJT",
       "XCUHJS",
-      "XCUHJT"
+      "XCUHJU"
     ],
-    "a": 3,
+    "a": 1,
     "e": "Shifts are +1, +2, +3, +4, +5, +6: W+1=X, A+2=C, R+3=U, D+4=H, E+5=J, N+6=T → XCUHJT. Atah, sahi vikalp 'XCUHJT' hai.",
     "topic_tag": "reasoning.coding.letter_coding"
   },
@@ -45,17 +45,17 @@
     "qh": "निम्नलिखित में से विषम (Odd one out) का चयन कीजिए:",
     "oe": [
       "Gaya",
-      "Muzaffarpur",
+      "Ranchi",
       "Patna",
-      "Ranchi"
+      "Muzaffarpur"
     ],
     "oh": [
       "गया",
-      "मुजफ्फरपुर",
+      "राँची",
       "पटना",
-      "राँची"
+      "मुजफ्फरपुर"
     ],
-    "a": 3,
+    "a": 1,
     "e": "Patna, Gaya, and Muzaffarpur are cities in Bihar, whereas Ranchi is the capital of Jharkhand. Atah, sahi vikalp 'Ranchi' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -121,23 +121,23 @@
   },
   {
     "p_id": "btsc_hm_rm_s1_07",
-    "qe": "Which Venn diagram best represents the relationship among: Hostel, Kitchen, Furniture?",
-    "qh": "कौन-सा वेन आरेख 'छात्रावास (Hostel), रसोई (Kitchen), फर्नीचर (Furniture)' के संबंध को सर्वोत्तम रूप से दर्शाता है?",
+    "qe": "Statements: All hostel kitchens are furnished rooms. Some furnished rooms have windows. Conclusions: I. Some hostel kitchens have windows. II. Some furnished rooms are hostel kitchens.",
+    "qh": "कथन: हॉस्टल के सभी रसोईघर सुसज्जित कमरे हैं। कुछ सुसज्जित कमरों में खिड़कियाँ हैं। निष्कर्ष: I. कुछ हॉस्टल रसोईघरों में खिड़कियाँ हैं। II. कुछ सुसज्जित कमरे हॉस्टल रसोईघर हैं।",
     "oe": [
-      "Three disjoint circles",
-      "All three overlapping in a chain",
-      "One outer circle (Hostel) containing two separate inner circles (Kitchen and Furniture)",
-      "One circle inside another inside the third"
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
     ],
     "oh": [
-      "तीन पूर्णतः अलग वृत्त",
-      "तीनों एक श्रृंखला में ओवरलैप करते हुए",
-      "एक बड़े वृत्त (छात्रावास) के भीतर दो अलग वृत्त (रसोई और फर्नीचर)",
-      "एक के अंदर दूसरा और उसके अंदर तीसरा"
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
     ],
-    "a": 2,
-    "e": "In a hostel building context, both kitchen and furniture are distinct components inside the hostel. Atah, sahi vikalp 'One outer circle (Hostel) containing two separate inner circles (Kitchen and Furniture)' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: All hostel kitchens furnished hain, isliye kuch furnished rooms hostel kitchens honge (II). Step 2: Windows wale furnished rooms hostel kitchens hain ya nahi, pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
     "p_id": "btsc_hm_rm_s1_08",
@@ -281,23 +281,23 @@
   },
   {
     "p_id": "btsc_hm_rm_s1_15",
-    "qe": "A square rotates 45° clockwise at each step while a dot inside it moves one corner clockwise. The first three figures show an upright square with the dot at the top-left, a diamond with the dot at the top, and an upright square with the dot at the top-right. Which figure comes next?",
-    "qh": "एक वर्ग प्रत्येक चरण में 45° दक्षिणावर्त घूमता है और उसके अंदर का बिंदु एक कोना दक्षिणावर्त आगे बढ़ता है। पहली तीन आकृतियों में क्रमशः सीधा वर्ग जिसमें बिंदु ऊपर-बाएँ है, हीरा आकृति जिसमें बिंदु ऊपर है, और सीधा वर्ग जिसमें बिंदु ऊपर-दाएँ है। अगली आकृति कौन-सी होगी?",
+    "qe": "Find the next term: 7, 15, 31, 63, ?",
+    "qh": "अगला पद ज्ञात करें: 7, 15, 31, 63, ?",
     "oe": [
-      "Upright square with dot at bottom-left",
-      "Diamond shape with dot at the right corner",
-      "Diamond shape with dot at bottom",
-      "Triangle with dot at centre"
+      "127",
+      "125",
+      "129",
+      "123"
     ],
     "oh": [
-      "सीधा वर्ग जिसमें बिंदु नीचे-बाएँ हो",
-      "हीरा आकृति जिसमें बिंदु दाएँ कोने पर हो",
-      "हीरा आकृति जिसमें बिंदु नीचे हो",
-      "त्रिभुज जिसमें बिंदु केंद्र में हो"
+      "127",
+      "125",
+      "129",
+      "123"
     ],
-    "a": 1,
-    "e": "45° clockwise rotation alternates upright → diamond → upright → diamond; dot advances top-left → top → top-right → right corner. Atah, sahi vikalp 'Diamond shape with dot at the right corner' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: Har term 2×previous+1 hai: 7→15, 15→31, 31→63. Step 2: 2×63+1=127. Atah 127.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
     "p_id": "btsc_hm_rm_s1_16",
