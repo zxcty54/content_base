@@ -11,7 +11,7 @@
 | Exam | Sets | Questions | Options | Marking | Pattern |
 |---|---:|---:|---:|---|---|
 | **BPSC CCE Prelims** | 3 | 113 / 113 / 119 | 5 (A–E, E = Not Attempted) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
-| **BPSC AEDO Prelims** | 5 | 128 / 127 / 131 / 128 / 131 | 5 (A–E) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
+| **BPSC AEDO Prelims** | 5 | 128 / 127 / 131 / 127 / 131 | 5 (A–E) | +1, −1/3; E = 0; blank = −1/3 | GS + GMA, 120 min |
 | **Bihar SI Prelims** | 5 | 77 / 93 / 89 / 88 / 87 | 4 | +2, −0.2 | GS only, 120 min |
 | **BSSC CGL Prelims** | 2 | 150 each | 4 | +4, −1 | GS 50 + Science/Maths 50 + Reasoning 50, 135 min |
 | **BSSC Inter Prelims** | 2 | 150 each | 4 | +4, −1 | GS 50 + Science/Maths 50 + Mental Ability 50, 135 min |
@@ -26,7 +26,7 @@
 | **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
 | **SSC CGL Tier 1** | 2 | 100 each | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
 
-Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 645 questions**. Combined = **3,445 questions in 33 paper files**. The other 142 mock files are sectional banks.
+Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 644 questions**. Combined = **3,444 questions in 33 paper files**. The other 142 mock files are sectional banks.
 
 Files:
 
@@ -181,9 +181,8 @@ do in the original sectional banks.
 - No duplicate stem inside an exam or across the full-mock set.
 - No CCE/SI stem overlap.
 - No AEDO stem overlap.
-- Every `full/` item has a non-empty explanation, a topic tag, a `qh` and a
-  `difficulty` tag. The AEDO prelims files retain 93 older static items with an
-  empty `qh` and 11 untagged static items; their options are bilingual.
+- Every item in all 33 paper files has a non-empty explanation, a topic tag,
+  a `qh` and a `difficulty` tag, with bilingual options and balanced keys.
 - `len(oh) == len(oe)` for all 2,800 `full/` items. Authored GA/English options are translated; static-GK items adapted from the revision pool may keep English proper nouns, and symbols, numbers and technical terms can be identical in both languages.
 - **0 exact duplicate stems across all 2,800 `full/` questions.** The only
   remaining cross-exam near-match is a CCE item (“first woman President of the
@@ -236,7 +235,8 @@ Pattern notes:
 
 1. **Bihar state exams** — BSSC, Constable, Amin and BTSC are complete.
 2. **Additional sets** — every bundled RRB/SSC exam now has two full papers; third sets can be added after review.
-3. **Bilingual cleanup** — 93 older AEDO items still have an empty `qh` stem; their options are already bilingual.
+3. **Bilingual cleanup** — complete: all 93 older AEDO stems now have a Hindi
+   `qh`, and the 11 previously untagged static items carry subject tags.
 
 Each exam needs its official pattern locked first (question count, sections, marks,
 negative marking, option count) before generation. Building without that would

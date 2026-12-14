@@ -13,17 +13,18 @@
 | Item | Result |
 |---|---|
 | Sets | 5 |
-| Questions per set | **128 / 127 / 131 / 128 / 131** |
-| Total questions | **645** |
-| Current-affairs / recent-event items removed | **105** |
+| Questions per set | **128 / 127 / 131 / 127 / 131** |
+| Total questions | **644** |
+| Current-affairs / recent-event items removed | **106** |
 | Format gap-fill pass | **+15 statement, +10 match, +4 A–R, +10 data/case** (39 authored items) |
 | Bihar restore pass | **10 accidentally dropped Bihar originals re-inserted** |
 | Bihar economy / science rebalance | **28 replacements: 14 general-finance placeholders → Bihar economy; 14 surplus history/geography → science** |
 | Options per question | 5 (A–E) |
-| Bilingual options (`oe` + `oh`) | **645 / 645 questions; 5 options each** |
+| Bilingual options (`oe` + `oh`) | **644 / 644 questions; 5 options each** |
+| Bilingual stems (`qe` + `qh`) | **644 / 644 questions** |
 | Missing `oh` before the option-translation pass | 398 questions (all filled) |
 | Correct key on E | **0** |
-| `skip_index` | 4 in all 645 |
+| `skip_index` | 4 in all 644 |
 | Duplicate stems across all 5 sets | **0** |
 | Duplicate options within a question | **0** |
 | Empty explanations | **0** |
@@ -46,7 +47,7 @@ The last three passes were content-preserving for the paper structure. The Bihar
 | set1 | 128 | 40 | 62 | 26 |
 | set2 | 127 | 43 | 58 | 26 |
 | set3 | 131 | 42 | 60 | 29 |
-| set4 | 128 | 38 | 65 | 25 |
+| set4 | 127 | 37 | 65 | 25 |
 | set5 | 131 | 43 | 60 | 28 |
 
 Answer keys were rebalanced after removal; each paper is within ±2 per option.
@@ -59,20 +60,20 @@ Tag-level view (Bihar history/art/polity/geography/economy/society questions are
 
 | Block | Total | Per set (approx.) |
 |---|---:|---:|
-| History (ancient + medieval + modern + Bihar history/art + National Movement) | 178 | 35.6 |
-| Polity (Union + State + Bihar polity) | 99 | 19.8 |
-| Geography (physical + India + Bihar + data) | 95 | 19.0 |
-| Economy (Indian + Bihar economy) | 72 | 14.4 |
-| Science (biology + chemistry + physics) | 75 | 15.0 |
+| History (ancient + medieval + modern + Bihar history/art + National Movement) | 181 | 36.2 |
+| Polity (Union + State + Bihar polity) | 103 | 20.6 |
+| Geography (physical + India + Bihar + data) | 96 | 19.2 |
+| Economy (Indian + Bihar economy) | 73 | 14.6 |
+| Science (biology + chemistry + physics) | 76 | 15.2 |
 | Society (Census + Bihar society) | 15 | 3.0 |
 | Current Affairs | **0** | **0** |
 | Mental Ability (reasoning + quantitative) | 100 | 20.0 |
-| Untagged static items retained | 11 | 2.2 |
-| **Total** | **645** | **129** |
+| Untagged items | **0** | **0** |
+| **Total** | **644** | **128.8** |
 
-Current affairs is now zero. The 11 untagged items are static history, polity, geography and culture questions that were kept because they are not current events.
+Current affairs is now zero, and no item is untagged. The 11 static history, polity, geography and culture items that were previously untagged now carry proper subject tags.
 
-The Bihar-economy block now has **19 items** across the five sets, covering GI-tagged agro-products (Mithila makhana, Katarni rice, Jardalu mango), sugar and ethanol, Barauni refinery, BIADA and JEEVIKA, the 2025 industrial investment policy, the sugarcane mechanisation scheme, makhana exports and tourism connectivity.
+The Bihar-economy tag block has **11 items** across the five sets, covering GI-tagged agro-products (Mithila makhana, Katarni rice, Jardalu mango), sugar and ethanol, Barauni refinery, BIADA and JEEVIKA, the sugarcane mechanisation scheme, makhana exports and tourism connectivity.
 
 ---
 
