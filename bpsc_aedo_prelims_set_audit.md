@@ -18,6 +18,8 @@
 | Bihar restore pass | **10 accidentally dropped Bihar originals re-inserted** |
 | Bihar economy / science rebalance | **28 replacements: 14 general-finance placeholders → Bihar economy; 14 surplus history/geography → science** |
 | Options per question | 5 (A–E) |
+| Bilingual options (`oe` + `oh`) | **750 / 750 questions; 5 options each** |
+| Missing `oh` before the option-translation pass | 398 questions |
 | Correct key on E | **0** |
 | `skip_index` | 4 in all 750 |
 | Duplicate stems across all 5 sets | **0** |
@@ -29,6 +31,8 @@
 | Bihar content per set | **30 questions** |
 
 Difficulty is stored per item as `difficulty: "E" | "M" | "H"`, so the app can filter or re-balance later.
+
+**Option-translation pass (13 October 2026):** all 398 questions that had only English options now carry a parallel `oh` array. A 1,215-string option glossary was built for the five papers, with reusable coverage from the repo's existing bilingual banks; numbers, dates, codes and chemical formulae stay identical where the value is language-neutral, and `Not Attempted` is rendered as `प्रयास नहीं किया गया`. Every question now has exactly five Hindi options in the same order as `oe`, and no question repeats an option after translation.
 
 The last three passes were content-preserving for the paper structure. The Bihar restore re-inserted ten originals; mental-ability and current-affairs balances were then topped back to **20 per set**. The economy/science pass replaced exactly 14 economy and 14 science items, keeping each set at 150 and preserving every difficulty bucket. Every shuffle was followed by a fresh duplicate scan.
 
