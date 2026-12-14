@@ -26,7 +26,7 @@
 | **SSC GD Constable CBE** | 2 | 80 each | 4 | +2, −0.25 | Reasoning 20 + GK 20 + Maths 20 + English 20, 60 min |
 | **SSC CGL Tier 1** | 2 | 100 each | 4 | +2, −0.50 | Reasoning 25 + GA 25 + Maths 25 + English 25, 60 min |
 
-Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 644 questions**. Combined = **3,444 questions in 33 paper files**. The other 152 mock files are sectional banks.
+Current totals: **28 full-mock files under `full/` = 2,800 questions**, plus **5 BPSC AEDO prelims files = 644 questions**. Combined = **3,444 questions in 33 paper files**. The other 145 mock files are sectional banks.
 
 Files:
 
@@ -58,8 +58,8 @@ Registry:
 - `rrb_ntpc_graduate` → full (2 sets) + maths/reasoning sectionals
 - `rrb_alp` → full (2 sets) + maths/reasoning/general-science sectionals
 - `rrb_group_d` → full (2 sets) + maths/reasoning/general-science sectionals
-- `bihar_constable` → full (1 set) + 5 mixed sets + **5 mathematics + 5 reasoning sectionals**
-- `bihar_amin` → full (1 set) + 5 sectional sets
+- `bihar_constable` → full (1 set) + **5 mathematics + 5 reasoning sectionals**
+- `bihar_amin` → full (1 set) + 5 practice sets under `practice/`
 - `btsc` → full (1 set) + hotel-management/reasoning/ICT/Hindi-English sectionals
 - `ssc_gd` → full (2 sets) + maths/reasoning sectionals
 - `ssc` → full CGL Tier 1 (2 sets) + reasoning/aptitude/english sectionals
@@ -223,6 +223,7 @@ Pattern notes:
 - **Mathematics:** 5 sets x 30 questions, matric level, four options, +1 with no negative marking. Topics follow the CSBC class-9/10 syllabus: number system, percentage, ratio, average, profit and loss, discount, SI/CI, time-work, speed-distance, mensuration, algebra, probability and statistics.
 - **Reasoning:** 5 sets x 30 questions, matric level and text-only. This is a practice bank: the official CSBC 01/2025 subject list does not name reasoning separately, so it is not presented as an exam section.
 - **Bihar SI:** no maths/reasoning sectionals were added. The BPSSC Prelims paper is GS/CA only; SI Mains (which carries maths and mental ability inside Paper 2) is parked for now.
+- **Legacy mixed sets removed:** the old 30-question root-level `bihar_constable/set1–5` and the orphan `bihar_si/set1–2` files were deleted. Every exam now keeps mocks only inside `full/` or a named subject folder; no folder mixes full papers with loose practice files.
 
 ### Sectional cleanup (October 2026)
 
