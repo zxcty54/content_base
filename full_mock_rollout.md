@@ -131,8 +131,8 @@ clustered in one section.
 ### RRB and SSC full mocks
 
 The four RRB papers and the two SSC exams now have complete full-length sets,
-assembled in the exact section order of the exam; SSC GD and SSC CGL have two
-sets each. The subject blocks come from the existing RRB/SSC sectional banks.
+assembled in the exact section order of the exam. ALP, Group D, SSC GD and
+SSC CGL have two sets each; NTPC UG and NTPC Graduate have one each. The subject blocks come from the existing RRB/SSC sectional banks.
 The missing General Awareness blocks were written fresh: 155 bilingual GA
 questions for the first batch and 45 for the second SSC sets. The first SSC GD
 English block (20 questions) was written at matric level; the second set draws
