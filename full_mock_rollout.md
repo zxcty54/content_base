@@ -178,7 +178,7 @@ do in the original sectional banks.
 - No AEDO stem overlap.
 - Every item has a non-empty explanation, a topic tag, a `qh` and a `difficulty`
   tag.
-- `len(oh) == len(oe)` for all 2,985 items. GA, English and authored GS options are translated; symbols, numbers and standard technical terms may be identical in both languages.
+- `len(oh) == len(oe)` for all 2,985 items. Authored GA/English options are translated; static-GK items adapted from the revision pool may keep English proper nouns, and symbols, numbers and technical terms can be identical in both languages.
 - **0 exact duplicate stems across all 2,985 full-mock questions.** The only
   remaining cross-exam near-match is a CCE item (“first woman President of the
   INC”) against an SI item (“first President of the INC”) — different questions
