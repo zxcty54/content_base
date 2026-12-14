@@ -1,0 +1,632 @@
+[
+  {
+    "p_id": "bpc_reason_s1_01",
+    "qe": "In a certain code, each letter is replaced by its position in the English alphabet. How is 'CAT' written?",
+    "qh": "एक निश्चित कूट में प्रत्येक अक्षर को अंग्रेज़ी वर्णमाला में उसके स्थान से बदला जाता है। 'CAT' कैसे लिखा जाएगा?",
+    "oe": [
+      "4-2-21",
+      "TAC",
+      "24",
+      "3-1-20"
+    ],
+    "oh": [
+      "4-2-21",
+      "TAC",
+      "24",
+      "3-1-20"
+    ],
+    "a": 3,
+    "e": "Step 1: CAT ke letters ke positions nikalo. Step 2: Code = 3-1-20. Atah, sahi vikalp '3-1-20' hai.",
+    "topic_tag": "reasoning.coding.number_coding",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_02",
+    "qe": "In a row, A is 13th from the left and 8th from the right. How many people are in the row?",
+    "qh": "एक पंक्ति में A बाएँ से 13वें और दाएँ से 8वें स्थान पर है। पंक्ति में कुल कितने लोग हैं?",
+    "oe": [
+      "21",
+      "20",
+      "19",
+      "22"
+    ],
+    "oh": [
+      "21",
+      "20",
+      "19",
+      "22"
+    ],
+    "a": 1,
+    "e": "Step 1: Total = Left + Right - 1. Step 2: 13 + 8 - 1 = 20. Atah, sahi vikalp '20' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_03",
+    "qe": "Statements: All roses are flowers. All flowers are plants. Conclusion: Which of the following follows?",
+    "qh": "कथन: सभी गुलाब, फूल हैं। सभी फूल, पौधे हैं। निष्कर्ष: निम्नलिखित में से कौन सही है?",
+    "oe": [
+      "All plants are roses",
+      "Some roses are not plants",
+      "All roses are plants",
+      "No roses is plants"
+    ],
+    "oh": [
+      "सभी पौधे, गुलाब हैं",
+      "कुछ गुलाब, पौधे नहीं हैं",
+      "सभी गुलाब, पौधे हैं",
+      "कोई गुलाब, पौधे नहीं है"
+    ],
+    "a": 2,
+    "e": "Step 1: All roses → flowers → plants. Step 2: Isliye all roses are plants. Atah, sahi vikalp 'All roses are plants' hai.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_04",
+    "qe": "Five friends A, B, C, D and E sit in a row facing north. A is at the extreme left. B is second to the right of A. C is at the extreme right. D sits between B and C. Who is in the middle?",
+    "qh": "पाँच मित्र A, B, C, D और E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A सबसे बाएँ है। B A के दाएँ दूसरे स्थान पर है। C सबसे दाएँ है। D B और C के बीच बैठा है। बीच में कौन है?",
+    "oe": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ],
+    "oh": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ],
+    "a": 3,
+    "e": "Step 1: A left end par, B third position par, C right end par. Step 2: D fourth par, E second par. Middle me B hai. Atah, sahi vikalp 'B' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "bpc_reason_s1_05",
+    "qe": "A is the mother of B and B is the brother of C. How is A related to C?",
+    "qh": "A, B की माता है और B, C का भाई है। A का C से क्या संबंध है?",
+    "oe": [
+      "Mother",
+      "Sister",
+      "Aunt",
+      "Daughter"
+    ],
+    "oh": [
+      "माता",
+      "बहन",
+      "बुआ",
+      "पुत्री"
+    ],
+    "a": 0,
+    "e": "Step 1: A is B's mother. Step 2: C is B's sister, so A is C's mother. Atah, sahi vikalp 'Mother' hai.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_06",
+    "qe": "In a row of 42 students, A is 14th from the left. What is A's position from the right?",
+    "qh": "42 विद्यार्थियों की पंक्ति में A बाएँ से 14वें स्थान पर है। दाएँ से A का स्थान क्या है?",
+    "oe": [
+      "29th",
+      "30th",
+      "28th",
+      "31st"
+    ],
+    "oh": [
+      "29th",
+      "30th",
+      "28th",
+      "31st"
+    ],
+    "a": 0,
+    "e": "Step 1: Right se position = Total - Left se position + 1. Step 2: 42 - 14 + 1 = 29. Atah, sahi vikalp '29th' hai.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_07",
+    "qe": "In a certain code, 'CAT' is written as 'DBU'. How is 'CAT' written in that code?",
+    "qh": "एक निश्चित कूट भाषा में 'CAT' को 'DBU' लिखा जाता है। उस कूट में 'CAT' कैसे लिखा जाएगा?",
+    "oe": [
+      "CAT",
+      "UBD",
+      "DBU",
+      "BUD"
+    ],
+    "oh": [
+      "CAT",
+      "UBD",
+      "DBU",
+      "BUD"
+    ],
+    "a": 2,
+    "e": "Step 1: Har letter ko alphabet me ek step aage badhaya gaya hai. Step 2: CAT → DBU. Atah, sahi vikalp 'DBU' hai.",
+    "topic_tag": "reasoning.coding.letter_coding",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_08",
+    "qe": "If A > B and B ≥ C, which of the following is definitely true?",
+    "qh": "यदि A > B और B ≥ C है, तो निम्नलिखित में से कौन निश्चित रूप से सत्य है?",
+    "oe": [
+      "A > C",
+      "C > A",
+      "A = C",
+      "B < C"
+    ],
+    "oh": [
+      "A > C",
+      "C > A",
+      "A = C",
+      "B < C"
+    ],
+    "a": 0,
+    "e": "Step 1: A > B ≥ C. Step 2: Isliye A > C definitely true hai. Atah, sahi vikalp 'A > C' hai.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_09",
+    "qe": "DE : FG :: HI : ?",
+    "qh": "अगला पद ज्ञात करें: DE : FG :: HI : ?",
+    "oe": [
+      "LM",
+      "JK",
+      "IJ",
+      "KL"
+    ],
+    "oh": [
+      "LM",
+      "JK",
+      "IJ",
+      "KL"
+    ],
+    "a": 1,
+    "e": "Step 1: Dono pairs me do-do letters aage badh rahe hain. Step 2: HI ke baad JK. Atah, sahi vikalp 'JK' hai.",
+    "topic_tag": "reasoning.letter_pairing.alphabetical_pairs",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_10",
+    "qe": "What is the angle between the hour and minute hands at 3:10?",
+    "qh": "3:10 बजे घंटे और मिनट की सुइयों के बीच कितना कोण होता है?",
+    "oe": [
+      "45°",
+      "25°",
+      "35°",
+      "145°"
+    ],
+    "oh": [
+      "45°",
+      "25°",
+      "35°",
+      "145°"
+    ],
+    "a": 2,
+    "e": "Step 1: Angle = |30H - 5.5M|. Step 2: |30 x 3 - 5.5 x 10| = 35°. Atah, sahi vikalp '35°' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_11",
+    "qe": "Find the next number in the series: 1, 4, 9, 16, 25, ?",
+    "qh": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 4, 9, 16, 25, ?",
+    "oe": [
+      "41",
+      "36",
+      "31",
+      "27"
+    ],
+    "oh": [
+      "41",
+      "36",
+      "31",
+      "27"
+    ],
+    "a": 1,
+    "e": "Step 1: Terms 1², 2², 3² ... hain. Step 2: Next = 6² = 36. Atah, sahi vikalp '36' hai.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_12",
+    "qe": "Statements: Some doctors are graduates. All graduates are citizens. Conclusion: Which of the following follows?",
+    "qh": "कथन: कुछ डॉक्टर, स्नातक हैं। सभी स्नातक, नागरिक हैं। निष्कर्ष: निम्नलिखित में से कौन सही है?",
+    "oe": [
+      "All doctors are citizens",
+      "No doctors is citizens",
+      "All citizens are doctors",
+      "Some doctors are citizens"
+    ],
+    "oh": [
+      "सभी डॉक्टर, नागरिक हैं",
+      "कोई डॉक्टर, नागरिक नहीं है",
+      "सभी नागरिक, डॉक्टर हैं",
+      "कुछ डॉक्टर, नागरिक हैं"
+    ],
+    "a": 3,
+    "e": "Step 1: Jo doctors graduates hain, wo sab citizens bhi hain. Step 2: Isliye some doctors are citizens. Atah, sahi vikalp 'Some doctors are citizens' hai.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "bpc_reason_s1_13",
+    "qe": "A is the father of B and C is the sister of B. How is A related to C?",
+    "qh": "A, B का पिता है और C, B की बहन है। A का C से क्या संबंध है?",
+    "oe": [
+      "Brother",
+      "Father",
+      "Uncle",
+      "Son"
+    ],
+    "oh": [
+      "भाई",
+      "पिता",
+      "चाचा",
+      "पुत्र"
+    ],
+    "a": 1,
+    "e": "Step 1: A is B's father. Step 2: C is B's sister, so A is C's father. Atah, sahi vikalp 'Father' hai.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_14",
+    "qe": "Find the next letter in the series: A, C, E, G, ?",
+    "qh": "श्रृंखला में अगला अक्षर ज्ञात करें: A, C, E, G, ?",
+    "oe": [
+      "H",
+      "J",
+      "I",
+      "K"
+    ],
+    "oh": [
+      "H",
+      "J",
+      "I",
+      "K"
+    ],
+    "a": 2,
+    "e": "Step 1: Har baar 2 letters aage badh rahe hain. Step 2: G ke baad I. Atah, sahi vikalp 'I' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_15",
+    "qe": "Find the next letter in the series: Z, X, V, T, ?",
+    "qh": "श्रृंखला में अगला अक्षर ज्ञात करें: Z, X, V, T, ?",
+    "oe": [
+      "S",
+      "Q",
+      "P",
+      "R"
+    ],
+    "oh": [
+      "S",
+      "Q",
+      "P",
+      "R"
+    ],
+    "a": 3,
+    "e": "Step 1: Har baar 2 letters peeche ja rahe hain. Step 2: T ke baad R. Atah, sahi vikalp 'R' hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_16",
+    "qe": "Statement: All students in the class passed the examination. Conclusion I: Some students in the class passed. Conclusion II: No student in the class failed. Which conclusion(s) follow?",
+    "qh": "कथन: कक्षा के सभी विद्यार्थी परीक्षा में पास हुए। निष्कर्ष I: कक्षा के कुछ विद्यार्थी पास हुए। निष्कर्ष II: कक्षा का कोई भी विद्यार्थी फेल नहीं हुआ। कौन-से निष्कर्ष सही हैं?",
+    "oe": [
+      "Only I",
+      "Only II",
+      "Neither I nor II",
+      "Both I and II"
+    ],
+    "oh": [
+      "केवल I",
+      "केवल II",
+      "न I न II",
+      "I और II दोनों"
+    ],
+    "a": 3,
+    "e": "Step 1: Statement se jo nishkarsh seedha nikalta hai, dekho. Step 2: All passed means some passed, and it also means none failed. Atah, sahi vikalp 'Both I and II' hai.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "bpc_reason_s1_17",
+    "qe": "Which of the following words can be formed using only the letters of the word 'TRANSPORT'?",
+    "qh": "निम्नलिखित में से कौन-सा शब्द 'TRANSPORT' के अक्षरों से बनाया जा सकता है?",
+    "oe": [
+      "TRAIN",
+      "SPORT",
+      "PLANT",
+      "STONE"
+    ],
+    "oh": [
+      "TRAIN",
+      "SPORT",
+      "PLANT",
+      "STONE"
+    ],
+    "a": 1,
+    "e": "Step 1: 'TRANSPORT' ke letters check karo. Step 2: 'SPORT' ke saare letters isme hain. Atah, sahi vikalp 'SPORT' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "bpc_reason_s1_18",
+    "qe": "Find the odd one out: 21, 19, 13, 17",
+    "qh": "विषम संख्या चुनें: 21, 19, 13, 17",
+    "oe": [
+      "21",
+      "19",
+      "13",
+      "17"
+    ],
+    "oh": [
+      "21",
+      "19",
+      "13",
+      "17"
+    ],
+    "a": 0,
+    "e": "Step 1: 21, 19, 13, 17 me se 21 ke alawa sab prime hain. Step 2: 21 composite hai. Atah, sahi vikalp '21' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_19",
+    "qe": "A person facing north turns right, then right. Which direction is the person facing now?",
+    "qh": "उत्तर की ओर मुख किए व्यक्ति दाएँ, फिर दाएँ मुड़ता है। अब वह किस दिशा में मुख किए है?",
+    "oe": [
+      "North",
+      "East",
+      "West",
+      "South"
+    ],
+    "oh": [
+      "उत्तर",
+      "पूर्व",
+      "पश्चिम",
+      "दक्षिण"
+    ],
+    "a": 3,
+    "e": "Step 1: North se right, right turns lo. Step 2: Final direction = South. Atah, sahi vikalp 'South' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_20",
+    "qe": "Find the odd one out: Mango, Apple, Banana, Potato",
+    "qh": "विषम शब्द चुनें: आम, सेब, केला, आलू",
+    "oe": [
+      "Mango",
+      "Potato",
+      "Apple",
+      "Banana"
+    ],
+    "oh": [
+      "आम",
+      "आलू",
+      "सेब",
+      "केला"
+    ],
+    "a": 1,
+    "e": "Step 1: Mango, Apple, Banana, Potato me Potato baaki se alag category ka hai. Step 2: Isliye odd one out Potato hai. Atah, sahi vikalp 'Potato' hai.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "bpc_reason_s1_21",
+    "qe": "If today is Wednesday, what day will it be after 30 days?",
+    "qh": "यदि आज बुधवार है, तो 30 दिनों के बाद कौन-सा दिन होगा?",
+    "oe": [
+      "Saturday",
+      "Thursday",
+      "Sunday",
+      "Friday"
+    ],
+    "oh": [
+      "शनिवार",
+      "गुरुवार",
+      "रविवार",
+      "शुक्रवार"
+    ],
+    "a": 3,
+    "e": "Step 1: 30 ko 7 se divide karo, remainder 2. Step 2: Wednesday se 2 din aage = Friday. Atah, sahi vikalp 'Friday' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_22",
+    "qe": "Which letter is 4th to the right of the 4th letter from the left in the English alphabet?",
+    "qh": "अंग्रेज़ी वर्णमाला में बाएँ से 4वें अक्षर के 4वें स्थान दाईं ओर कौन-सा अक्षर है?",
+    "oe": [
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "oh": [
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "a": 1,
+    "e": "Step 1: 4th letter from left = D. Step 2: Usse 4 aage = H. Atah, sahi vikalp 'H' hai.",
+    "topic_tag": "reasoning.letter_pairing.alphabetical_pairs",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_23",
+    "qe": "If the 10th of a month is Thursday, what day is the 31st of the same month?",
+    "qh": "यदि किसी महीने की 10 तारीख को गुरुवार है, तो उसी महीने की 31 तारीख को कौन-सा दिन होगा?",
+    "oe": [
+      "Thursday",
+      "Friday",
+      "Wednesday",
+      "Saturday"
+    ],
+    "oh": [
+      "गुरुवार",
+      "शुक्रवार",
+      "बुधवार",
+      "शनिवार"
+    ],
+    "a": 0,
+    "e": "Step 1: 31 - 10 = 21 din ka difference. Step 2: 21 mod 7 = 0, isliye Thursday. Atah, sahi vikalp 'Thursday' hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_24",
+    "qe": "In the following rows, the third number is the product of the first two: [5, 4, 20], [7, 5, 35], [2, 6, ?]. Find the missing number.",
+    "qh": "निम्नलिखित पंक्तियों में तीसरी संख्या पहली दो संख्याओं का गुणनफल है: [5, 4, 20], [7, 5, 35], [2, 6, ?]। लुप्त संख्या ज्ञात करें।",
+    "oe": [
+      "8",
+      "14",
+      "12",
+      "10"
+    ],
+    "oh": [
+      "8",
+      "14",
+      "12",
+      "10"
+    ],
+    "a": 2,
+    "e": "Step 1: Har row me third = first × second. Step 2: 2 × 6 = 12. Atah, sahi vikalp '12' hai.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_25",
+    "qe": "4 : 14 :: 6 : ?",
+    "qh": "अगला पद ज्ञात करें: 4 : 14 :: 6 : ?",
+    "oe": [
+      "20",
+      "22",
+      "18",
+      "25"
+    ],
+    "oh": [
+      "20",
+      "22",
+      "18",
+      "25"
+    ],
+    "a": 0,
+    "e": "Step 1: 4 se 14 tak ka rule: pehli sankhya ko 3 se guna karke 2 jodo. Step 2: 6 par wahi rule lagao, answer = 20. Atah, sahi vikalp '20' hai.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_26",
+    "qe": "A person walks 3 km north, then 4 km east. How far is the person from the starting point?",
+    "qh": "एक व्यक्ति 3 किमी उत्तर में चलता है, फिर 4 किमी पूर्व में चलता है। वह प्रारंभिक स्थान से कितनी दूर है?",
+    "oe": [
+      "7 km",
+      "6 km",
+      "5 km",
+      "1 km"
+    ],
+    "oh": [
+      "7 km",
+      "6 km",
+      "5 km",
+      "1 km"
+    ],
+    "a": 2,
+    "e": "Step 1: North aur east perpendicular hain, Pythagoras lagao. Step 2: √(3²+4²) = 5 km. Atah, sahi vikalp '5 km' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_27",
+    "qe": "In a class of 40 students, 20 like tea, 28 like coffee and 10 like both. How many students like neither tea nor coffee?",
+    "qh": "40 विद्यार्थियों की कक्षा में 20 को चाय, 28 को कॉफ़ी और 10 को दोनों पसंद हैं। कितने विद्यार्थियों को न चाय न कॉफ़ी पसंद है?",
+    "oe": [
+      "4",
+      "2",
+      "6",
+      "0"
+    ],
+    "oh": [
+      "4",
+      "2",
+      "6",
+      "0"
+    ],
+    "a": 1,
+    "e": "Step 1: Tea ya coffee pasand karne wale = 20 + 28 - 10 = 38. Step 2: Neither = 40 - 38 = 2. Atah, sahi vikalp '2' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "bpc_reason_s1_28",
+    "qe": "If '+' means '×', '−' means '÷', '×' means '−' and '÷' means '+', then what is the value of 12 ÷ 4 + 3 − 2?",
+    "qh": "यदि '+' का अर्थ '×', '−' का अर्थ '÷', '×' का अर्थ '−' और '÷' का अर्थ '+' है, तो 12 ÷ 4 + 3 − 2 का मान क्या है?",
+    "oe": [
+      "20",
+      "16",
+      "18",
+      "22"
+    ],
+    "oh": [
+      "20",
+      "16",
+      "18",
+      "22"
+    ],
+    "a": 2,
+    "e": "Step 1: Symbols badlo: 12 ÷ 4 + 3 − 2 → 12 + 4 × 3 ÷ 2 = 12 + 6 = 18. Step 2: Value = 18. Atah, sahi vikalp '18' hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "bpc_reason_s1_29",
+    "qe": "A is twice as old as B. If the sum of their ages is 36 years, what is A's age?",
+    "qh": "A की आयु B से दोगुनी है। यदि उनकी आयु का योग 36 वर्ष है, तो A की आयु कितनी है?",
+    "oe": [
+      "24 years",
+      "12 years",
+      "26 years",
+      "22 years"
+    ],
+    "oh": [
+      "24 years",
+      "12 years",
+      "26 years",
+      "22 years"
+    ],
+    "a": 0,
+    "e": "Step 1: A = 2B aur A+B = 36. Step 2: 3B = 36, B = 12, A = 24. Atah, sahi vikalp '24 years' hai.",
+    "topic_tag": "maths.age.age_problems",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "bpc_reason_s1_30",
+    "qe": "Find the next number in the series: 11, 16, 21, 26, 31, ?",
+    "qh": "श्रृंखला में अगली संख्या ज्ञात करें: 11, 16, 21, 26, 31, ?",
+    "oe": [
+      "36",
+      "41",
+      "31",
+      "38"
+    ],
+    "oh": [
+      "36",
+      "41",
+      "31",
+      "38"
+    ],
+    "a": 0,
+    "e": "Step 1: Har term me 5 jud raha hai. Step 2: 31 + 5 = 36. Atah, sahi vikalp '36' hai.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "difficulty": "E"
+  }
+]
