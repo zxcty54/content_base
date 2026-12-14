@@ -228,6 +228,7 @@ Pattern notes:
 ### Sectional cleanup (October 2026)
 
 - The legacy `ssc_cgl_ntpc` shared bank was deleted: 15 files / 524 questions, of which 149 duplicated CGL full-mock stems. Its three registry entries were removed with it. SSC CGL now keeps only its two full Tier-1 mocks.
+- Registry formats were aligned with the app loader: BPSC and Bihar SI carry both `total_sets` and `path_prefix`, and SSC uses an `items` wrapper with `folders` metadata so CGL, GD, CCE and AEDO folder tiles keep their names.
 - All Venn-diagram, paper-folding, cube-net, mirror/water-image and
   figure-counting questions were removed from the SSC CGL, BSSC CGL, BPSC AEDO,
   Bihar SI and BTSC banks and replaced with text-only syllogism, series, blood
