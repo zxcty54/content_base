@@ -16,10 +16,10 @@ section order.
 
 ## Exam pattern used
 
-- 80 questions / 60 minutes, 20 questions per section.
+- 80 questions / 160 marks / 60 minutes, 20 questions per section (40 marks per section).
 - Sections: Reasoning (Q1–20), GK/GA (Q21–40), Elementary Mathematics (Q41–60),
   English/Hindi (Q61–80).
-- Marking: +1, −0.25.
+- Marking: +2 for a correct answer, −0.25 for a wrong answer; unattempted = 0.
 - These mocks are 30-question sectional sets (5 per subject), one subject per set.
   GA/GK section request par hata diya gaya hai; ab sirf Mathematics aur Reasoning hain.
 

@@ -65,17 +65,17 @@
     "qh": "कथन: सभी ग्रह तारे हैं। कुछ तारे धूमकेतु हैं। कोई धूमकेतु चंद्रमा नहीं है। निष्कर्ष: I. सभी ग्रहों के धूमकेतु होने की एक संभावना है। II. कुछ तारे निश्चित रूप से चंद्रमा नहीं हैं।",
     "oe": [
       "Only conclusion I follows",
-      "Both conclusions I and II follow",
+      "Only conclusion II follows",
       "Neither conclusion I nor II follows",
-      "Only conclusion II follows"
+      "Both conclusions I and II follow"
     ],
     "oh": [
       "Only conclusion I follows",
-      "Both conclusions I and II follow",
+      "Only conclusion II follows",
       "Neither conclusion I nor II follows",
-      "Only conclusion II follows"
+      "Both conclusions I and II follow"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Analyze Conclusion I: There is no direct negative relationship or restriction between Planets and Comets. Therefore, an overlapping Venn diagram where all Planets are inside Comets is completely valid. Hence, it is a possibility. Analyze Conclusion II: The part of Stars that intersects with Comets can never touch or enter the Moon circle because No Comet is a Moon. Therefore, those specific Stars are definitely not Moons. Both conclusions follow. Atah, sahi vikalp 'Both conclusions I and II follow' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -85,17 +85,17 @@
     "qh": "एक सुरक्षा गार्ड एक चेक-पोस्ट से शुरू करता है और उत्तर की ओर 10 मीटर चलता है। वह 90° दक्षिणावर्त (Clockwise) मुड़ता है और 15 मीटर चलता है। वहां से, वह 135° वामावर्त (Anti-clockwise) मुड़ता है और 20 मीटर चलता है। वह अब अपने मूल प्रारंभिक चेक-पोस्ट के सापेक्ष किस सटीक दिशा चतुर्थांश (Direction Quadrant) में यात्रा कर रहा है या स्थित है?",
     "oe": [
       "North-West",
-      "North-East",
+      "South-East",
       "South-West",
-      "South-East"
+      "North-East"
     ],
     "oh": [
       "North-West",
-      "North-East",
+      "South-East",
       "South-West",
-      "South-East"
+      "North-East"
     ],
-    "a": 1,
+    "a": 3,
     "e": "The guard faces North, then turns 90° clockwise to face East, then 135° anticlockwise to face North-West. After moving 20 m NW from (15,10), his final position is about (0.86,24.14), which lies in the North-East quadrant from the start. Atah, sahi vikalp 'North-East' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -105,17 +105,17 @@
     "qh": "कथन: X ≥ Y > Z = W; W ≤ U < V. निष्कर्ष: I. X > W, II. V > Z.",
     "oe": [
       "Only conclusion II is true",
-      "Both conclusions I and II are true",
+      "Only conclusion I is true",
       "Neither conclusion I nor II is true",
-      "Only conclusion I is true"
+      "Both conclusions I and II are true"
     ],
     "oh": [
       "Only conclusion II is true",
-      "Both conclusions I and II are true",
+      "Only conclusion I is true",
       "Neither conclusion I nor II is true",
-      "Only conclusion I is true"
+      "Both conclusions I and II are true"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Combine the two statement strings using the common link variable W: X ≥ Y > Z = W ≤ U < V. Test Conclusion I (X > W): Moving from X to W, the symbols are ≥ and >. The strict inequality > takes priority, so X > W is definitely true. Test Conclusion II (V > Z): Since Z = W and W ≤ U < V, we can write Z ≤ U < V. Moving from V to Z gives V > U ≥ Z, which simplifies to V > Z. Both are true. Atah, sahi vikalp 'Both conclusions I and II are true' hai.",
     "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
@@ -125,17 +125,17 @@
     "qh": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर आने वाले सही विकल्प का चयन कीजिए: 4 | 3 | 25 5 | 2 | 29 6 | 5 | ?",
     "oe": [
       "55",
-      "61",
+      "50",
       "41",
-      "50"
+      "61"
     ],
     "oh": [
       "55",
-      "61",
+      "50",
       "41",
-      "50"
+      "61"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Analyze the mathematical pattern across the rows. Let the columns be C1, C2, and C3. Row 1: C1^2 + C2^2 = 4^2 + 3^2 = 16 + 9 = 25. This matches C3. Row 2: C1^2 + C2^2 = 5^2 + 2^2 = 25 + 4 = 29. This matches C3. Apply the identical logic to Row 3: C1^2 + C2^2 = 6^2 + 5^2 = 36 + 25 = 61. Atah, sahi vikalp '61' hai.",
     "topic_tag": "reasoning.logical_reasoning.general_problems"
   },
@@ -261,23 +261,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_14",
-    "qe": "Which of the following Venn diagram layouts best illustrates the logical relationship between the three classes: 'Government Employees, Technical Professionals, Humans'?",
-    "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना तीन वर्गों: 'सरकारी कर्मचारी, तकनीकी पेशेवर, मानव' के बीच के संबंध को सबसे अच्छा दर्शाता है?",
+    "qe": "Statements: All engineers are graduates. Some graduates are managers. Conclusions: I. Some engineers are managers. II. Some graduates are engineers.",
+    "qh": "कथन: सभी इंजीनियर स्नातक हैं। कुछ स्नातक प्रबंधक हैं। निष्कर्ष: I. कुछ इंजीनियर प्रबंधक हैं। II. कुछ स्नातक इंजीनियर हैं।",
     "oe": [
-      "Three separate independent circles",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Two partially intersecting circles enclosed inside one larger circle",
-      "Three mutually intersecting circles"
+      "Only II follows",
+      "Only I follows",
+      "Both follow",
+      "Neither follows"
     ],
     "oh": [
-      "Three separate independent circles",
-      "Two separate non-intersecting circles inside a larger circle",
-      "Two partially intersecting circles enclosed inside one larger circle",
-      "Three mutually intersecting circles"
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "दोनों अनुसरण करते हैं",
+      "कोई भी अनुसरण नहीं करता"
     ],
-    "a": 2,
-    "e": "Both Government Employees and Technical Professionals are entirely subsets of the 'Humans' category (outer large enclosing circle). Some Government Employees can also be Technical Professionals simultaneously (such as government software engineers, creating a partial intersection between the two inner circles). This matches the structure of two intersecting circles inside a larger circle. Atah, sahi vikalp 'Two partially intersecting circles enclosed inside one larger circle' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: All engineers graduates hain, isliye kuch graduates engineers honge (II). Step 2: Managers engineers hain ya nahi, pakka nahi (I). Atah Only II.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions"
   },
   {
     "p_id": "bssc_cgl_adv_reason_15",
@@ -321,23 +321,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_17",
-    "qe": "A sheet of paper is folded to form a cube. If the faces are marked with characters A, B, C, D, E, and F, where A is opposite to D, B is opposite to E, and C is opposite to F, which of the following visual dice configurations is mathematically possible to form?",
-    "qh": "कागज की एक शीट को मोड़कर एक घन बनाया जाता है। यदि फलकों पर A, B, C, D, E, और F अंकित हैं, जहाँ A, D के विपरीत है; B, E के विपरीत है; और C, F के विपरीत है, तो निम्नलिखित में से कौन सा पासा विन्यास बनना गणितीय रूप से संभव है?",
+    "qe": "Find the next term: 3, 10, 24, 52, ?",
+    "qh": "अगला पद ज्ञात करें: 3, 10, 24, 52, ?",
     "oe": [
-      "A dice showing faces A, B, and D together",
-      "A dice showing faces B, C, and E together",
-      "A dice showing faces A, B, and C together",
-      "A dice showing faces C, D, and F together"
+      "108",
+      "106",
+      "110",
+      "104"
     ],
     "oh": [
-      "A dice showing faces A, B, and D together",
-      "A dice showing faces B, C, and E together",
-      "A dice showing faces A, B, and C together",
-      "A dice showing faces C, D, and F together"
+      "108",
+      "106",
+      "110",
+      "104"
     ],
-    "a": 2,
-    "e": "According to the rules of folding a cube, no two opposite faces can ever be visible or adjacent to each other at the same time on a solid dice. Option 1 shows A and D together (opposites - impossible). Option 2 shows B and E together (opposites - impossible). Option 4 shows C and F together (opposites - impossible). Option 3 shows A, B, and C, none of which are opposite to each other. Hence, it is possible. Atah, sahi vikalp 'A dice showing faces A, B, and C together' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: Har term 2×previous+4 hai: 3→10, 10→24, 24→52. Step 2: 2×52+4=108. Atah 108.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
     "p_id": "bssc_cgl_adv_reason_18",
@@ -421,23 +421,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_22",
-    "qe": "Calculate the total number of triangles formed inside a large geometric triangle which is divided vertically by 2 straight lines from the top vertex to the base line.",
-    "qh": "एक बड़े ज्यामितीय त्रिभुज के भीतर बनने वाले त्रिभुजों की कुल संख्या की गणना कीजिए जो शीर्ष से आधार रेखा तक 2 सीधी ऊर्ध्वाधर रेखाओं द्वारा विभाजित है।",
+    "qe": "Find the next term: 2, 7, 22, 67, ?",
+    "qh": "अगला पद ज्ञात करें: 2, 7, 22, 67, ?",
     "oe": [
-      "6",
-      "5",
-      "3",
-      "4"
+      "202",
+      "201",
+      "203",
+      "200"
     ],
     "oh": [
-      "6",
-      "5",
-      "3",
-      "4"
+      "202",
+      "201",
+      "203",
+      "200"
     ],
     "a": 0,
-    "e": "The lines divide the base into 3 small individual compartments. Use the summation shortcut formula for triangles formed by lines from a single vertex to the base: Total Triangles = 1 + 2 + 3 = 6. Thus, there are exactly 6 triangles formed. Atah, sahi vikalp '6' hai.",
-    "topic_tag": "maths.mensuration_2d.plane_mensuration_problems"
+    "e": "Step 1: Har term 3×previous+1 hai: 2→7, 7→22, 22→67. Step 2: 3×67+1=202. Atah 202.",
+    "topic_tag": "reasoning.number_series.number_series"
   },
   {
     "p_id": "bssc_cgl_adv_reason_23",
@@ -581,23 +581,23 @@
   },
   {
     "p_id": "bssc_cgl_adv_reason_30",
-    "qe": "Which of the following Venn diagram structures best represents the group: 'Doctors, Lawyers, Professionals'?",
-    "qh": "निम्नलिखित में से कौन सा वेन आरेख संरचना समूह: 'डॉक्टर, वकील, पेशेवर' को सबसे अच्छा दर्शाती है?",
+    "qe": "A is the son of B. C is B's sister. How is A related to C?",
+    "qh": "A, B का पुत्र है। C, B की बहन है। A, C से कैसे संबंधित है?",
     "oe": [
-      "Three mutually intersecting circles",
-      "Three separate independent circles",
-      "Two partially intersecting circles inside a larger circle",
-      "Two separate non-intersecting circles inside a larger circle"
+      "Nephew",
+      "Son",
+      "Brother",
+      "Uncle"
     ],
     "oh": [
-      "Three mutually intersecting circles",
-      "Three separate independent circles",
-      "Two partially intersecting circles inside a larger circle",
-      "Two separate non-intersecting circles inside a larger circle"
+      "भतीजा",
+      "पुत्र",
+      "भाई",
+      "चाचा"
     ],
-    "a": 3,
-    "e": "Both Doctors and Lawyers are entirely separate sub-categories belonging underneath the larger 'Professionals' enclosing circle. A person registered as a practicing lawyer cannot simultaneously act as a practicing medical doctor under standard classification logic. This forms a structure of two separate, non-intersecting circles completely inside a larger circle. Atah, sahi vikalp 'Two separate non-intersecting circles inside a larger circle' hai.",
-    "topic_tag": "reasoning.logical_reasoning.general_problems"
+    "a": 0,
+    "e": "Step 1: C, B ki behen hai, isliye C, A ki bua hai. Step 2: Bua ke liye A nephew (bhatija) hai. Atah Nephew.",
+    "topic_tag": "reasoning.blood_relations.family_relationships"
   },
   {
     "p_id": "bssc_cgl_adv_reason_31",

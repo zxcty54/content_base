@@ -1,59 +1,33 @@
 {
   "bpsc": {
-    "title": "🏛️ BPSC PCS Special Zone",
-    "total_sets": 15,
-    "path_prefix": "sectional_mock/bpsc/cce/set",
+    "title": "🏛️ BPSC CCE — Full Prelims Mocks",
+    "total_sets": 3,
+    "path_prefix": "sectional_mock/bpsc/cce/full/set",
     "set_numbers": [
       1,
       2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      14,
-      18,
-      19,
-      22,
-      23,
-      26,
-      28
+      3
     ],
     "sub_exam": "CCE",
-    "sub_exam_badge": "PRELIMS + MAINS"
+    "sub_exam_badge": "PRELIMS"
   },
   "bpsc_aedo": [
     {
-      "title": "📐 Quantitative Aptitude Sets",
+      "title": "📜 Prelims Full Sets",
       "sets": 5,
-      "folder": "sectional_mock/bpsc/aedo/aptitude",
-      "sub_exam": "AEO",
-      "sub_exam_badge": "AGRI EXTENSION OFFICER"
-    },
-    {
-      "title": "🧠 General Reasoning Sets",
-      "sets": 5,
-      "folder": "sectional_mock/bpsc/aedo/reasoning",
-      "sub_exam": "AEO",
-      "sub_exam_badge": "AGRI EXTENSION OFFICER"
-    },
-    {
-      "title": "📖 General English Sets",
-      "sets": 5,
-      "folder": "sectional_mock/bpsc/aedo/english",
-      "sub_exam": "AEO",
-      "sub_exam_badge": "AGRI EXTENSION OFFICER"
-    },
-    {
-      "title": "📝 सामान्य हिंदी Sets",
-      "sets": 5,
-      "folder": "sectional_mock/bpsc/aedo/hindi",
-      "sub_exam": "AEO",
-      "sub_exam_badge": "AGRI EXTENSION OFFICER"
+      "folder": "sectional_mock/bpsc/aedo/prelims",
+      "sub_exam": "AEDO",
+      "sub_exam_badge": "ASSISTANT EDUCATION DEVELOPMENT OFFICER"
     }
   ],
   "ssc": [
+    {
+      "title": "📝 SSC CGL — Full Tier 1 Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/ssc/cgl/full",
+      "sub_exam": "CGL",
+      "sub_exam_badge": "TIER 1"
+    },
     {
       "title": "⚡ General Reasoning Sets",
       "sets": 5,
@@ -72,6 +46,13 @@
   ],
   "ssc_gd": [
     {
+      "title": "📝 SSC GD — Full CBE Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/ssc/gd/full",
+      "sub_exam": "GD",
+      "sub_exam_badge": "CONSTABLE"
+    },
+    {
       "title": "📐 SSC GD — Mathematics Sets",
       "sets": 5,
       "folder": "sectional_mock/ssc/gd/mathematics",
@@ -87,6 +68,13 @@
     }
   ],
   "bssc_cgl": [
+    {
+      "title": "📝 BSSC CGL — Full Prelims Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/bssc/cgl/full",
+      "sub_exam": "CGL",
+      "sub_exam_badge": "GRADUATE LEVEL"
+    },
     {
       "title": "🧠 BSSC CGL Reasoning Sets",
       "sets": 5,
@@ -104,6 +92,13 @@
   ],
   "bssc_inter": [
     {
+      "title": "📝 BSSC Inter Level — Full Prelims Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/bssc/inter/full",
+      "sub_exam": "INTER",
+      "sub_exam_badge": "10+2 LEVEL"
+    },
+    {
       "title": "🧠 Mental Ability & Reasoning Sets",
       "sets": 5,
       "folder": "sectional_mock/bssc/inter/reasoning",
@@ -119,6 +114,13 @@
     }
   ],
   "bssc_ldc": [
+    {
+      "title": "📝 BSSC LDC — Full Mocks",
+      "sets": 1,
+      "folder": "sectional_mock/bssc/ldc/full",
+      "sub_exam": "LDC",
+      "sub_exam_badge": "CLERK GRADE"
+    },
     {
       "title": "📐 General Mathematics Sets",
       "sets": 5,
@@ -142,6 +144,12 @@
     }
   ],
   "btsc": [
+    {
+      "title": "📝 Hostel Manager — Full CBT Mocks",
+      "sets": 1,
+      "folder": "sectional_mock/btsc/hostel_manager/full",
+      "sub_exam": "HOSTEL MANAGER"
+    },
     {
       "title": "🏨 Hostel Manager — Hotel Management, Nutrition & Safety Sets",
       "sets": 5,
@@ -169,6 +177,13 @@
   ],
   "rrb_ntpc": [
     {
+      "title": "📝 RRB NTPC UG — Full CBT-1 Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/rrb/ntpc/full",
+      "sub_exam": "NTPC UG",
+      "sub_exam_badge": "CBT-1"
+    },
+    {
       "title": "📐 RRB NTPC UG — Mathematics Sets",
       "sets": 5,
       "folder": "sectional_mock/rrb/ntpc/mathematics",
@@ -185,6 +200,13 @@
   ],
   "rrb_ntpc_graduate": [
     {
+      "title": "📝 RRB NTPC Graduate — Full CBT-1 Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/rrb/ntpc_graduate/full",
+      "sub_exam": "NTPC GRADUATE",
+      "sub_exam_badge": "CBT-1"
+    },
+    {
       "title": "📐 RRB NTPC Graduate — Mathematics Sets",
       "sets": 5,
       "folder": "sectional_mock/rrb/ntpc_graduate/mathematics",
@@ -200,6 +222,13 @@
     }
   ],
   "rrb_alp": [
+    {
+      "title": "📝 RRB ALP — Full CBT-1 Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/rrb/alp/full",
+      "sub_exam": "ALP",
+      "sub_exam_badge": "CBT-1"
+    },
     {
       "title": "📐 RRB ALP — Mathematics Sets",
       "sets": 5,
@@ -224,6 +253,13 @@
   ],
   "rrb_group_d": [
     {
+      "title": "📝 RRB Group D — Full CBT Mocks",
+      "sets": 2,
+      "folder": "sectional_mock/rrb/group_d/full",
+      "sub_exam": "GROUP D",
+      "sub_exam_badge": "CBT-1"
+    },
+    {
       "title": "📐 RRB Group D — Mathematics Sets",
       "sets": 5,
       "folder": "sectional_mock/rrb/group_d/mathematics",
@@ -247,25 +283,38 @@
   ],
   "bihar_amin": [
     {
+      "title": "📝 Bihar Amin — Full CBT Mocks",
+      "sets": 1,
+      "folder": "sectional_mock/bihar_amin/full"
+    },
+    {
       "title": "🧭 Bihar Amin Practice Sets",
       "sets": 5,
-      "folder": "sectional_mock/bihar_amin"
+      "folder": "sectional_mock/bihar_amin/practice"
     }
   ],
-  "bihar_si": [
-    {
-      "title": "🎯 Bihar SI Practice Sets",
-      "sets": 2,
-      "folder": "sectional_mock/bihar_si",
-      "upcoming_sets": 3,
-      "upcoming_text": "Live Tomorrow 8 PM"
-    }
-  ],
+  "bihar_si": {
+    "title": "🎯 Bihar SI — Full Prelims Mocks",
+    "sets": 5,
+    "folder": "sectional_mock/bihar_si/full",
+    "sub_exam": "SI",
+    "sub_exam_badge": "SUB INSPECTOR"
+  },
   "bihar_constable": [
     {
-      "title": "🚓 Bihar Police Constable Mock Sets",
+      "title": "📝 Bihar Police Constable — Full Written Mocks",
+      "sets": 1,
+      "folder": "sectional_mock/bihar_constable/full"
+    },
+    {
+      "title": "➗ Bihar Police Constable — Mathematics Sectional",
       "sets": 5,
-      "folder": "sectional_mock/bihar_constable"
+      "folder": "sectional_mock/bihar_constable/mathematics"
+    },
+    {
+      "title": "🧠 Bihar Police Constable — Reasoning Sectional",
+      "sets": 5,
+      "folder": "sectional_mock/bihar_constable/reasoning"
     }
   ]
 }
