@@ -1,0 +1,600 @@
+[
+  {
+    "qe": "The electrical resistivity of a semiconductor is:",
+    "qh": "अर्धचालक की विद्युत प्रतिरोधकता होती है:",
+    "o": [
+      "lower than that of a conductor",
+      "between that of a conductor and an insulator",
+      "higher than that of an insulator",
+      "always zero"
+    ],
+    "a": 1,
+    "e": "Semiconductor me resistivity conductor se zyada aur insulator se kam hoti hai; temperature aur doping se badalti hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "An intrinsic semiconductor is one that is:",
+    "qh": "नैज (intrinsic) अर्धचालक वह है जो:",
+    "o": [
+      "heavily doped with donors",
+      "made only of metals",
+      "chemically pure and has no added impurities",
+      "always a perfect insulator"
+    ],
+    "a": 2,
+    "e": "Intrinsic semiconductor pure hota hai; silicon ya germanium me electrons aur holes thermal energy se banate hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Doping a semiconductor means:",
+    "qh": "अर्धचालक को डोप करने का अर्थ है:",
+    "o": [
+      "removing all atoms from it",
+      "melting it into a metal",
+      "making it perfectly insulating",
+      "adding a small amount of impurity to change its conductivity"
+    ],
+    "a": 3,
+    "e": "Doping se charge carriers ki sankhya control hoti hai, isliye conductivity badh jati hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "An n-type semiconductor is obtained by doping silicon with a:",
+    "qh": "सिलिकॉन को किसके साथ डोप करने पर n-प्रकार का अर्धचालक मिलता है?",
+    "o": [
+      "pentavalent impurity such as phosphorus",
+      "trivalent impurity such as boron",
+      "noble gas such as argon",
+      "heavy metal such as lead"
+    ],
+    "a": 0,
+    "e": "Pentavalent atom ek extra electron deta hai; isliye n-type me electrons majority carriers hote hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A p-type semiconductor is obtained by doping silicon with a:",
+    "qh": "सिलिकॉन को किसके साथ डोप करने पर p-प्रकार का अर्धचालक मिलता है?",
+    "o": [
+      "pentavalent impurity such as phosphorus",
+      "trivalent impurity such as boron",
+      "monovalent metal such as sodium",
+      "inert gas such as neon"
+    ],
+    "a": 1,
+    "e": "Trivalent atom me ek electron ki kami hoti hai, isliye hole ban jata hai; p-type me holes majority carriers hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "In a p-type semiconductor, the majority charge carriers are:",
+    "qh": "p-प्रकार के अर्धचालक में बहुसंख्यक आवेश वाहक होते हैं:",
+    "o": [
+      "free electrons",
+      "protons",
+      "holes",
+      "negative ions"
+    ],
+    "a": 2,
+    "e": "p-type me holes ki sankhya electrons se zyada hoti hai; holes ko positive charge carrier maana jata hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A p-n junction is formed when:",
+    "qh": "p-n संधि कब बनती है?",
+    "o": [
+      "two metals are welded",
+      "two insulators are pressed",
+      "a conductor is dipped in an electrolyte",
+      "a p-type and an n-type semiconductor are joined together"
+    ],
+    "a": 3,
+    "e": "p aur n regions ke contact par electrons aur holes diffuse karke depletion region banate hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "The depletion region of a p-n junction contains:",
+    "qh": "p-n संधि के अवक्षय क्षेत्र में होते हैं:",
+    "o": [
+      "uncovered immobile ions and very few free charge carriers",
+      "a high density of free electrons only",
+      "only holes",
+      "a perfect vacuum"
+    ],
+    "a": 0,
+    "e": "Diffusion ke baad donor aur acceptor ions fix reh jate hain; free carriers ki sankhya bahut kam ho jati hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "The barrier potential of a p-n junction:",
+    "qh": "p-n संधि का अवरोध विभव:",
+    "o": [
+      "helps electrons cross freely in both directions",
+      "opposes the further diffusion of charge carriers across the junction",
+      "is always zero",
+      "exists only in metals"
+    ],
+    "a": 1,
+    "e": "Depletion region ka electric field diffusion ke against hota hai; isi wajah se barrier potential banta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "When a p-n junction diode is forward biased:",
+    "qh": "जब p-n संधि डायोड अग्र अभिनत होता है:",
+    "o": [
+      "the depletion region widens and current stops",
+      "the diode behaves as an insulator",
+      "the barrier potential is reduced and current flows easily",
+      "only holes flow in reverse"
+    ],
+    "a": 2,
+    "e": "Forward bias me p side battery ke positive aur n side negative se judta hai; barrier kam ho jata hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "When a p-n junction diode is reverse biased:",
+    "qh": "जब p-n संधि डायोड पश्च अभिनत होता है:",
+    "o": [
+      "a large current flows easily",
+      "the diode acts as a conductor",
+      "the barrier potential disappears",
+      "the depletion region widens and only a tiny leakage current flows"
+    ],
+    "a": 3,
+    "e": "Reverse bias me barrier badh jata hai; sirf minority carriers se bahut chhota current flow hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A p-n junction diode acts like a:",
+    "qh": "p-n संधि डायोड किसकी तरह व्यवहार करता है?",
+    "o": [
+      "one-way valve for electric current",
+      "bidirectional conductor",
+      "perfect insulator at all times",
+      "source of alternating current"
+    ],
+    "a": 0,
+    "e": "Diode forward bias me current pass karta hai aur reverse bias me rokta hai; isliye one-way valve jaisa hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A rectifier is a device used to:",
+    "qh": "दिष्टकारी (rectifier) वह युक्ति है जो:",
+    "o": [
+      "convert direct current into alternating current",
+      "convert alternating current into direct current",
+      "amplify sound",
+      "store electric charge permanently"
+    ],
+    "a": 1,
+    "e": "Rectifier diodes AC ke negative half ko reverse karke DC output dete hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A half-wave rectifier uses:",
+    "qh": "अर्ध-तरंग दिष्टकारी में प्रयोग होता है:",
+    "o": [
+      "two diodes only",
+      "four diodes only",
+      "one diode",
+      "a transistor only"
+    ],
+    "a": 2,
+    "e": "Half-wave rectifier ek diode se AC ke sirf ek half-cycle ko pass karta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A full-wave bridge rectifier uses:",
+    "qh": "पूर्ण-तरंग ब्रिज दिष्टकारी में प्रयोग होते हैं:",
+    "o": [
+      "one diode",
+      "two diodes always",
+      "no diodes",
+      "four diodes"
+    ],
+    "a": 3,
+    "e": "Bridge rectifier me char diodes AC ke dono half-cycles ko same direction me bhejte hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A Zener diode is commonly used as a:",
+    "qh": "जेनर डायोड का सामान्य उपयोग किस रूप में होता है?",
+    "o": [
+      "voltage regulator",
+      "light detector",
+      "sound amplifier",
+      "motor"
+    ],
+    "a": 0,
+    "e": "Zener reverse breakdown region me voltage ko lagbhag constant rakhta hai, isliye voltage regulator banta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "An LED emits light when it is:",
+    "qh": "एलईडी प्रकाश उत्सर्जित करती है जब वह:",
+    "o": [
+      "reverse biased",
+      "forward biased",
+      "kept at absolute zero",
+      "connected to an insulator"
+    ],
+    "a": 1,
+    "e": "Forward bias me electrons aur holes junction par recombine hote hain aur energy photon ke roop me nikalti hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "LEDs are commonly made from compounds such as:",
+    "qh": "एलईडी आमतौर पर किस प्रकार के यौगिकों से बनाई जाती हैं?",
+    "o": [
+      "sodium chloride and calcium carbonate",
+      "copper sulphate and zinc",
+      "gallium arsenide and gallium phosphide",
+      "pure iron and carbon"
+    ],
+    "a": 2,
+    "e": "GaAs, GaP aur GaN jaise direct-bandgap semiconductors se LED ki colour aur efficiency control hoti hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A solar cell converts:",
+    "qh": "सौर सेल किसे परिवर्तित करता है?",
+    "o": [
+      "electrical energy into light energy",
+      "heat energy into sound energy",
+      "nuclear energy into light energy",
+      "light energy into electrical energy"
+    ],
+    "a": 3,
+    "e": "Solar cell p-n junction me photoelectric effect se light ko current/voltage me badalta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A photodiode is normally operated in:",
+    "qh": "फोटोडायोड को सामान्यतः किस स्थिति में संचालित किया जाता है?",
+    "o": [
+      "reverse bias",
+      "forward bias only",
+      "zero bias always",
+      "a magnetic field only"
+    ],
+    "a": 0,
+    "e": "Reverse bias me dark current kam hota hai; light padne par minority carriers badhkar current detect hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A transistor can be used as:",
+    "qh": "ट्रांजिस्टर का उपयोग किस रूप में किया जा सकता है?",
+    "o": [
+      "only a resistor",
+      "an amplifier or an electronic switch",
+      "only a battery",
+      "only a transformer"
+    ],
+    "a": 1,
+    "e": "Transistor base current se collector current control karta hai; isliye amplification aur switching dono possible hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A bipolar junction transistor has three regions called:",
+    "qh": "द्विध्रुवीय संधि ट्रांजिस्टर के तीन क्षेत्र होते हैं:",
+    "o": [
+      "anode, cathode and gate",
+      "source, drain and gate",
+      "emitter, base and collector",
+      "primary, secondary and core"
+    ],
+    "a": 2,
+    "e": "Emitter carriers inject karta hai, base control karta hai aur collector unhe collect karta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "In a transistor, the base region is:",
+    "qh": "ट्रांजिस्टर में आधार (base) क्षेत्र होता है:",
+    "o": [
+      "very thick and heavily doped",
+      "made of an insulator",
+      "the largest region",
+      "very thin and lightly doped"
+    ],
+    "a": 3,
+    "e": "Base patla aur lightly doped hota hai taaki emitter se aaye carriers collector tak pahunch sakein.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A MOSFET is a semiconductor device whose channel is controlled by:",
+    "qh": "MOSFET एक अर्धचालक युक्ति है जिसका चैनल किससे नियंत्रित होता है?",
+    "o": [
+      "an applied gate voltage",
+      "a magnetic field only",
+      "light intensity only",
+      "mechanical pressure only"
+    ],
+    "a": 0,
+    "e": "MOSFET me gate voltage se channel ki conductivity control hoti hai; isliye ye voltage-controlled device hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "An AND gate gives a high output only when:",
+    "qh": "AND गेट उच्च निर्गम तभी देता है जब:",
+    "o": [
+      "any one input is high",
+      "all of its inputs are high",
+      "all inputs are low",
+      "its inputs are unconnected"
+    ],
+    "a": 1,
+    "e": "AND gate ka output 1 sirf tab hota hai jab saare inputs 1 hote hain.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "An OR gate gives a high output when:",
+    "qh": "OR गेट उच्च निर्गम तब देता है जब:",
+    "o": [
+      "all inputs are low",
+      "all inputs are high only",
+      "at least one input is high",
+      "no input is connected"
+    ],
+    "a": 2,
+    "e": "OR gate me koi bhi ek input 1 hone par output 1 ho jata hai.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "A NOT gate:",
+    "qh": "NOT गेट:",
+    "o": [
+      "adds two inputs",
+      "keeps the output always high",
+      "works only with three inputs",
+      "inverts the input signal"
+    ],
+    "a": 3,
+    "e": "NOT gate ka output input ka opposite hota hai; 0 par 1 aur 1 par 0.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "Which logic gate is called a universal gate because any other logic gate can be built from it?",
+    "qh": "किस लॉजिक गेट को सार्वभौमिक गेट कहा जाता है क्योंकि उससे कोई भी अन्य लॉजिक गेट बनाया जा सकता है?",
+    "o": [
+      "NAND gate",
+      "AND gate",
+      "OR gate",
+      "XOR gate"
+    ],
+    "a": 0,
+    "e": "NAND (aur NOR) se AND, OR, NOT sab ban sakte hain, isliye inhe universal gates kehte hain.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "An integrated circuit (IC) is:",
+    "qh": "एकीकृत परिपथ (IC) क्या है?",
+    "o": [
+      "a circuit made only of wires",
+      "a complete circuit with many components fabricated on a single semiconductor chip",
+      "a large collection of separate transformers",
+      "a device that stores only light"
+    ],
+    "a": 1,
+    "e": "IC me transistors, resistors aur connections ek hi silicon chip par banaye jate hain; isse electronics chhota aur fast hua.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A microprocessor is best described as:",
+    "qh": "माइक्रोप्रोसेसर को सबसे अच्छी तरह कैसे वर्णित किया जाता है?",
+    "o": [
+      "a single transistor used as a switch",
+      "a type of battery",
+      "a central processing unit built on a single integrated circuit",
+      "a mechanical relay"
+    ],
+    "a": 2,
+    "e": "Microprocessor ek IC par bana CPU hai jo instructions execute karta hai; computer aur phone isi se chalte hain.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "Unlike a metal, a semiconductor's resistance usually decreases when it is heated because:",
+    "qh": "धातु की तुलना में अर्धचालक का प्रतिरोध गर्म करने पर सामान्यतः कम क्यों हो जाता है?",
+    "o": [
+      "its atoms stop vibrating completely",
+      "its electrons become heavier",
+      "more electron-hole pairs are generated, increasing the number of charge carriers",
+      "doping increases with temperature"
+    ],
+    "a": 2,
+    "e": "Heat se semiconductor me zyada electron-hole pairs banate hain. Charge carriers badhne se conductivity badhti hai aur resistance ghat jati hai; metals me opposite hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "To use an npn transistor as a switch in the ON state, its base-emitter junction must be:",
+    "qh": "npn ट्रांजिस्टर को ON अवस्था के स्विच की तरह उपयोग करने के लिए उसकी आधार-उत्सर्जक संधि होनी चाहिए:",
+    "o": [
+      "reverse biased",
+      "at zero bias",
+      "broken down permanently",
+      "forward biased"
+    ],
+    "a": 3,
+    "e": "ON state me emitter se electrons base me inject hone chahiye. Iske liye base-emitter junction forward biased hona zaroori hai, tabhi collector current behta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A Zener diode keeps the voltage across a load nearly constant even when the input voltage varies because it operates:",
+    "qh": "जेनर डायोड इनपुट वोल्टेज बदलने पर भी लोड के across वोल्टेज लगभग स्थिर क्यों रखता है?",
+    "o": [
+      "in reverse breakdown",
+      "in forward conduction only",
+      "as a perfect insulator",
+      "without any current"
+    ],
+    "a": 0,
+    "e": "Reverse breakdown region me Zener diode ka voltage lagbhag constant rehta hai. Input badhne par extra current diode se nikal jata hai aur load voltage stable rehta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "The output of a solar cell increases on a brighter day because:",
+    "qh": "अधिक चमकदार दिन में सौर सेल का उत्पादन क्यों बढ़ जाता है?",
+    "o": [
+      "the cell's band gap increases with light",
+      "more light generates more electron-hole pairs",
+      "the cell becomes a conductor",
+      "the Sun's photons carry no energy"
+    ],
+    "a": 1,
+    "e": "Zyada light intensity se zyada photons absorb hote hain aur zyada electron-hole pairs bante hain. Isse current aur output power badh jati hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A MOSFET is preferred over a bipolar transistor in many digital circuits because it is:",
+    "qh": "कई डिजिटल परिपथों में MOSFET को द्विध्रुवीय ट्रांजिस्टर पर प्राथमिकता क्यों दी जाती है?",
+    "o": [
+      "current-controlled and needs a large base current",
+      "unable to switch rapidly",
+      "voltage-controlled and draws very little gate current",
+      "made only of insulating material"
+    ],
+    "a": 2,
+    "e": "MOSFET ka gate insulated hota hai, isliye gate current lagbhag zero hota hai aur ye voltage se control hota hai. Isse digital circuits me power loss kam hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A NAND gate with both its inputs joined together behaves as:",
+    "qh": "जब NAND गेट के दोनों इनपुट आपस में जोड़ दिए जाएँ, तो वह किसकी तरह व्यवहार करता है?",
+    "o": [
+      "an OR gate",
+      "an AND gate",
+      "a NOR gate",
+      "a NOT gate"
+    ],
+    "a": 3,
+    "e": "Dono inputs same honge to NAND ka output us input ka ulta hoga: 0 par 1 aur 1 par 0. Yahi NOT gate ka behaviour hai.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "Assertion (A): The conductivity of a semiconductor increases when it is heated.\nReason (R): Heating reduces the number of charge carriers.",
+    "qh": "अभिकथन (A): अर्धचालक को गर्म करने पर उसकी चालकता बढ़ जाती है।\nकारण (R): गर्म करने से आवेश वाहकों की संख्या घट जाती है।",
+    "o": [
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 0,
+    "e": "Heating se electron-hole pairs badhte hain, isliye conductivity badhti hai. R ulta keh raha hai, isliye false hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Assertion (A): A p-n junction diode conducts easily in forward bias but not in reverse bias.\nReason (R): The depletion region widens in reverse bias.",
+    "qh": "अभिकथन (A): p-n संधि डायोड अग्र अभिनत में आसानी से चालन करता है, पश्च अभिनत में नहीं।\nकारण (R): पश्च अभिनत में अवक्षय क्षेत्र चौड़ा हो जाता है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "Reverse bias me barrier badh jata hai aur depletion region widen hoti hai, isliye current bahut kam. Forward bias me barrier kam hota hai. R sahi explanation hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Assertion (A): A transistor can amplify a signal.\nReason (R): A small base current controls a much larger collector current.",
+    "qh": "अभिकथन (A): ट्रांजिस्टर किसी संकेत को प्रवर्धित कर सकता है।\nकारण (R): छोटी आधार धारा बहुत बड़ी संग्राहक धारा को नियंत्रित करती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Transistor me base current ka chhota change collector current me bada change laata hai; isi current gain se amplification hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Consider the following statements:\n1. In an n-type semiconductor, electrons are the majority carriers.\n2. In a p-type semiconductor, holes are the majority carriers.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. n-प्रकार अर्धचालक में इलेक्ट्रॉन बहुसंख्यक वाहक होते हैं।\n2. p-प्रकार अर्धचालक में होल बहुसंख्यक वाहक होते हैं।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "Pentavalent doping se n-type me electrons badhte hain; trivalent doping se p-type me holes badhte hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Consider the following statements:\n1. An LED emits light when forward biased.\n2. A solar cell works on the photovoltaic effect.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. एलईडी अग्र अभिनत होने पर प्रकाश उत्सर्जित करती है।\n2. सौर सेल फोटोवोल्टिक प्रभाव पर काम करता है।",
+    "o": [
+      "Both 1 and 2",
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "LED forward bias me electron-hole recombination se light deti hai. Solar cell light absorb karke electron-hole pairs se voltage/current banata hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Consider the following statements:\n1. NAND is called a universal logic gate.\n2. An XOR gate gives output 1 when both inputs are equal.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. NAND को सार्वभौमिक लॉजिक गेट कहा जाता है।\n2. XOR गेट दोनों इनपुट समान होने पर निर्गम 1 देता है।",
+    "o": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "NAND se saare basic gates ban sakte hain, isliye universal hai. XOR inputs alag hone par 1 deta hai; same inputs par 0.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "The colour of light emitted by an LED depends mainly on:",
+    "qh": "एलईडी से निकलने वाले प्रकाश का रंग मुख्यतः किस पर निर्भर करता है?",
+    "o": [
+      "the thickness of its connecting wires",
+      "the direction of the current only",
+      "the band gap of the semiconductor material",
+      "the size of the plastic casing"
+    ],
+    "a": 2,
+    "e": "Recombination me electron ki energy band gap ke barabar photon banati hai. Different band gaps different wavelengths/colours dete hain, isliye material se colour decide hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A capacitor filter is used after a rectifier to:",
+    "qh": "दिष्टकारी के बाद कैपेसिटर फिल्टर का उपयोग किस लिए किया जाता है?",
+    "o": [
+      "increase the AC ripple",
+      "convert DC back into AC",
+      "amplify the signal",
+      "smooth the pulsating DC output"
+    ],
+    "a": 3,
+    "e": "Rectifier pulsating DC deta hai. Capacitor charge-discharge karke voltage ke fluctuations ko smooth karta hai, isliye output zyada steady DC jaisa ho jata hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "In a common-emitter amplifier, the output voltage is:",
+    "qh": "कॉमन-एमिटर प्रवर्धक में निर्गम वोल्टेज:",
+    "o": [
+      "180° out of phase with the input voltage",
+      "in phase with the input voltage",
+      "always zero",
+      "independent of the input"
+    ],
+    "a": 0,
+    "e": "Input badhne par base current badhta hai, collector current badhta hai aur collector voltage ghatta hai. Isliye output input ke opposite phase me hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A transistor operating in the cutoff region behaves like:",
+    "qh": "कटऑफ क्षेत्र में काम करने वाला ट्रांजिस्टर किसकी तरह व्यवहार करता है?",
+    "o": [
+      "a closed switch",
+      "an open switch",
+      "a perfect conductor",
+      "an amplifier with maximum gain"
+    ],
+    "a": 1,
+    "e": "Cutoff me base-emitter junction forward biased nahi hota, isliye collector current lagbhag zero. Tab transistor open switch jaisa kaam karta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  }
+]

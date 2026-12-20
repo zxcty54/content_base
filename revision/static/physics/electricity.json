@@ -466,5 +466,213 @@
     "a": 0,
     "e": "Concept: Horsepower ek power ka purana (British) unit hai jo motors, engines aur pumps ke rating me chalta hai. 1 horsepower = 746 watt hota hai (metric me 735.5 W). Isliye 2 HP = 2 * 746 = 1492 W. Aam taur par log isko 1500 W maan lete hain (round figure), par exact value se sawal poochte hain to 1492 W sahi hota hai. Doosre options: 746 W sirf 1 HP hai, 1000 W kuch aur standard hai (1 kW), 1500 W round kiya hua jawab hai. Exam point: '1 HP = 746 W, isliye 2 HP = 1492 W'.",
     "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "In most homes, lights and fans are connected in parallel rather than in series because in a parallel circuit:",
+    "qh": "अधिकांश घरों में लाइट और पंखे श्रेणी की बजाय समांतर में जोड़े जाते हैं क्योंकि समांतर परिपथ में:",
+    "o": [
+      "each appliance gets the full supply voltage and can be switched independently",
+      "the same current flows through every appliance",
+      "the total resistance keeps increasing with every appliance",
+      "one failed appliance stops all the others"
+    ],
+    "a": 0,
+    "e": "Parallel me har appliance ko poora supply voltage milta hai aur har switch apne circuit ko alag control karta hai; isliye ek kharab ho to baaki chalte rehte hain.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "A bird standing on a single high-voltage wire is usually not electrocuted because:",
+    "qh": "एक पक्षी एक ही उच्च-वोल्टेज तार पर खड़ा होने पर सामान्यतः विद्युताघात से क्यों नहीं मरता?",
+    "o": [
+      "its feathers are perfect insulators",
+      "its body is at nearly the same potential as the wire, so no significant current flows through it",
+      "the wire carries no current at all",
+      "the voltage of the wire becomes zero when a bird touches it"
+    ],
+    "a": 1,
+    "e": "Bird ke dono pair ek hi wire par hain, isliye body ke across potential difference lagbhag zero hai aur body se current nahi behta. Do wires ya wire aur earth ke beech gap ho to khatra hota hai.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "A capacitor blocks steady direct current after it is fully charged but allows alternating current to pass because:",
+    "qh": "पूरी तरह चार्ज होने के बाद कैपेसिटर स्थिर दिष्ट धारा को रोकता है, पर प्रत्यावर्ती धारा को जाने देता है क्योंकि:",
+    "o": [
+      "its dielectric becomes a conductor only for AC",
+      "AC always has a higher voltage than DC",
+      "it charges once under DC, but under AC it keeps charging and discharging",
+      "it stores current instead of charge"
+    ],
+    "a": 2,
+    "e": "DC me capacitor ek baar charge hokar circuit ko tod deta hai. AC me polarity baar-baar badalti hai, isliye capacitor charge-discharge karta rehta hai aur current lagta rehta hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "A short circuit can start a fire mainly because:",
+    "qh": "शॉर्ट सर्किट मुख्य रूप से आग लगा सकता है क्योंकि:",
+    "o": [
+      "the circuit voltage becomes zero",
+      "the current becomes too small to flow",
+      "the fuse increases the resistance",
+      "very low resistance causes a very large current and rapid heating"
+    ],
+    "a": 3,
+    "e": "Short circuit me resistance bahut kam ho jati hai; isliye current bahut zyada badh jata hai aur wire me I²R heat tezi se paida hoti hai.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "The top of a lightning conductor is made pointed because:",
+    "qh": "तड़ित चालक का ऊपरी सिरा नुकीला बनाया जाता है क्योंकि:",
+    "o": [
+      "charge concentrates at sharp points and leaks into the air, reducing charge build-up",
+      "pointed metal attracts lightning more strongly",
+      "a pointed tip has infinite resistance",
+      "it stops all electric current from passing"
+    ],
+    "a": 0,
+    "e": "Nukile sire par electric field zyada hota hai; charge hawa me leak hone lagta hai, isliye building par charge ka jamav kam ho jata hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "A rubbed balloon attracts tiny pieces of paper because:",
+    "qh": "रगड़ा हुआ गुब्बारा कागज के छोटे टुकड़ों को आकर्षित करता है क्योंकि:",
+    "o": [
+      "the paper is permanently magnetized",
+      "the charged balloon polarizes the paper and induces an opposite charge on its near side",
+      "the balloon loses all its charge to the paper",
+      "gravity becomes stronger near the balloon"
+    ],
+    "a": 1,
+    "e": "Charged balloon ke paas aane par paper ke andar charge redistribute hota hai; near side par opposite charge aa jata hai aur attraction hoti hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "Assertion (A): The electric field inside a conductor in electrostatic equilibrium is zero.\nReason (R): Free electrons redistribute themselves until the internal field is cancelled.",
+    "qh": "अभिकथन (A): स्थिर विद्युत संतुलन में चालक के अंदर विद्युत क्षेत्र शून्य होता है।\nकारण (R): मुक्त इलेक्ट्रॉन तब तक पुनर्वितरित होते हैं जब तक आंतरिक क्षेत्र निरस्त न हो जाए।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Conductor ke free electrons field ke against move karke surface par arrange ho jate hain; andar net field zero ho jata hai. R sahi explanation hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "Assertion (A): A capacitor stores energy in its electric field.\nReason (R): Work is done in separating positive and negative charges on its plates.",
+    "qh": "अभिकथन (A): कैपेसिटर अपनी विद्युत क्षेत्र में ऊर्जा संचित करता है।\nकारण (R): उसकी प्लेटों पर धन और ऋण आवेशों को अलग करने में कार्य किया जाता है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true.",
+      "Both A and R are true, and R is the correct explanation of A."
+    ],
+    "a": 3,
+    "e": "Charging me battery charges ko plates par separate karti hai; ye energy electric field me store hoti hai. R sahi explanation hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "Assertion (A): Household appliances are connected in series.\nReason (R): In a parallel connection, each appliance receives the same supply voltage.",
+    "qh": "अभिकथन (A): घरेलू उपकरण श्रेणी में जोड़े जाते हैं।\nकारण (R): समांतर संयोजन में प्रत्येक उपकरण को समान आपूर्ति वोल्टेज मिलता है।",
+    "o": [
+      "A is false, but R is true.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false."
+    ],
+    "a": 0,
+    "e": "Household appliances parallel me hote hain taaki har ek ko full voltage mile aur alag switch ho sake. A false hai par R true.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Coulomb's law follows an inverse-square relation with distance.\n2. Electric potential is a scalar quantity.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. कूलॉम का नियम दूरी के साथ व्युत्क्रम-वर्ग संबंध दर्शाता है।\n2. विद्युत विभव एक अदिश राशि है।",
+    "o": [
+      "1 only",
+      "Both 1 and 2",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "Coulomb force 1/r² ke proportional hota hai. Electric potential energy per charge hai, isliye scalar hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Inserting a dielectric between capacitor plates increases its capacitance.\n2. Capacitors connected in parallel have the same voltage across them.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. कैपेसिटर प्लेटों के बीच परावैद्युत डालने से धारिता बढ़ जाती है।\n2. समांतर में जुड़े कैपेसिटरों के across वोल्टेज समान होता है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 2,
+    "e": "Dielectric electric field kam karta hai, isliye same charge par voltage ghatta hai aur C = Q/V badh jata hai. Parallel capacitors ke nodes same hote hain, isliye voltage same.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Alternating current changes its direction periodically.\n2. The standard AC frequency in India is 50 Hz.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. प्रत्यावर्ती धारा समय-समय पर अपनी दिशा बदलती है।\n2. भारत में मानक AC आवृत्ति 50 Hz है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "AC ka direction periodically badalta hai. India me domestic supply 50 Hz par hoti hai, yani ek second me 50 cycles.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "A capacitor in a camera flash is useful because it:",
+    "qh": "कैमरा फ्लैश में कैपेसिटर उपयोगी क्यों है?",
+    "o": [
+      "stores energy slowly and releases it very quickly",
+      "increases the battery voltage permanently",
+      "converts light into electricity",
+      "blocks all current forever"
+    ],
+    "a": 0,
+    "e": "Flash ke liye short time me high power chahiye. Capacitor charge hone me time leta hai, par discharge se ek hi flash me stored energy turant de deta hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "When a metal sphere is given an electric charge, the charge resides:",
+    "qh": "धातु के गोले को विद्युत आवेश देने पर आवेश रहता है:",
+    "o": [
+      "uniformly throughout its volume",
+      "on its outer surface",
+      "only at its centre",
+      "outside the sphere in the air"
+    ],
+    "a": 1,
+    "e": "Conductor ke andar field zero hota hai. Charges ek dusre ko repel karke surface par chale jate hain, isliye excess charge outer surface par rehta hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "The heating coil of an electric heater glows, but the connecting copper wire does not, because the coil:",
+    "qh": "इलेक्ट्रिक हीटर का हीटिंग कॉइल चमकता है, पर जोड़ने वाला तांबे का तार नहीं, क्योंकि कॉइल:",
+    "o": [
+      "carries no current",
+      "has a lower melting point only",
+      "has much higher resistance than the connecting wire",
+      "is connected in parallel with the wire"
+    ],
+    "a": 2,
+    "e": "Series me current same hota hai. Heat I²R se produce hoti hai; coil ki resistance wire se bahut zyada hai, isliye coil zyada garam hokar glow karta hai.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "A voltmeter is designed with very high resistance so that it:",
+    "qh": "वोल्टमीटर का प्रतिरोध बहुत अधिक रखा जाता है ताकि वह:",
+    "o": [
+      "allows maximum current to pass",
+      "changes the circuit voltage completely",
+      "works only on alternating current",
+      "draws very little current from the circuit being measured"
+    ],
+    "a": 3,
+    "e": "Voltmeter ko circuit ke across parallel me lagate hain. High resistance se usme negligible current jata hai, isliye measured voltage par asar nahi padta.",
+    "topic_tag": "physics.electricity.current_electricity"
   }
 ]

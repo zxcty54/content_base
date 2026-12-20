@@ -1,0 +1,527 @@
+[
+  {
+    "p_id": "ssc_cgl_reason_s2_01",
+    "qe": "Author : Book :: Architect : ?",
+    "qh": "लेखक : पुस्तक :: वास्तुकार : ?",
+    "oe": [
+      "Blueprint",
+      "Building",
+      "Engineer",
+      "Office"
+    ],
+    "oh": [
+      "नक्शा",
+      "भवन",
+      "इंजीनियर",
+      "कार्यालय"
+    ],
+    "a": 1,
+    "e": "Architect ka kaam/place Building hai, jaise Author ka Book. Isliye sahi vikalp 'Building' hai.",
+    "topic_tag": "reasoning.analogy.word_analogy",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_02",
+    "qe": "9 : 90 :: 11 : ?",
+    "qh": "संख्या संबंध पहचानिए: 9 : 90 :: 11 : ?",
+    "oe": [
+      "110",
+      "121",
+      "132",
+      "144"
+    ],
+    "oh": [
+      "110",
+      "121",
+      "132",
+      "144"
+    ],
+    "a": 2,
+    "e": "Pattern n(n + 1) hai: 9 ke liye 90, isliye 11 ke liye 132.",
+    "topic_tag": "reasoning.numeric_analogy.number_relationships",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_03",
+    "qe": "Find the next term: BD, FH, JL, ?",
+    "qh": "अगला पद ज्ञात कीजिए: BD, FH, JL, ?",
+    "oe": [
+      "MN",
+      "NO",
+      "OP",
+      "NP"
+    ],
+    "oh": [
+      "MN",
+      "NO",
+      "OP",
+      "NP"
+    ],
+    "a": 3,
+    "e": "Har baar pattern ke hisaab se agla term 'NP' aata hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_04",
+    "qe": "Find the missing number: 2, 6, 12, 20, ?",
+    "qh": "अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, ?",
+    "oe": [
+      "30",
+      "28",
+      "32",
+      "36"
+    ],
+    "oh": [
+      "30",
+      "28",
+      "32",
+      "36"
+    ],
+    "a": 0,
+    "e": "Series ka pattern n(n + 1) hai, isliye missing term 30 hai.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_05",
+    "qe": "If GOLD is coded as HPME, how is SILVER coded?",
+    "qh": "यदि GOLD को HPME लिखा जाता है, तो SILVER को कैसे लिखा जाएगा?",
+    "oe": [
+      "TJMVFS",
+      "TJMWFS",
+      "SJMWFS",
+      "TJMWFT"
+    ],
+    "oh": [
+      "TJMVFS",
+      "TJMWFS",
+      "SJMWFS",
+      "TJMWFT"
+    ],
+    "a": 1,
+    "e": "Har letter ko ek aage badhaya gaya hai (+1), isliye SILVER = TJMWFS.",
+    "topic_tag": "reasoning.coding.letter_coding",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_06",
+    "qe": "If A = 0, B = 1, ..., Z = 25, how is DOG coded?",
+    "qh": "यदि A = 0, B = 1, ..., Z = 25 है, तो DOG को कैसे कोडित किया जाएगा?",
+    "oe": [
+      "4-14-6",
+      "3-15-6",
+      "3-14-6",
+      "3-14-7"
+    ],
+    "oh": [
+      "4-14-6",
+      "3-15-6",
+      "3-14-6",
+      "3-14-7"
+    ],
+    "a": 2,
+    "e": "A=0 se D=3, O=14, G=6.",
+    "topic_tag": "reasoning.coding.number_coding",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_07",
+    "qe": "A is B's mother. C is B's sister. D is C's father. How is A related to D?",
+    "qh": "A, B की माता है। C, B की बहन है। D, C का पिता है। A, D से किस प्रकार संबंधित है?",
+    "oe": [
+      "Sister",
+      "Daughter",
+      "Mother",
+      "Wife"
+    ],
+    "oh": [
+      "बहन",
+      "पुत्री",
+      "माता",
+      "पत्नी"
+    ],
+    "a": 3,
+    "e": "A is the mother of B and C; D is the father of C, so A and D are husband and wife.",
+    "topic_tag": "reasoning.blood_relations.family_relationships",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_08",
+    "qe": "A person walks 5 km east, then turns left and walks 12 km. How far is he from the start?",
+    "qh": "एक व्यक्ति 5 किमी पूर्व चलता है, फिर बाएँ मुड़कर 12 किमी चलता है। वह प्रारंभ से कितनी दूर है?",
+    "oe": [
+      "13",
+      "17",
+      "7",
+      "12"
+    ],
+    "oh": [
+      "13",
+      "17",
+      "7",
+      "12"
+    ],
+    "a": 0,
+    "e": "5-12-13 right triangle, isliye distance/direction '13' hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_09",
+    "qe": "In a class of 50 students, B is 18th from the bottom. What is B's rank from the top?",
+    "qh": "50 छात्रों की कक्षा में B नीचे से 18वें स्थान पर है। ऊपर से B का स्थान क्या है?",
+    "oe": [
+      "32",
+      "33",
+      "34",
+      "31"
+    ],
+    "oh": [
+      "32",
+      "33",
+      "34",
+      "31"
+    ],
+    "a": 1,
+    "e": "50 - 18 + 1 = 33",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_10",
+    "qe": "Statements: Some cats are dogs. No dog is a cow. Conclusions: I. Some cats are not cows. II. No cat is a cow.",
+    "qh": "कथन: कुछ बिल्लियाँ कुत्ते हैं। कोई कुत्ता गाय नहीं है। निष्कर्ष: I. कुछ बिल्लियाँ गाय नहीं हैं। II. कोई बिल्ली गाय नहीं है।",
+    "oe": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither I nor II follows"
+    ],
+    "oh": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "न I न II अनुसरण करता है"
+    ],
+    "a": 2,
+    "e": "Syllogism ke niyamon se: Only I follows.",
+    "topic_tag": "reasoning.syllogism.logical_conclusions",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_11",
+    "qe": "Statements: P ≤ Q < R = S. Conclusions: I. P < R   II. Q < S. Which conclusion follows?",
+    "qh": "कथन: P ≤ Q < R = S। निष्कर्ष: I. P < R   II. Q < S। कौन-सा निष्कर्ष अनुसरण करता है?",
+    "oe": [
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "oh": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "न I न II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं"
+    ],
+    "a": 3,
+    "e": "Inequality chain se seedha compare karke: Both I and II follow.",
+    "topic_tag": "reasoning.inequality.coded_inequalities",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_12",
+    "qe": "Five friends P, Q, R, S and T sit in a row facing north. R is at the extreme right. Q is immediately left of R. P is second from the left. T is adjacent to P. Who is in the middle?",
+    "qh": "पाँच मित्र P, Q, R, S और T उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R सबसे दाएँ है। Q, R के ठीक बाएँ है। P बाएँ से दूसरे स्थान पर है। T, P के बगल में है। बीच में कौन है?",
+    "oe": [
+      "S",
+      "T",
+      "Q",
+      "P"
+    ],
+    "oh": [
+      "S",
+      "T",
+      "Q",
+      "P"
+    ],
+    "a": 0,
+    "e": "P, T, S, Q, R; middle is S.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_13",
+    "qe": "P is heavier than Q but lighter than R. S is lighter than Q. Who is the lightest?",
+    "qh": "P, Q से भारी है लेकिन R से हल्का है। S, Q से हल्का है। सबसे हल्का कौन है?",
+    "oe": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "oh": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "a": 1,
+    "e": "R > P > Q > S, so S.",
+    "topic_tag": "reasoning.ranking.position_and_order",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_14",
+    "qe": "P lives on floor 2. Q lives three floors above P. R lives immediately above Q. On which floor does R live?",
+    "qh": "P दूसरी मंज़िल पर रहता है। Q, P से तीन मंज़िल ऊपर रहता है। R, Q के ठीक ऊपर रहता है। R किस मंज़िल पर रहता है?",
+    "oe": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "oh": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "a": 2,
+    "e": "Q is on 5, R immediately above Q is on 6.",
+    "topic_tag": "reasoning.puzzles.arrangement_puzzles",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_15",
+    "qe": "Find the odd one out: 3, 5, 7, 11, 14",
+    "qh": "विषम संख्या चुनिए: 3, 5, 7, 11, 14",
+    "oe": [
+      "3",
+      "7",
+      "11",
+      "14"
+    ],
+    "oh": [
+      "3",
+      "7",
+      "11",
+      "14"
+    ],
+    "a": 3,
+    "e": "14 is composite; the rest are prime.",
+    "topic_tag": "reasoning.odd_one_out.odd_one_out",
+    "difficulty": "E"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_16",
+    "qe": "Which word comes last in dictionary order? Bark, Barn, Barrel, Barrier",
+    "qh": "शब्दकोश के अनुसार कौन-सा शब्द अंत में आएगा? Bark, Barn, Barrel, Barrier",
+    "oe": [
+      "Barrier",
+      "Bark",
+      "Barn",
+      "Barrel"
+    ],
+    "oh": [
+      "Barrier",
+      "Bark",
+      "Barn",
+      "Barrel"
+    ],
+    "a": 0,
+    "e": "Dictionary order me 'Barrier' sabse baad me aata hai.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_17",
+    "qe": "If 26 January 2024 was Friday, what day was 26 January 2025?",
+    "qh": "यदि 26 जनवरी 2024 को शुक्रवार था, तो 26 जनवरी 2025 को कौन-सा दिन था?",
+    "oe": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Thursday"
+    ],
+    "oh": [
+      "शनिवार",
+      "रविवार",
+      "सोमवार",
+      "गुरुवार"
+    ],
+    "a": 1,
+    "e": "2024 is a leap year, so 366 days = 2 odd days: Friday + 2 = Sunday.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_18",
+    "qe": "What is the smaller angle between the hour and minute hands at 5:20?",
+    "qh": "5:20 पर घंटे और मिनट की सुइयों के बीच छोटा कोण कितना है?",
+    "oe": [
+      "30",
+      "50",
+      "40",
+      "45"
+    ],
+    "oh": [
+      "30",
+      "50",
+      "40",
+      "45"
+    ],
+    "a": 2,
+    "e": "Angle = |30H - 5.5M|; 5:20 ke liye chhota angle 40° hai.",
+    "topic_tag": "reasoning.clock_and_calendar.clock_and_calendar",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_19",
+    "qe": "Statement: The price of petrol has increased by 10%. Conclusions: I. Transport cost may rise. II. People will stop using vehicles.",
+    "qh": "कथन: पेट्रोल की कीमत 10% बढ़ गई है। निष्कर्ष: I. परिवहन लागत बढ़ सकती है। II. लोग वाहनों का उपयोग बंद कर देंगे।",
+    "oe": [
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only I follows"
+    ],
+    "oh": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न I न II अनुसरण करता है",
+      "केवल I अनुसरण करता है"
+    ],
+    "a": 3,
+    "e": "Petrol mehnga hone se transport cost badh sakta hai; log vehicles use karna band karenge, ye pakka nahi.",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_20",
+    "qe": "If North is called South, South is called East, East is called West and West is called North, then actual East is called:",
+    "qh": "यदि उत्तर को दक्षिण, दक्षिण को पूर्व, पूर्व को पश्चिम और पश्चिम को उत्तर कहा जाए, तो वास्तविक पूर्व को क्या कहा जाएगा?",
+    "oe": [
+      "West",
+      "East",
+      "North",
+      "South"
+    ],
+    "oh": [
+      "पश्चिम",
+      "पूर्व",
+      "उत्तर",
+      "दक्षिण"
+    ],
+    "a": 0,
+    "e": "East ka naya naam West hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_21",
+    "qe": "Find the missing number: (2, 3, 13), (3, 4, 25), (4, 5, ?)",
+    "qh": "लुप्त संख्या ज्ञात कीजिए: (2, 3, 13), (3, 4, 25), (4, 5, ?)",
+    "oe": [
+      "29",
+      "41",
+      "36",
+      "45"
+    ],
+    "oh": [
+      "29",
+      "41",
+      "36",
+      "45"
+    ],
+    "a": 1,
+    "e": "Row ka third number = first^2 + second^2; 4^2 + 5^2 = 41.",
+    "topic_tag": "reasoning.number_series.number_series",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_22",
+    "qe": "A person facing East turns 135° anticlockwise. Which direction is he facing now?",
+    "qh": "East की ओर मुख करता व्यक्ति 135° anticlockwise घूमता है। अब वह किस दिशा में है?",
+    "oe": [
+      "North",
+      "South",
+      "North-West",
+      "East"
+    ],
+    "oh": [
+      "North",
+      "South",
+      "North-West",
+      "East"
+    ],
+    "a": 2,
+    "e": "East se 135° anticlockwise ghoomne par direction North-West ho jati hai.",
+    "topic_tag": "reasoning.direction_sense.direction_and_distance",
+    "difficulty": "M"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_23",
+    "qe": "If '+' means '×', '−' means '÷', '×' means '−' and '÷' means '+', then 12 ÷ 6 + 2 − 3 × 2 = ?",
+    "qh": "यदि '+' का अर्थ '×', '−' का अर्थ '÷', '×' का अर्थ '−' और '÷' का अर्थ '+' है, तो 12 ÷ 6 + 2 − 3 × 2 = ?",
+    "oe": [
+      "8",
+      "10",
+      "18",
+      "14"
+    ],
+    "oh": [
+      "8",
+      "10",
+      "18",
+      "14"
+    ],
+    "a": 3,
+    "e": "Symbols replace karke BODMAS se solve karne par answer milta hai.",
+    "topic_tag": "reasoning.logical_reasoning.general_problems",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_24",
+    "qe": "What is the value of x? I. x is a positive integer less than 3. II. x is even.",
+    "qh": "x का मान क्या है? I. x एक धनात्मक पूर्णांक है जो 3 से छोटा है। II. x सम है।",
+    "oe": [
+      "Both statements together are sufficient",
+      "I alone is sufficient",
+      "II alone is sufficient",
+      "Both statements together are not sufficient"
+    ],
+    "oh": [
+      "दोनों कथन मिलकर पर्याप्त हैं",
+      "केवल I पर्याप्त है",
+      "केवल II पर्याप्त है",
+      "दोनों कथन मिलकर भी पर्याप्त नहीं हैं"
+    ],
+    "a": 0,
+    "e": "x = 2",
+    "topic_tag": "reasoning.logical_reasoning.critical_reasoning",
+    "difficulty": "H"
+  },
+  {
+    "p_id": "ssc_cgl_reason_s2_25",
+    "qe": "Find the next term: B2, D6, F12, H20, ?",
+    "qh": "अगला पद ज्ञात कीजिए: B2, D6, F12, H20, ?",
+    "oe": [
+      "J28",
+      "J30",
+      "I30",
+      "J32"
+    ],
+    "oh": [
+      "J28",
+      "J30",
+      "I30",
+      "J32"
+    ],
+    "a": 1,
+    "e": "Letters apne pattern se chalte hain aur numbers squares/triangular pattern follow karte hain.",
+    "topic_tag": "reasoning.alphabetical_series.letter_patterns",
+    "difficulty": "M"
+  }
+]
