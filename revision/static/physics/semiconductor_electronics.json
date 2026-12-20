@@ -466,5 +466,135 @@
     "a": 3,
     "e": "Dono inputs same honge to NAND ka output us input ka ulta hoga: 0 par 1 aur 1 par 0. Yahi NOT gate ka behaviour hai.",
     "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "Assertion (A): The conductivity of a semiconductor increases when it is heated.\nReason (R): Heating reduces the number of charge carriers.",
+    "qh": "अभिकथन (A): अर्धचालक को गर्म करने पर उसकी चालकता बढ़ जाती है।\nकारण (R): गर्म करने से आवेश वाहकों की संख्या घट जाती है।",
+    "o": [
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 0,
+    "e": "Heating se electron-hole pairs badhte hain, isliye conductivity badhti hai. R ulta keh raha hai, isliye false hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Assertion (A): A p-n junction diode conducts easily in forward bias but not in reverse bias.\nReason (R): The depletion region widens in reverse bias.",
+    "qh": "अभिकथन (A): p-n संधि डायोड अग्र अभिनत में आसानी से चालन करता है, पश्च अभिनत में नहीं।\nकारण (R): पश्च अभिनत में अवक्षय क्षेत्र चौड़ा हो जाता है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "Reverse bias me barrier badh jata hai aur depletion region widen hoti hai, isliye current bahut kam. Forward bias me barrier kam hota hai. R sahi explanation hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Assertion (A): A transistor can amplify a signal.\nReason (R): A small base current controls a much larger collector current.",
+    "qh": "अभिकथन (A): ट्रांजिस्टर किसी संकेत को प्रवर्धित कर सकता है।\nकारण (R): छोटी आधार धारा बहुत बड़ी संग्राहक धारा को नियंत्रित करती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Transistor me base current ka chhota change collector current me bada change laata hai; isi current gain se amplification hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Consider the following statements:\n1. In an n-type semiconductor, electrons are the majority carriers.\n2. In a p-type semiconductor, holes are the majority carriers.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. n-प्रकार अर्धचालक में इलेक्ट्रॉन बहुसंख्यक वाहक होते हैं।\n2. p-प्रकार अर्धचालक में होल बहुसंख्यक वाहक होते हैं।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "Pentavalent doping se n-type me electrons badhte hain; trivalent doping se p-type me holes badhte hain.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Consider the following statements:\n1. An LED emits light when forward biased.\n2. A solar cell works on the photovoltaic effect.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. एलईडी अग्र अभिनत होने पर प्रकाश उत्सर्जित करती है।\n2. सौर सेल फोटोवोल्टिक प्रभाव पर काम करता है।",
+    "o": [
+      "Both 1 and 2",
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "LED forward bias me electron-hole recombination se light deti hai. Solar cell light absorb karke electron-hole pairs se voltage/current banata hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "Consider the following statements:\n1. NAND is called a universal logic gate.\n2. An XOR gate gives output 1 when both inputs are equal.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. NAND को सार्वभौमिक लॉजिक गेट कहा जाता है।\n2. XOR गेट दोनों इनपुट समान होने पर निर्गम 1 देता है।",
+    "o": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "NAND se saare basic gates ban sakte hain, isliye universal hai. XOR inputs alag hone par 1 deta hai; same inputs par 0.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "The colour of light emitted by an LED depends mainly on:",
+    "qh": "एलईडी से निकलने वाले प्रकाश का रंग मुख्यतः किस पर निर्भर करता है?",
+    "o": [
+      "the thickness of its connecting wires",
+      "the direction of the current only",
+      "the band gap of the semiconductor material",
+      "the size of the plastic casing"
+    ],
+    "a": 2,
+    "e": "Recombination me electron ki energy band gap ke barabar photon banati hai. Different band gaps different wavelengths/colours dete hain, isliye material se colour decide hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A capacitor filter is used after a rectifier to:",
+    "qh": "दिष्टकारी के बाद कैपेसिटर फिल्टर का उपयोग किस लिए किया जाता है?",
+    "o": [
+      "increase the AC ripple",
+      "convert DC back into AC",
+      "amplify the signal",
+      "smooth the pulsating DC output"
+    ],
+    "a": 3,
+    "e": "Rectifier pulsating DC deta hai. Capacitor charge-discharge karke voltage ke fluctuations ko smooth karta hai, isliye output zyada steady DC jaisa ho jata hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "In a common-emitter amplifier, the output voltage is:",
+    "qh": "कॉमन-एमिटर प्रवर्धक में निर्गम वोल्टेज:",
+    "o": [
+      "180° out of phase with the input voltage",
+      "in phase with the input voltage",
+      "always zero",
+      "independent of the input"
+    ],
+    "a": 0,
+    "e": "Input badhne par base current badhta hai, collector current badhta hai aur collector voltage ghatta hai. Isliye output input ke opposite phase me hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A transistor operating in the cutoff region behaves like:",
+    "qh": "कटऑफ क्षेत्र में काम करने वाला ट्रांजिस्टर किसकी तरह व्यवहार करता है?",
+    "o": [
+      "a closed switch",
+      "an open switch",
+      "a perfect conductor",
+      "an amplifier with maximum gain"
+    ],
+    "a": 1,
+    "e": "Cutoff me base-emitter junction forward biased nahi hota, isliye collector current lagbhag zero. Tab transistor open switch jaisa kaam karta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
   }
 ]

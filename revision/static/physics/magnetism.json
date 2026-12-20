@@ -1090,5 +1090,135 @@
     "a": 3,
     "e": "Iron ferromagnetic hai; external field me uske domains align ho jate hain aur strong attraction hoti hai. Copper ferromagnetic nahi hai, isliye noticeable attraction nahi dikhti.",
     "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "Assertion (A): A transformer can step up a steady direct voltage.\nReason (R): A transformer needs a changing magnetic flux to induce an EMF.",
+    "qh": "अभिकथन (A): ट्रांसफॉर्मर स्थिर दिष्ट वोल्टेज को बढ़ा सकता है।\nकारण (R): ट्रांसफॉर्मर को EMF प्रेरित करने के लिए बदलता चुंबकीय फ्लक्स चाहिए।",
+    "o": [
+      "A is false, but R is true.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false."
+    ],
+    "a": 0,
+    "e": "DC steady hoti hai, flux change nahi hota, isliye transformer DC par kaam nahi karta. A false hai par R true.",
+    "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+  },
+  {
+    "qe": "Assertion (A): Soft iron is preferred for the core of an electromagnet.\nReason (R): Soft iron has high permeability and low retentivity.",
+    "qh": "अभिकथन (A): विद्युतचुंबक के कोर के लिए मृदु लोहा पसंद किया जाता है।\nकारण (R): मृदु लोहे की पारगम्यता अधिक और धारणशीलता कम होती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "High permeability se strong field milta hai aur low retentivity se current band karne par magnetism jaldi khatam ho jati hai; R sahi explanation hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "Assertion (A): A current-carrying solenoid behaves like a bar magnet.\nReason (R): Its magnetic field lines form a pattern similar to those of a bar magnet.",
+    "qh": "अभिकथन (A): धारावाही परिनालिका छड़ चुंबक जैसा व्यवहार करती है।\nकारण (R): उसकी चुंबकीय क्षेत्र रेखाएँ छड़ चुंबक जैसा पैटर्न बनाती हैं।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Solenoid ke bahar field lines north se south jaati hain aur andar south se north; pattern bar magnet jaisa hota hai. Isliye R sahi explanation hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Two magnetic field lines never intersect each other.\n2. Outside a magnet, field lines emerge from the north pole and enter the south pole.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. दो चुंबकीय क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं।\n2. चुंबक के बाहर क्षेत्र रेखाएँ उत्तरी ध्रुव से निकलकर दक्षिणी ध्रुव में प्रवेश करती हैं।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "Agar field lines cross karti to intersection par field ki do directions hoti, jo possible nahi. Bahar ki direction N se S hoti hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Diamagnetic substances are weakly repelled by a magnet.\n2. Ferromagnetic substances can retain magnetism after the external field is removed.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. प्रतिचुंबकीय पदार्थ चुंबक से कमजोर रूप से प्रतिकर्षित होते हैं।\n2. लौहचुंबकीय पदार्थ बाहरी क्षेत्र हटने के बाद भी चुंबकत्व बनाए रख सकते हैं।",
+    "o": [
+      "Both 1 and 2",
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Diamagnetic materials weakly repel karte hain. Ferromagnetic materials me domains align reh sakte hain, isliye retentivity hoti hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Eddy currents cause energy loss in a transformer core.\n2. Laminating the core reduces eddy currents.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. भंवर धाराएँ ट्रांसफॉर्मर कोर में ऊर्जा हानि करती हैं।\n2. कोर को परतदार बनाने से भंवर धाराएँ कम हो जाती हैं।",
+    "o": [
+      "1 only",
+      "Both 1 and 2",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "Changing flux core me eddy currents paida karta hai, jo heat ke roop me loss deta hai. Patli insulated laminations se current ka path toot jata hai.",
+    "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+  },
+  {
+    "qe": "In an ideal step-down transformer, the secondary current is larger than the primary current because:",
+    "qh": "आदर्श अपचायी ट्रांसफॉर्मर में द्वितीयक धारा प्राथमिक धारा से अधिक होती है क्योंकि:",
+    "o": [
+      "the secondary coil has more turns",
+      "the transformer creates extra energy",
+      "power is conserved while the secondary voltage is lower",
+      "the primary current becomes zero"
+    ],
+    "a": 2,
+    "e": "Ideal transformer me input power ≈ output power. Voltage step down hota hai to current step up hota hai, taaki V×I lagbhag same rahe.",
+    "topic_tag": "physics.electromagnetism.electromagnetic_induction"
+  },
+  {
+    "qe": "A magnetic levitation train is supported above the track mainly by:",
+    "qh": "चुंबकीय उत्तोलन ट्रेन ट्रैक के ऊपर मुख्यतः किसके कारण टिकी रहती है?",
+    "o": [
+      "air pressure under the train only",
+      "the train's rubber wheels",
+      "gravity becoming zero",
+      "magnetic repulsion or attraction between the train and the track"
+    ],
+    "a": 3,
+    "e": "Maglev me electromagnets train aur track ke beech strong repulsion/attraction paida karte hain. Isse train bina contact ke track ke upar tairti hai aur friction kam ho jata hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "An electric bell works because an electromagnet:",
+    "qh": "विद्युत घंटी क्यों बजती है?",
+    "o": [
+      "attracts a soft-iron armature that strikes the gong",
+      "produces light that heats the gong",
+      "creates a permanent magnet that never releases",
+      "uses electrostatic repulsion only"
+    ],
+    "a": 0,
+    "e": "Current electromagnet ko magnetize karta hai, jo soft-iron hammer ko attract karta hai aur gong par hit karta hai. Circuit tootne par magnetism chali jati hai aur hammer wapas aata hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
+  },
+  {
+    "qe": "A relay is used in circuits to:",
+    "qh": "परिपथ में रिले का उपयोग किस लिए किया जाता है?",
+    "o": [
+      "convert AC into DC directly",
+      "control a larger current circuit using a small current electromagnet",
+      "store electric charge permanently",
+      "measure atmospheric pressure"
+    ],
+    "a": 1,
+    "e": "Relay me chhoti current electromagnet activate karti hai, jo contacts band karke bade current wale circuit ko on/off karta hai. Isse safe low-power control possible hota hai.",
+    "topic_tag": "physics.magnetism.magnetic_fields"
   }
 ]

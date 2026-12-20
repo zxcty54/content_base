@@ -466,5 +466,135 @@
     "a": 3,
     "e": "Constant speed ka matlab acceleration zero hai, par friction aur air drag motion ke opposite hain. Engine unke against work karta hai aur wo energy heat me chali jati hai.",
     "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "Assertion (A): Work done by a force can be zero even when the body moves.\nReason (R): Work is always force multiplied by the total distance travelled.",
+    "qh": "अभिकथन (A): वस्तु के चलने पर भी बल द्वारा किया गया कार्य शून्य हो सकता है।\nकारण (R): कार्य सदैव बल को तय की गई कुल दूरी से गुणा करने पर मिलता है।",
+    "o": [
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 0,
+    "e": "Work force × displacement ke along component hota hai, total distance se nahi. Perpendicular force ka work zero ho sakta hai; isliye R galat hai.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "Assertion (A): A body can have energy even when its momentum is zero.\nReason (R): A body at rest can have potential energy while its momentum is zero.",
+    "qh": "अभिकथन (A): संवेग शून्य होने पर भी वस्तु में ऊर्जा हो सकती है।\nकारण (R): विराम में रखी वस्तु की गति शून्य होने पर भी उसमें स्थितिज ऊर्जा हो सकती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "Uchai par rakhi body ki KE zero aur momentum zero ho sakta hai, par gravitational PE hoti hai. Isliye R, A ko sahi samjhata hai.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "Assertion (A): In an inelastic collision, momentum is conserved but kinetic energy is not.\nReason (R): Some kinetic energy is converted into heat, sound or deformation.",
+    "qh": "अभिकथन (A): अप्रत्यास्थ संघट्ट में संवेग संरक्षित रहता है, पर गतिज ऊर्जा नहीं।\nकारण (R): कुछ गतिज ऊर्जा ऊष्मा, ध्वनि या विकृति में बदल जाती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "External force na hone par momentum conserved rehta hai. Inelastic collision me KE ka kuch hissa other forms me chala jata hai, isliye KE conserved nahi.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Work is a scalar quantity.\n2. Power is the rate of doing work.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. कार्य एक अदिश राशि है।\n2. शक्ति कार्य करने की दर है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "Work ka direction nahi hota, isliye scalar hai. Power = work/time, isliye ye rate batati hai.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "Consider the following statements about a body thrown vertically upward:\n1. At the highest point, its kinetic energy is zero.\n2. At the highest point, its total mechanical energy is zero.",
+    "qh": "ऊर्ध्वाधर रूप से ऊपर फेंकी गई वस्तु के बारे में निम्नलिखित कथनों पर विचार करें:\n1. उच्चतम बिंदु पर उसकी गतिज ऊर्जा शून्य होती है।\n2. उच्चतम बिंदु पर उसकी कुल यांत्रिक ऊर्जा शून्य होती है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Highest point par speed zero, isliye KE zero. Par wahan PE maximum hoti hai, isliye total mechanical energy zero nahi.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "Consider the following statements:\n1. One kilowatt-hour is a unit of power.\n2. One watt equals one joule per second.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. एक किलोवाट-घंटा शक्ति का मात्रक है।\n2. एक वाट एक जूल प्रति सेकंड के बराबर है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "kWh energy ka commercial unit hai, power ka nahi. Watt = joule/second, ye sahi hai.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "A pendulum eventually stops oscillating because:",
+    "qh": "झूला अंततः रुक क्यों जाता है?",
+    "o": [
+      "its mass gradually disappears",
+      "gravity stops acting on it",
+      "friction and air resistance convert its mechanical energy into heat",
+      "its potential energy becomes infinite"
+    ],
+    "a": 2,
+    "e": "Har oscillation me air drag aur support friction energy ka kuch hissa heat me badalte hain. Total mechanical energy ghatti rehti hai, isliye motion dheemi hokar ruk jati hai.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "A machine has an efficiency of 80%. The remaining 20% of input energy is mainly:",
+    "qh": "किसी मशीन की दक्षता 80% है। इनपुट ऊर्जा का शेष 20% मुख्यतः:",
+    "o": [
+      "converted into extra useful work",
+      "destroyed completely",
+      "stored as nuclear energy",
+      "lost as heat due to friction and other resistances"
+    ],
+    "a": 3,
+    "e": "Efficiency 100% se kam hone ka main karan friction aur losses hain; ye energy heat/sound me chali jati hai, destroy nahi hoti.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "A solar cell is considered a renewable energy source because it:",
+    "qh": "सौर सेल नवीकरणीय ऊर्जा स्रोत क्यों माना जाता है?",
+    "o": [
+      "burns coal to produce electricity",
+      "converts sunlight directly into electricity without depleting a fuel",
+      "stores energy in fossil fuels",
+      "works only at night"
+    ],
+    "a": 1,
+    "e": "Solar cell photovoltaic effect se sunlight ko electricity me badalta hai. Sunlight continuously available hai aur koi fuel khatam nahi hota.",
+    "topic_tag": "physics.mechanics.work_energy_power"
+  },
+  {
+    "qe": "A body is lifted vertically at constant speed. The work done by the lifting force is equal to the:",
+    "qh": "किसी वस्तु को स्थिर चाल से ऊर्ध्वाधर ऊपर उठाया जाता है। उठाने वाले बल द्वारा किया गया कार्य बराबर है:",
+    "o": [
+      "zero, because the speed is constant",
+      "increase in the body's gravitational potential energy",
+      "decrease in the body's potential energy",
+      "kinetic energy gained by the body"
+    ],
+    "a": 1,
+    "e": "Constant speed par KE change nahi hoti. Lifting force gravity ke against work karta hai, isliye di gayi energy gravitational PE me store hoti hai.",
+    "topic_tag": "physics.mechanics.work_energy_power"
   }
 ]

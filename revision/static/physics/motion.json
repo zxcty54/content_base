@@ -895,5 +895,135 @@
     "a": 0,
     "e": "Koi asli bahar ki force nahi lagti. Car mudti hai par passenger ki body inertia se seedhi line me chalna chahti hai; isliye car ke andar se bahar ki taraf shift feel hota hai.",
     "topic_tag": "physics.mechanics.force_and_motion"
+  },
+  {
+    "qe": "Assertion (A): A body can have zero velocity and non-zero acceleration.\nReason (R): At the highest point of a vertical throw, both velocity and acceleration are zero.",
+    "qh": "अभिकथन (A): किसी वस्तु का वेग शून्य और त्वरण अशून्य हो सकता है।\nकारण (R): ऊर्ध्वाधर फेंक के उच्चतम बिंदु पर वेग और त्वरण दोनों शून्य होते हैं।",
+    "o": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "Highest point par velocity zero hoti hai, par gravity ki wajah se acceleration g hi rehta hai. R galat hai.",
+    "topic_tag": "physics.motion.kinematics"
+  },
+  {
+    "qe": "Assertion (A): Mass is a scalar but weight is a vector.\nReason (R): Weight is the gravitational force acting on a body.",
+    "qh": "अभिकथन (A): द्रव्यमान अदिश है पर भार सदिश है।\nकारण (R): भार वस्तु पर लगने वाला गुरुत्वीय बल है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Mass me sirf magnitude hoti hai; weight force hai, isliye direction hoti hai. R sahi explanation hai.",
+    "topic_tag": "physics.mechanics.gravitation"
+  },
+  {
+    "qe": "Assertion (A): A satellite in a circular orbit is in continuous free fall.\nReason (R): Gravity provides the centripetal force needed for its circular motion.",
+    "qh": "अभिकथन (A): वृत्तीय कक्षा में उपग्रह लगातार मुक्त गिरावट में रहता है।\nकारण (R): गुरुत्व उसकी वृत्तीय गति के लिए आवश्यक अभिकेंद्रीय बल देता है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true.",
+      "Both A and R are true, and R is the correct explanation of A."
+    ],
+    "a": 3,
+    "e": "Satellite continuously Earth ki taraf girta hai, par tangential velocity ki wajah se Earth ko miss karta rehta hai. Gravity hi centripetal force hai, isliye R explanation hai.",
+    "topic_tag": "physics.mechanics.gravitation"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Action and reaction forces act on different bodies.\n2. Action and reaction forces can cancel each other and keep a body in equilibrium.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. क्रिया और प्रतिक्रिया बल अलग-अलग वस्तुओं पर लगते हैं।\n2. क्रिया और प्रतिक्रिया बल एक-दूसरे को काटकर वस्तु को संतुलन में रख सकते हैं।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Action-reaction different bodies par hote hain, isliye same body par net force ke roop me cancel nahi hote. Isliye second statement galat hai.",
+    "topic_tag": "physics.mechanics.force_and_motion"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Friction can act in the direction of motion of a body.\n2. Static friction is self-adjusting up to a limiting value.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. घर्षण वस्तु की गति की दिशा में भी लग सकता है।\n2. स्थैतिक घर्षण सीमांत मान तक स्वतः समायोजित होता है।",
+    "o": [
+      "1 only",
+      "Both 1 and 2",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "Walking me ground ka friction forward direction me hota hai. Static friction applied force ke hisaab se adjust karta hai, maximum limit tak.",
+    "topic_tag": "physics.mechanics.force_and_motion"
+  },
+  {
+    "qe": "Consider the following statements:\n1. The value of g at the equator is slightly less than at the poles.\n2. Earth's rotation contributes to this difference.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. भूमध्य रेखा पर g का मान ध्रुवों की तुलना में थोड़ा कम होता है।\n2. पृथ्वी का घूर्णन इस अंतर में योगदान देता है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 2,
+    "e": "Earth ke rotation se equator par outward centrifugal effect milta hai aur Earth oblate bhi hai; isliye g equator par poles se thoda kam hota hai.",
+    "topic_tag": "physics.mechanics.gravitation"
+  },
+  {
+    "qe": "A geostationary satellite appears fixed in the sky because:",
+    "qh": "भू-स्थैतिक उपग्रह आकाश में स्थिर क्यों दिखाई देता है?",
+    "o": [
+      "it does not move at all",
+      "it is outside Earth's gravity",
+      "it moves faster than Earth's rotation",
+      "its orbital period equals Earth's rotation period"
+    ],
+    "a": 3,
+    "e": "Geostationary orbit Earth ke rotation ke same direction me aur same 24-hour period par hota hai. Isliye Earth se dekhne par satellite ek hi jagah fixed dikhta hai.",
+    "topic_tag": "physics.mechanics.gravitation"
+  },
+  {
+    "qe": "A rocket launched eastward gets a small speed advantage because:",
+    "qh": "पूर्व दिशा में छोड़े गए रॉकेट को थोड़ा गति लाभ क्यों मिलता है?",
+    "o": [
+      "Earth's rotation already gives it an eastward velocity",
+      "gravity is weaker in the east",
+      "the atmosphere rotates westward",
+      "the rocket becomes lighter in the east"
+    ],
+    "a": 0,
+    "e": "Earth west se east ghumti hai, isliye equator par surface ka eastward velocity already high hota hai. Eastward launch me ye velocity rocket ki speed me add ho jati hai.",
+    "topic_tag": "physics.mechanics.gravitation"
+  },
+  {
+    "qe": "A ball tied to a string is whirled in a circle. If the string breaks, the ball moves:",
+    "qh": "धागे से बांधकर घुमाई जा रही गेंद का धागा टूट जाए, तो गेंद:",
+    "o": [
+      "radially outward from the centre",
+      "along the tangent to the circle at that point",
+      "radially inward towards the centre",
+      "along the circle forever"
+    ],
+    "a": 1,
+    "e": "Jab string tootti hai to centripetal force nahi rehta. Ball us waqt ki velocity ki direction me, yani tangent ke along, seedhi line me chalti hai.",
+    "topic_tag": "physics.mechanics.force_and_motion"
+  },
+  {
+    "qe": "A person jumps forward from a small boat. The boat moves backward because:",
+    "qh": "एक व्यक्ति छोटी नाव से आगे कूदता है। नाव पीछे क्यों चली जाती है?",
+    "o": [
+      "gravity pushes the boat backward",
+      "the person's mass disappears",
+      "the total momentum of the person-boat system is conserved",
+      "water exerts no force on the boat"
+    ],
+    "a": 2,
+    "e": "Jump se pehle total momentum zero tha. Person aage momentum leta hai, isliye boat ko peeche momentum milta hai; total momentum zero hi rehta hai.",
+    "topic_tag": "physics.mechanics.force_and_motion"
   }
 ]

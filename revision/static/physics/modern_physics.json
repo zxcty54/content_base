@@ -466,5 +466,135 @@
     "a": 3,
     "e": "Alpha particles air ko ionize karke chhota current banate hain. Smoke ke particles ions ko neutralize kar dete hain, current gir jata hai aur alarm bajta hai.",
     "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "Assertion (A): Photoelectric emission depends only on the intensity of light.\nReason (R): A photon can eject an electron only if its energy exceeds the work function.",
+    "qh": "अभिकथन (A): प्रकाश-विद्युत उत्सर्जन केवल प्रकाश की तीव्रता पर निर्भर करता है।\nकारण (R): एक फोटॉन इलेक्ट्रॉन को तभी बाहर निकाल सकता है जब उसकी ऊर्जा कार्य-फलन से अधिक हो।",
+    "o": [
+      "A is false, but R is true.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false."
+    ],
+    "a": 0,
+    "e": "Emission threshold frequency par depend karta hai, sirf intensity par nahi. Photon energy ki condition sahi hai, isliye A false aur R true.",
+    "topic_tag": "physics.modern.photoelectric_effect"
+  },
+  {
+    "qe": "Assertion (A): Isotopes of an element have nearly identical chemical properties.\nReason (R): They have the same number of protons and electrons.",
+    "qh": "अभिकथन (A): किसी तत्व के समस्थानिकों के रासायनिक गुण लगभग समान होते हैं।\nकारण (R): उनमें प्रोटॉन और इलेक्ट्रॉनों की संख्या समान होती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "Chemical properties electrons ki arrangement par depend karti hain. Isotopes me proton/electron same, neutron different hote hain, isliye R sahi explanation hai.",
+    "topic_tag": "physics.modern.atomic_structure"
+  },
+  {
+    "qe": "Assertion (A): Nuclear fusion releases energy for light nuclei.\nReason (R): The binding energy per nucleon increases as light nuclei fuse into a heavier nucleus.",
+    "qh": "अभिकथन (A): हल्के नाभिकों के संलयन से ऊर्जा निकलती है।\nकारण (R): हल्के नाभिकों के मिलकर भारी नाभिक बनने पर प्रति न्यूक्लियॉन बंधन ऊर्जा बढ़ती है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Fusion me product ki binding energy per nucleon zyada hoti hai; ye extra binding energy released energy ke roop me milti hai.",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Alpha particles are helium nuclei.\n2. Beta particles are electrons or positrons.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. अल्फा कण हीलियम नाभिक होते हैं।\n2. बीटा कण इलेक्ट्रॉन या पॉजिट्रॉन होते हैं।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "Alpha = 2 protons + 2 neutrons (He nucleus). Beta = fast electron ya positron, jo nucleus ke decay se nikalta hai.",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Gamma rays are deflected by an electric field.\n2. Alpha particles are deflected by a magnetic field.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. गामा किरणें विद्युत क्षेत्र से विक्षेपित होती हैं।\n2. अल्फा कण चुंबकीय क्षेत्र से विक्षेपित होते हैं।",
+    "o": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Gamma charge-less photon hai, isliye electric/magnetic field se deflect nahi hoti. Alpha charged hai, isliye magnetic field me deflect hota hai.",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. In nuclear fission, a heavy nucleus splits into lighter nuclei.\n2. In nuclear fusion, light nuclei combine to form a heavier nucleus.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. नाभिकीय विखंडन में भारी नाभिक हल्के नाभिकों में टूटता है।\n2. नाभिकीय संलयन में हल्के नाभिक मिलकर भारी नाभिक बनाते हैं।",
+    "o": [
+      "1 only",
+      "Both 1 and 2",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "Fission = heavy nucleus ka splitting (jaise uranium). Fusion = light nuclei ka joining (jaise Sun me hydrogen se helium).",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "A Geiger counter detects ionizing radiation by:",
+    "qh": "गीगर काउंटर आयनकारी विकिरण का पता कैसे लगाता है?",
+    "o": [
+      "measuring the temperature of the source",
+      "using a magnetic compass needle",
+      "producing electrical pulses when radiation ionizes gas inside a tube",
+      "reflecting radiation with a mirror"
+    ],
+    "a": 2,
+    "e": "Geiger tube ke gas me radiation ion pairs banata hai. High voltage inhe accelerate karke avalanche banata hai, jisse countable electrical pulse milta hai.",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "Carbon-14 dating is not suitable for a steel tool because:",
+    "qh": "कार्बन-14 डेटिंग स्टील के औजार के लिए उपयुक्त क्यों नहीं है?",
+    "o": [
+      "steel contains too much carbon-14",
+      "carbon-14 decays only in water",
+      "steel is always older than Earth",
+      "steel never exchanged carbon with the living environment"
+    ],
+    "a": 3,
+    "e": "Carbon-14 dating organic (living) material ke liye hai. Steel jaise manufactured inorganic objects ne carbon exchange nahi kiya, isliye method lagu nahi hota.",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "A nuclear reactor is surrounded by thick concrete and lead shielding mainly to absorb:",
+    "qh": "नाभिकीय रिएक्टर को मोटी कंक्रीट और सीसा परत से घेरा जाता है, मुख्यतः किसे अवशोषित करने के लिए?",
+    "o": [
+      "gamma radiation and neutrons",
+      "only visible light",
+      "sound waves",
+      "radio waves used for communication"
+    ],
+    "a": 0,
+    "e": "Fission se gamma rays aur neutrons nikalte hain. Concrete/lead gamma ko rokte hain aur hydrogen-rich/borated materials neutrons ko slow/absorb karte hain.",
+    "topic_tag": "physics.modern.nuclear_physics"
+  },
+  {
+    "qe": "X-rays and gamma rays differ mainly in that X-rays usually originate from:",
+    "qh": "एक्स-किरणें और गामा किरणें मुख्य रूप से इस बात में भिन्न हैं कि एक्स-किरणें सामान्यतः कहाँ से उत्पन्न होती हैं?",
+    "o": [
+      "nuclear fission only, while gamma rays come from electron shells",
+      "electron transitions or deceleration, while gamma rays come from the nucleus",
+      "sound waves, while gamma rays are light",
+      "chemical reactions, while gamma rays are heat"
+    ],
+    "a": 1,
+    "e": "X-rays electronic shell transitions ya fast electron ke braking se banti hain. Gamma rays excited nucleus ke de-excitation se nikalti hain; isliye origin alag hai.",
+    "topic_tag": "physics.modern.nuclear_physics"
   }
 ]

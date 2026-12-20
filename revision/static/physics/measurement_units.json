@@ -479,5 +479,135 @@
     "a": 0,
     "e": "Power = work/time. Work ka dimension ML²T⁻² aur time ka T hai, isliye power ka dimension ML²T⁻³ hota hai.",
     "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Assertion (A): Precision and accuracy always mean the same thing.\nReason (R): Accuracy refers to how close a measurement is to the true value.",
+    "qh": "अभिकथन (A): परिशुद्धता और सटीकता का अर्थ सदैव एक ही होता है।\nकारण (R): सटीकता इस बात को दर्शाती है कि मापन वास्तविक मान के कितना निकट है।",
+    "o": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false."
+    ],
+    "a": 1,
+    "e": "Precision repeated readings ki consistency hai, accuracy true value ke closeness. Dono alag hain, isliye A false aur R true hai.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Assertion (A): A dimensionally correct equation may still be physically wrong.\nReason (R): Dimensional analysis cannot determine dimensionless numerical constants.",
+    "qh": "अभिकथन (A): विमीय रूप से सही समीकरण फिर भी भौतिक रूप से गलत हो सकता है।\nकारण (R): विमीय विश्लेषण विमाहीन संख्यात्मक स्थिरांक नहीं निकाल सकता।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Dimension match hona equation ki validity ki guarantee nahi deta. Dimensionless constants (jaise 2, π) dimensional analysis se nahi milte.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Assertion (A): The SI unit of density is kg/m³.\nReason (R): Density is mass per unit volume.",
+    "qh": "अभिकथन (A): घनत्व का SI मात्रक kg/m³ है।\nकारण (R): घनत्व प्रति इकाई आयतन द्रव्यमान है।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true.",
+      "Both A and R are true, and R is the correct explanation of A."
+    ],
+    "a": 3,
+    "e": "Density = mass/volume, isliye unit kg/m³ banta hai; R, A ki sahi vyakhya hai.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Consider the following statements:\n1. A light year is a unit of time.\n2. An angstrom is a unit of length.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. प्रकाश वर्ष समय का मात्रक है।\n2. एंगस्ट्रॉम लंबाई का मात्रक है।",
+    "o": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Light year distance ka unit hai (light ek year me kitni door jati hai), time ka nahi. Angstrom length ka unit hai (1 Å = 10⁻¹⁰ m).",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Random errors can be reduced by taking repeated readings and averaging them.\n2. Zero error is a type of random error.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. बार-बार पाठ लेकर औसत निकालने से यादृच्छिक त्रुटियाँ कम की जा सकती हैं।\n2. शून्य त्रुटि एक यादृच्छिक त्रुटि है।",
+    "o": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "Repeated readings ka average random error kam karta hai. Zero error systematic hota hai, random nahi.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Consider the following statements:\n1. The least count of a screw gauge is usually smaller than that of a metre scale.\n2. A smaller least count generally means greater precision.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. स्क्रू गेज का अल्पतमांक सामान्यतः मीटर पैमाने से छोटा होता है।\n2. छोटा अल्पतमांक सामान्यतः अधिक परिशुद्धता दर्शाता है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "a": 2,
+    "e": "Screw gauge chhoti measurements precise tareeke se leta hai; chhota least count yani finer resolution.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "A student takes four readings of a rod: 2.50 cm, 2.51 cm, 2.50 cm and 2.49 cm. The true length is 2.60 cm. The readings are:",
+    "qh": "एक छात्र छड़ के चार पाठ लेता है: 2.50 cm, 2.51 cm, 2.50 cm और 2.49 cm। वास्तविक लंबाई 2.60 cm है। ये पाठ हैं:",
+    "o": [
+      "accurate but not precise",
+      "both accurate and precise",
+      "neither accurate nor precise",
+      "precise but not accurate"
+    ],
+    "a": 3,
+    "e": "Readings apas me bahut close hain (precise), par sab true value 2.60 cm se door hain (not accurate). Ye zero error jaise systematic problem ka case hai.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "Which of the following is a dimensionless quantity that still has a unit?",
+    "qh": "निम्नलिखित में से कौन-सी विमाहीन राशि है जिसका फिर भी मात्रक होता है?",
+    "o": [
+      "plane angle",
+      "density",
+      "force",
+      "pressure"
+    ],
+    "a": 0,
+    "e": "Plane angle ka dimension nahi hota, par ise radian me measure karte hain. Isliye ye dimensionless hone ke bawajood unit rakhta hai.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "A metre scale is worn away at its zero end. Measurements taken with it will most likely have:",
+    "qh": "एक मीटर पैमाना अपने शून्य सिरे पर घिस गया है। इससे लिए गए मापन में सबसे अधिक संभावना किस त्रुटि की होगी?",
+    "o": [
+      "only random errors",
+      "a systematic error",
+      "a parallax error",
+      "no error at all"
+    ],
+    "a": 1,
+    "e": "Scale ka zero itself shifted hai, isliye har reading ek hi direction me galat hogi. Aisi repeatable bias systematic error kehlati hai.",
+    "topic_tag": "physics.measurement.units_and_instruments"
+  },
+  {
+    "qe": "The volume of an irregularly shaped stone is best measured by:",
+    "qh": "अनियमित आकार के पत्थर का आयतन सबसे अच्छी तरह कैसे मापा जाता है?",
+    "o": [
+      "multiplying its length, breadth and height",
+      "using a beam balance only",
+      "the displacement of water in a measuring cylinder",
+      "measuring its mass with a spring balance"
+    ],
+    "a": 2,
+    "e": "Aniyamit shape ke liye formula lagana possible nahi. Measuring cylinder me stone dubakar water level ka rise note karte hain; ye displaced water ka volume stone ke volume ke barabar hota hai.",
+    "topic_tag": "physics.measurement.units_and_instruments"
   }
 ]

@@ -466,5 +466,135 @@
     "a": 3,
     "e": "Andar ki surface pehle garam hokar phailti hai, bahar ki surface thandi rehti hai. Is uneven expansion se stress paida hota hai aur glass crack ho jata hai.",
     "topic_tag": "physics.elasticity.elasticity"
+  },
+  {
+    "qe": "Assertion (A): A body floats in a liquid if its average density is less than that of the liquid.\nReason (R): The buoyant force is always equal to the weight of the body.",
+    "qh": "अभिकथन (A): कोई वस्तु द्रव में तैरती है यदि उसका औसत घनत्व द्रव से कम हो।\nकारण (R): उत्प्लावन बल सदैव वस्तु के भार के बराबर होता है।",
+    "o": [
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 0,
+    "e": "Buoyant force displaced fluid ke weight ke barabar hota hai, body ke weight ke nahi. Isliye A true hai par R false.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "Assertion (A): Pressure at a point in a fluid at rest acts equally in all directions.\nReason (R): A fluid at rest cannot sustain shear stress.",
+    "qh": "अभिकथन (A): विरामावस्था में द्रव के किसी बिंदु पर दाब सभी दिशाओं में समान रूप से लगता है।\nकारण (R): विरामावस्था में द्रव अपरूपण प्रतिबल सहन नहीं कर सकता।",
+    "o": [
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "a": 1,
+    "e": "Fluid rest me shear nahi le sakta, isliye pressure har direction me normal hota hai aur same magnitude ka hota hai.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "Assertion (A): A soap bubble has two liquid surfaces.\nReason (R): The pressure inside a soap bubble is greater than the pressure outside.",
+    "qh": "अभिकथन (A): साबुन के बुलबुले की दो द्रव सतहें होती हैं।\nकारण (R): साबुन के बुलबुले के अंदर का दाब बाहर से अधिक होता है।",
+    "o": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "a": 2,
+    "e": "Dono statements true hain, par bubble ke do surfaces hone ki wajah pressure difference nahi hai; surfaces film ke andar aur bahar hone se banti hain. Isliye R, A ki explanation nahi.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. The viscosity of most liquids decreases as temperature rises.\n2. The viscosity of gases increases as temperature rises.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. अधिकांश द्रवों की श्यानता तापमान बढ़ने पर घटती है।\n2. गैसों की श्यानता तापमान बढ़ने पर बढ़ती है।",
+    "o": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "a": 3,
+    "e": "Liquids me temperature se molecules ki cohesion kam hoti hai, isliye viscosity ghatti hai. Gases me molecular momentum transfer badhne se viscosity badhti hai.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Surface tension tends to make free liquid drops spherical.\n2. Surface tension of a liquid generally decreases with increasing temperature.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. पृष्ठ तनाव मुक्त द्रव बूंदों को गोलाकार बनाता है।\n2. तापमान बढ़ने पर द्रव का पृष्ठ तनाव सामान्यतः घटता है।",
+    "o": [
+      "Both 1 and 2",
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Surface tension surface area kam karne ki koshish karta hai; sphere ka surface area minimum hota hai. Temperature badhne par cohesive force kam hote hain, isliye surface tension ghatta hai.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "Consider the following statements:\n1. Bulk modulus measures a material's resistance to a change in volume.\n2. Compressibility is the reciprocal of bulk modulus.",
+    "qh": "निम्नलिखित कथनों पर विचार करें:\n1. आयतन गुणांक किसी पदार्थ के आयतन परिवर्तन का विरोध करने की क्षमता दर्शाता है।\n2. संपीड्यता आयतन गुणांक का व्युत्क्रम है।",
+    "o": [
+      "1 only",
+      "Both 1 and 2",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "e": "Bulk modulus volume stress/strain ka ratio hai; zyada modulus yani volume change mushkil. Compressibility = 1/bulk modulus.",
+    "topic_tag": "physics.elasticity.elasticity"
+  },
+  {
+    "qe": "A ship moving from a river into the sea rides slightly higher. This happens because sea water:",
+    "qh": "नदी से समुद्र में जाते ही जहाज थोड़ा ऊपर उठ जाता है। इसका कारण समुद्र का पानी:",
+    "o": [
+      "is warmer and therefore lighter",
+      "has no surface tension",
+      "is denser, so less of it needs to be displaced for the same buoyant force",
+      "exerts no pressure on the ship"
+    ],
+    "a": 2,
+    "e": "Sea water me salt hone se density zyada hoti hai. Same weight ke liye kam volume displace karna padta hai, isliye ship upar aata hai.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "A weather balloon expands as it rises because:",
+    "qh": "मौसम का गुब्बारा ऊपर जाते-जाते फैलता है क्योंकि:",
+    "o": [
+      "the temperature always increases with altitude",
+      "gravity disappears at high altitude",
+      "the gas inside the balloon is compressed",
+      "atmospheric pressure decreases with altitude"
+    ],
+    "a": 3,
+    "e": "Upar jane par bahar ka atmospheric pressure ghatta hai. Balloon ke andar ka gas apne pressure se bahar push karta hai, isliye balloon expand hota hai.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "A spinning cricket ball curves in the air mainly because of:",
+    "qh": "घूमती हुई क्रिकेट गेंद हवा में मुड़ती है, मुख्यतः किसके कारण?",
+    "o": [
+      "the Magnus effect, caused by a pressure difference around the spinning ball",
+      "gravity changing direction",
+      "the ball losing its mass",
+      "total internal reflection"
+    ],
+    "a": 0,
+    "e": "Spin ki wajah se ball ke ek taraf hawa tez aur doosri taraf dheemi chalti hai. Bernoulli se pressure difference banta hai aur ball curve karti hai; ise Magnus effect kehte hain.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
+  },
+  {
+    "qe": "A siphon can move liquid from a higher container to a lower one over an obstacle because:",
+    "qh": "साइफन ऊँचे बर्तन से नीचे के बर्तन में तरल को रुकावट के ऊपर से कैसे ले जाता है?",
+    "o": [
+      "the liquid has no weight",
+      "atmospheric pressure pushes the liquid up the shorter limb",
+      "gravity pulls the liquid upward",
+      "surface tension lifts the whole liquid"
+    ],
+    "a": 1,
+    "e": "Siphon ke shorter limb me pressure kam hota hai, isliye atmospheric pressure liquid ko upar dhakelta hai. Phir gravity se liquid doosri taraf girta hai.",
+    "topic_tag": "physics.fluids.fluid_mechanics"
   }
 ]
