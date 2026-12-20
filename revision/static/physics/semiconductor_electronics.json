@@ -388,5 +388,83 @@
     "a": 2,
     "e": "Microprocessor ek IC par bana CPU hai jo instructions execute karta hai; computer aur phone isi se chalte hain.",
     "topic_tag": "physics.semiconductor.digital_electronics"
+  },
+  {
+    "qe": "Unlike a metal, a semiconductor's resistance usually decreases when it is heated because:",
+    "qh": "धातु की तुलना में अर्धचालक का प्रतिरोध गर्म करने पर सामान्यतः कम क्यों हो जाता है?",
+    "o": [
+      "its atoms stop vibrating completely",
+      "its electrons become heavier",
+      "more electron-hole pairs are generated, increasing the number of charge carriers",
+      "doping increases with temperature"
+    ],
+    "a": 2,
+    "e": "Heat se semiconductor me zyada electron-hole pairs banate hain. Charge carriers badhne se conductivity badhti hai aur resistance ghat jati hai; metals me opposite hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "To use an npn transistor as a switch in the ON state, its base-emitter junction must be:",
+    "qh": "npn ट्रांजिस्टर को ON अवस्था के स्विच की तरह उपयोग करने के लिए उसकी आधार-उत्सर्जक संधि होनी चाहिए:",
+    "o": [
+      "reverse biased",
+      "at zero bias",
+      "broken down permanently",
+      "forward biased"
+    ],
+    "a": 3,
+    "e": "ON state me emitter se electrons base me inject hone chahiye. Iske liye base-emitter junction forward biased hona zaroori hai, tabhi collector current behta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A Zener diode keeps the voltage across a load nearly constant even when the input voltage varies because it operates:",
+    "qh": "जेनर डायोड इनपुट वोल्टेज बदलने पर भी लोड के across वोल्टेज लगभग स्थिर क्यों रखता है?",
+    "o": [
+      "in reverse breakdown",
+      "in forward conduction only",
+      "as a perfect insulator",
+      "without any current"
+    ],
+    "a": 0,
+    "e": "Reverse breakdown region me Zener diode ka voltage lagbhag constant rehta hai. Input badhne par extra current diode se nikal jata hai aur load voltage stable rehta hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "The output of a solar cell increases on a brighter day because:",
+    "qh": "अधिक चमकदार दिन में सौर सेल का उत्पादन क्यों बढ़ जाता है?",
+    "o": [
+      "the cell's band gap increases with light",
+      "more light generates more electron-hole pairs",
+      "the cell becomes a conductor",
+      "the Sun's photons carry no energy"
+    ],
+    "a": 1,
+    "e": "Zyada light intensity se zyada photons absorb hote hain aur zyada electron-hole pairs bante hain. Isse current aur output power badh jati hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A MOSFET is preferred over a bipolar transistor in many digital circuits because it is:",
+    "qh": "कई डिजिटल परिपथों में MOSFET को द्विध्रुवीय ट्रांजिस्टर पर प्राथमिकता क्यों दी जाती है?",
+    "o": [
+      "current-controlled and needs a large base current",
+      "unable to switch rapidly",
+      "voltage-controlled and draws very little gate current",
+      "made only of insulating material"
+    ],
+    "a": 2,
+    "e": "MOSFET ka gate insulated hota hai, isliye gate current lagbhag zero hota hai aur ye voltage se control hota hai. Isse digital circuits me power loss kam hota hai.",
+    "topic_tag": "physics.semiconductor.semiconductor_devices"
+  },
+  {
+    "qe": "A NAND gate with both its inputs joined together behaves as:",
+    "qh": "जब NAND गेट के दोनों इनपुट आपस में जोड़ दिए जाएँ, तो वह किसकी तरह व्यवहार करता है?",
+    "o": [
+      "an OR gate",
+      "an AND gate",
+      "a NOR gate",
+      "a NOT gate"
+    ],
+    "a": 3,
+    "e": "Dono inputs same honge to NAND ka output us input ka ulta hoga: 0 par 1 aur 1 par 0. Yahi NOT gate ka behaviour hai.",
+    "topic_tag": "physics.semiconductor.digital_electronics"
   }
 ]

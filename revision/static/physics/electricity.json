@@ -466,5 +466,83 @@
     "a": 0,
     "e": "Concept: Horsepower ek power ka purana (British) unit hai jo motors, engines aur pumps ke rating me chalta hai. 1 horsepower = 746 watt hota hai (metric me 735.5 W). Isliye 2 HP = 2 * 746 = 1492 W. Aam taur par log isko 1500 W maan lete hain (round figure), par exact value se sawal poochte hain to 1492 W sahi hota hai. Doosre options: 746 W sirf 1 HP hai, 1000 W kuch aur standard hai (1 kW), 1500 W round kiya hua jawab hai. Exam point: '1 HP = 746 W, isliye 2 HP = 1492 W'.",
     "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "In most homes, lights and fans are connected in parallel rather than in series because in a parallel circuit:",
+    "qh": "अधिकांश घरों में लाइट और पंखे श्रेणी की बजाय समांतर में जोड़े जाते हैं क्योंकि समांतर परिपथ में:",
+    "o": [
+      "each appliance gets the full supply voltage and can be switched independently",
+      "the same current flows through every appliance",
+      "the total resistance keeps increasing with every appliance",
+      "one failed appliance stops all the others"
+    ],
+    "a": 0,
+    "e": "Parallel me har appliance ko poora supply voltage milta hai aur har switch apne circuit ko alag control karta hai; isliye ek kharab ho to baaki chalte rehte hain.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "A bird standing on a single high-voltage wire is usually not electrocuted because:",
+    "qh": "एक पक्षी एक ही उच्च-वोल्टेज तार पर खड़ा होने पर सामान्यतः विद्युताघात से क्यों नहीं मरता?",
+    "o": [
+      "its feathers are perfect insulators",
+      "its body is at nearly the same potential as the wire, so no significant current flows through it",
+      "the wire carries no current at all",
+      "the voltage of the wire becomes zero when a bird touches it"
+    ],
+    "a": 1,
+    "e": "Bird ke dono pair ek hi wire par hain, isliye body ke across potential difference lagbhag zero hai aur body se current nahi behta. Do wires ya wire aur earth ke beech gap ho to khatra hota hai.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "A capacitor blocks steady direct current after it is fully charged but allows alternating current to pass because:",
+    "qh": "पूरी तरह चार्ज होने के बाद कैपेसिटर स्थिर दिष्ट धारा को रोकता है, पर प्रत्यावर्ती धारा को जाने देता है क्योंकि:",
+    "o": [
+      "its dielectric becomes a conductor only for AC",
+      "AC always has a higher voltage than DC",
+      "it charges once under DC, but under AC it keeps charging and discharging",
+      "it stores current instead of charge"
+    ],
+    "a": 2,
+    "e": "DC me capacitor ek baar charge hokar circuit ko tod deta hai. AC me polarity baar-baar badalti hai, isliye capacitor charge-discharge karta rehta hai aur current lagta rehta hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "A short circuit can start a fire mainly because:",
+    "qh": "शॉर्ट सर्किट मुख्य रूप से आग लगा सकता है क्योंकि:",
+    "o": [
+      "the circuit voltage becomes zero",
+      "the current becomes too small to flow",
+      "the fuse increases the resistance",
+      "very low resistance causes a very large current and rapid heating"
+    ],
+    "a": 3,
+    "e": "Short circuit me resistance bahut kam ho jati hai; isliye current bahut zyada badh jata hai aur wire me I²R heat tezi se paida hoti hai.",
+    "topic_tag": "physics.electricity.current_electricity"
+  },
+  {
+    "qe": "The top of a lightning conductor is made pointed because:",
+    "qh": "तड़ित चालक का ऊपरी सिरा नुकीला बनाया जाता है क्योंकि:",
+    "o": [
+      "charge concentrates at sharp points and leaks into the air, reducing charge build-up",
+      "pointed metal attracts lightning more strongly",
+      "a pointed tip has infinite resistance",
+      "it stops all electric current from passing"
+    ],
+    "a": 0,
+    "e": "Nukile sire par electric field zyada hota hai; charge hawa me leak hone lagta hai, isliye building par charge ka jamav kam ho jata hai.",
+    "topic_tag": "physics.electricity.electrostatics"
+  },
+  {
+    "qe": "A rubbed balloon attracts tiny pieces of paper because:",
+    "qh": "रगड़ा हुआ गुब्बारा कागज के छोटे टुकड़ों को आकर्षित करता है क्योंकि:",
+    "o": [
+      "the paper is permanently magnetized",
+      "the charged balloon polarizes the paper and induces an opposite charge on its near side",
+      "the balloon loses all its charge to the paper",
+      "gravity becomes stronger near the balloon"
+    ],
+    "a": 1,
+    "e": "Charged balloon ke paas aane par paper ke andar charge redistribute hota hai; near side par opposite charge aa jata hai aur attraction hoti hai.",
+    "topic_tag": "physics.electricity.electrostatics"
   }
 ]
