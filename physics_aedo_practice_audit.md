@@ -1,8 +1,10 @@
 # Physics Practice vs BPSC AEDO Prelims — Audit
 
 **Date:** 13 October 2026  
-**Scope:** `revision/static/physics/` (800 Q) vs `sectional_mock/bpsc/aedo/prelims/set1–5.json` (644 Q, 22 physics-tagged)  
+**Scope:** `revision/static/physics/` (800 Q) vs `sectional_mock/bpsc/aedo/prelims/set1–5.json` (644 Q; **21 physics-tagged**, pre-fix 22)  
 **Question:** Kya yah physics practice BPSC AEDO prelims ke liye sahi hai?
+
+> **Update (13 Oct 2026):** Neeche ka analysis **pre-fix snapshot** hai. 13 physics tag issues commit **`7c01e13`** me fix ho chuke hain. Ab physics-tagged Q **21** hain (acid rain wala Q chemistry me chala gaya). Poore 644 Q me **85 non-physics Q** ke tags registry me nahi hain (**67 unique legacy tags**) — wo is fix ke scope se bahar hain.
 
 ---
 
@@ -22,9 +24,9 @@
 
 ## 2. AEDO me physics ka actual weight
 
-Current 5 prelims sets ka data:
+Current 5 prelims sets ka data (pre-fix snapshot; 13 tags fix ke baad physics 21, chemistry 22):
 
-| Set | Total Q | Physics Q | Science Q (Phy+Chem+Bio) | Physics share |
+| Set | Total Q | Physics Q (pre-fix) | Science Q (Phy+Chem+Bio) | Physics share |
 |---|---:|---:|---:|---:|
 | set1 | 128 | 2 | 12 | 1.6% |
 | set2 | 127 | 5 | 14 | 3.9% |
@@ -60,7 +62,7 @@ AEDO me **E mark karna compulsory** hai; blank chhodne par bhi 1/3 cut hota hai.
 ## 4. Kya achha hai
 
 1. **800 Q / 14 chapters** — measurement, motion, light, electricity, magnetism, sound, heat, work-energy, fluids, wave optics, modern, semiconductor, applied, misc.
-2. **AEDO ke 22 physics topics ka concept-level coverage** mostly hai — units, kinematics, mirror/lens, Snell, magnification, fuse, sound, n-type, EMF, thermistor-type devices, nuclear fusion, instruments.
+2. **AEDO ke physics topics ka concept-level coverage** mostly hai (pre-fix 22 items) — units, kinematics, mirror/lens, Snell, magnification, fuse, sound, n-type, EMF, thermistor-type devices, nuclear fusion, instruments.
 3. **224 HOTS / 800 (28%)**, jisme **42 assertion–reason + 42 statement-based** — AEDO GS ka ~30% statement/conceptual nature ke liye useful.
 4. **0 exact duplicate stems**, **0 duplicate `qh`**, key balance **196/206/204/194** (A/B/C/D).
 5. **AEDO mocks ke saath 0 exact duplicate**; maximum near-similarity sirf **0.56** (generic “SI unit” type overlap).
@@ -75,7 +77,7 @@ AEDO me **E mark karna compulsory** hai; blank chhodne par bhi 1/3 cut hota hai.
 Static bank AEDO ka **option-E / skip discipline** nahi sikhata. Negative marking ke saath yeh serious mismatch hai.
 
 ### Gap 2 — Numerical practice weak / under-represented
-AEDO physics ke 22 Q me **2 numerical** hain:
+AEDO physics ke pre-fix 22 Q (ab 21) me **2 numerical** hain:
 - concave mirror, `f = 10 cm`, same-size real image → object at **20 cm (2f)**
 - convex lens, `f = 25 cm` → power **+4 D**
 
@@ -116,10 +118,11 @@ AEDO blueprint: Science me **6 Easy + 6 Moderate + 3 Hard**. Static bank me `dif
 
 Hindi-medium AEDO aspirant ke liye yeh exam-faithful nahi hai. Stems bilingual hain, options nahi.
 
-### Gap 6 — AEDO mocks ke apne tag/quality defects
+### Gap 6 — AEDO mocks ke tag/quality defects (tags fixed)
 Yeh aapke static bank ka dosh nahi, lekin audit me mila:
 
-- **7/22 physics tags invalid** hain — `topic_tags.json` me maujood nahi:
+- **Fix ho chuka (commit `7c01e13`):** 7/22 invalid aur 6/22 semantic mis-tags ko valid tags se replace kiya. Neeche historical detail aur applied corrections hain.
+- **7/22 physics tags invalid the** — `topic_tags.json` me maujood nahi:
   `physics.optics` (×2), `physics.sound`, `physics.electricity`, `physics.laws_of_motion`, `physics.electromagnetism`, `physics.units_and_measurement`.
 - **6/22 semantically wrong tags**:
   - Acid rain → `physics.mechanics.work_energy_power` (yeh chemistry/environment Q hai)
@@ -132,7 +135,7 @@ Yeh aapke static bank ka dosh nahi, lekin audit me mila:
 - **Thermistor Q ke distractors absurd hain** (“magnetic levitation inside vacuum tubes”, “sound waves into HVDC”) — blueprint ke “plausible distractors” rule ke against.
 - Kuch explanations thin/repetitive hain; kuch difficulty tags questionable hain (e.g. displacement/distance ratio ko `H` tag, jabki yeh basic definition hai).
 
-**Tag correction table (agar fix karna ho):**
+**Tag correction table (applied in `7c01e13`):**
 
 | Set | Item | Current | Correct |
 |---|---|---|---|
@@ -194,6 +197,6 @@ Yeh aapke static bank ka dosh nahi, lekin audit me mila:
 > **Concept practice ke liye:** Haan, 800-Q bank achha hai — quality, coverage aur duplication control sab theek hai.  
 > **AEDO exam practice ke liye:** Nahi, yeh alone sufficient nahi — 4-option format, no E, no negative marking, no difficulty, aur numerical practice weak/wrong-type hai.  
 > **Best use:** 800 me se ~150–200 high-yield Q select karke revision karo; AEDO ke liye alag 40-Q 5-option bilingual physics sectional + 25-Q numerical bridge banao.  
-> **AEDO mocks ke physics items me bhi 13/22 tag issues hain** — unhe fix karna app ke revision analytics ke liye zaroori hai.
+> **AEDO mocks ke 13/22 physics tag issues fix ho chuke hain** (`7c01e13`); poore 644 Q me **85 non-physics Q** ke tags registry me nahi hain (**67 unique legacy tags**).
 
 **Net score: 6/10 as AEDO physics practice; 8.5/10 as a standalone physics concept bank.**
