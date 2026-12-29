@@ -14,6 +14,12 @@ Environment variables
   TELEGRAM_CHANNEL_ID  optional channel numeric id or @username
   TELEGRAM_CHAT_IDS    optional comma-separated extra chat ids (group + channel)
   TELEGRAM_SOURCE      mix | static | pyq | current_affairs, default: mix
+  TELEGRAM_CONTENT     content-only post for the main channel:
+                       ca_national | ca_bihar | rotation | confusion_buster |
+                       trap_to_truth | science_story (no polls)
+  TELEGRAM_CONTENT_CHAT_ID  target for content posts, default @free_mocktest_ssc_bpsc
+  TELEGRAM_CONTENT_OFFSET   shift the content index, default: 0
+  TELEGRAM_RICH        true to try sendRichMessage, false to force plain HTML
   TELEGRAM_PYQ_EVERY   in mix mode, every Nth post is a PYQ, default: 3
   TELEGRAM_SUBJECT     all | chemistry | biology | ... | bpsc | bihar_si
                        comma-separated allowed, default: all
@@ -28,6 +34,8 @@ Environment variables
 
 Usage
   python3 tools/telegram_mcq_bot.py --dry-run --count 3
+  python3 tools/telegram_mcq_bot.py --dry-run --content ca_national
+  python3 tools/telegram_mcq_bot.py --content rotation
   python3 tools/telegram_mcq_bot.py --check
   python3 tools/telegram_mcq_bot.py --count 1
 """
@@ -44,7 +52,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,6 +62,14 @@ BPSC_PYQ = PYQ / "bpsc_cce_pyq.json"
 BIHAR_SI_PYQ = PYQ / "bihar_si_pyq.json"
 CURRENT_AFFAIRS = ROOT / "current_affair"
 API = "https://api.telegram.org/bot{token}/{method}"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from content_posts import (  # noqa: E402
+    KIND_TITLES,
+    ContentPost,
+    build_posts,
+    pick_post,
+    rotation_kind,
+)
 MAX_TEXT = 3900
 MAX_POLL_QUESTION = 300
 MAX_POLL_OPTION = 100
@@ -320,6 +336,15 @@ def poll_ready(item: Item) -> bool:
     )
 
 
+class TelegramError(RuntimeError):
+    """Telegram API failure with the HTTP code kept for fallback decisions."""
+
+    def __init__(self, message: str, code: int | None = None, retry_after: int | None = None):
+        super().__init__(message)
+        self.code = code
+        self.retry_after = retry_after
+
+
 def telegram(token: str, method: str, payload: dict) -> dict:
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     request = urllib.request.Request(
@@ -333,11 +358,23 @@ def telegram(token: str, method: str, payload: dict) -> dict:
             result = json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")[:500]
-        raise RuntimeError(f"Telegram HTTP {exc.code}: {detail}") from exc
+        retry_after = None
+        try:
+            retry_after = json.loads(detail).get("parameters", {}).get("retry_after")
+        except json.JSONDecodeError:
+            pass
+        raise TelegramError(
+            f"Telegram HTTP {exc.code}: {detail}", code=exc.code, retry_after=retry_after
+        ) from exc
     except urllib.error.URLError as exc:
-        raise RuntimeError(f"Telegram connection error: {exc.reason}") from exc
+        # Unknown delivery outcome: never resend blindly.
+        raise TelegramError(f"Telegram connection error: {exc.reason}", code=None) from exc
     if not result.get("ok"):
-        raise RuntimeError(f"Telegram error: {result.get('description', result)}")
+        raise TelegramError(
+            f"Telegram error: {result.get('description', result)}",
+            code=result.get("error_code"),
+            retry_after=result.get("parameters", {}).get("retry_after"),
+        )
     return result
 
 
@@ -478,12 +515,159 @@ def post_poll(token: str, chat_id: str, item: Item, silent: bool) -> bool:
     return True
 
 
+
+
+# ---------------------------------------------------------------------------
+# Content-only posts (main channel, never polls)
+# ---------------------------------------------------------------------------
+
+RICH_BROKEN: set[str] = set()
+DEFAULT_CONTENT_CHAT = "@free_mocktest_ssc_bpsc"
+
+
+def content_chat_ids() -> list[str]:
+    raw = os.getenv("TELEGRAM_CONTENT_CHAT_ID", "").strip() or DEFAULT_CONTENT_CHAT
+    return [part for part in re.split(r"[,;\s]+", raw) if part]
+
+
+def rich_enabled() -> bool:
+    return os.getenv("TELEGRAM_RICH", "true").strip().lower() != "false"
+
+
+def content_payload(post: ContentPost, chat_id: str, silent: bool, rich: bool) -> dict:
+    if rich:
+        payload = {
+            "chat_id": chat_id,
+            "rich_message": {
+                "html": post.rich_html,
+                "skip_entity_detection": True,
+            },
+        }
+    else:
+        payload = {
+            "chat_id": chat_id,
+            "text": post.plain_html,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": True,
+        }
+    payload["disable_notification"] = silent
+    markup = promo_markup()
+    if markup:
+        payload["reply_markup"] = markup
+    return payload
+
+
+def post_content(token: str, chat_id: str, post: ContentPost, silent: bool) -> str:
+    """Send one content post. Rich first, plain HTML as fallback.
+
+    Returns ``"rich"`` or ``"html"`` so the log shows which path was used.
+    429 is retried once with the server's retry_after; 400/404 switch that chat
+    to plain HTML for the rest of the run; 401/403/5xx/timeout are raised
+    because resending could duplicate a post with an unknown outcome.
+    """
+    if rich_enabled() and chat_id not in RICH_BROKEN:
+        payload = content_payload(post, chat_id, silent, rich=True)
+        try:
+            telegram(token, "sendRichMessage", payload)
+            return "rich"
+        except TelegramError as exc:
+            if exc.code == 429:
+                time.sleep(min(int(exc.retry_after or 5), 30))
+                telegram(token, "sendRichMessage", payload)
+                return "rich"
+            if exc.code in (400, 404):
+                RICH_BROKEN.add(chat_id)
+                print(
+                    f"Rich message rejected for {chat_label(chat_id)} "
+                    f"(HTTP {exc.code}); using HTML fallback: {exc}",
+                    file=sys.stderr,
+                )
+            else:
+                raise
+    telegram(token, "sendMessage", content_payload(post, chat_id, silent, rich=False))
+    return "html"
+
+
+def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: bool) -> int:
+    ist = timezone(timedelta(hours=5, minutes=30))
+    now = datetime.now(ist)
+    day = now.date()
+
+    if kind not in KIND_TITLES and kind != "rotation":
+        raise SystemExit(
+            "TELEGRAM_CONTENT must be ca_national, ca_bihar, rotation, "
+            "confusion_buster, trap_to_truth or science_story"
+        )
+    if count < 1 or count > 20:
+        raise SystemExit("TELEGRAM_COUNT must be between 1 and 20")
+
+    resolved = rotation_kind(day) if kind == "rotation" else kind
+    per_day = 2 if resolved in ("ca_national", "ca_bihar") else 1
+
+    month = os.getenv("TELEGRAM_CA_MONTH", "").strip()
+    all_months = os.getenv("TELEGRAM_CA_ALL", "false").strip().lower() == "true"
+    try:
+        posts = build_posts(resolved, month=month, all_months=all_months)
+    except ValueError as exc:
+        raise SystemExit(str(exc))
+    if not posts:
+        raise SystemExit(f"No content found for {resolved} (month={month or 'newest'})")
+
+    slot_base = 1 if per_day == 2 and now.hour >= 14 else 0
+    targets = content_chat_ids()
+    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip() or os.getenv("TELEGRAM_TOKEN", "").strip()
+    silent = os.getenv("TELEGRAM_DISABLE_NOTIFICATION", "false").strip().lower() == "true"
+
+    if not dry_run and not token:
+        raise SystemExit("TELEGRAM_BOT_TOKEN (or TELEGRAM_TOKEN) is required for content posts.")
+
+    print(
+        f"Content: kind={kind}, resolved={resolved}, posts={len(posts)}, "
+        f"day={day.isoformat()}, slot={slot_base}, rich={rich_enabled()}"
+    )
+    print("Targets: " + ", ".join(chat_label(c) for c in targets))
+
+    failures = 0
+    for i in range(count):
+        post = pick_post(posts, day, per_day, slot_base + offset + i)
+        if dry_run:
+            print(
+                f"\n--- [{post.kind}] {post.ref} | "
+                f"rich={len(post.rich_html)} chars | fallback={len(post.plain_html)} chars ---"
+            )
+            print("RICH HTML:")
+            print(post.rich_html)
+            print("\nHTML FALLBACK:")
+            print(post.plain_html)
+            if print_json:
+                print("\nPAYLOAD:")
+                print(json.dumps(content_payload(post, targets[0], silent, rich=True), ensure_ascii=False, indent=2))
+            continue
+        for chat_id in targets:
+            try:
+                used = post_content(token, chat_id, post, silent)
+                print(f"Posted {post.ref} via {used} -> {chat_label(chat_id)}")
+            except TelegramError as exc:
+                failures += 1
+                print(f"Failed {post.ref} -> {chat_label(chat_id)}: {exc}", file=sys.stderr)
+        if failures and failures >= len(targets) * (i + 1):
+            return 1
+        if i + 1 < count:
+            time.sleep(3)
+    return 0
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--check", action="store_true", help="Validate bot token and group access without posting")
     parser.add_argument("--count", type=int, default=None)
     parser.add_argument("--offset", type=int, default=None)
+    parser.add_argument(
+        "--content",
+        default=None,
+        help="content-only post: ca_national | ca_bihar | rotation | confusion_buster | trap_to_truth | science_story",
+    )
+    parser.add_argument("--print-json", action="store_true", help="with --dry-run, print the rich payload too")
     args = parser.parse_args()
 
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip() or os.getenv("TELEGRAM_TOKEN", "").strip()
@@ -503,6 +687,19 @@ def main() -> int:
     count = args.count if args.count is not None else int(os.getenv("TELEGRAM_COUNT", "1"))
     offset = args.offset if args.offset is not None else int(os.getenv("TELEGRAM_SLOT_OFFSET", "0"))
     dry_run = args.dry_run or os.getenv("DRY_RUN", "false").strip().lower() == "true"
+
+    content_kind = (args.content or os.getenv("TELEGRAM_CONTENT", "")).strip().lower()
+    if content_kind:
+        raw_offset = args.offset
+        if raw_offset is None:
+            raw_offset = os.getenv("TELEGRAM_CONTENT_OFFSET") or os.getenv("TELEGRAM_SLOT_OFFSET", "0")
+        return run_content(
+            content_kind,
+            dry_run=dry_run,
+            count=count,
+            offset=int(raw_offset or 0),
+            print_json=args.print_json,
+        )
 
     if source not in ("mix", "static", "pyq", "all", "current_affairs"):
         raise SystemExit(

@@ -150,21 +150,33 @@ Test ke liye `--offset 1`, `--offset 2` use karo — same hour mein dobara chala
 
 GitHub ke andar `schedule` **hata diya gaya hai**. Wajah: agar GitHub cron aur cron-job.org dono chalenge to **double post** ho jayega. Ab sirf cron-job.org se `workflow_dispatch` trigger hota hai.
 
-Teen cron jobs banao:
+**Paanch content jobs** banao (main channel ke liye), plus do quiz jobs discussion group ke liye:
 
 | Job | Workflow | Schedule (IST) |
 |---|---|---|
+| `Content CA National AM` | `telegram_content.yml` | 08:30 |
+| `Content CA Bihar AM` | `telegram_content.yml` | 08:32 |
+| `Content Rotation` | `telegram_content.yml` | 12:30 |
+| `Content CA National PM` | `telegram_content.yml` | 18:30 |
+| `Content CA Bihar PM` | `telegram_content.yml` | 18:32 |
 | `Telegram PYQ Hourly` | `telegram_pyq_hourly.yml` | 09:00–20:00, har ghante |
 | `Telegram Practice MCQ` | `telegram_mcq.yml` | 09:30, 13:30, 19:30 |
-| `Telegram Current Affairs` | `telegram_current_affairs.yml` | 10:30, 18:30 |
 
 cron-job.org mein timezone **Asia/Kolkata** select karo.
 
 | Job | Cron |
 |---|---|
+| Content CA National AM | `30 8 * * *` |
+| Content CA Bihar AM | `32 8 * * *` |
+| Content Rotation | `30 12 * * *` |
+| Content CA National PM | `30 18 * * *` |
+| Content CA Bihar PM | `32 18 * * *` |
 | PYQ Hourly | `0 9-20 * * *` |
 | Practice MCQ | `30 9,13,19 * * *` |
-| Current Affairs | `30 10,18 * * *` |
+
+> **Purana CA poll job hata do.** Pehle `telegram_current_affairs.yml` 10:30 aur 18:30 par poll bhejta tha. Wo job delete karo, warna main channel me poll chala jayega. Content workflow uski jagah leta hai.
+
+**12:30 rotation (weekday wise):** Mon Confusion Buster, Tue Trap to Truth, Wed Science Story, Thu Confusion Buster, Fri Trap to Truth, Sat Science Story, Sun Confusion Buster. Rotation day number se chunta hai, isliye retry karne par bhi wahi topic jata hai.
 
 PYQ workflow: 12 posts/day. 495 poll-eligible PYQ hain, isliye cycle lagbhag **41 din** ka hoga.
 
@@ -193,11 +205,19 @@ Practice body:
 {"ref":"main","inputs":{"subject":"all","source":"static","mode":"poll","count":"1","offset":"0"}}
 ```
 
-Current affairs body:
+Content body (kind badal lo har job me):
 
 ```json
-{"ref":"main","inputs":{"count":"1","offset":"0","month":""}}
+{"ref":"main","inputs":{"kind":"ca_national","count":"1","offset":"0","month":""}}
 ```
+
+| Job | `kind` |
+|---|---|
+| CA National AM/PM | `ca_national` |
+| CA Bihar AM/PM | `ca_bihar` |
+| 12:30 Rotation | `rotation` |
+
+Manual test ke liye `confusion_buster`, `trap_to_truth` ya `science_story` bhi chal sakte ho.
 
 URL pattern:
 
@@ -207,6 +227,25 @@ https://api.github.com/repos/zxcty54/content_base/actions/workflows/<workflow-fi
 
 > **Important:** `workflow_dispatch` bhi default branch (`main`) se chalta hai.
 > Isliye teeno workflows pehle `main` mein merge hone chahiye. Merge ke baad Actions tab se manual **Run workflow** bhi kar sakte ho.
+
+## 6b. Content posts (main channel, no polls)
+
+`@free_mocktest_ssc_bpsc` par sirf notes/current affairs jate hain — **koi poll nahi**.
+
+- Target: `TELEGRAM_CONTENT_CHAT_ID` (default `@free_mocktest_ssc_bpsc`). Discussion group ko content nahi jata.
+- Rendering: pehle `sendRichMessage` (h2, divider, collapsible details). Fail hone par usi content ka `sendMessage` HTML fallback.
+- Fallback rules: `400/404` → HTML; `429` → `retry_after` ke baad ek retry; `401/403/5xx`/timeout → resend nahi (duplicate post se bachne ke liye).
+- `TELEGRAM_RICH=false` se rich rendering band, seedha HTML.
+- CA scope: `national` aur `bihar` rows alag files me hain. Bihar me sirf wahi rows aate hain jinka category `Bihar Special Affairs` ho ya question/explanation me Bihar ka naam ho — kyunki source me kuch national rows bhi `bihar_questions` me pade hain.
+- Bihar pool chhota hai, isliye workflow `ca_bihar` ke liye `TELEGRAM_CA_ALL=true` bhejta hai.
+
+Local preview:
+
+```bash
+python3 tools/telegram_mcq_bot.py --dry-run --content ca_national
+python3 tools/telegram_mcq_bot.py --dry-run --content trap_to_truth
+python3 tools/telegram_mcq_bot.py --dry-run --content rotation --print-json
+```
 
 ## 7. Kaunse questions jayenge?
 
