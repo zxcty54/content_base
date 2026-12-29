@@ -28,8 +28,8 @@ on:
         description: "Shift the content index (use 1, 2, 3... to test other topics)"
         required: false
         default: "0"
-      month:
-        description: "Optional CA month override, e.g. Dec 2026 (blank = newest month)"
+      date:
+        description: "Optional news date override YYYY-MM-DD (blank = today IST)"
         required: false
         default: ""
 
@@ -62,10 +62,8 @@ jobs:
           TELEGRAM_CONTENT_CHAT_ID: ${{ secrets.TELEGRAM_CONTENT_CHAT_ID || vars.TELEGRAM_CONTENT_CHAT_ID || '@free_mocktest_ssc_bpsc' }}
           TELEGRAM_CONTENT: ${{ github.event.inputs.kind || 'ca_national' }}
           TELEGRAM_RICH: ${{ vars.TELEGRAM_RICH || 'true' }}
-          TELEGRAM_CA_MONTH: ${{ github.event.inputs.month || vars.TELEGRAM_CA_MONTH || '' }}
-          # Bihar has fewer rows, so use every month by default (Dec alone would
-          # repeat within two weeks at 2 posts/day).
-          TELEGRAM_CA_ALL: ${{ github.event.inputs.kind == 'ca_bihar' && 'true' || vars.TELEGRAM_CA_ALL || 'false' }}
+          # News posts only use the requested day; old news is never posted.
+          TELEGRAM_CONTENT_DATE: ${{ github.event.inputs.date || '' }}
           TELEGRAM_COUNT: ${{ github.event.inputs.count || '1' }}
           TELEGRAM_CONTENT_OFFSET: ${{ github.event.inputs.offset || '0' }}
           TELEGRAM_DISABLE_NOTIFICATION: ${{ vars.TELEGRAM_DISABLE_NOTIFICATION || 'false' }}

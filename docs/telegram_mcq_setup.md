@@ -208,7 +208,7 @@ Practice body:
 Content body (kind badal lo har job me):
 
 ```json
-{"ref":"main","inputs":{"kind":"ca_national","count":"1","offset":"0","month":""}}
+{"ref":"main","inputs":{"kind":"ca_national","count":"1","offset":"0"}}
 ```
 
 | Job | `kind` |
@@ -236,8 +236,13 @@ https://api.github.com/repos/zxcty54/content_base/actions/workflows/<workflow-fi
 - Rendering: pehle `sendRichMessage` (h2, divider, collapsible details). Fail hone par usi content ka `sendMessage` HTML fallback.
 - Fallback rules: `400/404` → HTML; `429` → `retry_after` ke baad ek retry; `401/403/5xx`/timeout → resend nahi (duplicate post se bachne ke liye).
 - `TELEGRAM_RICH=false` se rich rendering band, seedha HTML.
-- CA scope: `national` aur `bihar` rows alag files me hain. Bihar me sirf wahi rows aate hain jinka category `Bihar Special Affairs` ho ya question/explanation me Bihar ka naam ho — kyunki source me kuch national rows bhi `bihar_questions` me pade hain.
-- Bihar pool chhota hai, isliye workflow `ca_bihar` ke liye `TELEGRAM_CA_ALL=true` bhejta hai.
+- **CA = news card, question nahi.** Source `all_current_affairs.json` hai (`title` + 3 `bullets` + `category` + `date` + `exam_tag`), `current_affair/*.json` MCQ bank nahi.
+- **Sirf aaj ki news.** `date` field aaj (IST) ke barabar hona chahiye. Purani news kabhi nahi bheji jati — backlog/cycle nahi hai.
+- Agar aaj ki news nahi hai to **kuch post nahi hota** aur workflow success rehta hai (`No fresh news for ... — nothing posted`).
+- Slot: 08:30 → us din ki pehli news, 18:30 → doosri. Dookhri news na ho to 18:30 skip ho jata hai.
+- Duplicate topic ek hi din me ek baar: do cards ek hi story ke lagte hain (title/body similarity) to sirf ek jata hai.
+- Bihar me sirf wahi rows aate hain jinka category `Bihar Special Affairs` ho ya headline/bullets me Bihar ka naam ho.
+- Test ke liye date override: `TELEGRAM_CONTENT_DATE=2026-12-29`.
 
 Local preview:
 
@@ -245,6 +250,7 @@ Local preview:
 python3 tools/telegram_mcq_bot.py --dry-run --content ca_national
 python3 tools/telegram_mcq_bot.py --dry-run --content trap_to_truth
 python3 tools/telegram_mcq_bot.py --dry-run --content rotation --print-json
+TELEGRAM_CONTENT_DATE=2026-12-29 python3 tools/telegram_mcq_bot.py --dry-run --content ca_bihar
 ```
 
 ## 7. Kaunse questions jayenge?

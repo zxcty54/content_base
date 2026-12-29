@@ -12,8 +12,9 @@ neutral block structure, then renders that same structure twice:
 Both renderers use the exact same content, so the fallback can never drift.
 
 Nothing here rewrites facts from the JSON. Text is only trimmed at sentence
-boundaries and, for current affairs, the "Option B is Correct because" MCQ
-scaffolding is removed because the post does not show options.
+boundaries. Current affairs come from the ``all_current_affairs.json`` news
+cards (headline + bullets) and only for the requested day -- old news is never
+posted, so a day without fresh news simply has no post.
 """
 from __future__ import annotations
 
@@ -26,17 +27,12 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CURRENT_AFFAIRS = ROOT / "current_affair"
 CONFUSION_BUSTERS = ROOT / "confusion_busters"
 TRAP_TO_TRUTH = ROOT / "trap_to_truth"
 SCIENCE_STORIES = ROOT / "science_stories"
 
 # The HTML fallback has to fit in one sendMessage (4096 chars after parsing).
 MAX_POST_CHARS = 3500
-# Visible part of a post, before optional <details> blocks.
-MAX_VISIBLE_CHARS = 900
-MAX_DETAILS_CHARS = 1200
-
 ROTATION = [
     "confusion_buster",  # Monday
     "trap_to_truth",     # Tuesday
@@ -135,6 +131,10 @@ def render_rich(blocks: list[Block]) -> str:
             parts.append(f"<blockquote>{block.text}</blockquote>")
         elif block.kind == "divider":
             parts.append("<hr/>")
+        elif block.kind == "bullets":
+            items = "".join(f"<li>{item}</li>" for item in block.items if item)
+            if items:
+                parts.append(f"<ul>{items}</ul>")
         elif block.kind == "footer":
             parts.append(f"<footer>{block.text}</footer>")
         elif block.kind == "details":
@@ -157,6 +157,10 @@ def render_plain(blocks: list[Block]) -> str:
             parts.append(f"<blockquote>{block.text}</blockquote>")
         elif block.kind == "divider":
             parts.append("────────────")
+        elif block.kind == "bullets":
+            text = "\n".join(f"• {item}" for item in block.items if item)
+            if text:
+                parts.append(text)
         elif block.kind == "footer":
             parts.append(f"<i>{block.text}</i>")
         elif block.kind == "details":
@@ -167,139 +171,134 @@ def render_plain(blocks: list[Block]) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Current affairs
+# Current affairs (news cards, strictly today)
 # ---------------------------------------------------------------------------
 
-
-def _ca_month_key(data: dict) -> date:
-    raw = str(data.get("month", "")).strip()
-    for fmt in ("%b %Y", "%B %Y"):
-        try:
-            parsed = datetime.strptime(raw, fmt)
-        except ValueError:
-            continue
-        return date(parsed.year, parsed.month, 1)
-    return date.min
-
-
-def clean_explanation(raw: str) -> str:
-    """Keep the factual sentence, drop the "Option B is Correct because" lead-in."""
-    text = str(raw or "").strip()
-    bullets = [part.strip(" •\n\t") for part in text.split("•") if part.strip(" •\n\t")]
-    chosen = ""
-    for bullet in bullets:
-        lowered = bullet.lower()
-        if "correct because" in lowered and "incorrect because" not in lowered:
-            chosen = bullet
-            break
-    if not chosen and bullets:
-        chosen = bullets[0]
-    if not chosen:
-        chosen = text
-    chosen = re.sub(
-        r"^Option\s+[A-D]\s+is\s+(?:Correct|Incorrect)\s+because\s*",
-        "",
-        chosen,
-        flags=re.IGNORECASE,
-    )
-    chosen = " ".join(chosen.split())
-    if chosen[:1].islower():
-        chosen = chosen[:1].upper() + chosen[1:]
-    return chosen
-
-
+NEWS_FILE = ROOT / "all_current_affairs.json"
+NEWS_SCOPE_KEY = {"national": "national_news", "bihar": "bihar_news"}
 BIHAR_CORE_CATEGORY = "bihar special affairs"
+NEWS_DATE_FORMAT = "%d %b %Y"
+
+STOPWORDS = {
+    "the", "and", "for", "with", "from", "that", "this", "these", "those",
+    "are", "was", "were", "will", "has", "have", "had", "its", "his", "her",
+    "into", "over", "under", "after", "before", "amid", "said", "says",
+}
+
+
+def parse_news_date(raw: object) -> date | None:
+    text = " ".join(str(raw or "").split())
+    if not text:
+        return None
+    try:
+        return datetime.strptime(text, NEWS_DATE_FORMAT).date()
+    except ValueError:
+        return None
+
+
+def _tokens(text: object) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", str(text or "").lower())
+    return {word for word in words if len(word) > 2 and word not in STOPWORDS}
+
+
+def _jaccard(left: set[str], right: set[str]) -> float:
+    if not left or not right:
+        return 0.0
+    return len(left & right) / len(left | right)
+
+
+def same_story(first: dict, second: dict) -> bool:
+    """True when two cards describe the same news (e.g. two PM-Kisan cards)."""
+    if _jaccard(_tokens(first.get("title")), _tokens(second.get("title"))) >= 0.5:
+        return True
+    return _jaccard(
+        _tokens(" ".join(first.get("bullets") or [])),
+        _tokens(" ".join(second.get("bullets") or [])),
+    ) >= 0.4
+
+
+def _news_order(row: dict) -> tuple[int, int]:
+    match = re.match(r"^[a-z]+_(\d+)$", str(row.get("id", "")).strip(), re.IGNORECASE)
+    if match:
+        return (0, int(match.group(1)))
+    return (1, -int(row.get("timestamp") or 0))
 
 
 def is_bihar_relevant(row: dict) -> bool:
-    """True when a row filed under bihar_questions is really about Bihar.
+    """True when a row filed under bihar_news is really about Bihar.
 
-    The source split is loose: some national rows (RBI repo rate, a UN summit)
-    also sit in ``bihar_questions``. A row is kept when it is categorised as
-    Bihar affairs or when Bihar is named in the question/explanation. This is
-    a scope selector, not a content filter on facts.
+    The generator also drops some national stories (RBI, a UN summit) into the
+    Bihar list. A row is kept when it is categorised as Bihar affairs or when
+    Bihar is named in the headline/bullets.
     """
     if str(row.get("category", "")).strip().lower() == BIHAR_CORE_CATEGORY:
         return True
-    blob = f"{row.get('qe', '')} {row.get('qh', '')} {row.get('e', '')}".lower()
+    blob = f"{row.get('title', '')} {' '.join(row.get('bullets') or [])}".lower()
     return "bihar" in blob or "बिहार" in blob
 
 
-def load_ca_posts(
-    scope: str,
-    month: str = "",
-    all_months: bool = False,
-) -> list[ContentPost]:
-    """Build current-affairs posts for ``national`` or ``bihar`` scope."""
+def load_news_posts(scope: str, day: date) -> list[ContentPost]:
+    """Build news posts for exactly ``day``. Old news is never used."""
     scope = scope.strip().lower()
-    if scope not in ("national", "bihar"):
+    if scope not in NEWS_SCOPE_KEY:
         raise ValueError("scope must be 'national' or 'bihar'")
+    try:
+        data = json.loads(NEWS_FILE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"cannot read {NEWS_FILE}: {exc}", file=sys.stderr)
+        return []
+    rows = data.get(NEWS_SCOPE_KEY[scope]) if isinstance(data, dict) else None
+    if not isinstance(rows, list):
+        return []
 
-    files: list[tuple[date, Path, dict]] = []
-    for path in sorted(CURRENT_AFFAIRS.glob("*.json")):
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
+    fresh = [
+        row
+        for row in rows
+        if isinstance(row, dict)
+        and parse_news_date(row.get("date")) == day
+        and str(row.get("title", "")).strip()
+        and (scope != "bihar" or is_bihar_relevant(row))
+    ]
+    # ids are assigned in generation order (nat_001, nat_002 ...), so sorting by
+    # id keeps the morning/evening slots stable even when more news for the same
+    # date arrives later in the day. A later batch appends higher ids and never
+    # shifts the two items that were already picked.
+    fresh.sort(key=_news_order)
+
+    unique: list[dict] = []
+    for row in fresh:
+        if any(same_story(row, kept) for kept in unique):
             continue
-        if not isinstance(data, dict):
-            continue
-        files.append((_ca_month_key(data), path, data))
-    files.sort(key=lambda row: row[0], reverse=True)
+        unique.append(row)
 
-    if month:
-        needle = month.strip().lower()
-        files = [row for row in files if needle in str(row[2].get("month", "")).lower()]
-    elif files and not all_months:
-        latest = files[0][0]
-        files = [row for row in files if row[0] == latest]
-
-    key = f"{scope}_questions"
     posts: list[ContentPost] = []
-    for _, path, data in files:
-        rows = data.get(key)
-        if not isinstance(rows, list):
-            continue
-        month_label = str(data.get("month", path.stem)).strip()
-        skipped = 0
-        for number, row in enumerate(rows):
-            if not isinstance(row, dict):
-                continue
-            if scope == "bihar" and not is_bihar_relevant(row):
-                skipped += 1
-                continue
-            question = " ".join(str(row.get("qe", "")).split())
-            options = row.get("oe")
-            try:
-                answer = int(row.get("a"))
-            except (TypeError, ValueError):
-                continue
-            if not question or not isinstance(options, list) or not (0 <= answer < len(options)):
-                continue
-            category = " ".join(str(row.get("category", "")).split())
-            explanation = clip_sentences(clean_explanation(row.get("e", "")), 650)
-            meta = " · ".join(part for part in (month_label, category) if part)
-            blocks = [
-                Block("heading", ("NATIONAL CURRENT AFFAIRS" if scope == "national" else "BIHAR CURRENT AFFAIRS")),
-                Block("para", italic(meta)),
-                Block("divider"),
-                Block("para", bold(question)),
-                Block("quote", f"✅ {bold(options[answer])}"),
-            ]
-            if explanation:
-                blocks.append(Block("para", esc(explanation)))
-            blocks.append(Block("footer", f"Daily Current Affairs · {month_label}"))
-            posts.append(
-                ContentPost(
-                    kind=f"ca_{scope}",
-                    ref=f"current_affair/{scope}/{path.name}#{number}",
-                    blocks=blocks,
-                )
+    for row in unique:
+        category = " ".join(str(row.get("category", "")).split())
+        meta = " · ".join(part for part in (day.strftime(NEWS_DATE_FORMAT), category) if part)
+        bullets = [
+            esc(clip_sentences(bullet, 260))
+            for bullet in (row.get("bullets") or [])
+            if str(bullet).strip()
+        ]
+        blocks = [
+            Block(
+                "heading",
+                "NATIONAL CURRENT AFFAIRS" if scope == "national" else "BIHAR CURRENT AFFAIRS",
+            ),
+            Block("para", italic(meta)),
+            Block("divider"),
+            Block("para", bold(row.get("title", ""))),
+            Block("bullets", items=bullets[:4]),
+        ]
+        exam_tag = clip_sentences(row.get("exam_tag", ""), 90)
+        blocks.append(Block("footer", f"🎯 {esc(exam_tag)}" if exam_tag else "Daily Current Affairs"))
+        posts.append(
+            ContentPost(
+                kind=f"ca_{scope}",
+                ref=f"all_current_affairs/{scope}#{row.get('id', '?')}",
+                blocks=blocks,
             )
-        if skipped:
-            print(
-                f"{month_label}: skipped {skipped} national rows filed under bihar_questions",
-                file=sys.stderr,
-            )
+        )
     return posts
 
 
@@ -522,16 +521,12 @@ def load_science_story_posts() -> list[ContentPost]:
 # ---------------------------------------------------------------------------
 
 
-def build_posts(
-    kind: str,
-    month: str = "",
-    all_months: bool = False,
-) -> list[ContentPost]:
+def build_posts(kind: str, day: date) -> list[ContentPost]:
     kind = kind.strip().lower()
     if kind == "ca_national":
-        return load_ca_posts("national", month=month, all_months=all_months)
+        return load_news_posts("national", day)
     if kind == "ca_bihar":
-        return load_ca_posts("bihar", month=month, all_months=all_months)
+        return load_news_posts("bihar", day)
     if kind == "confusion_buster":
         return load_confusion_buster_posts()
     if kind == "trap_to_truth":
