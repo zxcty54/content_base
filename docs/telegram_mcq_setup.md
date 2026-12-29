@@ -21,7 +21,7 @@ Har post ke neeche do clickable buttons honge:
 - **🎯 Full Mocks** → `https://www.mocktester.online/p/sectional-test.html`
 - **📚 Revision Hub** → `https://www.mocktester.online/p/revision-hub.html`
 
-Secrets names: `TELEGRAM_BOT_TOKEN` (ya `TELEGRAM_TOKEN`) aur `TELEGRAM_CHAT_ID`.
+Secrets names: `TELEGRAM_BOT_TOKEN` (ya `TELEGRAM_TOKEN`), `TELEGRAM_CHAT_ID` (group) aur optional `TELEGRAM_CHANNEL_ID` (channel).
 
 Files:
 
@@ -89,12 +89,16 @@ Repo: `zxcty54/content_base`
 2. **New repository secret**:
    - Name: `TELEGRAM_BOT_TOKEN` → Value: BotFather wala token
      (ya `TELEGRAM_TOKEN` — workflow dono naam support karta hai)
-   - Name: `TELEGRAM_CHAT_ID` → Value: `-100...` wala number
+   - Name: `TELEGRAM_CHAT_ID` → Value: group ka `-100...` number
      (jaise `-1003587597994`)
+   - Name: `TELEGRAM_CHANNEL_ID` → Value: channel ka `@username` ya `-100...` ID
+     (jaise `@perfectionias`)
+     — ye optional hai; set karne par post group + channel dono jagah jayega.
 3. Chaho to **Variables** tab mein optional settings add karo:
 
    | Variable | Default | Example |
    |---|---|---|
+   | `TELEGRAM_CHANNEL_ID` | khaali | `@perfectionias` (channel) |
    | `TELEGRAM_SOURCE` | `static` (practice workflow) | `static` / `mix` / `pyq` |
    | `TELEGRAM_PYQ_EVERY` | `3` | mix mode mein har 3rd post real PYQ |
    | `TELEGRAM_SUBJECT` | `all` | `chemistry` ya `chemistry,biology` |
@@ -109,8 +113,10 @@ Repo: `zxcty54/content_base`
 Repo folder mein:
 
 ```bash
-# 0) Token aur group access check karo (koi post nahi hoga)
-TELEGRAM_BOT_TOKEN="123456:AA..." TELEGRAM_CHAT_ID="-1003587597994" \
+# 0) Token + group + channel access check (koi post nahi hoga)
+TELEGRAM_BOT_TOKEN="123456:AA..." \
+TELEGRAM_CHAT_ID="-1003587597994" \
+TELEGRAM_CHANNEL_ID="@perfectionias" \
   python3 tools/telegram_mcq_bot.py --check
 
 # 1) Bina post kiye poll preview dekho
@@ -202,7 +208,25 @@ TELEGRAM_MODE=text python3 tools/telegram_mcq_bot.py --dry-run
 
 Text mode mein English + Hindi question, options, aur answer `<tg-spoiler>` mein aata hai.
 
-## 9. Common errors
+## 9. Scheduled post nahi aa raha?
+
+Pehle check karo ki workflow **run hua ya nahi**:
+
+1. `https://github.com/zxcty54/content_base/actions` kholo
+2. `Telegram PYQ Hourly` par click karo
+3. Agar runs list khaali hai → GitHub ne workflow start hi nahi kiya; Telegram/token ka issue nahi hai
+4. `Run workflow` → `main` → `Run` se manual test karo
+
+Agar manual run bhi start nahi hota:
+
+- **Settings → Actions → General** mein “Allow all actions and reusable workflows” select karo
+- Check karo ki Actions enabled hain aur account par billing/verification issue nahi hai
+- Scheduled workflows sirf **default branch (`main`)** se chalte hain
+- GitHub busy time mein scheduled run 15–30 minute late ho sakta hai
+
+Agar manual run start hota hai lekin fail hota hai, run ke logs mein Telegram error dikhega — token, chat ID, ya bot admin permission.
+
+## 10. Common errors
 
 | Error | Matlab / Fix |
 |---|---|
@@ -212,8 +236,9 @@ Text mode mein English + Hindi question, options, aur answer `<tg-spoiler>` mein
 | `400 not enough rights` | Bot ko "Post Messages" permission do |
 | `409 Conflict` | Koi doosra process same bot se getUpdates kar raha hai — webhook/purana bot band karo |
 | Post nahi hua, exit 0 | `DRY_RUN=true` set hai ya `TELEGRAM_COUNT=0` — check karo |
+| Workflow run hi nahi hua | Actions tab kholo; Settings → Actions → General mein Actions allowed hona chahiye |
 
-## 10. Security
+## 11. Security
 
 - Token sirf **GitHub Secrets** mein rakho, code/JSON mein kabhi nahi.
 - Token leak ho jaye to BotFather → `/revoke` → naya token, phir GitHub secret update karo.

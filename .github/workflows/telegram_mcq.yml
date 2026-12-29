@@ -76,6 +76,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID || vars.TELEGRAM_CHANNEL_ID }}
           TELEGRAM_SUBJECT: ${{ github.event.inputs.subject || vars.TELEGRAM_SUBJECT || 'all' }}
           TELEGRAM_SOURCE: ${{ github.event.inputs.source || vars.TELEGRAM_SOURCE || 'static' }}
           TELEGRAM_PYQ_EVERY: ${{ vars.TELEGRAM_PYQ_EVERY || '3' }}

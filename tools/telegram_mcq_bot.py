@@ -9,7 +9,9 @@ Sources
 
 Environment variables
   TELEGRAM_BOT_TOKEN   required (GitHub Actions secret; TELEGRAM_TOKEN also works)
-  TELEGRAM_CHAT_ID     required (group/channel numeric id or @username)
+  TELEGRAM_CHAT_ID     required (group numeric id or @username)
+  TELEGRAM_CHANNEL_ID  optional channel numeric id or @username
+  TELEGRAM_CHAT_IDS    optional comma-separated extra chat ids (group + channel)
   TELEGRAM_SOURCE      mix | static | pyq, default: mix
   TELEGRAM_PYQ_EVERY   in mix mode, every Nth post is a PYQ, default: 3
   TELEGRAM_SUBJECT     all | chemistry | biology | ... | bpsc | bihar_si
@@ -312,6 +314,25 @@ def promo_markup() -> dict | None:
     return {"inline_keyboard": [[dict(button)] for button in PROMO_BUTTONS]}
 
 
+def parse_chat_ids() -> list[str]:
+    values: list[str] = []
+    for key in ("TELEGRAM_CHAT_IDS", "TELEGRAM_CHAT_ID", "TELEGRAM_CHANNEL_ID"):
+        raw = os.getenv(key, "").strip()
+        if raw:
+            values.extend(part for part in re.split(r"[,;\s]+", raw) if part)
+    unique: list[str] = []
+    for chat_id in values:
+        if chat_id not in unique:
+            unique.append(chat_id)
+    return unique
+
+
+def chat_label(chat_id: str) -> str:
+    if chat_id.startswith("@"):
+        return f"channel {chat_id}"
+    return f"chat ...{chat_id[-4:]}"
+
+
 def post_text(token: str, chat_id: str, item: Item, silent: bool) -> None:
     payload = {
         "chat_id": chat_id,
@@ -360,7 +381,7 @@ def main() -> int:
     args = parser.parse_args()
 
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip() or os.getenv("TELEGRAM_TOKEN", "").strip()
-    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    chat_ids = parse_chat_ids()
     raw_subjects = os.getenv("TELEGRAM_SUBJECT", "all").strip().lower()
     subjects = set() if raw_subjects in ("", "all", "*") else {
         s.strip() for s in raw_subjects.split(",") if s.strip()
@@ -383,15 +404,24 @@ def main() -> int:
         raise SystemExit("TELEGRAM_COUNT must be between 1 and 20")
     if pyq_every < 1:
         raise SystemExit("TELEGRAM_PYQ_EVERY must be at least 1")
-    if not dry_run and (not token or not chat_id):
-        raise SystemExit("TELEGRAM_BOT_TOKEN (or TELEGRAM_TOKEN) and TELEGRAM_CHAT_ID are required.")
+    if not dry_run and (not token or not chat_ids):
+        raise SystemExit(
+            "TELEGRAM_BOT_TOKEN (or TELEGRAM_TOKEN) and at least one of "
+            "TELEGRAM_CHAT_ID / TELEGRAM_CHANNEL_ID / TELEGRAM_CHAT_IDS are required."
+        )
 
     if args.check:
         me = telegram(token, "getMe", {})
-        chat = telegram(token, "getChat", {"chat_id": chat_id})
         print(f"Bot OK: @{me['result'].get('username', '?')}")
-        print(f"Chat OK: {chat['result'].get('title', '?')} ({chat['result'].get('type', '?')})")
-        return 0
+        failed = 0
+        for chat_id in chat_ids:
+            try:
+                chat = telegram(token, "getChat", {"chat_id": chat_id})
+                print(f"{chat_label(chat_id)} OK: {chat['result'].get('title', '?')} ({chat['result'].get('type', '?')})")
+            except RuntimeError as exc:
+                failed += 1
+                print(f"{chat_label(chat_id)} FAILED: {exc}", file=sys.stderr)
+        return 1 if failed else 0
 
     if source == "all":
         source = "mix"
@@ -410,6 +440,7 @@ def main() -> int:
         f"Bank: static={len(static_items)}, pyq={len(pyq_items)} | "
         f"source={source}, subject={raw_subjects}, mode={mode}, slot={slot}"
     )
+    print("Targets: " + ", ".join(chat_label(c) for c in chat_ids))
 
     def choose(index: int, position: int) -> Item:
         if source == "mix" and pyq_items:
@@ -438,17 +469,21 @@ def main() -> int:
             else:
                 print(format_text(item))
             continue
-        try:
-            if mode == "poll":
-                sent = post_poll(token, chat_id, item, silent)
-                if not sent:
-                    print(f"Poll limits exceeded, using text for {ref}")
+        failures = 0
+        for chat_id in chat_ids:
+            try:
+                if mode == "poll":
+                    sent = post_poll(token, chat_id, item, silent)
+                    if not sent:
+                        print(f"Poll limits exceeded, using text for {ref} -> {chat_label(chat_id)}")
+                        post_text(token, chat_id, item, silent)
+                else:
                     post_text(token, chat_id, item, silent)
-            else:
-                post_text(token, chat_id, item, silent)
-            print(f"Posted {ref} | {item.label}")
-        except RuntimeError as exc:
-            print(f"Failed {ref}: {exc}", file=sys.stderr)
+                print(f"Posted {ref} | {item.label} -> {chat_label(chat_id)}")
+            except RuntimeError as exc:
+                failures += 1
+                print(f"Failed {ref} -> {chat_label(chat_id)}: {exc}", file=sys.stderr)
+        if failures == len(chat_ids):
             return 1
         if i + 1 < count:
             time.sleep(3)
