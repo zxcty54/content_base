@@ -2,8 +2,9 @@ name: Telegram PYQ Hourly
 
 on:
   schedule:
-    # Every hour. GitHub may delay a run by a few minutes at busy times.
-    - cron: "0 * * * *"
+    # Every hour from 09:00 to 20:00 IST (03:30-14:30 UTC).
+    # 12 posts/day; no posts after 8 PM IST.
+    - cron: "30 3-14 * * *"
   workflow_dispatch:
     inputs:
       subject:

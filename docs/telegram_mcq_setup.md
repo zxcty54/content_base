@@ -138,7 +138,7 @@ Do workflows hain:
 | Workflow | Kya post karta hai | Schedule |
 |---|---|---|
 | `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 08:00, 13:00, 19:00 IST |
-| `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **har ghante** |
+| `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **09:00–20:00 IST, har ghante** |
 
 Practice workflow ke cron:
 
@@ -148,9 +148,11 @@ Practice workflow ke cron:
 | 13:00 | `30 7 * * *` |
 | 19:00 | `30 13 * * *` |
 
-PYQ workflow: `0 * * * *` — 24 posts/day. 637 poll-eligible PYQs hain, isliye cycle lagbhag **26 din** ka hoga.
+PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 posts/day. Raat 8 baje ke baad koi post nahi.
 
-Agar raat mein post nahi chahiye, `telegram_pyq_hourly.yml` ka cron badal do. Example: sirf 07:00–22:00 IST ke liye `30 1-16 * * *`.
+637 poll-eligible PYQs hain, isliye 12 posts/day par cycle lagbhag **53 din** ka hoga.
+
+> Cron UTC mein hota hai. IST = UTC + 5:30, isliye 09:00 IST = 03:30 UTC aur 20:00 IST = 14:30 UTC.
 
 > **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
 > Isliye dono workflows ko pehle `main` mein merge karna hoga. Merge se pehle local script se test kar sakte ho.
