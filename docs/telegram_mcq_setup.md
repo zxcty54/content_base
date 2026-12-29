@@ -6,6 +6,8 @@ Do tarike hain:
 - **GitHub Actions** — free, server ki zarurat nahi, fixed time par automatic post.
 - **Local Python** — turant test karne ke liye, ya apne PC/VPS ke cron se chalane ke liye.
 
+Secrets names: `TELEGRAM_BOT_TOKEN` (ya `TELEGRAM_TOKEN`) aur `TELEGRAM_CHAT_ID`.
+
 Question bank: `revision/static/<subject>/*.json`  
 Poster script: `tools/telegram_mcq_bot.py`  
 Workflow: `.github/workflows/telegram_mcq.yml`
@@ -67,7 +69,9 @@ Repo: `zxcty54/content_base`
 1. **Settings → Secrets and variables → Actions**
 2. **New repository secret**:
    - Name: `TELEGRAM_BOT_TOKEN` → Value: BotFather wala token
+     (ya `TELEGRAM_TOKEN` — workflow dono naam support karta hai)
    - Name: `TELEGRAM_CHAT_ID` → Value: `-100...` wala number
+     (jaise `-1003587597994`)
 3. Chaho to **Variables** tab mein optional settings add karo:
 
    | Variable | Default | Example |

@@ -62,7 +62,7 @@ jobs:
 
       - name: Post MCQ to Telegram
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_SUBJECT: ${{ github.event.inputs.subject || vars.TELEGRAM_SUBJECT || 'all' }}
           TELEGRAM_MODE: ${{ github.event.inputs.mode || vars.TELEGRAM_MODE || 'text' }}
