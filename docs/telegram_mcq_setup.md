@@ -6,7 +6,7 @@ Do tarah ka content hai:
 
 | Source | Kya hai | Label |
 |---|---|---|
-| `pyq` | `pyq/*.json` ke **650 real previous-year questions** | `[PYQ • 67th BPSC (2021)]`, `[PYQ • Bihar SI 2021]` |
+| `pyq` | `pyq/*.json` ke **504 real previous-year questions** (current affairs removed) | `[PYQ • 67th BPSC (2021)]`, `[PYQ • Bihar SI 2021]` |
 | `static` | `revision/static/*.json` ke **authored practice questions** | `[Based on PYQ Pattern]` |
 
 > **Important:** static questions par random `2026 / 2025 / 2024` **nahi** lagaya jata.
@@ -156,7 +156,7 @@ Practice workflow ke cron:
 
 PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 posts/day. Raat 8 baje ke baad koi post nahi.
 
-637 poll-eligible PYQs hain, isliye 12 posts/day par cycle lagbhag **53 din** ka hoga.
+495 poll-eligible PYQs hain, isliye 12 posts/day par cycle lagbhag **41 din** ka hoga.
 
 > Cron UTC mein hota hai. IST = UTC + 5:30, isliye 09:00 IST = 03:30 UTC aur 20:00 IST = 14:30 UTC.
 
@@ -176,7 +176,7 @@ PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 post
 - **PYQ exam:** `TELEGRAM_SUBJECT=bpsc` ya `TELEGRAM_SUBJECT=bihar_si`.
 - **Subtopic:** `TELEGRAM_TAG_PREFIX=bio.human_physiology` (static topic_tag prefix).
 
-Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 637 PYQ**. Text mode mein poora bank available hai.
+Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 495 PYQ**. Text mode mein poora bank available hai.
 
 ## 8. Poll format — tick wala quiz + website buttons
 
