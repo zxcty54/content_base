@@ -1,16 +1,29 @@
 # Telegram Group Mein Auto MCQ Post — Setup Guide
 
-Ye setup aapke `content_base` ke **8,650+ MCQs** mein se ek-ek karke Telegram group mein bhejta hai.
-Do tarike hain:
+Ye setup aapke `content_base` ke questions ko Telegram group mein **native quiz poll** ke roop mein post karta hai.
+
+Do tarah ka content hai:
+
+| Source | Kya hai | Label |
+|---|---|---|
+| `pyq` | `pyq/*.json` ke **650 real previous-year questions** | `[PYQ • 67th BPSC (2021)]`, `[PYQ • Bihar SI 2021]` |
+| `static` | `revision/static/*.json` ke **authored practice questions** | `[Based on PYQ Pattern]` |
+
+> **Important:** static questions par random `2026 / 2025 / 2024` **nahi** lagaya jata.
+> Wo naye questions hain, actual PYQ nahi. Galat year likhna group members ko mislead karega.
+> Real PYQs par unka **actual exam/year** hi dikhta hai.
 
 - **GitHub Actions** — free, server ki zarurat nahi, fixed time par automatic post.
 - **Local Python** — turant test karne ke liye, ya apne PC/VPS ke cron se chalane ke liye.
 
 Secrets names: `TELEGRAM_BOT_TOKEN` (ya `TELEGRAM_TOKEN`) aur `TELEGRAM_CHAT_ID`.
 
-Question bank: `revision/static/<subject>/*.json`  
-Poster script: `tools/telegram_mcq_bot.py`  
-Workflow: `.github/workflows/telegram_mcq.yml`
+Files:
+
+- Poster script: `tools/telegram_mcq_bot.py`
+- Workflow: `.github/workflows/telegram_mcq.yml`
+- Real PYQ data: `pyq/bpsc_cce_pyq.json`, `pyq/bihar_si_pyq.json`
+- Static practice data: `revision/static/<subject>/*.json`
 
 ---
 
@@ -29,7 +42,7 @@ Workflow: `.github/workflows/telegram_mcq.yml`
 
 ## 2. Bot ko group mein add karo
 
-1. Apne mocktest group mein **Add Members** → apna bot username search karke add karo.
+1. Apne mocktest group (`@MockTester_Online`) mein **Add Members** → apna bot username search karke add karo.
 2. Bot ko **Admin** banao (kam se kam "Post Messages" permission).
 3. Group mein ek command bhejo:
 
@@ -76,8 +89,10 @@ Repo: `zxcty54/content_base`
 
    | Variable | Default | Example |
    |---|---|---|
+   | `TELEGRAM_SOURCE` | `mix` | `pyq` / `static` / `mix` |
+   | `TELEGRAM_PYQ_EVERY` | `3` | `3` = har 3rd post real PYQ |
    | `TELEGRAM_SUBJECT` | `all` | `chemistry` ya `chemistry,biology` |
-   | `TELEGRAM_MODE` | `text` | `poll` |
+   | `TELEGRAM_MODE` | `poll` | `poll` (tick quiz) ya `text` |
    | `TELEGRAM_COUNT` | `1` | `5` (ek run mein 5 MCQ) |
    | `TELEGRAM_DISABLE_NOTIFICATION` | `false` | `true` (silent post) |
 
@@ -92,15 +107,19 @@ Repo folder mein:
 TELEGRAM_BOT_TOKEN="123456:AA..." TELEGRAM_CHAT_ID="-1003587597994" \
   python3 tools/telegram_mcq_bot.py --check
 
-# 1) Bina post kiye print karke dekho
+# 1) Bina post kiye poll preview dekho
 python3 tools/telegram_mcq_bot.py --dry-run --count 3
 
-# 2) Sirf chemistry ke 2 questions, bina post
-TELEGRAM_SUBJECT=chemistry python3 tools/telegram_mcq_bot.py --dry-run --count 2
+# 2) Sirf real PYQ ka preview
+TELEGRAM_SOURCE=pyq python3 tools/telegram_mcq_bot.py --dry-run --count 3
 
-# 3) Asli post (token aur chat id apne shell mein set karo)
+# 3) Sirf chemistry practice ka preview
+TELEGRAM_SOURCE=static TELEGRAM_SUBJECT=chemistry \
+  python3 tools/telegram_mcq_bot.py --dry-run --count 2
+
+# 4) Asli post (token aur chat id apne shell mein set karo)
 export TELEGRAM_BOT_TOKEN="123456:AA..."
-export TELEGRAM_CHAT_ID="-1001234567890"
+export TELEGRAM_CHAT_ID="-1003587597994"
 python3 tools/telegram_mcq_bot.py --count 1
 ```
 
@@ -116,6 +135,8 @@ Workflow mein filhaal 3 posts/day hain:
 | 13:00 | `30 7 * * *` |
 | 19:00 | `30 13 * * *` |
 
+Default `TELEGRAM_SOURCE=mix` aur `TELEGRAM_PYQ_EVERY=3` hai — matlab lagbhag **har teesra post real PYQ**, baaki static practice.
+
 Zyada chahiye to `.github/workflows/telegram_mcq.yml` ke `schedule` mein line add karo.  
 Kam chahiye to extra cron lines hata do.
 
@@ -125,34 +146,44 @@ Kam chahiye to extra cron lines hata do.
 
 ## 7. Kaunse questions jayenge?
 
-- Default: saare 8,650 static MCQs, mixed subjects.
-- Sirf ek subject: `TELEGRAM_SUBJECT=chemistry` (ya `biology`, `physics`, `history`, `polity`, `geography`, `economy`, `general_awareness`).
-- Do subject: `TELEGRAM_SUBJECT=chemistry,biology`.
-- Subtopic: `TELEGRAM_TAG_PREFIX=bio.human_physiology` (topic_tag prefix).
-- Repeat nahi: har ghante ka slot ek naya question uthata hai; 8,650 questions par 3 posts/day se lagbhag **7.9 saal** ka cycle hai.
+- **Mix (default):** har 3rd post real PYQ, baaki static practice.
+- **Sirf real PYQ:** `TELEGRAM_SOURCE=pyq` — BPSC CCE + Bihar SI, actual exam/year ke saath.
+- **Sirf static practice:** `TELEGRAM_SOURCE=static`.
+- **Ek subject:** `TELEGRAM_SUBJECT=chemistry` (ya `biology`, `physics`, `history`, `polity`, `geography`, `economy`, `general_awareness`).
+- **PYQ exam:** `TELEGRAM_SUBJECT=bpsc` ya `TELEGRAM_SUBJECT=bihar_si`.
+- **Subtopic:** `TELEGRAM_TAG_PREFIX=bio.human_physiology` (static topic_tag prefix).
 
-## 8. Text mode vs Poll mode
+Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 638 PYQ**. Text mode mein poora bank available hai.
 
-**Text mode (default)** — ek hi message mein English + Hindi question, options, aur answer **spoiler** mein:
+## 8. Poll format — tick wala quiz
+
+Default `poll` mode Telegram ka native quiz poll bhejta hai:
 
 ```
-📘 Daily MCQ — Chemistry
-Q. ...
-(हिंदी)
-A. ...
-B. ...
-<tg-spoiler>✅ Answer: B ... 💡 Explanation ...</tg-spoiler>
+Question (English + Hindi)
+
+[Based on PYQ Pattern]
 ```
 
-Members pehle khud attempt karke spoiler tap karke answer dekh sakte hain.
+ya real PYQ ke liye:
 
-**Poll mode** — Telegram ka native quiz poll (anonymous), answer tap karne par sahi/galat batata hai:
+```
+Question
+
+[PYQ • 67th BPSC (2021)]
+```
+
+Options par tap karte hi sahi/galat dikhta hai. Static questions mein explanation bhi poll answer ke baad aata hai (200 chars tak).
+
+Agar kisi question ke options 100 chars se lambe hain ya question 300 chars se bada hai, script us question ko poll pool se hata deta hai (text fallback tabhi hota hai jab manually poll chuna gaya ho aur question fit na ho).
+
+**Text mode** chahiye to:
 
 ```bash
-TELEGRAM_MODE=poll python3 tools/telegram_mcq_bot.py --dry-run
+TELEGRAM_MODE=text python3 tools/telegram_mcq_bot.py --dry-run
 ```
 
-Poll ki limits (question 300 chars, option 100 chars) se bada question ho to script automatically text message bhej deta hai. Isliye poll mode bhi safe hai.
+Text mode mein English + Hindi question, options, aur answer `<tg-spoiler>` mein aata hai.
 
 ## 9. Common errors
 

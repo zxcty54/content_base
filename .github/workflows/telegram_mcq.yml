@@ -23,14 +23,26 @@ on:
           - physics
           - chemistry
           - biology
+          - bpsc
+          - bihar_si
+          - pyq
+      source:
+        description: "Question source"
+        required: false
+        default: "mix"
+        type: choice
+        options:
+          - mix
+          - static
+          - pyq
       mode:
         description: "Post format"
         required: false
-        default: "text"
+        default: "poll"
         type: choice
         options:
-          - text
           - poll
+          - text
       count:
         description: "How many MCQs to post in this run (1-20)"
         required: false
@@ -65,8 +77,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_SUBJECT: ${{ github.event.inputs.subject || vars.TELEGRAM_SUBJECT || 'all' }}
-          TELEGRAM_MODE: ${{ github.event.inputs.mode || vars.TELEGRAM_MODE || 'text' }}
+          TELEGRAM_SOURCE: ${{ github.event.inputs.source || vars.TELEGRAM_SOURCE || 'mix' }}
+          TELEGRAM_PYQ_EVERY: ${{ vars.TELEGRAM_PYQ_EVERY || '3' }}
+          TELEGRAM_MODE: ${{ github.event.inputs.mode || vars.TELEGRAM_MODE || 'poll' }}
           TELEGRAM_COUNT: ${{ github.event.inputs.count || vars.TELEGRAM_COUNT || '1' }}
           TELEGRAM_SLOT_OFFSET: ${{ github.event.inputs.offset || vars.TELEGRAM_SLOT_OFFSET || '0' }}
+          TELEGRAM_RUN_INDEX: ${{ github.run_number }}
           TELEGRAM_DISABLE_NOTIFICATION: ${{ vars.TELEGRAM_DISABLE_NOTIFICATION || 'false' }}
         run: python3 tools/telegram_mcq_bot.py

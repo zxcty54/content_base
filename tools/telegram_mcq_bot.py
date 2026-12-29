@@ -1,22 +1,30 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Post one or more MCQs from revision/static to a Telegram group.
+"""Post MCQs from this repo to a Telegram group as native quiz polls.
 
-Environment variables:
-  TELEGRAM_BOT_TOKEN   required (GitHub Actions secret)
+Sources
+  pyq      real previous-year questions from pyq/*.json, with the actual exam/year
+  static   authored questions from revision/static, labelled "Based on PYQ Pattern"
+  mix      every Nth post is a real PYQ, the rest are static practice (default)
+
+Environment variables
+  TELEGRAM_BOT_TOKEN   required (GitHub Actions secret; TELEGRAM_TOKEN also works)
   TELEGRAM_CHAT_ID     required (group/channel numeric id or @username)
-  TELEGRAM_SUBJECT     all | chemistry | biology | physics | history | ...
+  TELEGRAM_SOURCE      mix | static | pyq, default: mix
+  TELEGRAM_PYQ_EVERY   in mix mode, every Nth post is a PYQ, default: 3
+  TELEGRAM_SUBJECT     all | chemistry | biology | ... | bpsc | bihar_si
                        comma-separated allowed, default: all
-  TELEGRAM_TAG_PREFIX  optional topic_tag prefix filter, e.g. bio. or chemistry.
-  TELEGRAM_MODE        text | poll, default: text
+  TELEGRAM_TAG_PREFIX  optional topic_tag prefix filter for static, e.g. bio.
+  TELEGRAM_MODE        poll | text, default: poll
   TELEGRAM_COUNT       number of questions to post in this run, default: 1
   TELEGRAM_SLOT_OFFSET integer added to the hourly slot, default: 0
   TELEGRAM_DISABLE_NOTIFICATION  true/false, default: false
   DRY_RUN              true to print instead of calling Telegram
 
-Usage:
-  python3 tools/telegram_mcq_bot.py --dry-run
-  python3 tools/telegram_mcq_bot.py --count 3
+Usage
+  python3 tools/telegram_mcq_bot.py --dry-run --count 3
+  python3 tools/telegram_mcq_bot.py --check
+  python3 tools/telegram_mcq_bot.py --count 1
 """
 from __future__ import annotations
 
@@ -25,7 +33,7 @@ import hashlib
 import html
 import json
 import os
-import random
+import re
 import sys
 import time
 import urllib.error
@@ -35,8 +43,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STATIC = ROOT / "revision" / "static"
+PYQ = ROOT / "pyq"
+BPSC_PYQ = PYQ / "bpsc_cce_pyq.json"
+BIHAR_SI_PYQ = PYQ / "bihar_si_pyq.json"
 API = "https://api.telegram.org/bot{token}/{method}"
 MAX_TEXT = 3900
+MAX_POLL_QUESTION = 300
+MAX_POLL_OPTION = 100
+MAX_POLL_EXPLANATION = 200
 SLOT_SECONDS = 3600
 
 
@@ -46,9 +60,20 @@ class Item:
     path: Path
     number: int
     question: dict
+    label: str = ""
+    source: str = "static"
 
 
-def load_items(subjects: set[str], tag_prefix: str) -> list[Item]:
+def stable_sort(items: list[Item]) -> list[Item]:
+    items.sort(
+        key=lambda it: hashlib.sha1(
+            f"{it.source}|{it.subject}|{it.path.name}|{it.number}|{it.question['qe']}".encode("utf-8")
+        ).hexdigest()
+    )
+    return items
+
+
+def load_static_items(subjects: set[str], tag_prefix: str) -> list[Item]:
     items: list[Item] = []
     for path in sorted(STATIC.rglob("*.json")):
         subject = path.parent.name.lower()
@@ -66,20 +91,127 @@ def load_items(subjects: set[str], tag_prefix: str) -> list[Item]:
                 continue
             if not all(k in q for k in ("qe", "o", "a")) or not isinstance(q["o"], list):
                 continue
-            if len(q["o"]) < 2 or not (0 <= int(q["a"]) < len(q["o"])):
+            if not (2 <= len(q["o"]) <= 10) or not (0 <= int(q["a"]) < len(q["o"])):
                 continue
             if tag_prefix and not str(q.get("topic_tag", "")).startswith(tag_prefix):
                 continue
-            items.append(Item(subject=subject, path=path, number=number, question=q))
-    if not items:
-        raise SystemExit("No questions found for the selected filters.")
-    # Stable shuffle: same bank + same filters => same order, mixed subjects.
-    items.sort(
-        key=lambda it: hashlib.sha1(
-            f"{it.subject}|{it.path.name}|{it.number}|{it.question['qe']}".encode("utf-8")
-        ).hexdigest()
+            items.append(
+                Item(
+                    subject=subject,
+                    path=path,
+                    number=number,
+                    question=q,
+                    label="Based on PYQ Pattern",
+                    source="static",
+                )
+            )
+    return stable_sort(items)
+
+
+BPSC_YEARS = {
+    "71st": 2025,
+    "70th": 2024,
+    "69th": 2023,
+    "68th": 2022,
+    "67th": 2021,
+    "66th": 2020,
+    "65th": 2019,
+    "64th": 2018,
+    "63rd": 2017,
+}
+
+
+def bpsc_label(exam: str) -> str:
+    exam = exam.strip()
+    match = re.match(r"(\d+)(?:st|nd|rd|th)", exam)
+    if match:
+        year = BPSC_YEARS.get(f"{match.group(1)}{match.group(0)[-2:]}")
+        if year and str(year) not in exam:
+            return f"PYQ • {exam} ({year})"
+    return f"PYQ • {exam}"
+
+
+def bihar_si_label(paper: str) -> str:
+    years: list[str] = []
+    for year in re.findall(r"20\d{2}", paper):
+        if year not in years:
+            years.append(year)
+    suffix = f" {'/'.join(years)}" if years else ""
+    return f"PYQ • Bihar SI{suffix}"
+
+
+def load_pyq_items(subjects: set[str]) -> list[Item]:
+    if subjects and not ({"pyq", "bpsc", "bihar_si"} & subjects):
+        return []
+    items: list[Item] = []
+    files = [
+        (BPSC_PYQ, "bpsc", lambda row: bpsc_label(str(row.get("exam", "BPSC")))),
+        (BIHAR_SI_PYQ, "bihar_si", lambda row: bihar_si_label(str(row.get("paper", "Bihar SI")))),
+    ]
+    for path, subject, label_fn in files:
+        if subjects and subject not in subjects and "pyq" not in subjects:
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"skip {path}: {exc}", file=sys.stderr)
+            continue
+        if not isinstance(data, list):
+            continue
+        for number, row in enumerate(data):
+            if not isinstance(row, dict):
+                continue
+            stem = str(row.get("stem", "")).strip()
+            options = row.get("options")
+            answer = str(row.get("answer", "")).strip()
+            if not stem or not isinstance(options, list) or answer not in options:
+                continue
+            options = [str(o) for o in options]
+            if not (2 <= len(options) <= 10):
+                continue
+            q = {
+                "qe": stem,
+                "qh": "",
+                "o": options,
+                "a": options.index(answer),
+                "e": "",
+                "topic_tag": f"pyq.{subject}",
+            }
+            items.append(
+                Item(
+                    subject=subject,
+                    path=path,
+                    number=number,
+                    question=q,
+                    label=label_fn(row),
+                    source="pyq",
+                )
+            )
+    return stable_sort(items)
+
+
+def poll_question(item: Item) -> str:
+    q = item.question
+    english = str(q["qe"]).strip()
+    hindi = str(q.get("qh", "")).strip()
+    suffix = f"\n\n[{item.label}]" if item.label else ""
+    if hindi:
+        bilingual = f"{english}\n\n{hindi}{suffix}"
+        if len(bilingual) <= MAX_POLL_QUESTION:
+            return bilingual
+    return f"{english}{suffix}"
+
+
+def poll_options(item: Item) -> list[str]:
+    return [str(o) for o in item.question["o"]]
+
+
+def poll_ready(item: Item) -> bool:
+    return (
+        len(poll_question(item)) <= MAX_POLL_QUESTION
+        and 2 <= len(poll_options(item)) <= 10
+        and all(len(o) <= MAX_POLL_OPTION for o in poll_options(item))
     )
-    return items
 
 
 def telegram(token: str, method: str, payload: dict) -> dict:
@@ -103,6 +235,17 @@ def telegram(token: str, method: str, payload: dict) -> dict:
     return result
 
 
+def clip(text: str, limit: int) -> str:
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    boundary = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    if boundary > limit * 0.55:
+        return cut[: boundary + 1].strip()
+    return cut[: limit - 1].rstrip() + "…"
+
+
 def option_lines(options: list[str]) -> str:
     return "\n".join(f"{chr(65 + i)}. {html.escape(str(o))}" for i, o in enumerate(options))
 
@@ -114,11 +257,17 @@ def format_text(item: Item) -> str:
     explanation = html.escape(str(q.get("e", "")).strip())
     qe = html.escape(str(q["qe"]).strip())
     qh = html.escape(str(q.get("qh", "")).strip())
+    label = html.escape(item.label)
 
-    header = f"<b>📘 Daily MCQ — {html.escape(item.subject.replace('_', ' ').title())}</b>"
+    if item.source == "pyq":
+        header = "<b>📘 Previous Year Question</b>"
+    else:
+        header = f"<b>📘 Daily MCQ — {html.escape(item.subject.replace('_', ' ').title())}</b>"
     base = f"{header}\n\n<b>Q.</b> {qe}"
     if qh:
         base += f"\n\n{qh}"
+    if label:
+        base += f"\n\n<i>[{label}]</i>"
     base += f"\n\n{option_lines(q['o'])}"
     answer_block = (
         f"\n\n<tg-spoiler>✅ <b>Answer:</b> {chr(65 + answer)}. {correct}"
@@ -141,7 +290,10 @@ def format_text(item: Item) -> str:
         )
         message = base + answer_block
     if len(message) > MAX_TEXT and qh:
-        base = f"{header}\n\n<b>Q.</b> {qe}\n\n{option_lines(q['o'])}"
+        base = f"{header}\n\n<b>Q.</b> {qe}"
+        if label:
+            base += f"\n\n<i>[{label}]</i>"
+        base += f"\n\n{option_lines(q['o'])}"
         message = base + answer_block
     if len(message) > MAX_TEXT:
         keep = max(200, MAX_TEXT - len(answer_block) - len(header) - 80)
@@ -162,25 +314,23 @@ def post_text(token: str, chat_id: str, item: Item, silent: bool) -> None:
 
 
 def post_poll(token: str, chat_id: str, item: Item, silent: bool) -> bool:
-    """Send a native quiz poll. Returns False when the question does not fit."""
-    q = item.question
-    question = str(q["qe"]).strip()
-    options = [str(o) for o in q["o"]]
-    explanation = str(q.get("e", "")).strip()
-    if len(question) > 300 or any(len(o) > 100 for o in options):
+    """Send a native quiz poll. Returns False when Telegram's poll limits do not fit."""
+    if not poll_ready(item):
         return False
+    q = item.question
     payload = {
         "chat_id": chat_id,
-        "question": question,
-        "options": options,
+        "question": poll_question(item),
+        "options": poll_options(item),
         "type": "quiz",
         "correct_option_id": int(q["a"]),
         "is_anonymous": True,
         "allow_multiple_answers": False,
         "disable_notification": silent,
     }
+    explanation = str(q.get("e", "")).strip()
     if explanation:
-        payload["explanation"] = explanation[:200]
+        payload["explanation"] = clip(explanation, MAX_POLL_EXPLANATION)
     telegram(token, "sendPoll", payload)
     return True
 
@@ -193,23 +343,30 @@ def main() -> int:
     parser.add_argument("--offset", type=int, default=None)
     args = parser.parse_args()
 
-    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip() or os.getenv("TELEGRAM_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     raw_subjects = os.getenv("TELEGRAM_SUBJECT", "all").strip().lower()
     subjects = set() if raw_subjects in ("", "all", "*") else {
         s.strip() for s in raw_subjects.split(",") if s.strip()
     }
     tag_prefix = os.getenv("TELEGRAM_TAG_PREFIX", "").strip()
-    mode = os.getenv("TELEGRAM_MODE", "text").strip().lower()
+    source = os.getenv("TELEGRAM_SOURCE", "mix").strip().lower()
+    mode = os.getenv("TELEGRAM_MODE", "poll").strip().lower()
+    pyq_every = int(os.getenv("TELEGRAM_PYQ_EVERY", "3"))
+    run_index = int(os.getenv("TELEGRAM_RUN_INDEX", "0") or "0")
     silent = os.getenv("TELEGRAM_DISABLE_NOTIFICATION", "false").strip().lower() == "true"
     count = args.count if args.count is not None else int(os.getenv("TELEGRAM_COUNT", "1"))
     offset = args.offset if args.offset is not None else int(os.getenv("TELEGRAM_SLOT_OFFSET", "0"))
     dry_run = args.dry_run or os.getenv("DRY_RUN", "false").strip().lower() == "true"
 
+    if source not in ("mix", "static", "pyq", "all"):
+        raise SystemExit("TELEGRAM_SOURCE must be 'mix', 'static' or 'pyq'")
     if mode not in ("text", "poll"):
         raise SystemExit("TELEGRAM_MODE must be 'text' or 'poll'")
     if count < 1 or count > 20:
         raise SystemExit("TELEGRAM_COUNT must be between 1 and 20")
+    if pyq_every < 1:
+        raise SystemExit("TELEGRAM_PYQ_EVERY must be at least 1")
     if not dry_run and (not token or not chat_id):
         raise SystemExit("TELEGRAM_BOT_TOKEN (or TELEGRAM_TOKEN) and TELEGRAM_CHAT_ID are required.")
 
@@ -220,29 +377,62 @@ def main() -> int:
         print(f"Chat OK: {chat['result'].get('title', '?')} ({chat['result'].get('type', '?')})")
         return 0
 
-    items = load_items(subjects, tag_prefix)
+    if source == "all":
+        source = "mix"
+    static_items = [] if source == "pyq" else load_static_items(subjects, tag_prefix)
+    pyq_items = [] if source == "static" else load_pyq_items(subjects)
+
+    if mode == "poll":
+        static_items = [it for it in static_items if poll_ready(it)]
+        pyq_items = [it for it in pyq_items if poll_ready(it)]
+
+    if not static_items and not pyq_items:
+        raise SystemExit("No questions found for the selected filters.")
+
     slot = int(time.time() // SLOT_SECONDS) + offset
-    print(f"Bank: {len(items)} questions | subject={raw_subjects} | mode={mode} | slot={slot}")
+    print(
+        f"Bank: static={len(static_items)}, pyq={len(pyq_items)} | "
+        f"source={source}, subject={raw_subjects}, mode={mode}, slot={slot}"
+    )
+
+    def choose(index: int, position: int) -> Item:
+        if source == "mix" and pyq_items:
+            counter = run_index + position if run_index else index
+            use_pyq = (counter % pyq_every) == 0
+            pool = pyq_items if use_pyq else static_items
+            if not pool:
+                pool = static_items or pyq_items
+        elif source == "pyq":
+            pool = pyq_items
+        else:
+            pool = static_items
+        return pool[(index) % len(pool)]
 
     for i in range(count):
-        item = items[(slot + i) % len(items)]
+        index = slot + i
+        item = choose(index, i)
         q = item.question
-        label = f"{item.subject}/{item.path.name}#{item.number}"
+        ref = f"{item.source}/{item.subject}/{item.path.name}#{item.number}"
         if dry_run:
-            print(f"\n--- {label} | answer={q['a']} ---")
-            print(format_text(item))
+            print(f"\n--- {ref} | label={item.label} | answer={q['a']} | poll_ready={poll_ready(item)} ---")
+            if mode == "poll":
+                print("POLL QUESTION:")
+                print(poll_question(item))
+                print("OPTIONS:", poll_options(item))
+            else:
+                print(format_text(item))
             continue
         try:
             if mode == "poll":
                 sent = post_poll(token, chat_id, item, silent)
                 if not sent:
-                    print(f"Poll limits exceeded, using text for {label}")
+                    print(f"Poll limits exceeded, using text for {ref}")
                     post_text(token, chat_id, item, silent)
             else:
                 post_text(token, chat_id, item, silent)
-            print(f"Posted {label}")
+            print(f"Posted {ref} | {item.label}")
         except RuntimeError as exc:
-            print(f"Failed {label}: {exc}", file=sys.stderr)
+            print(f"Failed {ref}: {exc}", file=sys.stderr)
             return 1
         if i + 1 < count:
             time.sleep(3)
