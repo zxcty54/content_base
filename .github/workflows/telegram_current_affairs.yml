@@ -1,0 +1,54 @@
+name: Telegram Current Affairs
+
+on:
+  # Scheduling is handled by cron-job.org via workflow_dispatch.
+  # GitHub schedule is intentionally removed to avoid double posts.
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many current-affairs MCQs to post in this run (1-20)"
+        required: false
+        default: "1"
+      offset:
+        description: "Advance the question slot (use 1, 2, 3... to test different questions)"
+        required: false
+        default: "0"
+      month:
+        description: "Optional month override, e.g. Dec 2026 (blank = newest month)"
+        required: false
+        default: ""
+
+concurrency:
+  group: telegram-current-affairs
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout content
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Post current affairs to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID || vars.TELEGRAM_CHANNEL_ID }}
+          TELEGRAM_SOURCE: "current_affairs"
+          TELEGRAM_MODE: "poll"
+          TELEGRAM_COUNT: ${{ github.event.inputs.count || '1' }}
+          TELEGRAM_SLOT_OFFSET: ${{ github.event.inputs.offset || '0' }}
+          TELEGRAM_CA_MONTH: ${{ github.event.inputs.month || vars.TELEGRAM_CA_MONTH || '' }}
+          TELEGRAM_CA_ALL: ${{ vars.TELEGRAM_CA_ALL || 'false' }}
+          TELEGRAM_RUN_INDEX: ${{ github.run_number }}
+          TELEGRAM_DISABLE_NOTIFICATION: ${{ vars.TELEGRAM_DISABLE_NOTIFICATION || 'false' }}
+        run: python3 tools/telegram_mcq_bot.py

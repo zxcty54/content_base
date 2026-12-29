@@ -8,6 +8,7 @@ Do tarah ka content hai:
 |---|---|---|
 | `pyq` | `pyq/*.json` ke **504 real previous-year questions** (current affairs removed) | `[PYQ • 67th BPSC (2021)]`, `[PYQ • Bihar SI 2021]` |
 | `static` | `revision/static/*.json` ke **authored practice questions** | `[Based on PYQ Pattern]` |
+| `current_affairs` | `current_affair/*.json` ke monthly CA questions | `[Current Affairs • Dec 2026]` |
 
 > **Important:** static questions par random `2026 / 2025 / 2024` **nahi** lagaya jata.
 > Wo naye questions hain, actual PYQ nahi. Galat year likhna group members ko mislead karega.
@@ -16,8 +17,10 @@ Do tarah ka content hai:
 - **GitHub Actions** — free, server ki zarurat nahi, fixed time par automatic post.
 - **Local Python** — turant test karne ke liye, ya apne PC/VPS ke cron se chalane ke liye.
 
-Har post ke neeche do clickable buttons honge:
+Har post ke neeche chaar clickable buttons honge:
 
+- **📢 Main Channel** → `https://t.me/free_mocktest_ssc_bpsc`
+- **💬 Discussion Group** → `https://t.me/MockTester_Online`
 - **🎯 Full Mocks** → `https://www.mocktester.online/p/sectional-test.html`
 - **📚 Revision Hub** → `https://www.mocktester.online/p/revision-hub.html`
 
@@ -28,8 +31,10 @@ Files:
 - Poster script: `tools/telegram_mcq_bot.py`
 - Practice workflow: `.github/workflows/telegram_mcq.yml`
 - Hourly PYQ workflow: `.github/workflows/telegram_pyq_hourly.yml`
+- Current affairs workflow: `.github/workflows/telegram_current_affairs.yml`
 - Real PYQ data: `pyq/bpsc_cce_pyq.json`, `pyq/bihar_si_pyq.json`
 - Static practice data: `revision/static/<subject>/*.json`
+- Current affairs data: `current_affair/<month>_<year>.json`
 
 ---
 
@@ -129,7 +134,11 @@ TELEGRAM_SOURCE=pyq python3 tools/telegram_mcq_bot.py --dry-run --count 3
 TELEGRAM_SOURCE=static TELEGRAM_SUBJECT=chemistry \
   python3 tools/telegram_mcq_bot.py --dry-run --count 2
 
-# 4) Asli post (token aur chat id apne shell mein set karo)
+# 4) Sirf current affairs ka preview (latest month)
+TELEGRAM_SOURCE=current_affairs \
+  python3 tools/telegram_mcq_bot.py --dry-run --count 3
+
+# 5) Asli post (token aur chat id apne shell mein set karo)
 export TELEGRAM_BOT_TOKEN="123456:AA..."
 export TELEGRAM_CHAT_ID="-1003587597994"
 python3 tools/telegram_mcq_bot.py --count 1
@@ -137,35 +146,67 @@ python3 tools/telegram_mcq_bot.py --count 1
 
 Test ke liye `--offset 1`, `--offset 2` use karo — same hour mein dobara chalane par agla question milega.
 
-## 6. Automatic schedule
+## 6. Automatic schedule — cron-job.org
 
-Do workflows hain:
+GitHub ke andar `schedule` **hata diya gaya hai**. Wajah: agar GitHub cron aur cron-job.org dono chalenge to **double post** ho jayega. Ab sirf cron-job.org se `workflow_dispatch` trigger hota hai.
 
-| Workflow | Kya post karta hai | Schedule |
+Teen cron jobs banao:
+
+| Job | Workflow | Schedule (IST) |
 |---|---|---|
-| `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 09:30, 13:30, 19:30 IST |
-| `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **09:00–20:00 IST, har ghante** |
+| `Telegram PYQ Hourly` | `telegram_pyq_hourly.yml` | 09:00–20:00, har ghante |
+| `Telegram Practice MCQ` | `telegram_mcq.yml` | 09:30, 13:30, 19:30 |
+| `Telegram Current Affairs` | `telegram_current_affairs.yml` | 10:30, 18:30 |
 
-Practice workflow ke cron:
+cron-job.org mein timezone **Asia/Kolkata** select karo.
 
-| IST | UTC cron |
+| Job | Cron |
 |---|---|
-| 09:30 | `0 4 * * *` |
-| 13:30 | `0 8 * * *` |
-| 19:30 | `0 14 * * *` |
+| PYQ Hourly | `0 9-20 * * *` |
+| Practice MCQ | `30 9,13,19 * * *` |
+| Current Affairs | `30 10,18 * * *` |
 
-PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 posts/day. Raat 8 baje ke baad koi post nahi.
+PYQ workflow: 12 posts/day. 495 poll-eligible PYQ hain, isliye cycle lagbhag **41 din** ka hoga.
 
-495 poll-eligible PYQs hain, isliye 12 posts/day par cycle lagbhag **41 din** ka hoga.
+### cron-job.org request
 
-> Cron UTC mein hota hai. IST = UTC + 5:30, isliye 09:00 IST = 03:30 UTC aur 20:00 IST = 14:30 UTC.
+Method: `POST`
 
-> **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
-> Isliye dono workflows ko pehle `main` mein merge karna hoga. Merge se pehle local script se test kar sakte ho.
+Headers:
 
-> **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
-> Isliye workflow ko pehle `main` mein merge karna hoga. Merge se pehle aap local script se test kar sakte ho.
-> Merge ke baad **Actions → Telegram MCQ Auto Post → Run workflow** se manual test bhi kar sakte ho.
+```text
+Authorization: Bearer github_pat_xxxxxxxx
+Accept: application/vnd.github+json
+Content-Type: application/json
+X-GitHub-Api-Version: 2022-11-28
+```
+
+PYQ body:
+
+```json
+{"ref":"main","inputs":{"subject":"all","count":"1","offset":"0"}}
+```
+
+Practice body:
+
+```json
+{"ref":"main","inputs":{"subject":"all","source":"static","mode":"poll","count":"1","offset":"0"}}
+```
+
+Current affairs body:
+
+```json
+{"ref":"main","inputs":{"count":"1","offset":"0","month":""}}
+```
+
+URL pattern:
+
+```text
+https://api.github.com/repos/zxcty54/content_base/actions/workflows/<workflow-file>.yml/dispatches
+```
+
+> **Important:** `workflow_dispatch` bhi default branch (`main`) se chalta hai.
+> Isliye teeno workflows pehle `main` mein merge hone chahiye. Merge ke baad Actions tab se manual **Run workflow** bhi kar sakte ho.
 
 ## 7. Kaunse questions jayenge?
 
@@ -175,12 +216,13 @@ PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 post
 - **Ek subject:** `TELEGRAM_SUBJECT=chemistry` (ya `biology`, `physics`, `history`, `polity`, `geography`, `economy`, `general_awareness`).
 - **PYQ exam:** `TELEGRAM_SUBJECT=bpsc` ya `TELEGRAM_SUBJECT=bihar_si`.
 - **Subtopic:** `TELEGRAM_TAG_PREFIX=bio.human_physiology` (static topic_tag prefix).
+- **Current affairs month:** default newest month. `TELEGRAM_CA_MONTH="Nov 2026"` se purana month, ya `TELEGRAM_CA_ALL=true` se saare months.
 
-Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 495 PYQ**. Text mode mein poora bank available hai.
+Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 495 PYQ + latest-month CA**. Text mode mein poora bank available hai.
 
-## 8. Poll format — tick wala quiz + website buttons
+## 8. Poll format — tick wala quiz + buttons
 
-Default `poll` mode Telegram ka native quiz poll bhejta hai. Har poll ke neeche **Full Mocks** aur **Revision Hub** ke clickable buttons hote hain:
+Default `poll` mode Telegram ka native quiz poll bhejta hai. Har poll ke neeche **Main Channel**, **Discussion Group**, **Full Mocks** aur **Revision Hub** ke clickable buttons hote hain:
 
 ```
 Question (English + Hindi)
@@ -194,6 +236,14 @@ ya real PYQ ke liye:
 Question
 
 [PYQ • 67th BPSC (2021)]
+```
+
+ya current affairs ke liye:
+
+```
+Question (English + Hindi)
+
+[Current Affairs • Dec 2026]
 ```
 
 Options par tap karte hi sahi/galat dikhta hai. Static questions mein explanation bhi poll answer ke baad aata hai (200 chars tak).

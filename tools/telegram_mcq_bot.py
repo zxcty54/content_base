@@ -5,6 +5,7 @@
 Sources
   pyq      real previous-year questions from pyq/*.json, with the actual exam/year
   static   authored questions from revision/static, labelled "Based on PYQ Pattern"
+  current_affairs  questions from current_affair/*.json, labelled with the month
   mix      every Nth post is a real PYQ, the rest are static practice (default)
 
 Environment variables
@@ -12,11 +13,13 @@ Environment variables
   TELEGRAM_CHAT_ID     required (group numeric id or @username)
   TELEGRAM_CHANNEL_ID  optional channel numeric id or @username
   TELEGRAM_CHAT_IDS    optional comma-separated extra chat ids (group + channel)
-  TELEGRAM_SOURCE      mix | static | pyq, default: mix
+  TELEGRAM_SOURCE      mix | static | pyq | current_affairs, default: mix
   TELEGRAM_PYQ_EVERY   in mix mode, every Nth post is a PYQ, default: 3
   TELEGRAM_SUBJECT     all | chemistry | biology | ... | bpsc | bihar_si
                        comma-separated allowed, default: all
   TELEGRAM_TAG_PREFIX  optional topic_tag prefix filter for static, e.g. bio.
+  TELEGRAM_CA_MONTH    optional current-affairs month, e.g. "Dec 2026" (default newest)
+  TELEGRAM_CA_ALL      true to include every current-affairs month, default false
   TELEGRAM_MODE        poll | text, default: poll
   TELEGRAM_COUNT       number of questions to post in this run, default: 1
   TELEGRAM_SLOT_OFFSET integer added to the hourly slot, default: 0
@@ -41,6 +44,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,6 +52,7 @@ STATIC = ROOT / "revision" / "static"
 PYQ = ROOT / "pyq"
 BPSC_PYQ = PYQ / "bpsc_cce_pyq.json"
 BIHAR_SI_PYQ = PYQ / "bihar_si_pyq.json"
+CURRENT_AFFAIRS = ROOT / "current_affair"
 API = "https://api.telegram.org/bot{token}/{method}"
 MAX_TEXT = 3900
 MAX_POLL_QUESTION = 300
@@ -55,8 +60,14 @@ MAX_POLL_OPTION = 100
 MAX_POLL_EXPLANATION = 200
 SLOT_SECONDS = 3600
 PROMO_BUTTONS = [
-    {"text": "🎯 Full Mocks", "url": "https://www.mocktester.online/p/sectional-test.html"},
-    {"text": "📚 Revision Hub", "url": "https://www.mocktester.online/p/revision-hub.html"},
+    [
+        {"text": "📢 Main Channel", "url": "https://t.me/free_mocktest_ssc_bpsc"},
+        {"text": "💬 Discussion Group", "url": "https://t.me/MockTester_Online"},
+    ],
+    [
+        {"text": "🎯 Full Mocks", "url": "https://www.mocktester.online/p/sectional-test.html"},
+        {"text": "📚 Revision Hub", "url": "https://www.mocktester.online/p/revision-hub.html"},
+    ],
 ]
 
 
@@ -112,6 +123,95 @@ def load_static_items(subjects: set[str], tag_prefix: str) -> list[Item]:
                 )
             )
     return stable_sort(items)
+
+
+def _ca_month_key(data: dict) -> datetime:
+    raw = str(data.get("month", "")).strip()
+    for fmt in ("%b %Y", "%B %Y"):
+        try:
+            return datetime.strptime(raw, fmt)
+        except ValueError:
+            pass
+    raw = str(data.get("generated_at", "")).strip()
+    try:
+        return datetime.strptime(raw, "%Y-%m-%d %H:%M:%S")
+    except ValueError:
+        return datetime.min
+
+
+def load_current_affairs_items(month: str = "", all_months: bool = False) -> list[Item]:
+    """Load current-affair MCQs, newest month first.
+
+    By default only the newest month is used, so the feed stays current.
+    Set ``TELEGRAM_CA_ALL=true`` to include all months, or pass a month name
+    in ``TELEGRAM_CA_MONTH`` (for example ``Dec 2026``).
+
+    The current_affair files store options as ``oe``/``oh`` and answer as an
+    integer index; convert them to the bot's ``o``/``a`` shape.
+    """
+    files: list[tuple[datetime, Path, dict]] = []
+    for path in sorted(CURRENT_AFFAIRS.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"skip {path}: {exc}", file=sys.stderr)
+            continue
+        if not isinstance(data, dict):
+            continue
+        files.append((_ca_month_key(data), path, data))
+    files.sort(key=lambda row: row[0], reverse=True)
+    if month:
+        needle = month.strip().lower()
+        files = [row for row in files if needle in str(row[2].get("month", "")).lower()]
+    elif files and not all_months:
+        latest = files[0][0]
+        files = [row for row in files if row[0] == latest]
+
+    items: list[Item] = []
+    for _, path, data in files:
+        month = str(data.get("month", path.stem)).strip() or path.stem
+        for scope, rows in (
+            ("national", data.get("national_questions")),
+            ("bihar", data.get("bihar_questions")),
+        ):
+            if not isinstance(rows, list):
+                continue
+            for number, row in enumerate(rows):
+                if not isinstance(row, dict):
+                    continue
+                stem = str(row.get("qe", "")).strip()
+                options = row.get("oe")
+                answer = row.get("a")
+                if not stem or not isinstance(options, list):
+                    continue
+                options = [str(o) for o in options]
+                if not (2 <= len(options) <= 10):
+                    continue
+                try:
+                    answer_index = int(answer)
+                except (TypeError, ValueError):
+                    continue
+                if not (0 <= answer_index < len(options)):
+                    continue
+                question = {
+                    "qe": stem,
+                    "qh": str(row.get("qh", "")).strip(),
+                    "o": options,
+                    "a": answer_index,
+                    "e": str(row.get("e", "")).strip(),
+                    "topic_tag": f"current_affairs.{scope}",
+                }
+                items.append(
+                    Item(
+                        subject=f"current_affairs_{scope}",
+                        path=path,
+                        number=number,
+                        question=question,
+                        label=f"Current Affairs • {month}",
+                        source="current_affairs",
+                    )
+                )
+    return items
 
 
 BPSC_YEARS = {
@@ -267,6 +367,8 @@ def format_text(item: Item) -> str:
 
     if item.source == "pyq":
         header = "<b>📘 Previous Year Question</b>"
+    elif item.source == "current_affairs":
+        header = "<b>📰 Current Affairs</b>"
     else:
         header = f"<b>📘 Daily MCQ — {html.escape(item.subject.replace('_', ' ').title())}</b>"
     base = f"{header}\n\n<b>Q.</b> {qe}"
@@ -311,7 +413,11 @@ def format_text(item: Item) -> str:
 def promo_markup() -> dict | None:
     if os.getenv("TELEGRAM_PROMO", "true").strip().lower() == "false":
         return None
-    return {"inline_keyboard": [[dict(button)] for button in PROMO_BUTTONS]}
+    return {
+        "inline_keyboard": [
+            [dict(button) for button in row] for row in PROMO_BUTTONS
+        ]
+    }
 
 
 def parse_chat_ids() -> list[str]:
@@ -388,6 +494,8 @@ def main() -> int:
     }
     tag_prefix = os.getenv("TELEGRAM_TAG_PREFIX", "").strip()
     source = os.getenv("TELEGRAM_SOURCE", "mix").strip().lower()
+    if source == "ca":
+        source = "current_affairs"
     mode = os.getenv("TELEGRAM_MODE", "poll").strip().lower()
     pyq_every = int(os.getenv("TELEGRAM_PYQ_EVERY", "3"))
     run_index = int(os.getenv("TELEGRAM_RUN_INDEX", "0") or "0")
@@ -396,8 +504,10 @@ def main() -> int:
     offset = args.offset if args.offset is not None else int(os.getenv("TELEGRAM_SLOT_OFFSET", "0"))
     dry_run = args.dry_run or os.getenv("DRY_RUN", "false").strip().lower() == "true"
 
-    if source not in ("mix", "static", "pyq", "all"):
-        raise SystemExit("TELEGRAM_SOURCE must be 'mix', 'static' or 'pyq'")
+    if source not in ("mix", "static", "pyq", "all", "current_affairs"):
+        raise SystemExit(
+            "TELEGRAM_SOURCE must be 'mix', 'static', 'pyq' or 'current_affairs'"
+        )
     if mode not in ("text", "poll"):
         raise SystemExit("TELEGRAM_MODE must be 'text' or 'poll'")
     if count < 1 or count > 20:
@@ -425,19 +535,28 @@ def main() -> int:
 
     if source == "all":
         source = "mix"
-    static_items = [] if source == "pyq" else load_static_items(subjects, tag_prefix)
-    pyq_items = [] if source == "static" else load_pyq_items(subjects)
+    ca_month = os.getenv("TELEGRAM_CA_MONTH", "").strip()
+    ca_all = os.getenv("TELEGRAM_CA_ALL", "false").strip().lower() == "true"
+    ca_items = (
+        load_current_affairs_items(month=ca_month, all_months=ca_all)
+        if source == "current_affairs"
+        else []
+    )
+    static_items = [] if source in ("pyq", "current_affairs") else load_static_items(subjects, tag_prefix)
+    pyq_items = [] if source in ("static", "current_affairs") else load_pyq_items(subjects)
 
     if mode == "poll":
         static_items = [it for it in static_items if poll_ready(it)]
         pyq_items = [it for it in pyq_items if poll_ready(it)]
+        ca_items = [it for it in ca_items if poll_ready(it)]
 
-    if not static_items and not pyq_items:
+    if not static_items and not pyq_items and not ca_items:
         raise SystemExit("No questions found for the selected filters.")
 
     slot = int(time.time() // SLOT_SECONDS) + offset
     print(
-        f"Bank: static={len(static_items)}, pyq={len(pyq_items)} | "
+        f"Bank: static={len(static_items)}, pyq={len(pyq_items)}, "
+        f"current_affairs={len(ca_items)} | "
         f"source={source}, subject={raw_subjects}, mode={mode}, slot={slot}"
     )
     print("Targets: " + ", ".join(chat_label(c) for c in chat_ids))
@@ -451,6 +570,8 @@ def main() -> int:
                 pool = static_items or pyq_items
         elif source == "pyq":
             pool = pyq_items
+        elif source == "current_affairs":
+            pool = ca_items
         else:
             pool = static_items
         return pool[(index) % len(pool)]
