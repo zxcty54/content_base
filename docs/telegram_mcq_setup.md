@@ -1,0 +1,220 @@
+# Telegram Group Mein Auto MCQ Post — Setup Guide
+
+Ye setup aapke `content_base` ke questions ko Telegram group mein **native quiz poll** ke roop mein post karta hai.
+
+Do tarah ka content hai:
+
+| Source | Kya hai | Label |
+|---|---|---|
+| `pyq` | `pyq/*.json` ke **650 real previous-year questions** | `[PYQ • 67th BPSC (2021)]`, `[PYQ • Bihar SI 2021]` |
+| `static` | `revision/static/*.json` ke **authored practice questions** | `[Based on PYQ Pattern]` |
+
+> **Important:** static questions par random `2026 / 2025 / 2024` **nahi** lagaya jata.
+> Wo naye questions hain, actual PYQ nahi. Galat year likhna group members ko mislead karega.
+> Real PYQs par unka **actual exam/year** hi dikhta hai.
+
+- **GitHub Actions** — free, server ki zarurat nahi, fixed time par automatic post.
+- **Local Python** — turant test karne ke liye, ya apne PC/VPS ke cron se chalane ke liye.
+
+Har post ke neeche do clickable buttons honge:
+
+- **🎯 Full Mocks** → `https://www.mocktester.online/p/sectional-test.html`
+- **📚 Revision Hub** → `https://www.mocktester.online/p/revision-hub.html`
+
+Secrets names: `TELEGRAM_BOT_TOKEN` (ya `TELEGRAM_TOKEN`) aur `TELEGRAM_CHAT_ID`.
+
+Files:
+
+- Poster script: `tools/telegram_mcq_bot.py`
+- Practice workflow: `.github/workflows/telegram_mcq.yml`
+- Hourly PYQ workflow: `.github/workflows/telegram_pyq_hourly.yml`
+- Real PYQ data: `pyq/bpsc_cce_pyq.json`, `pyq/bihar_si_pyq.json`
+- Static practice data: `revision/static/<subject>/*.json`
+
+---
+
+## 1. Telegram Bot banao
+
+1. Telegram mein **@BotFather** kholo.
+2. `/newbot` bhejo.
+3. Bot ka naam do (jaise `MockTest MCQ Bot`) aur username do (jaise `mocktest_mcq_bot`).
+4. BotFather **token** dega, kuch aisa:
+
+   ```
+   123456789:AAExampleTokenDoNotShare
+   ```
+
+   Ye token password jaisa hai. Kisi ko mat bhejo, GitHub ke alawa kahin save mat karo.
+
+## 2. Bot ko group mein add karo
+
+1. Apne mocktest group (`@MockTester_Online`) mein **Add Members** → apna bot username search karke add karo.
+2. Bot ko **Admin** banao (kam se kam "Post Messages" permission).
+3. Group mein ek command bhejo:
+
+   ```
+   /start@your_bot_username
+   ```
+
+   Isse bot ko group ka update mil jayega.
+
+## 3. Chat ID nikaalo
+
+Browser mein ye URL kholo (TOKEN ki jagah apna token):
+
+```
+https://api.telegram.org/bot<TOKEN>/getUpdates
+```
+
+Response mein aisa block dhundo:
+
+```json
+"chat": {
+  "id": -1001234567890,
+  "title": "My Mock Test Group",
+  "type": "supergroup"
+}
+```
+
+`-100...` wala number hi **chat_id** hai. Private group ka id negative hota hai — ye normal hai.
+
+> Agar `getUpdates` khaali hai: group mein `/start@your_bot_username` bhejo, 5–10 second baad page refresh karo.
+> Agar phir bhi na mile: BotFather mein `/setprivacy` → bot select → **Disable** karo, bot ko group se remove karke dobara add karo, phir group mein koi message bhejo.
+
+## 4. GitHub Secrets add karo
+
+Repo: `zxcty54/content_base`
+
+1. **Settings → Secrets and variables → Actions**
+2. **New repository secret**:
+   - Name: `TELEGRAM_BOT_TOKEN` → Value: BotFather wala token
+     (ya `TELEGRAM_TOKEN` — workflow dono naam support karta hai)
+   - Name: `TELEGRAM_CHAT_ID` → Value: `-100...` wala number
+     (jaise `-1003587597994`)
+3. Chaho to **Variables** tab mein optional settings add karo:
+
+   | Variable | Default | Example |
+   |---|---|---|
+   | `TELEGRAM_SOURCE` | `static` (practice workflow) | `static` / `mix` / `pyq` |
+   | `TELEGRAM_PYQ_EVERY` | `3` | mix mode mein har 3rd post real PYQ |
+   | `TELEGRAM_SUBJECT` | `all` | `chemistry` ya `chemistry,biology` |
+   | `TELEGRAM_MODE` | `poll` | `poll` (tick quiz) ya `text` |
+   | `TELEGRAM_COUNT` | `1` | `5` (ek run mein 5 MCQ) |
+   | `TELEGRAM_DISABLE_NOTIFICATION` | `false` | `true` (silent post) |
+
+   **Token ko Variables mein mat daalo — sirf Secrets mein.**
+
+## 5. Local test (merge se pehle)
+
+Repo folder mein:
+
+```bash
+# 0) Token aur group access check karo (koi post nahi hoga)
+TELEGRAM_BOT_TOKEN="123456:AA..." TELEGRAM_CHAT_ID="-1003587597994" \
+  python3 tools/telegram_mcq_bot.py --check
+
+# 1) Bina post kiye poll preview dekho
+python3 tools/telegram_mcq_bot.py --dry-run --count 3
+
+# 2) Sirf real PYQ ka preview
+TELEGRAM_SOURCE=pyq python3 tools/telegram_mcq_bot.py --dry-run --count 3
+
+# 3) Sirf chemistry practice ka preview
+TELEGRAM_SOURCE=static TELEGRAM_SUBJECT=chemistry \
+  python3 tools/telegram_mcq_bot.py --dry-run --count 2
+
+# 4) Asli post (token aur chat id apne shell mein set karo)
+export TELEGRAM_BOT_TOKEN="123456:AA..."
+export TELEGRAM_CHAT_ID="-1003587597994"
+python3 tools/telegram_mcq_bot.py --count 1
+```
+
+Test ke liye `--offset 1`, `--offset 2` use karo — same hour mein dobara chalane par agla question milega.
+
+## 6. Automatic schedule
+
+Do workflows hain:
+
+| Workflow | Kya post karta hai | Schedule |
+|---|---|---|
+| `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 09:30, 13:30, 19:30 IST |
+| `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **09:00–20:00 IST, har ghante** |
+
+Practice workflow ke cron:
+
+| IST | UTC cron |
+|---|---|
+| 09:30 | `0 4 * * *` |
+| 13:30 | `0 8 * * *` |
+| 19:30 | `0 14 * * *` |
+
+PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 posts/day. Raat 8 baje ke baad koi post nahi.
+
+637 poll-eligible PYQs hain, isliye 12 posts/day par cycle lagbhag **53 din** ka hoga.
+
+> Cron UTC mein hota hai. IST = UTC + 5:30, isliye 09:00 IST = 03:30 UTC aur 20:00 IST = 14:30 UTC.
+
+> **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
+> Isliye dono workflows ko pehle `main` mein merge karna hoga. Merge se pehle local script se test kar sakte ho.
+
+> **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
+> Isliye workflow ko pehle `main` mein merge karna hoga. Merge se pehle aap local script se test kar sakte ho.
+> Merge ke baad **Actions → Telegram MCQ Auto Post → Run workflow** se manual test bhi kar sakte ho.
+
+## 7. Kaunse questions jayenge?
+
+- **Practice workflow (default):** sirf static practice, label `[Based on PYQ Pattern]`.
+- **Hourly workflow:** sirf real PYQ — BPSC CCE + Bihar SI, actual exam/year ke saath.
+- **Mix mode (manual):** `TELEGRAM_SOURCE=mix` — har 3rd post real PYQ, baaki practice.
+- **Ek subject:** `TELEGRAM_SUBJECT=chemistry` (ya `biology`, `physics`, `history`, `polity`, `geography`, `economy`, `general_awareness`).
+- **PYQ exam:** `TELEGRAM_SUBJECT=bpsc` ya `TELEGRAM_SUBJECT=bihar_si`.
+- **Subtopic:** `TELEGRAM_TAG_PREFIX=bio.human_physiology` (static topic_tag prefix).
+
+Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 637 PYQ**. Text mode mein poora bank available hai.
+
+## 8. Poll format — tick wala quiz + website buttons
+
+Default `poll` mode Telegram ka native quiz poll bhejta hai. Har poll ke neeche **Full Mocks** aur **Revision Hub** ke clickable buttons hote hain:
+
+```
+Question (English + Hindi)
+
+[Based on PYQ Pattern]
+```
+
+ya real PYQ ke liye:
+
+```
+Question
+
+[PYQ • 67th BPSC (2021)]
+```
+
+Options par tap karte hi sahi/galat dikhta hai. Static questions mein explanation bhi poll answer ke baad aata hai (200 chars tak).
+
+Agar kisi question ke options 100 chars se lambe hain ya question 300 chars se bada hai, script us question ko poll pool se hata deta hai (text fallback tabhi hota hai jab manually poll chuna gaya ho aur question fit na ho).
+
+**Text mode** chahiye to:
+
+```bash
+TELEGRAM_MODE=text python3 tools/telegram_mcq_bot.py --dry-run
+```
+
+Text mode mein English + Hindi question, options, aur answer `<tg-spoiler>` mein aata hai.
+
+## 9. Common errors
+
+| Error | Matlab / Fix |
+|---|---|
+| `401 Unauthorized` | Bot token galat hai — BotFather se dobara copy karo |
+| `400 chat not found` | Chat ID galat hai, ya bot group member nahi hai |
+| `403 bot is not a member` | Bot ko group mein add + admin banao |
+| `400 not enough rights` | Bot ko "Post Messages" permission do |
+| `409 Conflict` | Koi doosra process same bot se getUpdates kar raha hai — webhook/purana bot band karo |
+| Post nahi hua, exit 0 | `DRY_RUN=true` set hai ya `TELEGRAM_COUNT=0` — check karo |
+
+## 10. Security
+
+- Token sirf **GitHub Secrets** mein rakho, code/JSON mein kabhi nahi.
+- Token leak ho jaye to BotFather → `/revoke` → naya token, phir GitHub secret update karo.
+- `getUpdates` URL mein token hota hai — screenshot/share mat karo.

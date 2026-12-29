@@ -1,0 +1,59 @@
+name: Telegram PYQ Hourly
+
+on:
+  schedule:
+    # Every hour from 09:00 to 20:00 IST (03:30-14:30 UTC).
+    # 12 posts/day; no posts after 8 PM IST.
+    - cron: "30 3-14 * * *"
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: "PYQ exam"
+        required: false
+        default: "all"
+        type: choice
+        options:
+          - all
+          - bpsc
+          - bihar_si
+      count:
+        description: "How many PYQs to post in this run (1-20)"
+        required: false
+        default: "1"
+      offset:
+        description: "Advance the question slot (use 1, 2, 3... to test different questions)"
+        required: false
+        default: "0"
+
+concurrency:
+  group: telegram-pyq-hourly
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout content
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Post PYQ to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_SOURCE: "pyq"
+          TELEGRAM_SUBJECT: ${{ github.event.inputs.subject || 'all' }}
+          TELEGRAM_MODE: "poll"
+          TELEGRAM_COUNT: ${{ github.event.inputs.count || '1' }}
+          TELEGRAM_SLOT_OFFSET: ${{ github.event.inputs.offset || '0' }}
+          TELEGRAM_RUN_INDEX: ${{ github.run_number }}
+          TELEGRAM_DISABLE_NOTIFICATION: ${{ vars.TELEGRAM_DISABLE_NOTIFICATION || 'false' }}
+        run: python3 tools/telegram_mcq_bot.py

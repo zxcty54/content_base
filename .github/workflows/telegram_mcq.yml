@@ -1,0 +1,87 @@
+name: Telegram Practice MCQ
+
+on:
+  schedule:
+    # 09:30, 13:30 and 19:30 IST (UTC+5:30)
+    - cron: "0 4 * * *"
+    - cron: "0 8 * * *"
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: "Question bank subject"
+        required: false
+        default: "all"
+        type: choice
+        options:
+          - all
+          - general_awareness
+          - history
+          - polity
+          - geography
+          - economy
+          - physics
+          - chemistry
+          - biology
+          - bpsc
+          - bihar_si
+          - pyq
+      source:
+        description: "Question source"
+        required: false
+        default: "static"
+        type: choice
+        options:
+          - static
+          - mix
+          - pyq
+      mode:
+        description: "Post format"
+        required: false
+        default: "poll"
+        type: choice
+        options:
+          - poll
+          - text
+      count:
+        description: "How many MCQs to post in this run (1-20)"
+        required: false
+        default: "1"
+      offset:
+        description: "Advance the question slot (use 1, 2, 3... to test different questions)"
+        required: false
+        default: "0"
+
+concurrency:
+  group: telegram-practice-mcq
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout content
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Post MCQ to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_SUBJECT: ${{ github.event.inputs.subject || vars.TELEGRAM_SUBJECT || 'all' }}
+          TELEGRAM_SOURCE: ${{ github.event.inputs.source || vars.TELEGRAM_SOURCE || 'static' }}
+          TELEGRAM_PYQ_EVERY: ${{ vars.TELEGRAM_PYQ_EVERY || '3' }}
+          TELEGRAM_MODE: ${{ github.event.inputs.mode || vars.TELEGRAM_MODE || 'poll' }}
+          TELEGRAM_COUNT: ${{ github.event.inputs.count || vars.TELEGRAM_COUNT || '1' }}
+          TELEGRAM_SLOT_OFFSET: ${{ github.event.inputs.offset || vars.TELEGRAM_SLOT_OFFSET || '0' }}
+          TELEGRAM_RUN_INDEX: ${{ github.run_number }}
+          TELEGRAM_DISABLE_NOTIFICATION: ${{ vars.TELEGRAM_DISABLE_NOTIFICATION || 'false' }}
+        run: python3 tools/telegram_mcq_bot.py
