@@ -1,11 +1,8 @@
 name: Telegram Practice MCQ
 
 on:
-  schedule:
-    # 09:30, 13:30 and 19:30 IST (UTC+5:30)
-    - cron: "0 4 * * *"
-    - cron: "0 8 * * *"
-    - cron: "0 14 * * *"
+  # Scheduling is handled by cron-job.org via workflow_dispatch.
+  # GitHub schedule is intentionally removed to avoid double posts.
   workflow_dispatch:
     inputs:
       subject:

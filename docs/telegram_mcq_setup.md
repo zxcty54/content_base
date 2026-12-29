@@ -146,39 +146,67 @@ python3 tools/telegram_mcq_bot.py --count 1
 
 Test ke liye `--offset 1`, `--offset 2` use karo — same hour mein dobara chalane par agla question milega.
 
-## 6. Automatic schedule
+## 6. Automatic schedule — cron-job.org
 
-Teen workflows hain:
+GitHub ke andar `schedule` **hata diya gaya hai**. Wajah: agar GitHub cron aur cron-job.org dono chalenge to **double post** ho jayega. Ab sirf cron-job.org se `workflow_dispatch` trigger hota hai.
 
-| Workflow | Kya post karta hai | Schedule |
+Teen cron jobs banao:
+
+| Job | Workflow | Schedule (IST) |
 |---|---|---|
-| `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 09:30, 13:30, 19:30 IST |
-| `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **09:00–20:00 IST, har ghante** |
-| `Telegram Current Affairs` | latest month ke CA questions | **10:30 AM aur 6:30 PM IST** |
+| `Telegram PYQ Hourly` | `telegram_pyq_hourly.yml` | 09:00–20:00, har ghante |
+| `Telegram Practice MCQ` | `telegram_mcq.yml` | 09:30, 13:30, 19:30 |
+| `Telegram Current Affairs` | `telegram_current_affairs.yml` | 10:30, 18:30 |
 
-Practice workflow ke cron:
+cron-job.org mein timezone **Asia/Kolkata** select karo.
 
-| IST | UTC cron |
+| Job | Cron |
 |---|---|
-| 09:30 | `0 4 * * *` |
-| 13:30 | `0 8 * * *` |
-| 19:30 | `0 14 * * *` |
+| PYQ Hourly | `0 9-20 * * *` |
+| Practice MCQ | `30 9,13,19 * * *` |
+| Current Affairs | `30 10,18 * * *` |
 
-Current affairs workflow ke cron:
+PYQ workflow: 12 posts/day. 495 poll-eligible PYQ hain, isliye cycle lagbhag **41 din** ka hoga.
 
-| IST | UTC cron |
-|---|---|
-| 10:30 | `0 5 * * *` |
-| 18:30 | `0 13 * * *` |
+### cron-job.org request
 
-PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 posts/day. Raat 8 baje ke baad koi post nahi.
+Method: `POST`
 
-495 poll-eligible PYQs hain, isliye 12 posts/day par cycle lagbhag **41 din** ka hoga.
+Headers:
 
-> Cron UTC mein hota hai. IST = UTC + 5:30, isliye 09:00 IST = 03:30 UTC aur 20:00 IST = 14:30 UTC.
+```text
+Authorization: Bearer github_pat_xxxxxxxx
+Accept: application/vnd.github+json
+Content-Type: application/json
+X-GitHub-Api-Version: 2022-11-28
+```
 
-> **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
-> Isliye teeno workflows pehle `main` mein merge karne honge. Merge ke baad **Actions** tab se kisi bhi workflow ka **Run workflow** manual test kar sakte ho.
+PYQ body:
+
+```json
+{"ref":"main","inputs":{"subject":"all","count":"1","offset":"0"}}
+```
+
+Practice body:
+
+```json
+{"ref":"main","inputs":{"subject":"all","source":"static","mode":"poll","count":"1","offset":"0"}}
+```
+
+Current affairs body:
+
+```json
+{"ref":"main","inputs":{"count":"1","offset":"0","month":""}}
+```
+
+URL pattern:
+
+```text
+https://api.github.com/repos/zxcty54/content_base/actions/workflows/<workflow-file>.yml/dispatches
+```
+
+> **Important:** `workflow_dispatch` bhi default branch (`main`) se chalta hai.
+> Isliye teeno workflows pehle `main` mein merge hone chahiye. Merge ke baad Actions tab se manual **Run workflow** bhi kar sakte ho.
 
 ## 7. Kaunse questions jayenge?
 
