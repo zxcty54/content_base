@@ -1,0 +1,72 @@
+name: Telegram Content
+
+# Content-only posts for the main channel @free_mocktest_ssc_bpsc.
+# No polls here: national/Bihar current affairs plus the weekday rotation.
+# Scheduling is handled by cron-job.org via workflow_dispatch; GitHub schedule
+# is intentionally removed so a post can never fire twice.
+
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "What to post"
+        required: true
+        default: "ca_national"
+        type: choice
+        options:
+          - ca_national
+          - ca_bihar
+          - rotation
+          - confusion_buster
+          - trap_to_truth
+          - science_story
+      count:
+        description: "How many posts in this run (1-20)"
+        required: false
+        default: "1"
+      offset:
+        description: "Shift the content index (use 1, 2, 3... to test other topics)"
+        required: false
+        default: "0"
+      month:
+        description: "Optional CA month override, e.g. Dec 2026 (blank = newest month)"
+        required: false
+        default: ""
+
+concurrency:
+  # Separate groups so the 08:30 and 08:32 posts can run in parallel, while two
+  # runs of the same kind never overlap.
+  group: telegram-content-${{ github.event.inputs.kind || 'ca_national' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout content
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Post content to the main channel
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
+          # Content goes only to the main channel, never to the discussion group.
+          TELEGRAM_CONTENT_CHAT_ID: ${{ secrets.TELEGRAM_CONTENT_CHAT_ID || vars.TELEGRAM_CONTENT_CHAT_ID || '@free_mocktest_ssc_bpsc' }}
+          TELEGRAM_CONTENT: ${{ github.event.inputs.kind || 'ca_national' }}
+          TELEGRAM_RICH: ${{ vars.TELEGRAM_RICH || 'true' }}
+          TELEGRAM_CA_MONTH: ${{ github.event.inputs.month || vars.TELEGRAM_CA_MONTH || '' }}
+          # Bihar has fewer rows, so use every month by default (Dec alone would
+          # repeat within two weeks at 2 posts/day).
+          TELEGRAM_CA_ALL: ${{ github.event.inputs.kind == 'ca_bihar' && 'true' || vars.TELEGRAM_CA_ALL || 'false' }}
+          TELEGRAM_COUNT: ${{ github.event.inputs.count || '1' }}
+          TELEGRAM_CONTENT_OFFSET: ${{ github.event.inputs.offset || '0' }}
+          TELEGRAM_DISABLE_NOTIFICATION: ${{ vars.TELEGRAM_DISABLE_NOTIFICATION || 'false' }}
+        run: python3 tools/telegram_mcq_bot.py
