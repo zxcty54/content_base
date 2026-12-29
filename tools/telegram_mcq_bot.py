@@ -15,10 +15,11 @@ Environment variables
   TELEGRAM_CHAT_IDS    optional comma-separated extra chat ids (group + channel)
   TELEGRAM_SOURCE      mix | static | pyq | current_affairs, default: mix
   TELEGRAM_CONTENT     content-only post for the main channel:
-                       ca_national | ca_bihar | rotation | confusion_buster |
-                       trap_to_truth | science_story (no polls)
+                       ca_daily | ca_national | ca_bihar | rotation |
+                       confusion_buster | trap_to_truth | science_story (no polls)
   TELEGRAM_CONTENT_CHAT_ID  target for content posts, default @free_mocktest_ssc_bpsc
   TELEGRAM_CONTENT_OFFSET   shift the content index, default: 0
+  TELEGRAM_CONTENT_DATE     news date override YYYY-MM-DD, default: today (IST)
   TELEGRAM_RICH        true to try sendRichMessage, false to force plain HTML
   TELEGRAM_PYQ_EVERY   in mix mode, every Nth post is a PYQ, default: 3
   TELEGRAM_SUBJECT     all | chemistry | biology | ... | bpsc | bihar_si
@@ -52,7 +53,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import date as date_type, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -588,32 +589,68 @@ def post_content(token: str, chat_id: str, post: ContentPost, silent: bool) -> s
     return "html"
 
 
+def content_day(now: datetime) -> date_type:
+    raw = os.getenv("TELEGRAM_CONTENT_DATE", "").strip()
+    if not raw:
+        return now.date()
+    try:
+        return datetime.strptime(raw, "%Y-%m-%d").date()
+    except ValueError:
+        raise SystemExit("TELEGRAM_CONTENT_DATE must look like 2026-12-29")
+
+
 def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: bool) -> int:
     ist = timezone(timedelta(hours=5, minutes=30))
     now = datetime.now(ist)
-    day = now.date()
+    day = content_day(now)
 
     if kind not in KIND_TITLES and kind != "rotation":
         raise SystemExit(
-            "TELEGRAM_CONTENT must be ca_national, ca_bihar, rotation, "
+            "TELEGRAM_CONTENT must be ca_daily, ca_national, ca_bihar, rotation, "
             "confusion_buster, trap_to_truth or science_story"
         )
     if count < 1 or count > 20:
         raise SystemExit("TELEGRAM_COUNT must be between 1 and 20")
 
     resolved = rotation_kind(day) if kind == "rotation" else kind
-    per_day = 2 if resolved in ("ca_national", "ca_bihar") else 1
+    is_news = resolved in ("ca_national", "ca_bihar")
+    is_roundup = resolved == "ca_daily"
+    slot_base = 0
+    if is_news:
+        # 08:30 posts item #0, 18:30 posts item #1 of that day's news.
+        slot_base = 1 if now.hour >= 14 else 0
 
-    month = os.getenv("TELEGRAM_CA_MONTH", "").strip()
-    all_months = os.getenv("TELEGRAM_CA_ALL", "false").strip().lower() == "true"
     try:
-        posts = build_posts(resolved, month=month, all_months=all_months)
+        posts = build_posts(resolved, day)
     except ValueError as exc:
         raise SystemExit(str(exc))
-    if not posts:
-        raise SystemExit(f"No content found for {resolved} (month={month or 'newest'})")
 
-    slot_base = 1 if per_day == 2 and now.hour >= 14 else 0
+    if is_roundup:
+        print(f"Fresh news for {day.isoformat()} (daily round-up): {len(posts)} post")
+        if not posts:
+            print(f"No fresh news for {day.isoformat()} — nothing posted.")
+            return 0
+        chosen = posts[:1]
+    elif is_news:
+        print(f"Fresh news for {day.isoformat()} ({resolved}): {len(posts)} item(s)")
+        if not posts:
+            print(f"No fresh news for {day.isoformat()} — nothing posted.")
+            return 0
+        chosen: list[ContentPost] = []
+        for i in range(count):
+            index = slot_base + offset + i
+            if index >= len(posts):
+                print(f"Slot {index} has no fresh news for {day.isoformat()} — skipping.")
+                continue
+            chosen.append(posts[index])
+        if not chosen:
+            print(f"No fresh news left for slot {slot_base + offset} — nothing posted.")
+            return 0
+    else:
+        if not posts:
+            raise SystemExit(f"No content found for {resolved}")
+        chosen = [pick_post(posts, day, 1, offset + i) for i in range(count)]
+
     targets = content_chat_ids()
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip() or os.getenv("TELEGRAM_TOKEN", "").strip()
     silent = os.getenv("TELEGRAM_DISABLE_NOTIFICATION", "false").strip().lower() == "true"
@@ -622,14 +659,13 @@ def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: b
         raise SystemExit("TELEGRAM_BOT_TOKEN (or TELEGRAM_TOKEN) is required for content posts.")
 
     print(
-        f"Content: kind={kind}, resolved={resolved}, posts={len(posts)}, "
-        f"day={day.isoformat()}, slot={slot_base}, rich={rich_enabled()}"
+        f"Content: kind={kind}, resolved={resolved}, day={day.isoformat()}, "
+        f"pool={len(posts)}, slot={slot_base}, rich={rich_enabled()}"
     )
     print("Targets: " + ", ".join(chat_label(c) for c in targets))
 
     failures = 0
-    for i in range(count):
-        post = pick_post(posts, day, per_day, slot_base + offset + i)
+    for position, post in enumerate(chosen):
         if dry_run:
             print(
                 f"\n--- [{post.kind}] {post.ref} | "
@@ -650,11 +686,12 @@ def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: b
             except TelegramError as exc:
                 failures += 1
                 print(f"Failed {post.ref} -> {chat_label(chat_id)}: {exc}", file=sys.stderr)
-        if failures and failures >= len(targets) * (i + 1):
+        if failures and failures >= len(targets) * (position + 1):
             return 1
-        if i + 1 < count:
+        if position + 1 < len(chosen):
             time.sleep(3)
     return 0
+
 
 def main() -> int:
     parser = argparse.ArgumentParser()
@@ -665,7 +702,7 @@ def main() -> int:
     parser.add_argument(
         "--content",
         default=None,
-        help="content-only post: ca_national | ca_bihar | rotation | confusion_buster | trap_to_truth | science_story",
+        help="content-only post: ca_daily | ca_national | ca_bihar | rotation | confusion_buster | trap_to_truth | science_story",
     )
     parser.add_argument("--print-json", action="store_true", help="with --dry-run, print the rich payload too")
     args = parser.parse_args()
