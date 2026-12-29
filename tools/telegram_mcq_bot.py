@@ -188,6 +188,7 @@ def post_poll(token: str, chat_id: str, item: Item, silent: bool) -> bool:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--check", action="store_true", help="Validate bot token and group access without posting")
     parser.add_argument("--count", type=int, default=None)
     parser.add_argument("--offset", type=int, default=None)
     args = parser.parse_args()
@@ -210,7 +211,14 @@ def main() -> int:
     if count < 1 or count > 20:
         raise SystemExit("TELEGRAM_COUNT must be between 1 and 20")
     if not dry_run and (not token or not chat_id):
-        raise SystemExit("TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are required.")
+        raise SystemExit("TELEGRAM_BOT_TOKEN (or TELEGRAM_TOKEN) and TELEGRAM_CHAT_ID are required.")
+
+    if args.check:
+        me = telegram(token, "getMe", {})
+        chat = telegram(token, "getChat", {"chat_id": chat_id})
+        print(f"Bot OK: @{me['result'].get('username', '?')}")
+        print(f"Chat OK: {chat['result'].get('title', '?')} ({chat['result'].get('type', '?')})")
+        return 0
 
     items = load_items(subjects, tag_prefix)
     slot = int(time.time() // SLOT_SECONDS) + offset

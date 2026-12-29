@@ -88,6 +88,10 @@ Repo: `zxcty54/content_base`
 Repo folder mein:
 
 ```bash
+# 0) Token aur group access check karo (koi post nahi hoga)
+TELEGRAM_BOT_TOKEN="123456:AA..." TELEGRAM_CHAT_ID="-1003587597994" \
+  python3 tools/telegram_mcq_bot.py --check
+
 # 1) Bina post kiye print karke dekho
 python3 tools/telegram_mcq_bot.py --dry-run --count 3
 
