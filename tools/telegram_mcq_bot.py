@@ -52,6 +52,10 @@ MAX_POLL_QUESTION = 300
 MAX_POLL_OPTION = 100
 MAX_POLL_EXPLANATION = 200
 SLOT_SECONDS = 3600
+PROMO_BUTTONS = [
+    {"text": "🎯 Full Mocks", "url": "https://www.mocktester.online/p/sectional-test.html"},
+    {"text": "📚 Revision Hub", "url": "https://www.mocktester.online/p/revision-hub.html"},
+]
 
 
 @dataclass(frozen=True)
@@ -302,6 +306,12 @@ def format_text(item: Item) -> str:
     return message[:MAX_TEXT]
 
 
+def promo_markup() -> dict | None:
+    if os.getenv("TELEGRAM_PROMO", "true").strip().lower() == "false":
+        return None
+    return {"inline_keyboard": [[dict(button)] for button in PROMO_BUTTONS]}
+
+
 def post_text(token: str, chat_id: str, item: Item, silent: bool) -> None:
     payload = {
         "chat_id": chat_id,
@@ -310,6 +320,9 @@ def post_text(token: str, chat_id: str, item: Item, silent: bool) -> None:
         "disable_web_page_preview": True,
         "disable_notification": silent,
     }
+    markup = promo_markup()
+    if markup:
+        payload["reply_markup"] = markup
     telegram(token, "sendMessage", payload)
 
 
@@ -331,6 +344,9 @@ def post_poll(token: str, chat_id: str, item: Item, silent: bool) -> bool:
     explanation = str(q.get("e", "")).strip()
     if explanation:
         payload["explanation"] = clip(explanation, MAX_POLL_EXPLANATION)
+    markup = promo_markup()
+    if markup:
+        payload["reply_markup"] = markup
     telegram(token, "sendPoll", payload)
     return True
 

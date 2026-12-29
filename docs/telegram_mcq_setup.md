@@ -16,12 +16,18 @@ Do tarah ka content hai:
 - **GitHub Actions** — free, server ki zarurat nahi, fixed time par automatic post.
 - **Local Python** — turant test karne ke liye, ya apne PC/VPS ke cron se chalane ke liye.
 
+Har post ke neeche do clickable buttons honge:
+
+- **🎯 Full Mocks** → `https://www.mocktester.online/p/sectional-test.html`
+- **📚 Revision Hub** → `https://www.mocktester.online/p/revision-hub.html`
+
 Secrets names: `TELEGRAM_BOT_TOKEN` (ya `TELEGRAM_TOKEN`) aur `TELEGRAM_CHAT_ID`.
 
 Files:
 
 - Poster script: `tools/telegram_mcq_bot.py`
-- Workflow: `.github/workflows/telegram_mcq.yml`
+- Practice workflow: `.github/workflows/telegram_mcq.yml`
+- Hourly PYQ workflow: `.github/workflows/telegram_pyq_hourly.yml`
 - Real PYQ data: `pyq/bpsc_cce_pyq.json`, `pyq/bihar_si_pyq.json`
 - Static practice data: `revision/static/<subject>/*.json`
 
@@ -89,8 +95,8 @@ Repo: `zxcty54/content_base`
 
    | Variable | Default | Example |
    |---|---|---|
-   | `TELEGRAM_SOURCE` | `mix` | `pyq` / `static` / `mix` |
-   | `TELEGRAM_PYQ_EVERY` | `3` | `3` = har 3rd post real PYQ |
+   | `TELEGRAM_SOURCE` | `static` (practice workflow) | `static` / `mix` / `pyq` |
+   | `TELEGRAM_PYQ_EVERY` | `3` | mix mode mein har 3rd post real PYQ |
    | `TELEGRAM_SUBJECT` | `all` | `chemistry` ya `chemistry,biology` |
    | `TELEGRAM_MODE` | `poll` | `poll` (tick quiz) ya `text` |
    | `TELEGRAM_COUNT` | `1` | `5` (ek run mein 5 MCQ) |
@@ -127,7 +133,14 @@ Test ke liye `--offset 1`, `--offset 2` use karo — same hour mein dobara chala
 
 ## 6. Automatic schedule
 
-Workflow mein filhaal 3 posts/day hain:
+Do workflows hain:
+
+| Workflow | Kya post karta hai | Schedule |
+|---|---|---|
+| `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 08:00, 13:00, 19:00 IST |
+| `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **har ghante** |
+
+Practice workflow ke cron:
 
 | IST | UTC cron |
 |---|---|
@@ -135,10 +148,12 @@ Workflow mein filhaal 3 posts/day hain:
 | 13:00 | `30 7 * * *` |
 | 19:00 | `30 13 * * *` |
 
-Default `TELEGRAM_SOURCE=mix` aur `TELEGRAM_PYQ_EVERY=3` hai — matlab lagbhag **har teesra post real PYQ**, baaki static practice.
+PYQ workflow: `0 * * * *` — 24 posts/day. 637 poll-eligible PYQs hain, isliye cycle lagbhag **26 din** ka hoga.
 
-Zyada chahiye to `.github/workflows/telegram_mcq.yml` ke `schedule` mein line add karo.  
-Kam chahiye to extra cron lines hata do.
+Agar raat mein post nahi chahiye, `telegram_pyq_hourly.yml` ka cron badal do. Example: sirf 07:00–22:00 IST ke liye `30 1-16 * * *`.
+
+> **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
+> Isliye dono workflows ko pehle `main` mein merge karna hoga. Merge se pehle local script se test kar sakte ho.
 
 > **Important:** GitHub scheduled workflows **default branch (`main`)** se chalte hain.
 > Isliye workflow ko pehle `main` mein merge karna hoga. Merge se pehle aap local script se test kar sakte ho.
@@ -146,18 +161,18 @@ Kam chahiye to extra cron lines hata do.
 
 ## 7. Kaunse questions jayenge?
 
-- **Mix (default):** har 3rd post real PYQ, baaki static practice.
-- **Sirf real PYQ:** `TELEGRAM_SOURCE=pyq` — BPSC CCE + Bihar SI, actual exam/year ke saath.
-- **Sirf static practice:** `TELEGRAM_SOURCE=static`.
+- **Practice workflow (default):** sirf static practice, label `[Based on PYQ Pattern]`.
+- **Hourly workflow:** sirf real PYQ — BPSC CCE + Bihar SI, actual exam/year ke saath.
+- **Mix mode (manual):** `TELEGRAM_SOURCE=mix` — har 3rd post real PYQ, baaki practice.
 - **Ek subject:** `TELEGRAM_SUBJECT=chemistry` (ya `biology`, `physics`, `history`, `polity`, `geography`, `economy`, `general_awareness`).
 - **PYQ exam:** `TELEGRAM_SUBJECT=bpsc` ya `TELEGRAM_SUBJECT=bihar_si`.
 - **Subtopic:** `TELEGRAM_TAG_PREFIX=bio.human_physiology` (static topic_tag prefix).
 
-Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 638 PYQ**. Text mode mein poora bank available hai.
+Poll mode mein sirf wahi questions aate hain jo Telegram limits mein fit hote hain: **8,310 static + 637 PYQ**. Text mode mein poora bank available hai.
 
-## 8. Poll format — tick wala quiz
+## 8. Poll format — tick wala quiz + website buttons
 
-Default `poll` mode Telegram ka native quiz poll bhejta hai:
+Default `poll` mode Telegram ka native quiz poll bhejta hai. Har poll ke neeche **Full Mocks** aur **Revision Hub** ke clickable buttons hote hain:
 
 ```
 Question (English + Hindi)

@@ -1,4 +1,4 @@
-name: Telegram MCQ Auto Post
+name: Telegram Practice MCQ
 
 on:
   schedule:
@@ -29,11 +29,11 @@ on:
       source:
         description: "Question source"
         required: false
-        default: "mix"
+        default: "static"
         type: choice
         options:
-          - mix
           - static
+          - mix
           - pyq
       mode:
         description: "Post format"
@@ -53,7 +53,7 @@ on:
         default: "0"
 
 concurrency:
-  group: telegram-mcq-poster
+  group: telegram-practice-mcq
   cancel-in-progress: false
 
 permissions:
@@ -77,7 +77,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_SUBJECT: ${{ github.event.inputs.subject || vars.TELEGRAM_SUBJECT || 'all' }}
-          TELEGRAM_SOURCE: ${{ github.event.inputs.source || vars.TELEGRAM_SOURCE || 'mix' }}
+          TELEGRAM_SOURCE: ${{ github.event.inputs.source || vars.TELEGRAM_SOURCE || 'static' }}
           TELEGRAM_PYQ_EVERY: ${{ vars.TELEGRAM_PYQ_EVERY || '3' }}
           TELEGRAM_MODE: ${{ github.event.inputs.mode || vars.TELEGRAM_MODE || 'poll' }}
           TELEGRAM_COUNT: ${{ github.event.inputs.count || vars.TELEGRAM_COUNT || '1' }}
