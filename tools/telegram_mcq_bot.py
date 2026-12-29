@@ -15,8 +15,8 @@ Environment variables
   TELEGRAM_CHAT_IDS    optional comma-separated extra chat ids (group + channel)
   TELEGRAM_SOURCE      mix | static | pyq | current_affairs, default: mix
   TELEGRAM_CONTENT     content-only post for the main channel:
-                       ca_national | ca_bihar | rotation | confusion_buster |
-                       trap_to_truth | science_story (no polls)
+                       ca_daily | ca_national | ca_bihar | rotation |
+                       confusion_buster | trap_to_truth | science_story (no polls)
   TELEGRAM_CONTENT_CHAT_ID  target for content posts, default @free_mocktest_ssc_bpsc
   TELEGRAM_CONTENT_OFFSET   shift the content index, default: 0
   TELEGRAM_CONTENT_DATE     news date override YYYY-MM-DD, default: today (IST)
@@ -606,7 +606,7 @@ def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: b
 
     if kind not in KIND_TITLES and kind != "rotation":
         raise SystemExit(
-            "TELEGRAM_CONTENT must be ca_national, ca_bihar, rotation, "
+            "TELEGRAM_CONTENT must be ca_daily, ca_national, ca_bihar, rotation, "
             "confusion_buster, trap_to_truth or science_story"
         )
     if count < 1 or count > 20:
@@ -614,6 +614,7 @@ def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: b
 
     resolved = rotation_kind(day) if kind == "rotation" else kind
     is_news = resolved in ("ca_national", "ca_bihar")
+    is_roundup = resolved == "ca_daily"
     slot_base = 0
     if is_news:
         # 08:30 posts item #0, 18:30 posts item #1 of that day's news.
@@ -624,7 +625,13 @@ def run_content(kind: str, dry_run: bool, count: int, offset: int, print_json: b
     except ValueError as exc:
         raise SystemExit(str(exc))
 
-    if is_news:
+    if is_roundup:
+        print(f"Fresh news for {day.isoformat()} (daily round-up): {len(posts)} post")
+        if not posts:
+            print(f"No fresh news for {day.isoformat()} — nothing posted.")
+            return 0
+        chosen = posts[:1]
+    elif is_news:
         print(f"Fresh news for {day.isoformat()} ({resolved}): {len(posts)} item(s)")
         if not posts:
             print(f"No fresh news for {day.isoformat()} — nothing posted.")
@@ -695,7 +702,7 @@ def main() -> int:
     parser.add_argument(
         "--content",
         default=None,
-        help="content-only post: ca_national | ca_bihar | rotation | confusion_buster | trap_to_truth | science_story",
+        help="content-only post: ca_daily | ca_national | ca_bihar | rotation | confusion_buster | trap_to_truth | science_story",
     )
     parser.add_argument("--print-json", action="store_true", help="with --dry-run, print the rich payload too")
     args = parser.parse_args()

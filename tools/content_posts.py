@@ -44,6 +44,7 @@ ROTATION = [
 ]
 
 KIND_TITLES = {
+    "ca_daily": "Daily CA round-up",
     "ca_national": "CA National",
     "ca_bihar": "CA Bihar",
     "confusion_buster": "Confusion Buster",
@@ -237,20 +238,19 @@ def is_bihar_relevant(row: dict) -> bool:
     return "bihar" in blob or "बिहार" in blob
 
 
-def load_news_posts(scope: str, day: date) -> list[ContentPost]:
-    """Build news posts for exactly ``day``. Old news is never used."""
-    scope = scope.strip().lower()
-    if scope not in NEWS_SCOPE_KEY:
-        raise ValueError("scope must be 'national' or 'bihar'")
+def _load_news_data() -> dict:
     try:
         data = json.loads(NEWS_FILE.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         print(f"cannot read {NEWS_FILE}: {exc}", file=sys.stderr)
-        return []
-    rows = data.get(NEWS_SCOPE_KEY[scope]) if isinstance(data, dict) else None
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def _fresh_rows(scope: str, day: date, data: dict) -> list[dict]:
+    rows = data.get(NEWS_SCOPE_KEY[scope])
     if not isinstance(rows, list):
         return []
-
     fresh = [
         row
         for row in rows
@@ -260,9 +260,8 @@ def load_news_posts(scope: str, day: date) -> list[ContentPost]:
         and (scope != "bihar" or is_bihar_relevant(row))
     ]
     # ids are assigned in generation order (nat_001, nat_002 ...), so sorting by
-    # id keeps the morning/evening slots stable even when more news for the same
-    # date arrives later in the day. A later batch appends higher ids and never
-    # shifts the two items that were already picked.
+    # id keeps the selection stable when more news for the same date arrives
+    # later in the day: a new batch appends higher ids at the end.
     fresh.sort(key=_news_order)
 
     unique: list[dict] = []
@@ -270,16 +269,32 @@ def load_news_posts(scope: str, day: date) -> list[ContentPost]:
         if any(same_story(row, kept) for kept in unique):
             continue
         unique.append(row)
+    return unique
 
+
+def _news_item_blocks(row: dict, bullet_limit: int) -> list[Block]:
+    bullets = [
+        esc(clip_sentences(bullet, bullet_limit))
+        for bullet in (row.get("bullets") or [])
+        if str(bullet).strip()
+    ]
+    blocks = [Block("para", bold(row.get("title", "")))]
+    if bullets:
+        blocks.append(Block("bullets", items=bullets[:1]))
+    return blocks
+
+
+def load_news_posts(scope: str, day: date) -> list[ContentPost]:
+    """Build one post per news card for exactly ``day``. Old news is never used."""
+    scope = scope.strip().lower()
+    if scope not in NEWS_SCOPE_KEY:
+        raise ValueError("scope must be 'national' or 'bihar'")
+    data = _load_news_data()
     posts: list[ContentPost] = []
-    for row in unique:
+    for row in _fresh_rows(scope, day, data):
         category = " ".join(str(row.get("category", "")).split())
         meta = " · ".join(part for part in (day.strftime(NEWS_DATE_FORMAT), category) if part)
-        bullets = [
-            esc(clip_sentences(bullet, 260))
-            for bullet in (row.get("bullets") or [])
-            if str(bullet).strip()
-        ]
+        bullet_limit = 260
         blocks = [
             Block(
                 "heading",
@@ -287,8 +302,7 @@ def load_news_posts(scope: str, day: date) -> list[ContentPost]:
             ),
             Block("para", italic(meta)),
             Block("divider"),
-            Block("para", bold(row.get("title", ""))),
-            Block("bullets", items=bullets[:4]),
+            *_news_item_blocks(row, bullet_limit),
         ]
         exam_tag = clip_sentences(row.get("exam_tag", ""), 90)
         blocks.append(Block("footer", f"🎯 {esc(exam_tag)}" if exam_tag else "Daily Current Affairs"))
@@ -300,6 +314,85 @@ def load_news_posts(scope: str, day: date) -> list[ContentPost]:
             )
         )
     return posts
+
+
+ROUNDUP_BUDGET = 3800
+
+
+def _roundup_item(row: dict, with_bullet: bool) -> list[Block]:
+    blocks = [Block("para", bold(row.get("title", "")))]
+    if with_bullet:
+        bullets = [str(b).strip() for b in (row.get("bullets") or []) if str(b).strip()]
+        if bullets and len(bullets[0]) <= 240:
+            blocks.append(Block("bullets", items=[esc(bullets[0])]))
+    return blocks
+
+
+def _assemble_roundup(
+    sections: list[tuple[str, list[dict]]],
+    date_label: str,
+    with_bullets: bool,
+) -> tuple[list[Block], int]:
+    footer = Block("footer", f"Daily Current Affairs · {date_label}")
+    blocks: list[Block] = [
+        Block("heading", "DAILY CURRENT AFFAIRS"),
+        Block("para", italic(f"{date_label} · National + Bihar")),
+        Block("divider"),
+    ]
+    included = 0
+    for label, rows in sections:
+        if not rows:
+            continue
+        section: list[Block] = [Block("subheading", label)]
+        for row in rows:
+            item = _roundup_item(row, with_bullets)
+            if len(render_plain(blocks + section + item + [footer])) > ROUNDUP_BUDGET:
+                continue
+            section.extend(item)
+            included += 1
+        if len(section) > 1:
+            blocks.extend(section)
+    blocks.append(footer)
+    return blocks, included
+
+
+def load_daily_news_post(day: date) -> list[ContentPost]:
+    """One evening round-up with every news card of ``day`` (national + Bihar).
+
+    First try headline + first bullet for every item. If the day is too busy,
+    fall back to headlines only so that the whole day still fits in one message.
+    Bullets are never cut mid-sentence.
+    """
+    data = _load_news_data()
+    sections = [
+        ("NATIONAL", _fresh_rows("national", day, data)),
+        ("BIHAR", _fresh_rows("bihar", day, data)),
+    ]
+    total = sum(len(rows) for _, rows in sections)
+    if not total:
+        return []
+
+    date_label = day.strftime(NEWS_DATE_FORMAT)
+    blocks: list[Block] = []
+    included = 0
+    for with_bullets in (True, False):
+        blocks, included = _assemble_roundup(sections, date_label, with_bullets)
+        if included == total:
+            break
+
+    if included < total:
+        print(
+            f"round-up: {total - included} headline(s) left out to stay under the "
+            f"{ROUNDUP_BUDGET}-char message limit",
+            file=sys.stderr,
+        )
+    return [
+        ContentPost(
+            kind="ca_daily",
+            ref=f"all_current_affairs/daily#{day.isoformat()}",
+            blocks=blocks,
+        )
+    ]
 
 
 # ---------------------------------------------------------------------------
@@ -527,6 +620,8 @@ def build_posts(kind: str, day: date) -> list[ContentPost]:
         return load_news_posts("national", day)
     if kind == "ca_bihar":
         return load_news_posts("bihar", day)
+    if kind == "ca_daily":
+        return load_daily_news_post(day)
     if kind == "confusion_buster":
         return load_confusion_buster_posts()
     if kind == "trap_to_truth":

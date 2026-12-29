@@ -150,15 +150,12 @@ Test ke liye `--offset 1`, `--offset 2` use karo — same hour mein dobara chala
 
 GitHub ke andar `schedule` **hata diya gaya hai**. Wajah: agar GitHub cron aur cron-job.org dono chalenge to **double post** ho jayega. Ab sirf cron-job.org se `workflow_dispatch` trigger hota hai.
 
-**Paanch content jobs** banao (main channel ke liye), plus do quiz jobs discussion group ke liye:
+**Do content jobs** banao (main channel ke liye), plus do quiz jobs discussion group ke liye:
 
 | Job | Workflow | Schedule (IST) |
 |---|---|---|
-| `Content CA National AM` | `telegram_content.yml` | 08:30 |
-| `Content CA Bihar AM` | `telegram_content.yml` | 08:32 |
 | `Content Rotation` | `telegram_content.yml` | 12:30 |
-| `Content CA National PM` | `telegram_content.yml` | 18:30 |
-| `Content CA Bihar PM` | `telegram_content.yml` | 18:32 |
+| `Content Daily CA` | `telegram_content.yml` | 19:00 |
 | `Telegram PYQ Hourly` | `telegram_pyq_hourly.yml` | 09:00–20:00, har ghante |
 | `Telegram Practice MCQ` | `telegram_mcq.yml` | 09:30, 13:30, 19:30 |
 
@@ -166,11 +163,8 @@ cron-job.org mein timezone **Asia/Kolkata** select karo.
 
 | Job | Cron |
 |---|---|
-| Content CA National AM | `30 8 * * *` |
-| Content CA Bihar AM | `32 8 * * *` |
 | Content Rotation | `30 12 * * *` |
-| Content CA National PM | `30 18 * * *` |
-| Content CA Bihar PM | `32 18 * * *` |
+| Content Daily CA | `0 19 * * *` |
 | PYQ Hourly | `0 9-20 * * *` |
 | Practice MCQ | `30 9,13,19 * * *` |
 
@@ -208,16 +202,15 @@ Practice body:
 Content body (kind badal lo har job me):
 
 ```json
-{"ref":"main","inputs":{"kind":"ca_national","count":"1","offset":"0"}}
+{"ref":"main","inputs":{"kind":"ca_daily","count":"1","offset":"0"}}
 ```
 
 | Job | `kind` |
 |---|---|
-| CA National AM/PM | `ca_national` |
-| CA Bihar AM/PM | `ca_bihar` |
 | 12:30 Rotation | `rotation` |
+| 19:00 Daily CA | `ca_daily` |
 
-Manual test ke liye `confusion_buster`, `trap_to_truth` ya `science_story` bhi chal sakte ho.
+`ca_daily` ek hi post me poore din ki news deta hai — pehle NATIONAL section, phir BIHAR. Manual test ke liye `ca_national`, `ca_bihar`, `confusion_buster`, `trap_to_truth` ya `science_story` bhi chal sakte ho.
 
 URL pattern:
 
@@ -236,10 +229,10 @@ https://api.github.com/repos/zxcty54/content_base/actions/workflows/<workflow-fi
 - Rendering: pehle `sendRichMessage` (h2, divider, collapsible details). Fail hone par usi content ka `sendMessage` HTML fallback.
 - Fallback rules: `400/404` → HTML; `429` → `retry_after` ke baad ek retry; `401/403/5xx`/timeout → resend nahi (duplicate post se bachne ke liye).
 - `TELEGRAM_RICH=false` se rich rendering band, seedha HTML.
-- **CA = news card, question nahi.** Source `all_current_affairs.json` hai (`title` + 3 `bullets` + `category` + `date` + `exam_tag`), `current_affair/*.json` MCQ bank nahi.
-- **Sirf aaj ki news.** `date` field aaj (IST) ke barabar hona chahiye. Purani news kabhi nahi bheji jati — backlog/cycle nahi hai.
+- **CA = news card, question nahi.** Source `all_current_affairs.json` hai (`title` + `bullets` + `category` + `date` + `exam_tag`), `current_affair/*.json` MCQ bank nahi.
+- **Sirf aaj ki news, ek hi post.** 19:00 par poore din ka round-up: NATIONAL section, phir BIHAR. Purani news kabhi nahi jati — backlog/cycle nahi.
 - Agar aaj ki news nahi hai to **kuch post nahi hota** aur workflow success rehta hai (`No fresh news for ... — nothing posted`).
-- Slot: 08:30 → us din ki pehli news, 18:30 → doosri. Dookhri news na ho to 18:30 skip ho jata hai.
+- Round-up me har headline aata hai; pehla bullet tabhi lagta hai jab poora fit ho (sentence beech me nahi katta). Bahut zyada news ho to bullets hat jate hain, headlines sab rehte hain.
 - Duplicate topic ek hi din me ek baar: do cards ek hi story ke lagte hain (title/body similarity) to sirf ek jata hai.
 - Bihar me sirf wahi rows aate hain jinka category `Bihar Special Affairs` ho ya headline/bullets me Bihar ka naam ho.
 - Test ke liye date override: `TELEGRAM_CONTENT_DATE=2026-12-29`.

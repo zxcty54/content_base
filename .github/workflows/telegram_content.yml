@@ -11,9 +11,10 @@ on:
       kind:
         description: "What to post"
         required: true
-        default: "ca_national"
+        default: "ca_daily"
         type: choice
         options:
+          - ca_daily
           - ca_national
           - ca_bihar
           - rotation
@@ -36,7 +37,7 @@ on:
 concurrency:
   # Separate groups so the 08:30 and 08:32 posts can run in parallel, while two
   # runs of the same kind never overlap.
-  group: telegram-content-${{ github.event.inputs.kind || 'ca_national' }}
+  group: telegram-content-${{ github.event.inputs.kind || 'ca_daily' }}
   cancel-in-progress: false
 
 permissions:
@@ -60,7 +61,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
           # Content goes only to the main channel, never to the discussion group.
           TELEGRAM_CONTENT_CHAT_ID: ${{ secrets.TELEGRAM_CONTENT_CHAT_ID || vars.TELEGRAM_CONTENT_CHAT_ID || '@free_mocktest_ssc_bpsc' }}
-          TELEGRAM_CONTENT: ${{ github.event.inputs.kind || 'ca_national' }}
+          TELEGRAM_CONTENT: ${{ github.event.inputs.kind || 'ca_daily' }}
           TELEGRAM_RICH: ${{ vars.TELEGRAM_RICH || 'true' }}
           # News posts only use the requested day; old news is never posted.
           TELEGRAM_CONTENT_DATE: ${{ github.event.inputs.date || '' }}
