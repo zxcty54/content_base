@@ -137,16 +137,16 @@ Do workflows hain:
 
 | Workflow | Kya post karta hai | Schedule |
 |---|---|---|
-| `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 08:00, 13:00, 19:00 IST |
+| `Telegram Practice MCQ` | static practice `[Based on PYQ Pattern]` | 09:30, 13:30, 19:30 IST |
 | `Telegram PYQ Hourly` | real PYQ, actual exam/year ke saath | **09:00–20:00 IST, har ghante** |
 
 Practice workflow ke cron:
 
 | IST | UTC cron |
 |---|---|
-| 08:00 | `30 2 * * *` |
-| 13:00 | `30 7 * * *` |
-| 19:00 | `30 13 * * *` |
+| 09:30 | `0 4 * * *` |
+| 13:30 | `0 8 * * *` |
+| 19:30 | `0 14 * * *` |
 
 PYQ workflow: `30 3-14 * * *` — **09:00 se 20:00 IST tak har ghante**, 12 posts/day. Raat 8 baje ke baad koi post nahi.
 
