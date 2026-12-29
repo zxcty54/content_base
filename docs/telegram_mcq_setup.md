@@ -170,7 +170,9 @@ cron-job.org mein timezone **Asia/Kolkata** select karo.
 
 > **Purana CA poll job hata do.** Pehle `telegram_current_affairs.yml` 10:30 aur 18:30 par poll bhejta tha. Wo job delete karo, warna main channel me poll chala jayega. Content workflow uski jagah leta hai.
 
-**12:30 rotation (weekday wise):** Mon Confusion Buster, Tue Trap to Truth, Wed Science Story, Thu Confusion Buster, Fri Trap to Truth, Sat Science Story, Sun Confusion Buster. Rotation day number se chunta hai, isliye retry karne par bhi wahi topic jata hai.
+**12:30 rotation:** roz ek post, **Confusion Buster aur Trap to Truth alternate**. Day number se topic chunta hai, isliye retry karne par bhi wahi topic jata hai. Science Story aur wonder_science schedule me nahi hain.
+
+Do pool: 206 Confusion Buster + 206 Trap to Truth = **412 din** bina repeat.
 
 PYQ workflow: 12 posts/day. 495 poll-eligible PYQ hain, isliye cycle lagbhag **41 din** ka hoga.
 

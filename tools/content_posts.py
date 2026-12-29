@@ -33,15 +33,9 @@ SCIENCE_STORIES = ROOT / "science_stories"
 
 # The HTML fallback has to fit in one sendMessage (4096 chars after parsing).
 MAX_POST_CHARS = 3500
-ROTATION = [
-    "confusion_buster",  # Monday
-    "trap_to_truth",     # Tuesday
-    "science_story",     # Wednesday
-    "confusion_buster",  # Thursday
-    "trap_to_truth",     # Friday
-    "science_story",     # Saturday
-    "confusion_buster",  # Sunday
-]
+# The daily content rotation alternates between these two pools. Science
+# Stories and wonder_science are intentionally not scheduled.
+ROTATION = ["confusion_buster", "trap_to_truth"]
 
 KIND_TITLES = {
     "ca_daily": "Daily CA round-up",
@@ -634,7 +628,8 @@ def build_posts(kind: str, day: date) -> list[ContentPost]:
 
 
 def rotation_kind(day: date) -> str:
-    return ROTATION[day.weekday()]
+    """Alternate CB/TTT every day, independent of weekday."""
+    return ROTATION[day.toordinal() % len(ROTATION)]
 
 
 def pick_post(posts: list[ContentPost], day: date, per_day: int, slot: int) -> ContentPost:
